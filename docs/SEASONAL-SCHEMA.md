@@ -288,10 +288,15 @@ Every figure is a **range** with an `asOf`. Shape: `rows[]` of
 `{ name, parkSlug, attractionSlug, status, since, reopening, reopeningConfidence, note }`.
 
 `status` is one of `refurbishment`, `indefinite`, `permanently-closed`, `under-construction`,
-`seasonal`, `reopening` — aligned with the evergreen attraction vocabulary where the two overlap. A bare
+`seasonal`, `reopening`, `scheduled` — aligned with the evergreen attraction vocabulary where the two overlap. A bare
 `closed` is deliberately not a value: the distinction a reader needs is whether the thing is coming
 back, and collapsing "down for six weeks" and "gone forever" into one word makes the tracker useless
 at exactly the moment somebody consults it.
+
+`scheduled` is a dated ride window. `closedFrom` and `closedThrough` are inclusive `YYYY-MM-DD` dates
+in the park’s time zone. The row is scheduled, not closed, before `closedFrom`; it is closed for those
+dates through `closedThrough`; it drops after that last date. `reopening` may name the next calendar
+day only when `reopeningConfidence` is `confirmed`. Hotel closures do not belong in a ride tracker.
 
 `indefinite` covers the honest middle case — down, no announced return, no basis for calling it
 permanent. Without it an author must choose between asserting work is underway and asserting the

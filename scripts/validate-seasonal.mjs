@@ -65,7 +65,8 @@ const PRICE_MODEL = new Set(['per-night', 'per-day', 'add-on', 'included'])
  * calling it permanent. Without it an author has to pick between asserting work is underway and
  * asserting the thing is gone, and both would be claims we cannot support.
  */
-const CLOSURE_STATUS = new Set(['refurbishment', 'indefinite', 'permanently-closed', 'under-construction', 'seasonal', 'reopening'])
+const CLOSURE_STATUS = new Set(['refurbishment', 'indefinite', 'permanently-closed', 'under-construction', 'seasonal', 'reopening', 'scheduled'])
+const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/
 
 const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June',
   'July', 'August', 'September', 'October', 'November', 'December']
@@ -580,6 +581,20 @@ async function validateClosures (s1Data) {
       }
       if (item.reopening && item.reopeningConfidence !== 'confirmed') {
         checkNoExactDates({ reopening: item.reopening }, scope, item.reopeningConfidence || 'expected')
+      }
+      if (item.checked != null && !ISO_DAY.test(item.checked)) {
+        err(scope, `"checked" must be YYYY-MM-DD (got ${JSON.stringify(item.checked)})`)
+      }
+      if (item.status === 'scheduled' || item.closedFrom || item.closedThrough) {
+        if (item.status !== 'scheduled') err(scope, 'a dated closure window requires status "scheduled"')
+        if (!ISO_DAY.test(item.closedFrom || '') || !ISO_DAY.test(item.closedThrough || '')) {
+          err(scope, 'scheduled closures require closedFrom and closedThrough as YYYY-MM-DD')
+        } else if (item.closedFrom > item.closedThrough) {
+          err(scope, 'closedFrom is after closedThrough')
+        }
+        if (item.reopeningConfidence !== 'confirmed') {
+          err(scope, 'a scheduled closure states exact dates, so reopeningConfidence must be "confirmed"')
+        }
       }
     }
     checkFreshness(c, where)

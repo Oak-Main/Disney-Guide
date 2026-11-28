@@ -433,6 +433,8 @@ const CLOSURE_TONE = {
   refurbishment: 'warn',
   seasonal: '',
   reopening: 'good',
+  scheduled: 'warn',
+  'active-window': 'warn',
 }
 
 const CLOSURE_LABEL = {
@@ -442,6 +444,8 @@ const CLOSURE_LABEL = {
   refurbishment: 'Refurbishment',
   seasonal: 'Seasonal',
   reopening: 'Reopening',
+  scheduled: 'Scheduled',
+  'active-window': 'Closed for these dates',
 }
 
 export function closureTable (items, { caption } = {}) {
