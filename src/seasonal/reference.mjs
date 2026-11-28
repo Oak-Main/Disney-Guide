@@ -374,7 +374,7 @@ export function closuresIndex (data, asOf = buildAsOf()) {
       eyebrow: site.brand.name,
       title: `What is closed at the ${scopeOf(site).parksLabel}`,
       lede: 'Refurbishment and closure trackers for every park on this site. We only list what we can support with a source, so an empty tracker means nothing verified rather than nothing closed.',
-      meta: [{ label: 'Tracked', value: String(total) }, { label: 'Resorts', value: String(closures.length) }],
+      meta: [{ label: closures.some(c => c.items.some(i => i.until)) ? 'Tracked at publication' : 'Tracked', value: String(total) }, { label: 'Resorts', value: String(closures.length) }],
     })}
     ${visible.map(({ tracker, rows }) => C.section({
       title: RESORT_LABEL[tracker.resort] || tracker.resort,

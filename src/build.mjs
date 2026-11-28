@@ -28,7 +28,7 @@ import { BUILD_MONTH } from './lib/staleness.mjs'
 import { buildAsOf } from './lib/closure-window.mjs'
 import { plain, truncate } from './lib/html.mjs'
 import { renderParkMap } from './lib/map.mjs'
-import { ASSET_VERSION } from './templates/layout.mjs'
+import { ASSET_VERSION, scriptUrl } from './templates/layout.mjs'
 import { buildPodcastFeed, resolveEpisodes } from './lib/podcast.mjs'
 import { ga4Bootstrap } from './lib/ga4.mjs'
 import * as core from './pages/core.mjs'
@@ -670,15 +670,15 @@ export async function buildServiceWorker (dist, data, pages) {
     ...data.parks.map((p) => urls.snacks(p)),
     `/assets/css/main.css?v=${ASSET_VERSION}`,
     `/assets/css/print.css?v=${ASSET_VERSION}`,
-    `/assets/js/app.js?v=${ASSET_VERSION}`,
-    `/assets/js/live-park-data.js?v=${ASSET_VERSION}`,
-    `/assets/js/food-tracker.js?v=${ASSET_VERSION}`,
-    `/assets/js/height-checker.js?v=${ASSET_VERSION}`,
-    `/assets/js/rider-profiles.js?v=${ASSET_VERSION}`,
-    `/assets/js/map.js?v=${ASSET_VERSION}`,
-    `/assets/js/trip-timing.js?v=${ASSET_VERSION}`,
-    `/assets/js/career-ladder.js?v=${ASSET_VERSION}`,
-    `/assets/js/day-blueprint.js?v=${ASSET_VERSION}`,
+    scriptUrl(data.site, '/assets/js/app.js'),
+    scriptUrl(data.site, '/assets/js/live-park-data.js'),
+    scriptUrl(data.site, '/assets/js/food-tracker.js'),
+    scriptUrl(data.site, '/assets/js/height-checker.js'),
+    scriptUrl(data.site, '/assets/js/rider-profiles.js'),
+    scriptUrl(data.site, '/assets/js/map.js'),
+    scriptUrl(data.site, '/assets/js/trip-timing.js'),
+    scriptUrl(data.site, '/assets/js/career-ladder.js'),
+    scriptUrl(data.site, '/assets/js/day-blueprint.js'),
     '/manifest.webmanifest',
   ].filter((url) => url === '/offline/' || url.startsWith('/assets') || url === '/manifest.webmanifest' ||
     pages.some((p) => p.url === url) || url === '/')

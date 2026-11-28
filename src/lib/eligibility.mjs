@@ -22,6 +22,7 @@ export function eligibilityPayload (attraction) {
     s: attraction.status || 'open',
     max: isKnownHeight(attraction.heightMaxIn) ? attraction.heightMaxIn : null,
     accompaniedBelow: isKnownHeight(attraction.accompaniedBelowIn) ? attraction.accompaniedBelowIn : null,
+    ...(attraction.companionType === 'adult' ? { companionType: 'adult' } : {}),
     restrictionsKnown: verified,
     restrictions: verified
       ? attraction.riderRestrictions.slice()

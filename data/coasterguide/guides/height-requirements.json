@@ -15,7 +15,7 @@
     "48 inches meets the listed minimum on several hybrids and hypers; it does not establish permission to ride.",
     "54 inches is the top tier at nearly every park here — the B&M giants, the big inverts, the flyers.",
     "42 inches covers the family tier: Ninja at Magic Mountain, Shock Wave at Over Texas, Whizzer at Great America, Jaguar at Knott's.",
-    "The Legoland parks carry no meaningful height ladder at all — age and supervision bands are the currency there.",
+    "Florida’s Galacticoaster has a 36-inch minimum with an adult and a 48-inch threshold for riding unaccompanied.",
     "SeaWorld's split is sharp: 48 for Ice Breaker and Steel Eel, 54 for the big B&Ms.",
     "A height marked not stated or unverified is unknown, not Any height; check the park’s current restrictions."
   ],
@@ -43,7 +43,7 @@
       "heading": "Every height this site asserts, by park",
       "body": [
         "These are the minimums this site records, not a complete inventory or a guarantee of current availability. Check current posted attraction rules and the official app for daily conditions. An explicit retirement announcement takes precedence over a surviving legacy ride page; separately reported park confirmation is identified as such.",
-        "Read the Legoland row as deliberate: no heights are asserted at either Legoland park because their minimums are age-and-supervision based and move — the honest entry is no entry, with the park page linked.",
+        "Galacticoaster requires an adult for riders from 36 inches to under 48 inches. Riders 48 inches or taller meet the unaccompanied height threshold. Check the [park’s ride requirements](https://www.legoland.com/florida/things-to-do/theme-park/rides-attractions/galacticoaster/) and follow staff instructions.",
         "The Magic Mountain row excludes retired X2 and permanently closed Superman: Escape from Krypton. Gold Rusher requires 48 inches in METROPOLIS; West Coast Racers requires 54 inches in The Underground. These targeted corrections follow the official ride sources supplied with the October 9, 2026 review: https://www.sixflags.com/magicmountain/attractions/gold-rusher and https://www.sixflags.com/magicmountain/attractions/west-coast-racers."
       ],
       "table": {
@@ -54,9 +54,9 @@
           ["Six Flags Over Texas", "Shock Wave", "New Texas Giant, Titan", "Mr. Freeze"],
           ["Great Adventure", "—", "El Toro, Kingda Ka (closed), Dark Knight, Jersey Devil", "Nitro, Batman, Superman"],
           ["Great America", "Whizzer", "Goliath, American Eagle", "Raging Bull, Batman, Superman"],
-          ["Knott's Berry Farm", "Jaguar", "GhostRider, Xcelerator, HangTime", "—"],
-          ["Legoland California", "—", "No heights asserted on purpose", "—"],
-          ["Legoland Florida", "—", "No heights asserted on purpose", "—"],
+          ["Knott's Berry Farm", "Jaguar", "GhostRider, Xcelerator, HangTime, MonteZOOMa (79-inch maximum)", "—"],
+          ["Legoland California", "See the Carlsbad height chart", "—", "—"],
+          ["Legoland Florida", "—", "Galacticoaster unaccompanied (36-inch minimum with an adult)", "—"],
           ["SeaWorld San Diego", "—", "—", "Emperor, Electric Eel"],
           ["SeaWorld San Antonio", "—", "Steel Eel", "The Great White"],
           ["SeaWorld Orlando", "—", "Ice Breaker", "Mako, Kraken, Manta, Pipeline"]
@@ -74,7 +74,7 @@
       "list": {
         "title": "Best parks by rider height",
         "items": [
-          "Under 42 inches — Legoland California or Florida; the height ladder barely exists there by design.",
+          "Under 42 inches — check each LEGOLAND ride’s minimum and adult requirement.",
           "42–47 inches — Knott's Berry Farm or Six Flags Over Texas; the 42-inch tier is genuinely good at both.",
           "48–53 inches — Magic Mountain or Great Adventure; the 48-inch tier at those parks carries the headliners.",
           "54 inches and up — many listed minimums are met, but maxima, accompaniment, restraint fit and all other restrictions still apply."

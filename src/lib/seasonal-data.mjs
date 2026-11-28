@@ -18,6 +18,8 @@ import { existsSync } from 'node:fs'
 import { join } from 'node:path'
 
 import { loadData, operatorDir, urls } from './data.mjs'
+import { buildAsOf, parkCalendarDate, scheduledClosureLabel } from './closure-window.mjs'
+import { parkTimeZone } from './park-time-zone.mjs'
 import { staleness } from './staleness.mjs'
 
 export const MONTHS = [
@@ -121,7 +123,7 @@ export async function seasonalDir (operatorSlug) {
   return join(await operatorDir(operatorSlug), 'seasonal')
 }
 
-export async function loadSeasonal (operatorSlug = 'disney', evergreenData) {
+export async function loadSeasonal (operatorSlug = 'disney', evergreenData, asOf = buildAsOf()) {
   const dir = await seasonalDir(operatorSlug)
 
   const events = (await readJsonDir(join(dir, 'events'))).filter((e) => e && e.slug)
@@ -138,6 +140,49 @@ export async function loadSeasonal (operatorSlug = 'disney', evergreenData) {
   // caller may pass one in to avoid reading the same operator's data twice in one build.
   const site1Data = evergreenData || await loadData(operatorSlug)
   const site1Urls = await evergreenUrlSet(site1Data)
+
+  const notices = (await readJsonDir(join(dir, 'visit-notes'))).flat()
+  for (const park of site1Data.parks) {
+    delete park.visitNotes
+  }
+  // The park hub draws its dated advice from the tracker. The durable table row
+  // stays in place when the hub's visit notice reaches the end of its window.
+  for (const tracker of closures) {
+    for (const item of tracker.items) {
+      if (item.status !== 'scheduled-window') continue
+      const park = site1Data.parkBySlug.get(item.parkSlug)
+      if (!park) continue
+      const timeZone = parkTimeZone(park.resort)
+      if (parkCalendarDate(asOf, timeZone) > item.closedThrough) continue
+      park.visitNotes ??= []
+      park.visitNotes.push({
+        name: item.name,
+        note: `${scheduledClosureLabel(item)}. ${item.note}`,
+        timeZone,
+        until: item.closedThrough,
+      })
+    }
+  }
+  for (const notice of notices) {
+    const park = site1Data.parkBySlug.get(notice.parkSlug)
+    if (!park || !notice.name || !notice.note || !/^https:\/\//.test(notice.source) ||
+        !/^\d{4}-\d{2}-\d{2}$/.test(notice.checked) ||
+        (notice.until && !/^\d{4}-\d{2}-\d{2}$/.test(notice.until))) {
+      throw new Error(`Invalid seasonal visit note: ${notice.name || notice.parkSlug}`)
+    }
+    const timeZone = parkTimeZone(park.resort)
+    const today = asOf.toLocaleDateString('en-CA', { timeZone })
+    if (notice.until && today > notice.until) continue
+    const note = `${notice.note} [Park source](${notice.source}) (checked ${notice.checked}).`
+    const row = { ...notice, note, timeZone }
+    park.visitNotes ??= []
+    park.visitNotes.push(row)
+    if (notice.status) {
+      const tracker = closures.find(c => c.resort === park.resort)
+      if (!tracker) throw new Error(`Missing closure tracker for ${notice.parkSlug}`)
+      tracker.items.push(row)
+    }
+  }
 
   const seasonal = index({ site: site1Data.site, events, months, holidays, prices, closures, calendar, site1Data, site1Urls })
   // Resolved photo slots ride along so seasonal index heroes can carry imagery the same way

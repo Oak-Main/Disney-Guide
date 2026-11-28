@@ -1,4 +1,4 @@
-import { html, raw, paragraphs, inline } from '../lib/html.mjs'
+import { html, raw, paragraphs, inline, attrs } from '../lib/html.mjs'
 import { renderPage } from '../templates/layout.mjs'
 import * as C from '../templates/components.mjs'
 import * as S from '../lib/schema.mjs'
@@ -77,7 +77,8 @@ export function parkHub (park, data) {
           <div class="prose prose--lede">
             ${paragraphs(park.intro)}
             ${coverageNotice(park, data)}
-            ${C.lastVerified(park.lastVerified)}
+            ${C.lastVerified(park.lastVerified)}${(park.visitNotes || []).map(n => html`
+              <p${attrs(n.until ? { 'data-season-until': n.until, 'data-season-time-zone': n.timeZone } : {})}><strong>${n.name}.</strong> ${inline(n.note)}</p>`)}
           </div>
           <div class="split__aside">
             <div data-live-wait="${park.slug}" data-live-weather="${park.slug}" aria-live="polite">
@@ -214,7 +215,7 @@ export function ridesPage (park, data) {
   const edition = isHollywoodEdition(site)
   const rows = open.map((a) => {
     const name = a.hasPage ? html`<a href="${a.url}">${a.name}</a>` : html`<a href="#${a.slug}">${a.name}</a>`
-    const land = a.landInfo ? html`<a href="${a.landInfo.url}">${a.landInfo.name}</a>` : 'Location unverified'
+    const land = a.landInfo ? html`<a href="${a.landInfo.url}">${a.landInfo.name}</a>` : a.landLabel || 'Location unverified'
     const type = f.attractionType(a.type)
     const height = C.heightRequirementCell(a, { disclosure: edition })
     const rest = [
@@ -312,7 +313,9 @@ export function ridesPage (park, data) {
       })
     })}
 
-    ${C.relatedLinks([
+    ${open.filter(a => !a.landInfo && !a.hasPage && a.landLabel).map(a => C.section({
+      children: C.attractionInline(a),
+    }))}${C.relatedLinks([
       park.bestRides
         ? { href: urls.bestRides(park), label: 'Best rides, ranked', summary: 'Which of these are actually worth it' }
         : { href: urls.heights(park), label: `${park.name} height requirements`, summary: 'The full chart' },
@@ -649,7 +652,7 @@ export function heightsPage (park, data) {
           rows: park.heightAttractions.map((a) => [
             a.hasPage ? html`<a href="${a.url}">${a.name}</a>` : a.name,
             C.heightRequirementCell(a, { centimetres: true }),
-            a.landInfo ? html`<a href="${a.landInfo.url}">${a.landInfo.name}</a>` : '—',
+            a.landInfo ? html`<a href="${a.landInfo.url}">${a.landInfo.name}</a>` : a.landLabel || '—',
             f.attractionType(a.type),
             html`<span data-value="${a.intensity || 0}">${f.intensityLabel(a.intensity)}</span>`,
             a.queueLabelShort,
@@ -763,7 +766,8 @@ export function accessibilityPage (park, data) {
   // an unexpected transfer value shows up on the page instead of quietly vanishing from it.
   const transferGroups = { 'wheelchair-accessible': [], 'ecv-transfer': [], 'must-transfer': [] }
   for (const attraction of park.attractions.filter(isCurrentAttraction)) {
-    const key = (attraction.accessibility && attraction.accessibility.transfer) || 'must-transfer'
+    if (coverageMode(data) && !attraction.accessibility?.transfer) continue
+    const key = attraction.accessibility?.transfer || 'must-transfer'
     ;(transferGroups[key] = transferGroups[key] || []).push(attraction)
   }
 

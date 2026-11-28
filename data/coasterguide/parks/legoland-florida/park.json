@@ -13,15 +13,15 @@
   "summary": "LEGOLAND Florida in Winter Haven is the larger sister of the California park, built on the historic Cypress Gardens site — the same first-coasters formula with better landscaping and Florida weather.",
   "intro": [
     "Legoland Florida opened in 2011 on the site of Cypress Gardens, Florida's oldest theme park, and the bones of the 1936 gardens survive inside it: the historic banyans, the botanical walks, and the water-ski show tradition. It is the largest Legoland park and the target audience is identical to California's — families with children roughly three to ten.",
-    "The ride core mirrors the formula: the Dragon as the castle graduation coaster, Coastersaurus for the family woodie lap, Miniland USA as the craft centerpiece, and the driving schools as the participatory differentiator. Florida's version runs bigger — more land, more water (the attached water park is more substantial here), and the peerless flat-winter weather.",
+    "The ride core mirrors the formula: the Dragon as the castle graduation coaster, Coastersaurus for the family woodie lap, Miniland USA as the craft centerpiece, and the driving schools as the participatory differentiator. Florida's version runs bigger — more land, more water (the attached water park is more substantial here), and the peerless flat-winter weather. In LEGO Galaxy, [Galacticoaster](https://www.legoland.com/florida/things-to-do/theme-park/rides-attractions/galacticoaster/) requires 36 inches with an adult or 48 inches to ride unaccompanied.",
     "Logistics are the decision: Winter Haven is 45 minutes to an hour from the Orlando tourist district and closer to Tampa's orbit. The park rewards a dedicated day rather than a Disney-trip afterthought, and the on-site hotels make it a two-day resort experience for the target family."
   ],
   "bestFor": ["Families with children 3–10", "First coasters", "Garden-appreciating adults", "Winter visits"],
   "notIdealFor": ["Thrill-seekers over 12", "Visitors without a car", "Adult groups without kids"],
   "stats": {
-    "attractionCount": 6,
-    "ridesWithHeightRequirements": 0,
-    "tallestRequirement": null,
+    "attractionCount": 7,
+    "ridesWithHeightRequirements": 1,
+    "tallestRequirement": 36,
     "typicalFullDayHours": "7–9 hours",
     "minimumDaysRecommended": 1
   },
@@ -97,7 +97,7 @@
     "beforeYouGo": [
       { "title": "It is not in Orlando", "body": "Winter Haven is 45–60 minutes southwest of the tourist district, closer to Tampa. A dedicated day with a car is the honest plan; squeezing it between Magic Kingdom days exhausts everyone." },
       { "title": "The gardens are the adult product", "body": "The Cypress Gardens section is a restored 1936 botanical landmark. Give it a slow hour even on a ride-focused day — it is the best landscaping at any park on this site." },
-      { "title": "Ages over heights, again", "body": "Restrictions are age-and-supervension based; this site states no Legoland heights on purpose. The park's own ride pages carry the current bands." }
+      { "title": "Check the adult requirement", "body": "Galacticoaster requires an adult for riders from 36 inches to under 48 inches. Riders 48 inches or taller meet the unaccompanied height threshold. Check the [park’s ride requirements](https://www.legoland.com/florida/things-to-do/theme-park/rides-attractions/galacticoaster/) and follow staff instructions." }
     ],
     "morningPlan": [
       { "time": "Rope drop", "body": "The Dragon in Castle Hill at its shortest." },
@@ -131,7 +131,7 @@
   "accessibility": {
     "intro": [
       "The park is flat, paved and stroller-scaled, with the gardens' paths fully accessible. Distances are short by regional-park standards.",
-      "Merlin operates a ride-access scheme for guests who cannot queue conventionally; confirm the current registration process on the park's own accessibility pages before visiting."
+      "The [HERO Access Pass](https://www.legoland.com/florida/plan-your-visit/know-before-you-go/accessibility-information/) is a disability accommodation for guests who have difficulty with extended waits. Guest Services can discuss the process."
     ],
     "wheelchairRental": { "available": true, "location": "The Beginning", "priceNote": "Confirm current pricing at the park", "lastVerified": "2026-07" },
     "ecvRental": { "available": true, "location": "The Beginning", "priceNote": "Limited quantity", "lastVerified": "2026-07" },
@@ -143,7 +143,7 @@
     ],
     "serviceAnimalRelief": ["Designated areas near The Beginning — confirm at guest services"],
     "sensoryNotes": [
-      "Low-sensory by design — no launch coasters, modest sound levels.",
+      "Galacticoaster uses synchronized lights and special effects. Check the ride page before joining the queue.",
       "Summer afternoon thunderstorms bring sudden loud weather; the indoor rides and theater are the retreat.",
       "The ski show is amplified music and announcements."
     ],
@@ -159,17 +159,17 @@
   },
   "tips": [
     { "title": "Winter is the sweet spot", "body": "Florida's November-through-April window turns the park into an all-day pleasure. Summer visits need the storm plan: indoor rides and shows from 3pm." },
-    { "title": "The water park is bigger here", "body": "Florida's attached water park is a genuine half-day with a wave pool and the family slide tower. The combined ticket makes sense for a two-day resort visit, not a one-day dash." },
+    { "title": "The water park is bigger here", "body": "Check the [Florida water park calendar](https://florida-support.legoland.com/hc/en-us/articles/115000830051-When-is-the-LEGOLAND-Florida-Water-Park-open-or-closed) before adding it to a visit. SEA LIFE Florida, Peppa Pig Theme Park and resort hotel stays have separate products. Check which admissions your ticket includes." },
     { "title": "The ski show is the site's memory", "body": "Cypress Gardens invented the water-ski show in the 1940s; the modern version on the same lake is the continuation. Watch it once for the history." },
     { "title": "Stay on site if the trip is Legoland-first", "body": "The Legoland Hotel and the pirate-themed property do the full immersion. For a Legoland-centered trip it converts a park day into the vacation; for an Orlando-centered trip it is out of position." },
     { "title": "Apple fries exist here too", "body": "The signature snack has a Florida outpost. The ritual transfers intact." }
   ],
   "faqs": [
     { "q": "What ages is Legoland Florida best for?", "a": "Three to ten, sweet spot five to eight, identical to the California park. Florida's version is larger with more water-park substance, but the audience is the same." },
-    { "q": "What are the height requirements at Legoland Florida?", "a": "Low to none, and mostly age-and-supervision based rather than height-stick based. This site states no Legoland height figures on purpose — the park's own ride pages carry the current bands, and third-party numbers go stale." },
+    { "q": "What are the height requirements at Legoland Florida?", "a": "Galacticoaster requires an adult for riders from 36 inches to under 48 inches. Riders 48 inches or taller meet the unaccompanied height threshold. Check the [park’s ride requirements](https://www.legoland.com/florida/things-to-do/theme-park/rides-attractions/galacticoaster/) and follow staff instructions." },
     { "q": "How far is Legoland Florida from Disney World?", "a": "45–60 minutes by car from the Orlando tourist district, depending on which park you start from. It is a dedicated-day trip, not a hop. Tampa is closer at about 40 minutes." },
-    { "q": "Can you do Legoland Florida in one day?", "a": "Yes — the park covers comfortably in a day at family pace. Add the water park and it becomes a day and a half, which is what the resort hotels are for." },
-    { "q": "Does Legoland Florida have a line-skip pass?", "a": "Yes. LEGOLAND Florida sells Fastrack Bronze for three uses, Silver for six, Gold for unlimited uses on its participating list excluding Galacticoaster, and Platinum for unlimited uses on its participating list including Galacticoaster. Fastrack uses dedicated queues without booked time slots; a short wait or operational limits can still apply. Park admission is separate, availability is limited and the purchase is date-specific and nontransferable. It does not cover the Water Park or Peppa Pig Theme Park. Check Florida’s current prices and terms rather than applying California’s offer. Official source, checked October 9, 2026: https://florida-support.legoland.com/hc/en-us/articles/25142420661661-What-is-Fastrack-at-LEGOLAND-Florida-Resort." },
+    { "q": "Can you do Legoland Florida in one day?", "a": "Yes — the park covers comfortably in a day at family pace. Allow extra time for the water park on its scheduled operating days." },
+    { "q": "Does Legoland Florida have a line-skip pass?", "a": "Yes. LEGOLAND Florida sells Fastrack Bronze for three uses, Silver for six, Gold for unlimited uses on its participating list excluding Galacticoaster, and Platinum for unlimited uses on its participating list including Galacticoaster. Those packages use dedicated queues without booked time slots. The separate [Fastrack One-Shot](https://florida-support.legoland.com/hc/en-us/articles/30945536715421-What-is-Fastrack-One-Shot-at-LEGOLAND-Florida-and-how-do-I-use-it) reserves one eligible ride at a selected time. The [HERO Access Pass](https://www.legoland.com/florida/plan-your-visit/know-before-you-go/accessibility-information/) is a disability accommodation. Park admission is separate, availability is limited and the purchase is date-specific and nontransferable. It does not cover the Water Park or Peppa Pig Theme Park. Check Florida’s current prices and terms rather than applying California’s offer. Package terms checked October 9, 2026: https://florida-support.legoland.com/hc/en-us/articles/25142420661661-What-is-Fastrack-at-LEGOLAND-Florida-Resort." },
     { "q": "What is Cypress Gardens?", "a": "Florida's first theme park, opened 1936 — botanical gardens and famous water-ski shows. Legoland was built on the site in 2011 and preserves the restored gardens and the ski-show tradition inside the park." }
   ],
   "gettingThere": {
