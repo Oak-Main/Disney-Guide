@@ -3,6 +3,7 @@ import test from 'node:test'
 import { loadData } from '../src/lib/data.mjs'
 import { loadSeasonal } from '../src/lib/seasonal-data.mjs'
 import { parkHub, ridesPage, attractionPage } from '../src/pages/park.mjs'
+import { presentClosureItem } from '../src/lib/closure-window.mjs'
 import { closuresPage, closuresIndex } from '../src/seasonal/reference.mjs'
 import { statusParkPage } from '../src/seasonal/status.mjs'
 
@@ -54,8 +55,8 @@ function assertWindowsAgree (page, { river, technic }) {
   const technicRow = row(page, TECHNIC)
   if (river) {
     assert.match(riverRow, new RegExp(RIVER_WINDOW))
-    assert.match(riverRow, /December 18, 2026/)
-    assert.doesNotMatch(riverRow, /December 19, 2026/)
+    assert.match(riverRow, />Not announced</)
+    assert.doesNotMatch(riverRow, /December 18, 2026|December 19, 2026/)
     assert.equal(riverRow.includes(SCHEDULED), river === 'scheduled')
     assert.equal(riverRow.includes(ACTIVE), river === 'active')
   } else {
@@ -63,7 +64,8 @@ function assertWindowsAgree (page, { river, technic }) {
   }
   if (technic) {
     assert.match(technicRow, new RegExp(TECHNIC_WINDOW))
-    assert.match(technicRow, /December 19, 2026/)
+    assert.match(technicRow, />Not announced</)
+    assert.doesNotMatch(technicRow, /December 19, 2026/)
     assert.doesNotMatch(technicRow, /December 17, 2026/)
     assert.equal(technicRow.includes(SCHEDULED), technic === 'scheduled')
     assert.equal(technicRow.includes(ACTIVE), technic === 'active')
@@ -80,7 +82,7 @@ test('Carlsbad ride windows stay scheduled before November 30 Pacific', async ()
       assert.doesNotMatch(row(page, RIVER), /Closed/)
       assert.doesNotMatch(row(page, TECHNIC), /Closed/)
     }
-    assert.match(pages.tracker, /Individual updates carry their own source and check date/)
+    assert.match(pages.tracker, /Checked November 2026/)
     assert.match(row(pages.tracker, 'X2'), /Permanently closed/)
     assert.match(row(pages.tracker, 'Montezooma&#39;s Revenge'), /Closed indefinitely/)
   }
@@ -128,9 +130,45 @@ test('the same tracker rows are the only copy on the summary', async () => {
     assert.equal(pages.tracker.includes(note), true)
     assert.equal(pages.index.includes(note), true)
   }
-  closuresPage(pages.southern, { site: pages.data.site, closures: [pages.southern] }, new Date('2026-12-10T20:00:00Z'))
-  assert.equal(quest.status, 'scheduled')
-  assert.equal(technic.status, 'scheduled')
+  assert.equal(quest.reopening, undefined)
+  assert.equal(technic.reopening, undefined)
+  const during = await surfaces('2026-12-10T20:00:00Z')
+  assertWindowsAgree(during.tracker, { river: 'active', technic: 'active' })
+  assertWindowsAgree(during.index, { river: 'active', technic: 'active' })
+  assert.equal(during.southern.items.find((item) => item.name === RIVER).status, 'scheduled')
+  assert.equal(during.southern.items.find((item) => item.name === TECHNIC).status, 'scheduled')
+})
+
+test('the fixed build day leaves both rides scheduled', async () => {
+  const data = await loadData('coasterguide')
+  const seasonal = await loadSeasonal('coasterguide', data)
+  const tracker = seasonal.closuresByResort.get('southern-california')
+  const html = closuresPage(tracker, seasonal).html
+  assertWindowsAgree(html, { river: 'scheduled', technic: 'scheduled' })
+  assert.doesNotMatch(row(html, RIVER), /Closed/)
+  assert.doesNotMatch(row(html, TECHNIC), /Closed/)
+})
+
+test('impossible or reversed windows fail instead of disappearing', () => {
+  assert.throws(() => presentClosureItem({ name: 'Bad day', closedFrom: '2026-02-31', closedThrough: '2026-03-01' }, '2026-03-01'), /real YYYY-MM-DD/)
+  assert.throws(() => presentClosureItem({ name: 'Reversed', closedFrom: '2026-12-18', closedThrough: '2026-12-17' }, '2026-12-17'), /closedFrom after closedThrough/)
+})
+
+test('an ended window on a closed catalog ride keeps the closed state', async () => {
+  const data = await loadData('coasterguide')
+  const seasonal = await loadSeasonal('coasterguide', data)
+  const park = data.parkBySlug.get('magic-mountain')
+  const ride = park.attractionBySlug.get('superman-escape-from-krypton')
+  assert.equal(ride.isOpen, false)
+  const item = seasonal.closuresByResort.get('southern-california').items
+    .find((entry) => entry.attractionSlug === ride.slug)
+  item.status = 'scheduled'
+  item.closedFrom = '2026-11-01'
+  item.closedThrough = '2026-11-02'
+  const html = statusParkPage(park, data, seasonal, new Date('2026-12-01T20:00:00Z')).html
+  const listed = statusRow(html, ride.name)
+  assert.match(listed, />Closed</)
+  assert.doesNotMatch(listed, /No closure listed/)
 })
 
 test('an unaffected attraction, Florida, and hotels do not receive the Carlsbad windows', async () => {

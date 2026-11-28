@@ -24,6 +24,7 @@ import { fileURLToPath } from 'node:url'
 import { loadData } from '../src/lib/data.mjs'
 import { evergreenUrlSet, urls } from '../src/lib/seasonal-data.mjs'
 import { BUILD_MONTH } from '../src/lib/staleness.mjs'
+import { isCalendarDay } from '../src/lib/closure-window.mjs'
 import { bandCovers } from '../src/seasonal/core.mjs'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
@@ -66,7 +67,6 @@ const PRICE_MODEL = new Set(['per-night', 'per-day', 'add-on', 'included'])
  * asserting the thing is gone, and both would be claims we cannot support.
  */
 const CLOSURE_STATUS = new Set(['refurbishment', 'indefinite', 'permanently-closed', 'under-construction', 'seasonal', 'reopening', 'scheduled'])
-const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/
 
 const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June',
   'July', 'August', 'September', 'October', 'November', 'December']
@@ -582,18 +582,24 @@ async function validateClosures (s1Data) {
       if (item.reopening && item.reopeningConfidence !== 'confirmed') {
         checkNoExactDates({ reopening: item.reopening }, scope, item.reopeningConfidence || 'expected')
       }
-      if (item.checked != null && !ISO_DAY.test(item.checked)) {
-        err(scope, `"checked" must be YYYY-MM-DD (got ${JSON.stringify(item.checked)})`)
+      // Exact closure dates stay on the row. The file freshness remains the confidence of the
+      // whole tracker, so one confirmed window does not relabel older rows. A return date is
+      // confirmed only when the operator announced that date; inferring the next day is not enough.
+      if (item.checked != null) {
+        if (!isCalendarDay(item.checked)) err(scope, `"checked" must be a real YYYY-MM-DD date (got ${JSON.stringify(item.checked)})`)
+        else {
+          const month = item.checked.slice(0, 7)
+          const verified = c.freshness && c.freshness.verified
+          if (month > BUILD_MONTH) err(scope, `"checked" month ${month} is after build month ${BUILD_MONTH}`)
+          if (typeof verified === 'string' && month > verified) err(scope, `"checked" month ${month} is after freshness.verified ${verified}`)
+        }
       }
       if (item.status === 'scheduled' || item.closedFrom || item.closedThrough) {
         if (item.status !== 'scheduled') err(scope, 'a dated closure window requires status "scheduled"')
-        if (!ISO_DAY.test(item.closedFrom || '') || !ISO_DAY.test(item.closedThrough || '')) {
-          err(scope, 'scheduled closures require closedFrom and closedThrough as YYYY-MM-DD')
+        if (!isCalendarDay(item.closedFrom) || !isCalendarDay(item.closedThrough)) {
+          err(scope, 'scheduled closures require closedFrom and closedThrough as real YYYY-MM-DD dates')
         } else if (item.closedFrom > item.closedThrough) {
           err(scope, 'closedFrom is after closedThrough')
-        }
-        if (item.reopeningConfidence !== 'confirmed') {
-          err(scope, 'a scheduled closure states exact dates, so reopeningConfidence must be "confirmed"')
         }
       }
     }

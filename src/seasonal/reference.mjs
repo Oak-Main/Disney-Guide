@@ -16,7 +16,7 @@ import * as S from '../lib/schema.mjs'
 import * as SS from '../lib/seasonal-schema.mjs'
 import { urls } from '../lib/seasonal-data.mjs'
 import { parkTimeZone } from '../lib/park-time-zone.mjs'
-import { parkCalendarDate, presentClosureItem } from '../lib/closure-window.mjs'
+import { buildAsOf, parkCalendarDate, presentClosureItem } from '../lib/closure-window.mjs'
 import * as f from '../lib/format.mjs'
 
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1)
@@ -279,7 +279,7 @@ export function pricesIndex (data) {
  * Closures
  * ------------------------------------------------------------------ */
 
-function closureRows (tracker, asOf = new Date()) {
+function closureRows (tracker, asOf = buildAsOf()) {
   const zone = parkTimeZone(tracker.resort)
   const day = zone ? parkCalendarDate(asOf, zone) : ''
   return tracker.items.map((item) => {
@@ -294,11 +294,19 @@ function closureRows (tracker, asOf = new Date()) {
   }))
 }
 
-export function closuresPage (tracker, data, asOf = new Date()) {
+function closureCaption (tracker, rows) {
+  const everyVisibleRowDated = rows.length > 0 && rows.every((row) => row.checked)
+  return everyVisibleRowDated
+    ? 'Individual updates carry their own source and check date.'
+    : `Checked ${SC.monthLabel(tracker.freshness.verified)}.`
+}
+
+export function closuresPage (tracker, data, asOf = buildAsOf()) {
   const { site } = data
   const url = tracker.url
   const state = tracker.staleness
   const label = RESORT_LABEL[tracker.resort] || tracker.resort
+  const rows = closureRows(tracker, asOf)
 
   const body = html`
     ${C.breadcrumbs(tracker.breadcrumbTrail)}
@@ -322,11 +330,7 @@ export function closuresPage (tracker, data, asOf = new Date()) {
 
     ${C.section({
       title: 'Tracked closures',
-      children: SC.closureTable(closureRows(tracker, asOf), {
-        caption: tracker.items.some((item) => item.checked)
-          ? 'Individual updates carry their own source and check date.'
-          : `Checked ${SC.monthLabel(tracker.freshness.verified)}.`,
-      }),
+      children: SC.closureTable(rows, { caption: closureCaption(tracker, rows) }),
     })}
 
     ${tracker.note ? C.section({ tone: 'tint', children: html`<div class="prose shell--narrow">${inline(tracker.note)}</div>` }) : ''}
@@ -357,7 +361,7 @@ export function closuresPage (tracker, data, asOf = new Date()) {
   }
 }
 
-export function closuresIndex (data, asOf = new Date()) {
+export function closuresIndex (data, asOf = buildAsOf()) {
   const { site, closures } = data
   const url = urls.closuresIndex()
   const trail = [{ label: 'Home', href: urls.home() }, { label: 'Closures', href: url }]

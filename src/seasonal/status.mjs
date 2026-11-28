@@ -22,7 +22,7 @@ import * as C from '../templates/components.mjs'
 import { urls } from '../lib/data.mjs'
 import { isMonth } from '../lib/staleness.mjs'
 import { parkTimeZone } from '../lib/park-time-zone.mjs'
-import { parkCalendarDate, presentClosureItem } from '../lib/closure-window.mjs'
+import { buildAsOf, parkCalendarDate, presentClosureItem } from '../lib/closure-window.mjs'
 import * as f from '../lib/format.mjs'
 
 const OFFICIAL_LINKS = {
@@ -167,7 +167,7 @@ export function statusIndex (data, seasonal) {
   }
 }
 
-export function statusParkPage (park, data, seasonal, asOf = new Date()) {
+export function statusParkPage (park, data, seasonal, asOf = buildAsOf()) {
   const { site } = data
   const url = urls.statusPark(park.slug)
   const trail = [{ label: 'Home', href: '/' }, { label: 'Ride status', href: urls.statusIndex() }, { label: park.shortLabel || park.name, href: url }]
@@ -191,6 +191,7 @@ export function statusParkPage (park, data, seasonal, asOf = new Date()) {
         throw new Error(`Dated closure ${scheduledItem.name} is missing a time zone for ${park.resort}`)
       }
       item = presentClosureItem(scheduledItem, day)
+        || (a.isOpen ? null : { status: 'closed', note: a.closedNote || null })
     } else if (!a.isOpen) {
       item = { status: 'closed', note: a.closedNote || null }
     }

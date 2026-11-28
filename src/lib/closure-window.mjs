@@ -1,9 +1,31 @@
 /**
  * Dated closure windows are inclusive park-local calendar days.
  * Before the first day the row stays visible as scheduled. After the last day it drops.
+ *
+ * The published pages use buildAsOf(), the fixed BUILD_DATE, so a commit renders one way.
  */
 
-const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/
+import { BUILD_DATE } from './staleness.mjs'
+
+const ISO_DAY = /^(\d{4})-(\d{2})-(\d{2})$/
+
+/** True only when the string is YYYY-MM-DD and that calendar day exists. */
+export function isCalendarDay (value) {
+  if (typeof value !== 'string') return false
+  const match = ISO_DAY.exec(value)
+  if (!match) return false
+  const year = Number(match[1])
+  const month = Number(match[2])
+  const day = Number(match[3])
+  const utc = new Date(Date.UTC(year, month - 1, day))
+  return utc.getUTCFullYear() === year && utc.getUTCMonth() === month - 1 && utc.getUTCDate() === day
+}
+
+/** Noon UTC, so every US park time zone is still on BUILD_DATE. */
+export function buildAsOf () {
+  if (!isCalendarDay(BUILD_DATE)) throw new Error(`BUILD_DATE is not a real calendar day: ${BUILD_DATE}`)
+  return new Date(`${BUILD_DATE}T12:00:00.000Z`)
+}
 
 export function parkCalendarDate (instant, timeZone) {
   const date = instant instanceof Date ? instant : new Date(instant)
@@ -15,7 +37,7 @@ export function parkCalendarDate (instant, timeZone) {
     month: '2-digit',
     day: '2-digit',
   }).format(date)
-  if (!ISO_DAY.test(formatted)) throw new TypeError(`Unexpected calendar date ${formatted}`)
+  if (!isCalendarDay(formatted)) throw new TypeError(`Unexpected calendar date ${formatted}`)
   return formatted
 }
 
@@ -23,8 +45,11 @@ export function parkCalendarDate (instant, timeZone) {
 export function presentClosureItem (item, day) {
   if (!item) return null
   if (!item.closedFrom && !item.closedThrough) return item
-  if (!ISO_DAY.test(item.closedFrom || '') || !ISO_DAY.test(item.closedThrough || '') || !ISO_DAY.test(day || '')) {
-    throw new TypeError(`Closure window for ${item.name || 'item'} needs YYYY-MM-DD bounds and a park day`)
+  if (!isCalendarDay(item.closedFrom) || !isCalendarDay(item.closedThrough) || !isCalendarDay(day)) {
+    throw new TypeError(`Closure window for ${item.name || 'item'} needs real YYYY-MM-DD bounds and a park day`)
+  }
+  if (item.closedFrom > item.closedThrough) {
+    throw new TypeError(`Closure window for ${item.name || 'item'} has closedFrom after closedThrough`)
   }
   if (day > item.closedThrough) return null
   if (day < item.closedFrom) return { ...item, status: 'scheduled' }

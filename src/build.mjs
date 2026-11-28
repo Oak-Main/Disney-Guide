@@ -25,6 +25,7 @@ import { paletteCss, chromeCss } from './lib/palette.mjs'
 import { faviconSvg, iconPngs } from './lib/icons.mjs'
 import { loadSeasonal, assertIntegrity, MONTHS } from './lib/seasonal-data.mjs'
 import { BUILD_MONTH } from './lib/staleness.mjs'
+import { buildAsOf } from './lib/closure-window.mjs'
 import { plain, truncate } from './lib/html.mjs'
 import { renderParkMap } from './lib/map.mjs'
 import { ASSET_VERSION } from './templates/layout.mjs'
@@ -135,15 +136,17 @@ function buildPages (data, seasonal) {
     pages.push(reference.pricesIndex(seasonal))
     for (const price of seasonal.prices) pages.push(reference.pricePage(price, seasonal))
   }
+  const asOf = buildAsOf()
   if (seasonal.closures.length) {
-    pages.push(reference.closuresIndex(seasonal))
-    for (const tracker of seasonal.closures) pages.push(reference.closuresPage(tracker, seasonal))
+    pages.push(reference.closuresIndex(seasonal, asOf))
+    for (const tracker of seasonal.closures) pages.push(reference.closuresPage(tracker, seasonal, asOf))
   }
 
   // Ride status: the per-park open/closed board with the guest-report layer (Phase 2 client
   // hydrates from /api/status; the scheduled half is complete without it).
+  // Dated windows use the same fixed build day as the closure pages, not the wall clock.
   pages.push(statusPages.statusIndex(data, seasonal))
-  for (const park of data.parks) pages.push(statusPages.statusParkPage(park, data, seasonal))
+  for (const park of data.parks) pages.push(statusPages.statusParkPage(park, data, seasonal, asOf))
 
   pages.push(...legalPages(data, seasonal))
 
