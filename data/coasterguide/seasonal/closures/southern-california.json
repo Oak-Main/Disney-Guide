@@ -39,6 +39,24 @@
       "reopening": null,
       "reopeningConfidence": "confirmed",
       "note": "Permanent closure reported by Hometown Station in March 2025, attributing park confirmation to Magic Mountain President Jeff Harris through the Orange County Register: https://www.hometownstation.com/santa-clarita-news/community-news/six-flags-announces-permanent-closure-of-superman-ride-542671. Evidence type: reported park confirmation. The still-online official attraction page is a legacy ride description, not a closure announcement: https://www.sixflags.com/magicmountain/attractions/superman-escape-krypton."
+    },
+    {
+      "name": "Explorer River Quest",
+      "parkSlug": "legoland-california",
+      "status": "scheduled",
+      "closedFrom": "2026-11-30",
+      "closedThrough": "2026-12-17",
+      "checked": "2026-11-28",
+      "note": "Operator window November 30–December 17, 2026. The operator published those closed dates and did not announce a return date. https://www.legoland.com/california/plan-your-visit/know-before-you-go/temporary-closures/ Checked November 28, 2026."
+    },
+    {
+      "name": "LEGO Technic Coaster",
+      "parkSlug": "legoland-california",
+      "status": "scheduled",
+      "closedFrom": "2026-11-30",
+      "closedThrough": "2026-12-18",
+      "checked": "2026-11-28",
+      "note": "Operator window November 30–December 18, 2026. The operator published those closed dates and did not announce a return date. https://www.legoland.com/california/plan-your-visit/know-before-you-go/temporary-closures/ Checked November 28, 2026."
     }
   ],
   "crossLinks": [
@@ -49,9 +67,9 @@
     }
   ],
   "freshness": {
-    "verified": "2026-10",
+    "verified": "2026-11",
     "confidence": "expected",
-    "sourceNote": "X2’s official Six Flags retirement announcement and Hometown Station’s March 2025 reported park confirmation of Superman’s permanent closure were retrieved through verified HTTPS in October 2026. The Superman report attributes confirmation to Magic Mountain President Jeff Harris through the Orange County Register; it is not a closure announcement on the legacy official attraction page. The existing Montezooma’s Revenge entry was not reverified in this batch.",
+    "sourceNote": "X2’s official Six Flags retirement announcement and Hometown Station’s March 2025 reported park confirmation of Superman’s permanent closure were retrieved through verified HTTPS in October 2026. The Superman report attributes confirmation to Magic Mountain President Jeff Harris through the Orange County Register; it is not a closure announcement on the legacy official attraction page. The existing Montezooma’s Revenge entry was not reverified in this batch. The November 28, 2026 addition is limited to dated LEGOLAND California ride rows; each row carries its own operator window, and those dates are not copied onto hotels or other parks.",
     "reviewBy": "2026-12",
     "cycle": "rolling"
   }

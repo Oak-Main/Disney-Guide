@@ -21,6 +21,8 @@ import { isHollywoodEdition } from '../lib/palette.mjs'
 import * as C from '../templates/components.mjs'
 import { urls } from '../lib/data.mjs'
 import { isMonth } from '../lib/staleness.mjs'
+import { parkTimeZone } from '../lib/park-time-zone.mjs'
+import { buildAsOf, parkCalendarDate, presentClosureItem } from '../lib/closure-window.mjs'
 import * as f from '../lib/format.mjs'
 
 const OFFICIAL_LINKS = {
@@ -81,6 +83,8 @@ function scheduledFor (seasonal, park) {
 }
 
 function scheduledLabel (item) {
+  if (item.status === 'scheduled') return { label: 'Scheduled', tone: 'warn', note: item.note }
+  if (item.status === 'active-window') return { label: 'Closed for these dates', tone: 'warn', note: item.note }
   if (item.status === 'permanently-closed') return { label: 'Closed — permanently', tone: 'danger', note: item.note }
   if (item.status === 'under-construction') return { label: 'Not yet open — under construction', tone: 'muted', note: item.note }
   if (item.status === 'indefinite') return { label: 'Closed — no reopening announced', tone: 'warn', note: item.note }
@@ -163,7 +167,7 @@ export function statusIndex (data, seasonal) {
   }
 }
 
-export function statusParkPage (park, data, seasonal) {
+export function statusParkPage (park, data, seasonal, asOf = buildAsOf()) {
   const { site } = data
   const url = urls.statusPark(park.slug)
   const trail = [{ label: 'Home', href: '/' }, { label: 'Ride status', href: urls.statusIndex() }, { label: park.shortLabel || park.name, href: url }]
@@ -177,8 +181,20 @@ export function statusParkPage (park, data, seasonal) {
   /* Every attraction the dataset knows: open rides as live rows, closed or unbuilt ones
      as their verified tracker state - a board that omits the closed rides answers a
      different question than the one a reader brings to it. */
+  const zone = parkTimeZone(park.resort)
+  const day = zone ? parkCalendarDate(asOf, zone) : ''
   const rides = park.attractions.map((a) => {
-    const item = scheduled.get(a.slug) || (a.isOpen ? null : { status: 'closed', note: a.closedNote || null })
+    const scheduledItem = scheduled.get(a.slug)
+    let item = null
+    if (scheduledItem) {
+      if ((scheduledItem.closedFrom || scheduledItem.closedThrough) && !zone) {
+        throw new Error(`Dated closure ${scheduledItem.name} is missing a time zone for ${park.resort}`)
+      }
+      item = presentClosureItem(scheduledItem, day)
+        || (a.isOpen ? null : { status: 'closed', note: a.closedNote || null })
+    } else if (!a.isOpen) {
+      item = { status: 'closed', note: a.closedNote || null }
+    }
     return { slug: a.slug, name: a.name, url: a.url, item, isOpen: a.isOpen }
   })
   const closedCount = rides.filter((r) => r.item).length

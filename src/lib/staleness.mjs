@@ -19,6 +19,16 @@ import { humanDate } from './format.mjs'
  */
 export const BUILD_MONTH = '2026-11'
 
+/**
+ * The calendar day dated closure windows are evaluated against.
+ *
+ * Same rule as BUILD_MONTH: a build must not read the wall clock, or two builds of one commit
+ * would disagree and a page could change in production with no diff. Noon UTC on this day is the
+ * instant the closure tracker and ride-status pages receive. Bump it, then rebuild, when a window
+ * should move from scheduled to closed or drop after its last day.
+ */
+export const BUILD_DATE = '2026-11-28'
+
 const MONTH_PATTERN = /^\d{4}-(0[1-9]|1[0-2])$/
 
 /** True for a well-formed 'YYYY-MM'. The validator enforces the same shape on authored JSON. */
@@ -30,6 +40,9 @@ export function isMonth (value) {
 // threshold — which reads as "fresh" at exactly the moment nothing is.
 if (!isMonth(BUILD_MONTH)) {
   throw new Error(`BUILD_MONTH must be YYYY-MM, got ${JSON.stringify(BUILD_MONTH)}`)
+}
+if (!BUILD_DATE.startsWith(`${BUILD_MONTH}-`)) {
+  throw new Error(`BUILD_DATE ${BUILD_DATE} must fall in BUILD_MONTH ${BUILD_MONTH}`)
 }
 
 /** Months since year zero, so overdue arithmetic never touches Date and never crosses a time zone. */
