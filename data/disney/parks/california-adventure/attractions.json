@@ -7,8 +7,9 @@
       "land": "buena-vista-street",
       "type": "transportation",
       "opened": 2012,
-      "status": "open",
-      "closedNote": null,
+      "status": "closed",
+      "retirementSource": "https://disneyparksblog.com/dlr/disneyland-resort-2025-event-dates-and-details/",
+      "closedNote": "Last operated February 8, 2025.",
       "heightIn": null,
       "heightNote": null,
       "durationMinutes": 4,
@@ -24,7 +25,7 @@
         "speed": 1,
         "loudness": 2,
         "startles": 1,
-        "notes": "There is nothing here to frighten anyone. The only surprise is the bell, which the operator rings loudly and often, and which can startle a sleeping infant. Toddlers usually love standing at the front window."
+        "notes": null
       },
       "motionSickness": "none",
       "getsWet": "none",
@@ -41,27 +42,23 @@
         "assistiveListening": false,
         "signLanguage": false,
         "serviceAnimals": true,
-        "notes": "One trolley in the fleet has a ramp-equipped car; cast members will hold you for that vehicle if you ask, which can mean a longer wait than the posted one. Wheelchairs and ECVs board through the rear."
+        "notes": null
       },
       "tier": "minor",
       "standalonePage": false,
-      "summary": "A working replica of a 1920s Pacific Electric streetcar that shuttles between the park entrance and Hollywood Land.",
+      "summary": "A Pacific Electric–style streetcar that once linked Buena Vista Street and Hollywood Land. Its final day of operation was February 8, 2025.",
       "description": [
-        "The Red Car Trolley opened with the 2012 Buena Vista Street overhaul, and it exists mostly to make a short walk feel like a period piece. The cars are modern reproductions of the Pacific Electric Railway streetcars that once ran across Los Angeles, complete with wooden bench seats, brass fittings, and a live operator who works the controls by hand.",
-        "The route is short: from the loading platform just inside the main gate, up Buena Vista Street, past Carthay Circle, and around to the Hollywood Land stop near the Disney Animation building. Trolleys run in both directions. It is transportation in name only — walking the same distance takes about three minutes and you will pass more shop windows doing it."
+        "The trolley opened with the 2012 redesign of Buena Vista Street. Its cars were modeled on the Pacific Electric streetcars of Los Angeles.",
+        "The route followed the tracks along Buena Vista Street past Carthay Circle to Hollywood Land."
       ],
-      "experience": [
-        "Boarding is casual. You queue at a small covered platform, the trolley pulls in, everybody piles onto slatted benches, and the operator clangs the bell before easing forward. The cars run on real rails embedded in the street, so pedestrians cross in front of you constantly and the driver stops for them. Expect the trip to take longer than the timetable suggests.",
-        "The view is the point. From the upper deck of Buena Vista Street you get the Carthay Circle tower framed straight down the road, which is the single best composition in the park and almost nobody photographs it from the trolley. Sit on the right-hand side heading toward Hollywood Land for that angle."
-      ],
+      "experience": [],
       "tips": [
-        "Ride it in the direction of Hollywood Land in the first hour of the day — the light is behind you and the streets are empty enough that the trolley actually moves.",
-        "Skip it entirely between noon and 5pm. The line is often longer than the walk and the benches bake in direct sun.",
-        "The Hollywood Land stop is a two-minute walk from Avengers Campus, which makes the trolley a genuinely reasonable way to cross the park with a tired preschooler.",
-        "Ask the operator about the car number. Each trolley is named and numbered after a real Pacific Electric line, and the operators know the history cold if you give them an opening."
+        "The trolley’s last passenger trips were on February 8, 2025.",
+        "The former route linked Buena Vista Street and Hollywood Land.",
+        "For current attractions, use the operating list above."
       ],
-      "bestTime": "First hour after opening or the last hour before close, when it runs freely.",
-      "typicalWait": "Usually walk-on to 10 minutes; can reach 20 minutes midday when a car goes down for service.",
+      "bestTime": null,
+      "typicalWait": null,
       "faqs": [],
       "relatedSlugs": ["five-and-dime", "buena-vista-street-character-greetings"],
       "image": null,
@@ -122,14 +119,14 @@
       ],
       "tips": [
         "Check the times board at the entrance turnstiles rather than the app — street entertainment is more reliably posted on the physical board.",
-        "Stand on the shop side of the street, not the truck side. You get shade, better sound because the horns project outward, and you are not in the path of the trolley.",
+        "Stand on the shop side of the street, not the truck side. You get shade and better sound because the horns project outward.",
         "If you are eating at Fiddler, Fifer & Practical Cafe, take an outdoor table around the posted set time. You will get the entire show sitting down with a cold drink.",
         "The group performs a different holiday-season book of arrangements; the standard set described here is what runs the rest of the year."
       ],
       "bestTime": "Late morning and mid-afternoon sets, when Buena Vista Street is not a walking corridor for people leaving.",
       "typicalWait": "No queue — arrive five minutes before a posted set for a front position.",
       "faqs": [],
-      "relatedSlugs": ["red-car-trolley", "paradise-garden-bandstand", "buena-vista-street-character-greetings"],
+      "relatedSlugs": ["paradise-garden-bandstand", "buena-vista-street-character-greetings"],
       "image": null,
       "lastVerified": "2026-07"
     },
@@ -194,7 +191,7 @@
       "bestTime": "The first thirty minutes after opening, or the final hour of the night.",
       "typicalWait": "5 to 25 minutes depending on character; Mickey and Minnie draw the longest lines.",
       "faqs": [],
-      "relatedSlugs": ["red-car-trolley", "pixar-pier-character-greetings", "character-close-up"],
+      "relatedSlugs": ["pixar-pier-character-greetings", "character-close-up"],
       "image": null,
       "lastVerified": "2026-07"
     },
@@ -256,7 +253,7 @@
         "Do not plan around this ride. If you are working from an older guidebook, a printed map, or a blog post that has not been updated, it is gone.",
         "The nearest surviving equivalent for a gentle indoor ride with no height requirement is The Little Mermaid ~ Ariel's Undersea Adventure in Paradise Gardens Park.",
         "Hollywood Land now has no ride at all. Budget your time in that land for the Animation building and the theaters rather than assuming there is a ride queue to burn.",
-        "Construction walls in this corner of the park change the walking route between Hollywood Land and Avengers Campus; the Red Car Trolley stop remains the reliable landmark."
+        "Follow posted directions where construction affects the route from Hollywood Land to Avengers Campus."
       ],
       "bestTime": "Not applicable — permanently closed.",
       "typicalWait": "Not applicable — permanently closed.",
@@ -1108,7 +1105,7 @@
       ],
       "tips": [
         "Do not schedule a trip around this opening. No official date exists and projected windows for Disney attractions routinely slip by a year or more.",
-        "Expect construction walls and altered pathways along the southeast edge of the park; the route between Avengers Campus and Cars Land is the one most likely to be affected.",
+        "The walkway from Avengers Campus to Cars Land has reopened.",
         "If you want the current version of Avengers Campus without the expansion crowds, visiting before it opens is the window — the land is small and will be overwhelmed for its first year of operation.",
         "Watch Disney's own parks announcements for a date rather than aggregator sites. Everything circulating now is a projection."
       ],
@@ -1175,7 +1172,7 @@
         "Ignore any specific opening date you see for this attraction. Disney has not given one.",
         "If a height requirement matters to your family's planning, wait for Disney to publish it rather than trusting an early report.",
         "Avengers Campus is at its least crowded in the first thirty minutes of the day right now; that will be truer, not less true, once the expansion opens and disperses guests.",
-        "The construction affects walking routes between Avengers Campus, Cars Land and Hollywood Land. Give yourself an extra five minutes crossing that corner of the park."
+        "The walkway between Avengers Campus and Cars Land has reopened. Follow posted directions around construction."
       ],
       "bestTime": "Not applicable — not yet open.",
       "typicalWait": "Not applicable — not yet open.",

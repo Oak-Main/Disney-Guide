@@ -604,7 +604,7 @@ function buildVercelConfig () {
  * Assets
  * ------------------------------------------------------------------ */
 
-async function copyAssets (dist, site) {
+async function copyAssets (dist, { site, dataDir }) {
   // New opt-in font assets must not leak into the byte-identical sister builds.
   const leagueAssets = ['league-gothic-latin-400.woff2', 'league-gothic-OFL.txt']
     .map((name) => join(ASSETS_DIR, 'fonts', name))
@@ -612,6 +612,20 @@ async function copyAssets (dist, site) {
     recursive: true,
     filter: (source) => site.brand.font?.family === 'League Gothic' || !leagueAssets.includes(source),
   })
+  const mapDownloads = join(dataDir, 'map-downloads')
+  const scopedStamp = join(mapDownloads, 'GENERATED.json')
+  if (existsSync(scopedStamp)) {
+    // Keep existing shared URLs and overlay only this operator's generated downloads.
+    const publicMaps = join(dist, 'assets', 'img', 'maps')
+    const publicStamp = join(publicMaps, 'GENERATED.json')
+    const shared = existsSync(publicStamp) ? JSON.parse(await readFile(publicStamp, 'utf8')) : {}
+    const scoped = JSON.parse(await readFile(scopedStamp, 'utf8'))
+    await cp(mapDownloads, publicMaps, { recursive: true })
+    const sources = { ...shared.sources, ...scoped.sources }
+    const images = (await readdir(publicMaps)).filter(file => file.endsWith('.png')).length
+    const stamp = { note: scoped.note, files: Object.keys(sources).length, images, sources }
+    await writeFile(publicStamp, JSON.stringify(stamp, null, 2) + '\n', 'utf8')
+  }
   // IndexNow key file: indexnow.txt at the repo root holds the fleet key
   // (vaulted as INDEXNOW_KEY); the spec requires it served at /<key>.txt.
   try {
@@ -690,7 +704,7 @@ export async function buildServiceWorker (dist, data, pages) {
   const displayFont = data.site.brand.font?.file
   if (displayFont?.startsWith('/assets/fonts/') && existsSync(join(dist, displayFont))) precache.push(displayFont)
   for (const park of data.parks) {
-    if (existsSync(join(dist, 'maps', `${park.slug}-map.svg`))) precache.push(`/maps/${park.slug}-map.svg`)
+    if (existsSync(join(dist, 'maps', `${park.slug}-map.svg`))) precache.push(urls.mapSvg(park))
   }
   const version = await serviceWorkerVersion(data, pages, dist, template)
   const output = template
@@ -765,7 +779,7 @@ async function buildOperator (operator) {
     await writeOut(dist, page.url, page.html)
   }
 
-  await copyAssets(dist, data.site)
+  await copyAssets(dist, data)
 
   // The slug manifest the report endpoint validates against: same build, same truth — the
   // API cannot accept a ride slug the pages do not know about, because both read this file.

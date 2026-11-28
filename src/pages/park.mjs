@@ -290,9 +290,9 @@ export function ridesPage (park, data) {
           className: 'data-table--stack',
           columns: ['Attraction', 'Land', 'What happened'],
           rows: park.closedAttractions.map((a) => [
-            a.hasPage ? html`<a href="${a.url}">${a.name}</a>` : a.name,
+            a.hasPage ? html`<a href="${a.url}">${a.name}</a>` : a.retirementSource ? html`<span id="${a.slug}">${a.name}</span>` : a.name,
             a.landInfo ? a.landInfo.name : 'Historical location unverified',
-            a.closedNote || 'Not listed as current in this catalog; check the park for details.',
+            a.retirementSource ? html`${a.closedNote} <a href="${a.retirementSource}">Disney’s closure announcement</a>` : a.closedNote || 'Not listed as current in this catalog; check the park for details.',
           ]),
         })}
       `,
@@ -554,7 +554,8 @@ export function landPage (land, data) {
       children: html`
         <div class="split">
           <div class="prose prose--lede">
-            ${paragraphs(land.description)}
+            ${paragraphs(land.description)}${land.attractions.filter(a => !a.isOpen && a.retirementSource).map(a => html`
+              <p id="${a.slug}"><a href="${a.url}">${a.name}</a> · ${a.closedNote}</p>`)}
             ${coverageNotice(park, data)}
             ${land.vibe ? C.callout({ type: 'note', title: 'What it feels like standing here', body: land.vibe }) : ''}
           </div>
@@ -760,6 +761,13 @@ export function heightsPage (park, data) {
 export function accessibilityPage (park, data) {
   const { site } = data
   const a = park.accessibility || {}
+  const accessNotes = park.map?.accessNotes
+  const mobilityNotes = [...(a.mobilityNotes || [])]
+  const reliefAreas = [...(a.serviceAnimalRelief || [])]
+  if (accessNotes) {
+    mobilityNotes.push(accessNotes.walkway)
+    reliefAreas.push(accessNotes.relief)
+  }
   const trail = crumbs(park, { label: 'Accessibility', href: urls.accessibility(park) })
 
   // Grouped by what the attraction requires. Built from the data rather than a fixed key list, so
@@ -817,12 +825,12 @@ export function accessibilityPage (park, data) {
         <div class="split split--even">
           <div>
             ${a.sensoryNotes && a.sensoryNotes.length ? C.tipList(a.sensoryNotes, { title: 'Sensory notes' }) : ''}
-            ${a.mobilityNotes && a.mobilityNotes.length ? C.tipList(a.mobilityNotes, { title: 'Mobility notes' }) : ''}
+            ${C.tipList(mobilityNotes, { title: 'Mobility notes' })}
           </div>
           <div>
             ${a.visionHearingNotes && a.visionHearingNotes.length ? C.tipList(a.visionHearingNotes, { title: 'Vision and hearing' }) : ''}
             ${a.companionRestrooms && a.companionRestrooms.length ? C.tipList(a.companionRestrooms, { title: 'Companion restrooms' }) : ''}
-            ${a.serviceAnimalRelief && a.serviceAnimalRelief.length ? C.tipList(a.serviceAnimalRelief, { title: 'Service animal relief areas' }) : ''}
+            ${C.tipList(reliefAreas, { title: 'Service animal relief areas' })}
           </div>
         </div>
       `,
@@ -1046,10 +1054,10 @@ export function mapPage (park, data) {
               <button class="btn btn--ghost btn--small" type="button" data-map-zoom="out">Zoom out</button>
               <button class="btn btn--ghost btn--small" type="button" data-map-reset hidden>Reset</button>
               <button class="btn btn--ghost btn--small" type="button" data-map-print>Print this map</button>
-              <a class="btn btn--ghost btn--small" href="/maps/${park.slug}-map.svg" download>Download SVG</a>
-              ${park.hasMapPng ? html`<a class="btn btn--ghost btn--small" href="/assets/img/maps/${park.slug}-map@2x.png" download>Download PNG</a>` : ''}
+              <a class="btn btn--ghost btn--small" href="${urls.mapSvg(park)}" download>Download SVG</a>
+              ${park.hasMapPng ? html`<a class="btn btn--ghost btn--small" href="${urls.mapPng(park)}" download>Download PNG</a>` : ''}
             </div>
-            <p class="map-attribution">
+            ${park.map?.accessNotes ? html`<p>${park.map.accessNotes.walkway} ${park.map.accessNotes.relief} <a href="${park.map.accessNotes.source}">Disney’s construction updates</a></p>` : ''}<p class="map-attribution">
               ${coverageDiagram
                 ? html`Original illustrative diagram by ${site.brand.name}, arranged from this guide’s area records rather than surveyed geographic positions.`
                 : html`Original artwork by ${site.brand.name}, drawn from open geographic data including data © OpenStreetMap contributors, available under the Open Database Licence.`}

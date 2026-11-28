@@ -175,7 +175,7 @@
       "body": [
         "Booking windows are where the two resorts diverge hardest, and getting this wrong is why people wake up at 7 AM for nothing. At Walt Disney World, guests staying at a Disney-owned hotel — plus the Swan, Dolphin, Swan Reserve, and Shades of Green — can buy and book Multi Pass for their entire trip starting 7 days before check-in, at 7 AM Eastern. Everybody else books up to 3 days out, also at 7 AM Eastern.",
         "That four-day head start is the most valuable on-site hotel perk left at Walt Disney World, and it is the reason the good return windows on Slinky Dog Dash or Remy's Ratatouille Adventure look picked over when an off-site guest logs in. If you are staying off-site, do not expect to book the same attractions your on-site friends did.",
-        "At Disneyland Resort, your first Multi Pass selection opens at 7 AM Pacific on your park day. Since 5 January 2026, guests at the three Disneyland Resort hotels also receive one bonus Multi Pass per person per stay — a single free day of it, not the whole trip. Premier Pass at Disneyland Resort is the one product you can lock in up to 7 days ahead."
+        "At Disneyland Resort, make your first [paid Multi Pass selection](https://disneyland.disney.go.com/lightning-lane-passes/) after entering a park. Each guest age 3 or older registered on the Disneyland Resort hotel reservation at check-in gets one entry to one eligible Lightning Lane Multi Pass attraction on one day of the stay. Bring valid admission and a reservation for the same park on the same date. Attraction availability and [Disney’s restrictions](https://disneyland.disney.go.com/guest-services/hotel-park-benefits/) apply. Premier Pass at Disneyland Resort is the one product you can lock in up to 7 days ahead."
       ],
       "list": null,
       "table": {
@@ -202,20 +202,20 @@
           [
             "Disneyland Resort",
             "Any guest",
-            "Morning of your park day",
-            "7 AM Pacific"
+            "After entering a park",
+            "Park entry"
           ],
           [
             "Disneyland Resort",
             "Disneyland Resort hotel guest",
-            "Same, plus one complimentary Multi Pass per person per stay since 5 January 2026",
-            "7 AM Pacific"
+            "One entry to one eligible Multi Pass attraction on one day of the stay, subject to availability and restrictions",
+            "Redeem the hotel entry at an available time"
           ]
         ]
       },
       "callout": {
         "type": "tip",
-        "title": "Set the alarm for 6:57, not 7:00",
+        "title": "For the Walt Disney World advance booking window",
         "body": "Open the app three minutes early, get to the selection screen, and let it sit. The inventory that matters is gone inside ninety seconds on a busy morning, and the app's cold-start load time is long enough to cost you a good window. Do it on hotel wifi or cell data, never on the parks' public network."
       }
     },
@@ -224,7 +224,7 @@
       "heading": "Walt Disney World vs Disneyland: every difference that matters",
       "body": [
         "The names are the same and almost nothing else is. If you have done one resort and are planning the other, this table is the section to read twice.",
-        "The structural difference driving all of it: Walt Disney World has four parks, more attractions on the list, and a hotel-guest advance window, so its system rewards planning weeks out. Disneyland has two adjacent parks and a same-day booking window, so its system rewards being awake at 7 AM and knowing the two-hour rule."
+        "The structural difference driving all of it: Walt Disney World has four parks, more attractions on the list, and a hotel-guest advance window, so its system rewards planning weeks out. Disneyland has two adjacent parks and a same-day booking window, so its system rewards making a selection after entering the park and knowing the two-hour rule."
       ],
       "list": null,
       "table": {
@@ -288,7 +288,7 @@
           [
             "Hotel guest bonus",
             "The 7-day booking window itself",
-            "One complimentary Multi Pass per person per stay since 5 January 2026"
+            "One entry to one eligible Multi Pass attraction on one day of the stay, subject to availability and restrictions"
           ]
         ]
       },
@@ -300,7 +300,7 @@
       "body": [
         "Stacking means deliberately accumulating unredeemed Lightning Lane bookings so you can spend them in a block later in the day, and it is the single technique that separates people who get their money's worth from people who do not. It works differently at each resort because the booking rules differ.",
         "At Walt Disney World, stacking is front-loaded. When your window opens at 7 AM, book all three advance selections for the afternoon and evening — 2 PM onward — rather than the morning. Then rope drop the park and ride two or three headliners standby before the crowd arrives. By 1 PM, when standby waits peak and the heat is worst, you have three Lightning Lanes queued up and you burn them back to back.",
-        "At Disneyland, stacking runs on the two-hour clock. Book your first selection at 7 AM for a late return window, then simply do not redeem it. Two hours later the app lets you book a second. Two hours after that, a third. If you arrive at the park at noon and have been booking since 7 AM, you can walk in with two or three passes already in hand. The trade-off is that you spend the morning riding standby, which at Disneyland is fine — the park has enough capacity that mornings genuinely move.",
+        "At Disneyland, make your first paid Multi Pass selection after entering a park. You can make another selection after redeeming the first or after two hours, whichever comes first. Check the arrival window before choosing.",
         "The thing nobody tells you: return windows have a grace period at both resorts, and Cast Members routinely honour a pass a few minutes past its end. Do not plan around it, but do not panic-sprint across the park either. What is genuinely enforced is the start of the window — turning up early gets you turned away."
       ],
       "list": {
