@@ -324,7 +324,8 @@ export function heightCheckerPage (data) {
       { href: data.link.bestForYoungChildren, label: 'Best park for young children', summary: 'Where short riders get the most' },
     ])}
 
-    <script type="application/json" id="height-data">${raw(JSON.stringify(payload))}</script>
+    <script type="application/json" id="height-data">${raw(JSON.stringify(payload))}</script>${coasterReady ? html`
+    <template data-height-park-links>${payload.parks.map(park => html`<a href="${park.url}"></a>`)}</template>` : ''}
   `
 
   return {

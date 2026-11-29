@@ -41,6 +41,13 @@
     try { data = JSON.parse(node.textContent) } catch (e) { return }
     var parks = data.parks || []
     var adult = document.querySelector('[data-height-adult]')
+    var parkLinks = new Map()
+    var linkTemplate = document.querySelector('template[data-height-park-links]')
+    if (linkTemplate) {
+      linkTemplate.content.querySelectorAll('a[href]').forEach(function (link) {
+        parkLinks.set(link.getAttribute('href'), link)
+      })
+    }
 
     var valueEl = document.querySelector('[data-height-value]')
     var cmEl = document.querySelector('[data-height-cm]')
@@ -136,10 +143,10 @@
           .sort(function (a, b) { return a.h - b.h })
         var section = element('section', 'hchecker__park')
         var heading = element('h3')
-        // Park pages use two lowercase slugs. Other values display as plain text.
-        var parkPath = typeof park.url === 'string' && /^\/([a-z0-9-]+\/[a-z0-9-]+\/)$/u.exec(park.url)
-        var parkName = element(parkPath ? 'a' : 'span', '', park.name)
-        if (parkPath) parkName.href = '/' + parkPath[1]
+        // The embedded ride data can select a build-rendered link by URL.
+        var link = parkLinks.get(park.url)
+        var parkName = link ? link.cloneNode(false) : element('span')
+        parkName.textContent = park.name
         var count = can.length + ' height conditions met' +
           (unknown.length ? ' · ' + unknown.length + ' need checking' : '')
         heading.append(parkName, ' ', element('small', '', count))
