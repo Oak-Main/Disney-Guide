@@ -31,8 +31,12 @@ for (const operator of ['disney', 'universal', 'coasterguide']) {
       assert.ok(precache.includes(checkerScript), 'installed clients must precache the same height checker used by the page')
       if (operator === 'coasterguide') {
         assert.notEqual(checkerScript, '/assets/js/height-checker.js?v=33', 'the old immutable URL serves a script which ignores the adult toggle')
+        assert.match(page.html, /id="height-slider" type="range" min="28" max="84"/)
+        assert.match(page.html, /<input type="checkbox" data-height-adult>/)
       } else {
         assert.equal(checkerScript, `/assets/js/height-checker.js?v=${ASSET_VERSION}`)
+        assert.match(page.html, /id="height-slider" type="range" min="28" max="56"/)
+        assert.doesNotMatch(page.html, /data-height-adult/)
       }
       if (font) assert.equal(precache.filter(url => url === font).length, 1, 'the selected display face must be available even if its first request preceded worker activation')
     } finally {

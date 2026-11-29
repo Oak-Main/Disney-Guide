@@ -205,8 +205,9 @@ export function heightCheckerPage (data) {
       .filter((p) => p.rides.length),
   }
 
-  const adultScreen = payload.parks.some(park => park.rides.some(ride => ride.companionType === 'adult'))
-  const extendedRange = payload.parks.some(park => park.rides.some(ride => ride.max >= 56)) && data.operator === 'coasterguide'
+  const coasterReady = data.operator === 'coasterguide'
+  const adultScreen = coasterReady && payload.parks.some(park => park.rides.some(ride => ride.companionType === 'adult'))
+  const extendedRange = coasterReady && payload.parks.some(park => park.rides.some(ride => ride.max >= 56))
   const allHeights = data.allHeightAttractions
 
   const body = html`
@@ -231,8 +232,8 @@ export function heightCheckerPage (data) {
             <input id="height-slider" type="range" min="28" max="${extendedRange ? 84 : 56}" step="any" value="40" data-height-slider>
             <div class="hchecker__scale" aria-hidden="true">
               ${(extendedRange ? [28, 42, 56, 70, 84] : [28, 34, 40, 46, 52, 56]).map(value => html`<span>${value}"</span>`)}
-            </div>
-            ${adultScreen ? html`<label><input type="checkbox" data-height-adult> An adult will ride with this rider</label>` : ''}
+            </div>${adultScreen ? html`
+            <label><input type="checkbox" data-height-adult> An adult will ride with this rider</label>` : ''}
             <div class="hchecker__save-rider" data-save-rider-hook></div>
             <div class="hchecker__summary">
               <div class="hchecker__stat"><b data-height-can>—</b><span>height conditions met</span></div>

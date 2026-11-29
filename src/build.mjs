@@ -620,6 +620,9 @@ async function copyAssets (dist, site) {
       await writeFile(join(dist, `${indexNowKey}.txt`), indexNowKey, 'utf8')
     }
   } catch { /* indexnow.txt absent — skip silently */ }
+  // Operator assets override shared files only in that operator's output.
+  const operatorAssets = join(await operatorDir(site.operator), 'assets')
+  if (existsSync(operatorAssets)) await cp(operatorAssets, join(dist, 'assets'), { recursive: true })
   // sw.js is templated below, so it must not also ship as a raw asset.
   await rm(join(dist, 'assets', 'sw.js'), { force: true })
   // The favicon and touch icons are per-operator brand marks, so they are generated rather than

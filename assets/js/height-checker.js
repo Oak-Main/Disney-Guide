@@ -12,12 +12,12 @@
     return typeof value === 'number' && Number.isFinite(value) && value >= 0
   }
 
-  function heightStatus (inches, ride, adultRiding) {
+  function heightStatus (inches, ride) {
     if ((ride.s || 'open') !== 'open') return 'closed'
     if (!knownHeight(ride.h) || !knownHeight(inches)) return 'unknown'
     if (knownHeight(ride.max) && inches > ride.max) return 'over'
     if (inches < ride.h) return ride.h - inches <= 2 ? 'near' : 'later'
-    if (knownHeight(ride.accompaniedBelow) && inches < ride.accompaniedBelow && !(ride.companionType === 'adult' && adultRiding)) return 'companion'
+    if (knownHeight(ride.accompaniedBelow) && inches < ride.accompaniedBelow) return 'companion'
     if (ride.restrictionsKnown === false || !Array.isArray(ride.restrictions) || ride.restrictions.some(function (rule) { return typeof rule !== 'string' || !rule.trim() }) || ride.restrictions.length) return 'review'
     return 'now'
   }
@@ -40,7 +40,6 @@
     var data
     try { data = JSON.parse(node.textContent) } catch (e) { return }
     var parks = data.parks || []
-    var adult = document.querySelector('[data-height-adult]')
 
     var valueEl = document.querySelector('[data-height-value]')
     var cmEl = document.querySelector('[data-height-cm]')
@@ -109,7 +108,7 @@
         var cant = []
         var unknown = []
         park.rides.forEach(function (ride) {
-          var status = heightStatus(inches, ride, adult && adult.checked)
+          var status = heightStatus(inches, ride)
           if (status === 'closed') return
           ride._heightStatus = status
           if (status === 'unknown' || status === 'companion' || status === 'review') {
@@ -120,7 +119,7 @@
             totalCan++
             /* Crossing a threshold on this movement is the unlock moment; the tallest such
                ride is the one worth naming. */
-            if (prevInches != null && heightStatus(prevInches, ride, adult && adult.checked) !== 'now') {
+            if (prevInches != null && heightStatus(prevInches, ride) !== 'now') {
               if (!unlocked || ride.h > unlocked.h) unlocked = ride
             }
           }
@@ -160,7 +159,7 @@
             }).join('') +
             unknown.map(function (r) {
               var reason = r._heightStatus === 'companion'
-                ? (r.companionType === 'adult' ? 'adult required below ' : 'supervising companion required below ') + r.accompaniedBelow + ' in'
+                ? 'supervising companion required below ' + r.accompaniedBelow + ' in'
                 : r._heightStatus === 'review' ? 'check rider restrictions: ' + (Array.isArray(r.restrictions) && r.restrictions.length ? r.restrictions.filter(function (rule) { return typeof rule === 'string' && rule.trim() }).join('; ') : 'current rider restrictions need verification') : 'height unverified'
               return '<li data-unverified>' + esc(r.n) + ' · ' + esc(reason) + '</li>'
             }).join('') +
@@ -207,8 +206,6 @@
       render(inches, isNaN(prev) ? null : prev)
       slider.setAttribute('data-prev', String(inches))
     })
-
-    if (adult) adult.addEventListener('change', function () { render(Number(slider.value)) })
 
     if (unitToggle) {
       unitToggle.addEventListener('click', function () {
