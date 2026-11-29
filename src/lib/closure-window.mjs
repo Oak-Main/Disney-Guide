@@ -1,6 +1,6 @@
 /**
  * Dated closure windows are inclusive park-local calendar days.
- * Before the first day the row stays visible as scheduled. After the last day it drops.
+ * A scheduled row drops after the last day. A scheduled-window row retains its dates.
  *
  * The published pages use buildAsOf(), the fixed BUILD_DATE, so a commit renders one way.
  */
@@ -8,6 +8,12 @@
 import { BUILD_DATE } from './staleness.mjs'
 
 const ISO_DAY = /^(\d{4})-(\d{2})-(\d{2})$/
+const closureDateFormat = new Intl.DateTimeFormat('en-US', {
+  timeZone: 'UTC',
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+})
 
 /** True only when the string is YYYY-MM-DD and that calendar day exists. */
 export function isCalendarDay (value) {
@@ -51,7 +57,14 @@ export function presentClosureItem (item, day) {
   if (item.closedFrom > item.closedThrough) {
     throw new TypeError(`Closure window for ${item.name || 'item'} has closedFrom after closedThrough`)
   }
+  if (item.status === 'scheduled-window') return item
   if (day > item.closedThrough) return null
   if (day < item.closedFrom) return { ...item, status: 'scheduled' }
   return { ...item, status: 'active-window' }
+}
+
+export function scheduledClosureLabel (item) {
+  if (item.status !== 'scheduled-window') return ''
+  const range = closureDateFormat.formatRange(new Date(item.closedFrom), new Date(item.closedThrough))
+  return `Scheduled closure: ${range.replace(/\s*–\s*/u, '–')}`
 }

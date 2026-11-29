@@ -22,7 +22,7 @@ import * as C from '../templates/components.mjs'
 import { urls } from '../lib/data.mjs'
 import { isMonth } from '../lib/staleness.mjs'
 import { parkTimeZone } from '../lib/park-time-zone.mjs'
-import { buildAsOf, parkCalendarDate, presentClosureItem } from '../lib/closure-window.mjs'
+import { buildAsOf, parkCalendarDate, presentClosureItem, scheduledClosureLabel } from '../lib/closure-window.mjs'
 import * as f from '../lib/format.mjs'
 
 const OFFICIAL_LINKS = {
@@ -83,6 +83,7 @@ function scheduledFor (seasonal, park) {
 }
 
 function scheduledLabel (item) {
+  if (item.status === 'scheduled-window') return { label: scheduledClosureLabel(item), tone: 'warn', note: item.note }
   if (item.status === 'scheduled') return { label: 'Scheduled', tone: 'warn', note: item.note }
   if (item.status === 'active-window') return { label: 'Closed for these dates', tone: 'warn', note: item.note }
   if (item.status === 'permanently-closed') return { label: 'Closed — permanently', tone: 'danger', note: item.note }

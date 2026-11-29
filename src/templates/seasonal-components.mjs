@@ -13,6 +13,7 @@
 import { html, raw, each, inline, paragraphs, escapeHtml } from '../lib/html.mjs'
 import { pill, callout, dataTable, card, bulletList } from './components.mjs'
 import * as f from '../lib/format.mjs'
+import { scheduledClosureLabel } from '../lib/closure-window.mjs'
 import { parkTimeZone } from '../lib/park-time-zone.mjs'
 
 /* ------------------------------------------------------------------ *
@@ -434,6 +435,7 @@ const CLOSURE_TONE = {
   seasonal: '',
   reopening: 'good',
   scheduled: 'warn',
+  'scheduled-window': 'warn',
   'active-window': 'warn',
 }
 
@@ -463,7 +465,7 @@ export function closureTable (items, { caption } = {}) {
     rows: arr.map((i) => [
       i.url ? html`<a href="${i.url}">${i.name}</a>` : i.name,
       i.parkName || f.titleize(i.parkSlug || ''),
-      pill(CLOSURE_LABEL[i.status] || f.titleize(i.status || ''), CLOSURE_TONE[i.status] || ''),
+      pill(scheduledClosureLabel(i) || CLOSURE_LABEL[i.status] || f.titleize(i.status || ''), CLOSURE_TONE[i.status] || ''),
       i.reopening || (i.status === 'permanently-closed' ? 'Not coming back' : 'Not announced'),
       i.note ? inline(i.note) : '',
     ]),

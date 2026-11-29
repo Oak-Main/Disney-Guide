@@ -288,26 +288,26 @@ Every figure is a **range** with an `asOf`. Shape: `rows[]` of
 `{ name, parkSlug, attractionSlug, status, since, reopening, reopeningConfidence, note, closedFrom, closedThrough, checked }`.
 
 `status` is one of `refurbishment`, `indefinite`, `permanently-closed`, `under-construction`,
-`seasonal`, `reopening`, `scheduled` — aligned with the evergreen attraction vocabulary where the two overlap. A bare
+`seasonal`, `reopening`, `scheduled`, `scheduled-window` — aligned with the evergreen attraction vocabulary where the two overlap. A bare
 `closed` is deliberately not a value: the distinction a reader needs is whether the thing is coming
 back, and collapsing "down for six weeks" and "gone forever" into one word makes the tracker useless
 at exactly the moment somebody consults it.
 
-`scheduled` is a dated ride window. `closedFrom` and `closedThrough` are inclusive real `YYYY-MM-DD`
+Both scheduled statuses require a dated ride window. `closedFrom` and `closedThrough` are inclusive real `YYYY-MM-DD`
 dates in the park’s time zone, and `closedFrom` is on or before `closedThrough`. `checked` is the
 real `YYYY-MM-DD` the operator page was read. Its month cannot be later than `freshness.verified` or
 the build month.
 
-The row is scheduled, not closed, before `closedFrom`. It is closed for those dates through
-`closedThrough`. It drops after that last date. Those dates are the operator’s published closure
-window, recorded on the row. The file’s `freshness.confidence` stays the confidence of the tracker
+`scheduled` rows display Scheduled before `closedFrom`, Closed for these dates through
+`closedThrough`, and drop after the last date. Published pages use the fixed build date for
+that evaluation. `scheduled-window` rows always display the operator’s published date range.
+The file’s `freshness.confidence` stays the confidence of the tracker
 as a whole, so older rows in the same file are not relabeled when one row carries exact dates.
 
 `reopening` may name a return date only when the operator announced that date and
 `reopeningConfidence` is `confirmed`. A day calculated from the end of the window is not that
 announcement: leave `reopening` unset, or use `expected` prose with no exact date. Hotel closures
-do not belong in a ride tracker. Published pages evaluate the window against the fixed build date,
-not the clock, so the same commit renders the same closed-or-scheduled state.
+do not belong in a ride tracker.
 
 `indefinite` covers the honest middle case — down, no announced return, no basis for calling it
 permanent. Without it an author must choose between asserting work is underway and asserting the

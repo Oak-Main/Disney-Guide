@@ -66,7 +66,7 @@ const PRICE_MODEL = new Set(['per-night', 'per-day', 'add-on', 'included'])
  * calling it permanent. Without it an author has to pick between asserting work is underway and
  * asserting the thing is gone, and both would be claims we cannot support.
  */
-const CLOSURE_STATUS = new Set(['refurbishment', 'indefinite', 'permanently-closed', 'under-construction', 'seasonal', 'reopening', 'scheduled'])
+const CLOSURE_STATUS = new Set(['refurbishment', 'indefinite', 'permanently-closed', 'under-construction', 'seasonal', 'reopening', 'scheduled', 'scheduled-window'])
 
 const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June',
   'July', 'August', 'September', 'October', 'November', 'December']
@@ -594,8 +594,9 @@ async function validateClosures (s1Data) {
           if (typeof verified === 'string' && month > verified) err(scope, `"checked" month ${month} is after freshness.verified ${verified}`)
         }
       }
-      if (item.status === 'scheduled' || item.closedFrom || item.closedThrough) {
-        if (item.status !== 'scheduled') err(scope, 'a dated closure window requires status "scheduled"')
+      const hasWindowStatus = item.status === 'scheduled' || item.status === 'scheduled-window'
+      if (hasWindowStatus || item.closedFrom || item.closedThrough) {
+        if (!hasWindowStatus) err(scope, 'a dated closure window requires status "scheduled" or "scheduled-window"')
         if (!isCalendarDay(item.closedFrom) || !isCalendarDay(item.closedThrough)) {
           err(scope, 'scheduled closures require closedFrom and closedThrough as real YYYY-MM-DD dates')
         } else if (item.closedFrom > item.closedThrough) {
