@@ -104,7 +104,8 @@
       var totalUnknown = 0
       var unlocked = null
 
-      var html = parks.map(function (park) {
+      var output = document.createDocumentFragment()
+      parks.forEach(function (park) {
         var can = []
         var cant = []
         var unknown = []
@@ -133,41 +134,65 @@
            decides whether a family waits a season or books now. */
         var nearMiss = cant.filter(function (r) { return r._heightStatus === 'near' })
           .sort(function (a, b) { return a.h - b.h })
-        return '<section class="hchecker__park">' +
-          '<h3><a href="' + esc(park.url) + '">' + esc(park.name) + '</a> ' +
-          '<small>' + can.length + ' height conditions met' +
-          (unknown.length ? ' · ' + unknown.length + ' need checking' : '') + '</small></h3>' +
-          (nearMiss.length
-            ? '<div class="nearmiss"><p class="nearmiss__title">' +
-              (nearMiss.length === 1 ? 'One ride is just out of reach' : nearMiss.length + ' rides are just out of reach') +
-              '</p><ul class="nearmiss__list">' + nearMiss.map(function (r) {
-                var gap = r.h - inches
-                /* How close the child already is — the bar is the encouragement. */
-                var pct = Math.max(4, Math.min(96, Math.round((inches / r.h) * 100)))
-                return '<li class="nearmiss__item"><span class="nearmiss__gap">' + esc(gapLabel(gap)) + '</span> ' + esc(r.n) +
-                  '<span class="nearmiss__bar" aria-hidden="true"><span class="nearmiss__fill" style="width:' + pct + '%"></span></span>' +
-                  '<span class="nearmiss__pct">' + pct + '% of the way there</span></li>'
-              }).join('') + '</ul></div>'
-            : '') +
-          '<ul class="ride-chiplist">' +
-            can.map(function (r) {
-              var glow = unlocked && r.n === unlocked.n && r.h === unlocked.h ? ' data-unlocked' : ''
-              return '<li' + glow + '>' + esc(r.n) + '</li>'
-            }).join('') +
-            cant.map(function (r) {
-              return '<li data-blocked data-need="' + r.h + '">' + esc(r.n) +
-                (r._heightStatus === 'over' ? ' · exceeds ' + r.max + ' in maximum' : '') + '</li>'
-            }).join('') +
-            unknown.map(function (r) {
-              var reason = r._heightStatus === 'companion'
-                ? (r.companionType === 'adult' ? 'adult required below ' : 'supervising companion required below ') + r.accompaniedBelow + ' in'
-                : r._heightStatus === 'review' ? 'check rider restrictions: ' + (Array.isArray(r.restrictions) && r.restrictions.length ? r.restrictions.filter(function (rule) { return typeof rule === 'string' && rule.trim() }).join('; ') : 'current rider restrictions need verification') : 'height unverified'
-              return '<li data-unverified>' + esc(r.n) + ' · ' + esc(reason) + '</li>'
-            }).join('') +
-          '</ul></section>'
-      }).join('')
+        var section = element('section', 'hchecker__park')
+        var heading = element('h3')
+        // Park pages use two lowercase slugs. Other values display as plain text.
+        var parkPath = typeof park.url === 'string' && /^\/([a-z0-9-]+\/[a-z0-9-]+\/)$/u.exec(park.url)
+        var parkName = element(parkPath ? 'a' : 'span', '', park.name)
+        if (parkPath) parkName.href = '/' + parkPath[1]
+        var count = can.length + ' height conditions met' +
+          (unknown.length ? ' · ' + unknown.length + ' need checking' : '')
+        heading.append(parkName, ' ', element('small', '', count))
+        section.append(heading)
 
-      if (results) results.innerHTML = html
+        if (nearMiss.length) {
+          var near = element('div', 'nearmiss')
+          var title = nearMiss.length === 1 ? 'One ride is just out of reach' : nearMiss.length + ' rides are just out of reach'
+          var nearList = element('ul', 'nearmiss__list')
+          nearMiss.forEach(function (r) {
+            var gap = r.h - inches
+            // Show the fraction of the minimum height already reached.
+            var pct = Math.max(4, Math.min(96, Math.round((inches / r.h) * 100)))
+            var bar = element('span', 'nearmiss__bar')
+            bar.setAttribute('aria-hidden', 'true')
+            var fill = element('span', 'nearmiss__fill')
+            fill.style.width = pct + '%'
+            bar.append(fill)
+            var item = element('li', 'nearmiss__item')
+            item.append(element('span', 'nearmiss__gap', gapLabel(gap)), ' ' + r.n, bar,
+              element('span', 'nearmiss__pct', pct + '% of the way there'))
+            nearList.append(item)
+          })
+          near.append(element('p', 'nearmiss__title', title), nearList)
+          section.append(near)
+        }
+
+        var rides = element('ul', 'ride-chiplist')
+        can.forEach(function (r) {
+          var item = element('li', '', r.n)
+          if (unlocked && r.n === unlocked.n && r.h === unlocked.h) item.setAttribute('data-unlocked', '')
+          rides.append(item)
+        })
+        cant.forEach(function (r) {
+          var note = r._heightStatus === 'over' ? ' · exceeds ' + r.max + ' in maximum' : ''
+          var item = element('li', '', r.n + note)
+          item.setAttribute('data-blocked', '')
+          item.setAttribute('data-need', String(r.h))
+          rides.append(item)
+        })
+        unknown.forEach(function (r) {
+          var reason = r._heightStatus === 'companion'
+            ? (r.companionType === 'adult' ? 'adult required below ' : 'supervising companion required below ') + r.accompaniedBelow + ' in'
+            : r._heightStatus === 'review' ? 'check rider restrictions: ' + (Array.isArray(r.restrictions) && r.restrictions.length ? r.restrictions.filter(function (rule) { return typeof rule === 'string' && rule.trim() }).join('; ') : 'current rider restrictions need verification') : 'height unverified'
+          var item = element('li', '', r.n + ' · ' + reason)
+          item.setAttribute('data-unverified', '')
+          rides.append(item)
+        })
+        section.append(rides)
+        output.append(section)
+      })
+
+      if (results) results.replaceChildren(output)
       if (canEl) canEl.textContent = String(totalCan)
       if (cantEl) cantEl.textContent = String(totalCant)
       if (unknownEl) unknownEl.textContent = String(totalUnknown)
@@ -193,10 +218,11 @@
       }
     }
 
-    function esc (s) {
-      return String(s).replace(/[&<>"']/g, function (c) {
-        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]
-      })
+    function element (tag, className, content) {
+      var node = document.createElement(tag)
+      if (className) node.className = className
+      if (content !== undefined) node.textContent = content
+      return node
     }
 
     slider.addEventListener('input', function () {
