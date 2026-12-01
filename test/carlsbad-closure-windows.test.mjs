@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import test from 'node:test'
 import { loadData } from '../src/lib/data.mjs'
 import { loadSeasonal } from '../src/lib/seasonal-data.mjs'
-import { parkHub, ridesPage, attractionPage } from '../src/pages/park.mjs'
+import { parkHub, ridesPage, attractionPage, landPage } from '../src/pages/park.mjs'
 import { parkCalendarDate, presentClosureItem } from '../src/lib/closure-window.mjs'
 import { closuresPage, closuresIndex } from '../src/seasonal/reference.mjs'
 import { statusParkPage } from '../src/seasonal/status.mjs'
@@ -95,6 +95,19 @@ test('Carlsbad tracker and index keep one dated label per ride across the Pacifi
     assert.equal(reopened.isOpen, true)
     assert.deepEqual([reopened.heightIn, reopened.heightMaxIn], [48, 79])
   }
+})
+
+test('Fiesta Village describes the reopened coaster consistently with its ride entry', async () => {
+  const data = await loadData('coasterguide')
+  const park = data.parkBySlug.get('knotts-berry-farm')
+  const ride = park.attractionBySlug.get('montezoomas-revenge')
+  const land = park.landBySlug.get('fiesta-village')
+  const page = landPage(land, data).html
+  assert.equal(ride.isOpen, true)
+  assert.ok(land.summary.includes(ride.name))
+  assert.match(page, /reopened/)
+  assert.match(page, /48–79 inches/)
+  assert.doesNotMatch(page, /has been closed|current status of Montezooma|long-awaited comeback/)
 })
 
 test('ordinary scheduled rows still evaluate each inclusive Pacific window separately', async () => {
