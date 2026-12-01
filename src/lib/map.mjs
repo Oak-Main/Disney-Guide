@@ -214,7 +214,7 @@ export function renderParkMap (park, { standalone = false } = {}) {
   // The vintage plate needs headroom for the ribbon title and footroom for the scale note, so the
   // drawing sits inside a taller canvas than the authored geometry declares.
   const padTop = 92
-  const padBottom = 58
+  const padBottom = map.accessNotes ? 94 : 58
   const padSide = 34
   const cx = vx + vw / 2
   const canvas = [vx - padSide, vy - padTop, vw + padSide * 2, vh + padTop + padBottom]
@@ -272,7 +272,10 @@ export function renderParkMap (park, { standalone = false } = {}) {
         })}
       </g>
 
-      <g class="markers">
+      ${map.accessNotes ? html`<g font-family="Georgia, serif" font-size="15" fill="#2f2413">
+        <text x="${vx + 18}" y="${vy + vh + 35}">${map.accessNotes.walkway}</text>
+        <text x="${vx + 18}" y="${vy + vh + 56}">† ${map.accessNotes.relief}</text>
+      </g>` : ''}<g class="markers">
         ${(map.markers || []).map((m) => renderMarker(m, park, standalone))}
       </g>
     </svg>

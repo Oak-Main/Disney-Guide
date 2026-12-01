@@ -77,16 +77,6 @@
       "note": "The three Disneyland Resort hotels charge for overnight parking separately from the room, which Walt Disney World does not, and valet sits at the top of this band. This is a real cost difference between the resorts that hotel comparisons routinely omit."
     },
     {
-      "label": "Anaheim Resort Transportation pass, per person",
-      "resort": "disneyland",
-      "rangeUsd": [
-        6,
-        30
-      ],
-      "asOf": "July 2026",
-      "note": "Priced by pass length from one day to five days, with children and seniors below the adult rate. Most Good Neighbor hotels sit on a route. For a party of four staying a mile out, compare the multi-day pass total against the parking band above before deciding to drive."
-    },
-    {
       "label": "Rideshare between an Anaheim hotel and the resort drop-off, one way",
       "resort": "disneyland",
       "rangeUsd": [
@@ -103,7 +93,7 @@
       "body": [
         "Do not hire a car at Walt Disney World if you are staying on Disney property, and do consider one at the Disneyland Resort if you are not staying within walking distance. That reverses the usual advice about American holidays and it is the right answer at both resorts for the same reason: Disney's free transport in Florida is genuinely comprehensive, and Anaheim's alternative to driving is a public bus network you have to pay for.",
         "A Florida family staying on property with a rental car pays $40 to $90 a day for the car and $30 to $50 a day to park it at a theme park, against a bus, monorail, boat and Skyliner network that costs nothing and reaches every park from every Disney-owned hotel. Across a seven-night trip that is $490 to $980 spent to avoid waiting for a bus.",
-        "An Anaheim family staying at a Good Neighbor hotel a mile out pays $35 to $40 a day to park at the resort structures, or $6 to $30 per person for a multi-day Anaheim Resort Transportation pass, or nothing at all if the hotel is close enough to walk. For a party of four, driving and parking is frequently the cheapest of those three, which is not true anywhere in Florida."
+        "Good Neighbor and third-party hotel shuttles drop off in Downtown Disney near lululemon. Check with your hotel for its service. The Toy Story parking shuttle drops off in the East Esplanade. [Disney’s November 19 update](https://disneyland.disney.go.com/en-ca/construction-closures-updates/) describes a planned move slightly north toward Harbor Boulevard, still within the East Esplanade."
       ]
     },
     {
@@ -134,14 +124,14 @@
       "heading": "When the car is genuinely worth it",
       "body": [
         "Three cases in Florida: you are staying off Disney property, you are visiting another Orlando attraction, or you have a party of five or more where every bus journey becomes an exercise in splitting up. Outside those, the Disney transport network does what a car does, more slowly and for nothing.",
-        "Two cases in Anaheim: your hotel is more than about a mile from the esplanade, or you are combining the trip with anything else in Southern California, which most visitors are. Anaheim has no equivalent of Disney's free internal network, and the Anaheim Resort Transportation network is a paid public bus service rather than a resort amenity.",
+        "If you are staying beyond walking distance, check whether your hotel operates a shuttle. The former [Anaheim Resort Transportation network](https://rideart.org/anaheim-transportation-network-announces-wind-down-of-operations/) ended service on March 31, 2026.",
         "The case that is never worth it: hiring a car at Walt Disney World to save time. Between parking, the tram, the walk and the security queue at the parking end, driving to a Florida theme park is not faster than the bus, and it costs $30 to $50 a day for the privilege."
       ]
     }
   ],
   "howToSave": [
     "At Walt Disney World, do not hire a car if you are staying on property. A rental at $40 to $90 a day plus theme park parking at $30 to $50 a day comes to $490 to $980 across a seven-night trip, against a bus, monorail, boat and Skyliner network that costs nothing and reaches every park from every Disney-owned hotel. This is the largest single transport saving at either resort.",
-    "In Anaheim, price the Anaheim Resort Transportation pass against the parking band before you commit to driving. A one-day to five-day pass at $6 to $30 per person covers a party of four for less than three days of parking at $35 to $40, and most Good Neighbor hotels sit on a route. If your hotel is within about a mile of the esplanade, walk and pay nothing.",
+    "Ask your Anaheim hotel about shuttle stops, schedules and any fare before deciding whether to drive.",
     "Never valet at a Walt Disney World hotel. Standard overnight self-parking at Disney-owned hotels carries no charge as of July 2026, so the $35 to $45 a night valet fee buys a shorter walk and nothing else. Across a seven-night stay that is $245 to $315 for approximately 90 seconds a day.",
     "Book the standard airport shuttle rather than the express. Mears Connect standard adds one or two stops on the way for roughly half the express price; for a family of four the difference across a round trip is $50 to $110, which is a table-service dinner for the same time cost as one podcast episode.",
     "Count parking before you count rides when pricing a Walt Disney World annual pass. Standard theme-park self-parking has been included with Walt Disney World annual passes, so a passholder making ten Florida park days a year recovers $300 to $500 of the pass price in parking alone before considering admission. Confirm the current perk list on the pass page, because inclusions do change.",
@@ -189,7 +179,7 @@
     },
     {
       "q": "Do I need a car at the Disneyland Resort?",
-      "a": "It depends on how far out you are staying, and the answer is genuinely different from Florida. Within about a mile of the esplanade, walk. Further out, compare the $6 to $30 Anaheim Resort Transportation pass against the $35 to $40 daily parking rate for your party size. Anaheim has no free resort transport network, so the choice is between paying to park, paying for a bus, or walking."
+      "a": "It depends on how far out you are staying, and the answer is genuinely different from Florida. Within about a mile of the esplanade, walk. Further out, compare any shuttle your hotel offers with driving and parking. Anaheim has no free resort transport network, so the choice is between paying to park, paying for a bus, or walking."
     },
     {
       "q": "Does one parking charge cover more than one park?",

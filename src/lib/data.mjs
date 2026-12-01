@@ -100,6 +100,8 @@ export const urls = {
   restaurant: (park, slug) => `/${park.resort}/${park.slug}/dining/${slug}/`,
   snacks: (park) => `/${park.resort}/${park.slug}/best-snacks/`,
   map: (park) => `/${park.resort}/${park.slug}/map/`,
+  mapSvg: (park) => `/maps/${park.slug}-map.svg${park.mapDownloadQuery || ''}`,
+  mapPng: (park) => `/assets/img/maps/${park.slug}-map@2x.png${park.mapDownloadQuery || ''}`,
   accessibility: (park) => `/${park.resort}/${park.slug}/accessibility/`,
   firstTimer: (park) => `/${park.resort}/${park.slug}/first-timer-guide/`,
   guidesIndex: () => '/guides/',
@@ -208,6 +210,10 @@ export async function loadData (operatorSlug = 'disney') {
   const dataDir = await operatorDir(operatorSlug)
   const site = await readJson(join(dataDir, 'site.json'))
   site.operator = site.operator || operatorSlug
+  const mapDownloads = join(dataDir, 'map-downloads')
+  const scopedMapManifest = join(mapDownloads, 'GENERATED.json')
+  const scopedMapSources = existsSync(scopedMapManifest) ? (await readJson(scopedMapManifest)).sources : {}
+  const sharedMaps = join(ASSETS_DIR, 'img', 'maps')
 
   const parks = []
   for (const slug of parkOrder(site)) {
@@ -230,7 +236,8 @@ export async function loadData (operatorSlug = 'disney') {
      * whose PNG has not been rendered ships a button that 404s, so the page asks whether the file is
      * actually there.
      */
-    const hasMapPng = existsSync(join(ASSETS_DIR, 'img', 'maps', `${slug}-map@2x.png`))
+    const mapPngDir = scopedMapSources[slug] ? mapDownloads : sharedMaps
+    const hasMapPng = existsSync(join(mapPngDir, `${slug}-map@2x.png`))
     const bestRides = existsSync(join(dir, 'best-rides.json'))
       ? await readJson(join(dir, 'best-rides.json'))
       : null
@@ -239,6 +246,11 @@ export async function loadData (operatorSlug = 'disney') {
     park.dining = diningFile.dining || []
     park.food = foodFile.items || []
     park.map = map
+    if (map?.versionDownloads) {
+      const digest = scopedMapSources[slug] || (await readJson(join(sharedMaps, 'GENERATED.json'))).sources?.[slug]
+      if (!/^[0-9a-f]{16}$/.test(digest)) throw new Error(`Missing generated map digest for ${slug}`)
+      park.mapDownloadQuery = `?v=${digest}`
+    }
     park.hasMapPng = hasMapPng
     park.bestRides = bestRides
     parks.push(park)

@@ -1,7 +1,13 @@
 {
   "park": "california-adventure",
+  "versionDownloads": true,
   "viewBox": [0, 0, 1000, 900],
   "note": "Schematic. Relative positions only, not to scale.",
+  "accessNotes": {
+    "walkway": "The walkway between Avengers Campus and Cars Land has reopened.",
+    "relief": "Service animal relief is beside Luigi's Rollickin' Roadsters, across from the Take-a Brake restrooms.",
+    "source": "https://disneyland.disney.go.com/en-ca/construction-closures-updates/"
+  },
   "water": [
     { "points": [[176, 690], [202, 632], [260, 600], [324, 610], [360, 652], [366, 716], [352, 778], [302, 822], [244, 830], [192, 796], [168, 744]] }
   ],
@@ -73,7 +79,7 @@
     { "slug": "soarin-around-the-world", "kind": "headliner", "at": [364, 344] },
     { "slug": "grizzly-river-run", "kind": "headliner", "at": [216, 196] },
     { "slug": "world-of-color", "kind": "headliner", "at": [286, 876] },
-    { "slug": "luigis-rollickin-roadsters", "kind": "attraction", "at": [872, 630] },
+    { "slug": "luigis-rollickin-roadsters", "label": "Luigi’s Rollickin’ Roadsters †", "kind": "attraction", "at": [872, 630] },
     { "slug": "mickeys-philharmagic", "kind": "attraction", "at": [640, 460] },
     { "slug": "pixar-pal-a-round", "kind": "attraction", "at": [462, 640] },
     { "slug": "silly-symphony-swings", "kind": "attraction", "at": [116, 762] },

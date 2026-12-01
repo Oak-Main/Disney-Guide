@@ -225,11 +225,11 @@ async function auditOperator (slug) {
      side of that comparison never resolved and only the stylesheet was ever consulted. Hashing the
      built SVG covers geometry and styling together, because the SVG is rendered from both. */
   {
-    const stamp = join(ROOT, 'assets', 'img', 'maps', 'GENERATED.json')
+    const stamp = join(DIST, 'assets', 'img', 'maps', 'GENERATED.json')
     const recorded = existsSync(stamp) ? (JSON.parse(await readFile(stamp, 'utf8')).sources || null) : null
     for (const svg of files.filter((f) => f.includes('/maps/') && f.endsWith('.svg'))) {
       const slug = svg.split('/').pop().replace('-map.svg', '')
-      const png = join(ROOT, 'assets', 'img', 'maps', `${slug}-map.png`)
+      const png = join(DIST, 'assets', 'img', 'maps', `${slug}-map.png`)
       if (!existsSync(png)) { note('maps', `${slug} has no PNG plate — run \`npm run maps:png\``); continue }
       if (!recorded) { note('maps', 'GENERATED.json records no source hashes — run `npm run maps:png`'); break }
       const current = createHash('sha256').update(await readFile(svg, 'utf8'), 'utf8').digest('hex').slice(0, 16)

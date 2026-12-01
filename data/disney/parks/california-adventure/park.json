@@ -50,13 +50,12 @@
       "description": [
         "Buena Vista Street replaced the park's original entrance — a set of enormous letters spelling CALIFORNIA in front of a tiled mural — and the improvement is difficult to overstate. What is here now is a period Los Angeles boulevard: streetcar tracks down the middle, storefronts with real depth, and the Carthay Circle tower closing the view at the far end.",
         "The conceit is the city Walt Disney arrived in when he got off the train in 1923. That framing gives the street a reason to exist beyond decoration, and it is the only part of this park that does what Main Street does at Disneyland — sets a tone before you have done anything.",
-        "There is almost nothing to ride here. The Red Car Trolley runs the length of it, the Five & Dime band plays several sets a day, and the classic characters appear in period clothing. What there is instead is the resort's best restaurant, its best bar, its best candy shop and its best coffee, all within about two hundred yards."
+        "There is almost nothing to ride here. The Five & Dime band plays several sets a day, and the classic characters appear in period clothing. What there is instead is the resort's best restaurant, its best bar, its best candy shop and its best coffee, all within about two hundred yards."
       ],
-      "vibe": "A film-set boulevard at golden hour, with a streetcar bell and a brass band somewhere behind you.",
-      "anchorAttraction": "red-car-trolley",
+      "vibe": "A film-set boulevard at golden hour, with a brass band somewhere behind you.",
+      "anchorAttraction": null,
       "highlights": [
         "Carthay Circle Restaurant and the lounge underneath it",
-        "The Red Car Trolley and its view down the street",
         "Classic character greetings in 1920s clothing",
         "Churro toffee at Trolley Treats",
         "The Five & Dime band's afternoon sets"
@@ -440,7 +439,7 @@
     "intro": [
       "Disney California Adventure is the flatter and more navigable of the two Disneyland Resort parks. It was built in 2001 on a former parking lot with modern accessibility standards in mind, so pathways are wide, grades are gentle, and there is none of the cobblestone and curb-cut awkwardness you meet in parts of Disneyland Park across the esplanade.",
       "The real accessibility problems here are heat and shade rather than terrain. Cars Land, Avengers Campus and Pixar Pier — three of the park's four strongest lands — have essentially no shade, and queues in all three are largely uncovered. For anyone with heat sensitivity, a mobility condition affected by temperature, or a cognitive condition worsened by overstimulation, the practical planning problem is finding cool, quiet places to reset. Those exist, but you have to know where they are.",
-      "Disney's Disability Access Service is requested in advance through a video call rather than at the park, and the process changes periodically. Check the current requirements on Disney's own site before your trip rather than relying on a guide, including this one."
+      "At Disneyland Resort, you can discuss Disability Access Service (DAS) eligibility with a Cast Member by live video or in person at Accessibility Services. Disney’s [November 19, 2026 construction notice](https://disneyland.disney.go.com/en-ca/construction-closures-updates/) lists Ticket Booth 6 in the Esplanade between the two parks. Check the notice and [in-person service hours](https://disneyland.disney.go.com/guest-services/accessibility-services-kiosk/) before your visit. See [DAS eligibility and live video hours](https://disneyland.disney.go.com/guest-services/disability-access-service/) and [other queue accommodations](https://disneyland.disney.go.com/guest-services/accessing-attractions/)."
     ],
     "wheelchairRental": {
       "available": true,
@@ -496,10 +495,9 @@
       }
     ],
     "serviceAnimalRelief": [
-      "Near the main entrance, outside the turnstiles on the Buena Vista Street side",
-      "Hollywood Land, behind the Disney Animation building",
-      "Grizzly Peak Airfield, near the Soarin' entrance",
-      "Paradise Gardens Park, off the walkway near the gardens"
+      "Grizzly Peak, at the Grizzly Peak Pass sign near Grizzly River Run",
+      "Grizzly Peak Airfield, in the planter on the right of the restrooms",
+      "Paradise Gardens Park, at the gate between Seaside Souvenirs and The Little Mermaid queue"
     ],
     "sensoryNotes": [
       "Guardians of the Galaxy – Mission: BREAKOUT! is the loudest attraction in the park, with music at concert volume and repeated hard drops. There is a stationary test seat outside the entrance.",
@@ -583,11 +581,11 @@
     },
     {
       "q": "Is this park good for toddlers?",
-      "a": "Less than you would hope. Closing a bug's land in 2018 removed five rides scaled for the under-40-inch crowd, and nothing replaced them. What remains is The Little Mermaid ~ Ariel's Undersea Adventure, Toy Story Midway Mania, Jessie's Critter Carousel, WEB SLINGERS, Pixar Pal-A-Round, the Red Car Trolley and the Disney Junior show — all with no height requirement. That is a half day, not a full one."
+      "a": "Less than you would hope. Closing a bug's land in 2018 removed five rides scaled for the under-40-inch crowd, and nothing replaced them. What remains is The Little Mermaid ~ Ariel's Undersea Adventure, Toy Story Midway Mania, Jessie's Critter Carousel, WEB SLINGERS, Pixar Pal-A-Round and the Disney Junior show — all with no height requirement. That is a half day, not a full one."
     },
     {
       "q": "How does Lightning Lane work at Disneyland Resort?",
-      "a": "As of July 2026, Multi Pass starts around $34 per person per day and covers 15 or more attractions across both parks, with Disneyland Resort hotel guests receiving one bonus Multi Pass per person per stay since January 2026. Single Pass is bought per ride for a few headliners, including Radiator Springs Racers here. Premier Pass covers both parks in a single purchase, runs roughly $300 to $400 depending on date, is purchasable up to 7 days ahead in the app, and sells out. Prices are dynamic — check the app on the day."
+      "a": "As of July 2026, Multi Pass starts around $34 per person per day and covers 15 or more attractions across both parks. Single Pass is bought per ride for a few headliners, including Radiator Springs Racers here. Premier Pass covers both parks in a single purchase, runs roughly $300 to $400 depending on date, is purchasable up to 7 days ahead in the app, and sells out. Prices are dynamic — check the app on the day. Each guest age 3 or older registered on the Disneyland Resort hotel reservation at check-in gets one entry to one eligible Lightning Lane Multi Pass attraction on one day of the stay. Bring valid admission and a reservation for the same park on the same date. Attraction availability and [Disney’s restrictions](https://disneyland.disney.go.com/guest-services/hotel-park-benefits/) apply."
     },
     {
       "q": "Does anything here use a virtual queue?",
@@ -622,9 +620,9 @@
     "parking": "The Mickey & Friends and Pixar Pals parking structures on the west side of the resort are the main option, with trams running to the esplanade between the two parks. Toy Story parking on Harbor Boulevard uses buses instead and is generally quieter to exit. Expect roughly $35 to $40 per car per day as of July 2026, with preferred parking closer to the trams costing more. The walk or tram ride from Mickey & Friends adds 20 to 30 minutes to your arrival, so factor it into a rope-drop plan.",
     "transportation": [
       "Parking trams from the Mickey & Friends and Pixar Pals structures to the resort esplanade, running from before park opening until after close",
-      "Buses from the Toy Story parking area on Harbor Boulevard",
+      "The Toy Story parking shuttle drops off in the East Esplanade. [Disney’s November 19 update](https://disneyland.disney.go.com/en-ca/construction-closures-updates/) describes a planned move slightly north toward Harbor Boulevard, still within the East Esplanade.",
       "Walking from the three Disneyland Resort hotels, all of which are within 10 to 15 minutes of the esplanade; the Grand Californian has a dedicated entrance directly into Disney California Adventure",
-      "Anaheim Resort Transportation buses from most Good Neighbor hotels in the surrounding area",
+      "Good Neighbor and third-party hotel shuttles drop off in Downtown Disney near lululemon. Check with your hotel for its service.",
       "Rideshare drop-off at the designated zone on Harbor Boulevard, a 10-minute walk from the esplanade",
       "Metrolink and Amtrak to Anaheim Regional Transportation Intermodal Center, with a short bus or rideshare connection to the resort"
     ],

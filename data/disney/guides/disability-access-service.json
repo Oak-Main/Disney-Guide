@@ -15,7 +15,7 @@
   "keyPoints": [
     "DAS is a return-time system, not a front-of-line pass. You wait the same length of time, just not in the queue.",
     "Eligibility tightened substantially in 2024 and is now framed around developmental disabilities and similar conditions that make waiting in a conventional queue environment impossible.",
-    "Registration happens by live video chat with a Cast Member, generally in a window of days before your visit rather than on the morning of.",
+    "At Disneyland Resort, ask about eligibility by live video or in person at Accessibility Services. Walt Disney World handles registration by live video.",
     "If DAS is not the right fit, the parks offer queue return times, attraction re-entry, Rider Switch, and mobility accommodations that solve most practical problems.",
     "Mobility devices must fit within 36 inches wide by 52 inches long. ECV rental has a minimum age and sells out early on busy days.",
     "Audio description, handheld captioning, assistive listening, and sign language interpretation all exist and are free — almost nobody asks for them.",
@@ -60,16 +60,16 @@
       "id": "requesting-das",
       "heading": "How the request process works, in broad terms",
       "body": [
-        "Registration is a live video conversation with a specially trained Cast Member, conducted through Disney's website, and it is best done before your trip rather than at Guest Relations on arrival. The window for pre-arrival registration opens a set number of days before your visit and closes shortly before it. Both resorts run this the same way, but they are separate registrations — a Walt Disney World DAS does not transfer to Disneyland Resort or the reverse.",
+        "At Disneyland Resort, you can discuss Disability Access Service (DAS) eligibility with a Cast Member by live video or in person at Accessibility Services. See [DAS eligibility and live video hours](https://disneyland.disney.go.com/guest-services/disability-access-service/) and [other queue accommodations](https://disneyland.disney.go.com/guest-services/accessing-attractions/).",
         "The conversation is about what happens when the guest has to wait, not about diagnosis. Cast Members do not ask for medical documentation and are not permitted to. The useful preparation is being able to describe concretely what waiting in a long, enclosed, crowded queue does to the guest and why other accommodations would not resolve it. Vague statements do not help; specific ones do.",
         "The video queue is real and can be long on busy days. Register early in your booking window, on a device with a working camera and a stable connection, and expect the whole process — queue plus conversation — to take a while. Have every guest who will be in the DAS party available to be added, along with the ticket details for each.",
-        "If the video window has closed or you did not get to it, in-park registration at Guest Relations is available. It costs you park time on your first day, which is exactly why doing it in advance is worth the effort."
+        "Disney’s [November 19, 2026 construction notice](https://disneyland.disney.go.com/en-ca/construction-closures-updates/) lists Ticket Booth 6 in the Esplanade between the two parks. Check the notice and [in-person service hours](https://disneyland.disney.go.com/guest-services/accessibility-services-kiosk/) before your visit. At [Walt Disney World](https://disneyworld.disney.go.com/guest-services/disability-access-service/), the eligibility conversation takes place by video, including on the day of your visit."
       ],
       "list": {
         "style": "number",
         "items": [
           "Create the Disney account and link every ticket in your party first. Registration cannot attach guests whose tickets are not in the system.",
-          "Register inside the pre-arrival window rather than on the morning of your first park day.",
+          "For a pre-arrival conversation, check the video hours at the resort you will visit.",
           "Use a laptop or tablet on home wifi rather than a phone on cell data. Dropped video calls send you back to the queue.",
           "Be ready to describe what happens during a wait in specific, behavioural terms.",
           "Note the expiry date on the registration when it is granted, and check it before your next trip.",
@@ -93,7 +93,7 @@
         "caption": "Return-time and re-entry accommodations at both resorts",
         "columns": ["Accommodation", "What it does", "How you get it", "Best for"],
         "rows": [
-          ["Disability Access Service", "Issues a return time equal to the current wait; you wait outside the queue", "Advance video registration, or Guest Relations in park", "Guests who cannot tolerate an extended conventional queue environment"],
+          ["Disability Access Service", "Issues a return time equal to the current wait; you wait outside the queue", "Disneyland Resort: live video or in person at Accessibility Services. Walt Disney World: live video.", "Guests who cannot tolerate an extended conventional queue environment"],
           ["Attraction Queue Return", "Lets a party member leave a queue and rejoin the group at the same point", "Ask a Cast Member at the queue entrance before leaving", "Bathroom breaks, medication, sudden sensory overload mid-queue"],
           ["Location Return Time", "A per-attraction return time issued on the spot", "Ask a Cast Member at the attraction", "Guests who need to wait elsewhere but are not DAS-registered"],
           ["Rider Switch", "One adult waits with a non-rider, then rides without queueing again", "Ask at the attraction entrance before the first adult joins the line", "Parties with a child under a height requirement, or an adult sitting out"],
@@ -184,7 +184,7 @@
         "These accommodations are free, they exist at both resorts, and they are extraordinarily underused — mostly because guests do not know to ask at Guest Relations before they start their day.",
         "Audio description is delivered through a handheld device that provides narration of visual elements on many attractions, plus supplementary information about the parks themselves. Handheld captioning displays text of ride narration on the same class of device. Assistive listening amplifies audio at theatre-style shows. All three usually require a refundable deposit and a stop at Guest Relations near the entrance.",
         "Sign language interpretation is provided at scheduled live shows on specific days of the week at each resort, and it must be requested in advance — typically a couple of weeks out — so the interpreters can be scheduled. Braille guidebooks and stationary Braille maps are available at Guest Relations, and both resorts allow service animals with the usual restrictions.",
-        "Service animals are permitted throughout both resorts, with designated relief areas in every park and a small number of attractions where the ride system makes it unsafe for the animal to board. In those cases, a Cast Member will hold the animal or your party can use Rider Switch. Check the relief area locations on the park map at the start of the day rather than hunting for one in the afternoon."
+        "Service animals are permitted throughout both resorts, with designated relief areas in every park and a small number of attractions where the ride system makes it unsafe for the animal to board. In Anaheim, [Disney’s service animal guide](https://disneyland.disney.go.com/guest-services/service-animals/) lists designated relief areas and explains the portable kennel and Rider Switch options. A Cast Member can explain the options available at the attraction. Check the relief area locations on the park map at the start of the day rather than hunting for one in the afternoon."
       ],
       "list": {
         "style": "bullet",
@@ -211,7 +211,7 @@
       "list": {
         "style": "bullet",
         "items": [
-          "Register for DAS, if you are pursuing it, well before your trip rather than on your first morning.",
+          "If you plan to request DAS, check your resort’s registration options before you travel.",
           "Book the longest air-conditioned sit-down meal of your day for the hottest hour of it.",
           "Identify your quiet spot in each park before you need it, not during a meltdown.",
           "Bring more medication than you need in a small insulated pouch; first aid stations can refrigerate what needs it.",
@@ -254,7 +254,7 @@
     },
     {
       "q": "Is my Walt Disney World DAS valid at Disneyland?",
-      "a": "No. The two resorts run separate registrations even though the program shares a name and broadly similar rules. If you are visiting both on one trip, you need to register twice, in each resort's own system, within each resort's own advance window."
+      "a": "No. The two resorts run separate registrations even though the program shares a name and broadly similar rules. If you are visiting both on one trip, ask about eligibility separately at each resort."
     },
     {
       "q": "Are there services that will get me DAS for a fee?",

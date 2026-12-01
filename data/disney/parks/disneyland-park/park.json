@@ -349,7 +349,7 @@
     "beforeYouGo": [
       {
         "title": "Buy tickets with a date attached",
-        "body": "Disneyland uses date-based ticketing and a reservation system tied to your ticket. Book the specific days you intend to visit before you travel; popular dates do sell out, and a ticket without a reservation gets you nowhere at the gate."
+        "body": "Guests age 3 or older need valid admission and a reservation for the same park on the same date. Book the specific days you intend to visit before you travel; popular dates do sell out, and a ticket without a reservation gets you nowhere at the gate."
       },
       {
         "title": "Download the app and log in at home",
@@ -361,7 +361,7 @@
       },
       {
         "title": "Decide on Lightning Lane before you arrive",
-        "body": "Disneyland Multi Pass starts around $34 per person per day as of July 2026 and covers 15 or more attractions. Premier Pass covers both parks in one purchase, runs roughly $300 to $400 in 2026 and higher on holiday dates, sells in limited quantities, and can be bought up to seven days ahead in the app. Since January 5, 2026, Disneyland Resort hotel guests receive one bonus Multi Pass per person per stay."
+        "body": "Disneyland Multi Pass starts around $34 per person per day as of July 2026 and covers 15 or more attractions. Premier Pass covers both parks in one purchase, runs roughly $300 to $400 in 2026 and higher on holiday dates, sells in limited quantities, and can be bought up to seven days ahead in the app. Each guest age 3 or older registered on the Disneyland Resort hotel reservation at check-in gets one entry to one eligible Lightning Lane Multi Pass attraction on one day of the stay. Bring valid admission and a reservation for the same park on the same date. Attraction availability and [Disney’s restrictions](https://disneyland.disney.go.com/guest-services/hotel-park-benefits/) apply."
       },
       {
         "title": "Book Blue Bayou and Oga's Cantina at sixty days",
@@ -468,7 +468,7 @@
   "accessibility": {
     "intro": [
       "Disneyland is a 1955 park and its age is most visible in accessibility. Many attractions require transferring from a wheelchair or ECV into a boat, a bobsled, or a small car, several queues have narrow turns and uneven surfaces, and a handful of experiences have no accessible route at all. On the other hand, the park's compactness is itself an accessibility feature: distances between lands are short, there are no transport transfers, and shaded seating is rarely more than two minutes away.",
-      "Guest Relations at City Hall in Town Square is the first stop for anything specific — the Disability Access Service, assistive technology devices, sign language schedules, and questions about a particular attraction's boarding process. Go there first thing rather than midday, when the queue is long and everyone is asking the same questions at once."
+      "At Disneyland Resort, you can discuss Disability Access Service (DAS) eligibility with a Cast Member by live video or in person at Accessibility Services. Disney’s [November 19, 2026 construction notice](https://disneyland.disney.go.com/en-ca/construction-closures-updates/) lists Ticket Booth 6 in the Esplanade between the two parks. Check the notice and [in-person service hours](https://disneyland.disney.go.com/guest-services/accessibility-services-kiosk/) before your visit. See [DAS eligibility and live video hours](https://disneyland.disney.go.com/guest-services/disability-access-service/) and [other queue accommodations](https://disneyland.disney.go.com/guest-services/accessing-attractions/)."
     ],
     "wheelchairRental": {
       "available": true,
@@ -646,8 +646,8 @@
     "transportation": [
       "Walking — the three Disneyland Resort hotels and dozens of Harbor Boulevard and Katella Avenue hotels are within a 5 to 20 minute walk of the entrance esplanade, and walking is frequently faster than any shuttle",
       "Parking trams from the Mickey & Friends and Pixar Pals structures to the esplanade, running continuously during operating hours",
-      "Shuttle buses from the Toy Story parking lot on Harbor Boulevard",
-      "The Anaheim Resort Transportation (ART) shuttle network, which serves a large number of area hotels for a per-day fare",
+      "The Toy Story parking shuttle drops off in the East Esplanade. [Disney’s November 19 update](https://disneyland.disney.go.com/en-ca/construction-closures-updates/) describes a planned move slightly north toward Harbor Boulevard, still within the East Esplanade.",
+      "Good Neighbor and third-party hotel shuttles drop off in Downtown Disney near lululemon. Check with your hotel for its service.",
       "Rideshare and taxi drop-off at designated points on Harbor Boulevard and near the Toy Story lot; expect significant delays at park closing",
       "Amtrak and Metrolink to the Anaheim Regional Transportation Intermodal Center (ARTIC), roughly two miles away, with connecting bus and rideshare service",
       "The Disneyland Monorail between Tomorrowland and Downtown Disney is closed for refurbishment as of July 2026 and is not an option"
