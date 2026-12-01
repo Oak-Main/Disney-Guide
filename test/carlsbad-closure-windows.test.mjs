@@ -104,6 +104,11 @@ test('Fiesta Village describes the reopened coaster consistently with its ride e
   const land = park.landBySlug.get('fiesta-village')
   const page = landPage(land, data).html
   assert.equal(ride.isOpen, true)
+  assert.ok(ride.aliases.includes("Montezooma's Revenge"))
+  assert.equal(ride.accessibility.serviceAnimals, false)
+  const heightFaq = park.faqs.find((faq) => faq.q.includes('height requirements'))
+  assert.ok(heightFaq.a.includes(ride.name))
+  assert.match(heightFaq.a, /48–79 inches/)
   assert.ok(land.summary.includes(ride.name))
   assert.match(page, /reopened/)
   assert.match(page, /48–79 inches/)

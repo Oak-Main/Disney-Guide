@@ -372,6 +372,7 @@
     {
       "slug": "montezoomas-revenge",
       "name": "MonteZOOMa: The Forbidden Fortress",
+      "aliases": ["Montezooma's Revenge"],
       "land": "fiesta-village",
       "type": "roller-coaster",
       "opened": 1978,
@@ -403,7 +404,8 @@
       "hasSeasonalOverlay": false,
       "photoPass": false,
       "accessibility": {
-        "notes": "Check Knott’s current accessibility guidance for transfer and restraint requirements."
+        "serviceAnimals": false,
+        "notes": "Knott’s Guest Accessibility Guide directs guests using a service animal to leave it with a non-riding member of their party for this coaster. Check the [park’s accessibility guidance](https://www.sixflags.com/knotts/accessibility) for transfer and restraint requirements."
       },
       "tier": "major",
       "standalonePage": false,
