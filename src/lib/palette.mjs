@@ -124,9 +124,12 @@ main:has(> .landing-bats:first-child) { padding-top: 0; }
 }
 
 /* Mobile: the nav sheet drops from the pill as the same glass, not the old opaque slab.
-   The pill insets a touch so it still reads as floating, not as a rounded bar. */
+   The pill insets a touch so it still reads as floating, not as a rounded bar. The inset must
+   come from shrinking the box (width:auto), never from a margin alone: .shell pins the inner
+   to width:100%, so a margin on a full-width box pushed the pill 9px past the right edge of a
+   phone and clipped its search button (seen live at 375px on both glass operators). */
 @media (max-width: 860px) {
-  .site-header[data-chrome='float-glass'] .site-header__inner { margin-inline: .55rem; }
+  .site-header[data-chrome='float-glass'] .site-header__inner { margin-inline: .55rem; width: auto; }
   .site-header[data-chrome='float-glass'] .primary-nav {
     background: color-mix(in srgb, var(--paper) 84%, transparent);
     -webkit-backdrop-filter: blur(18px) saturate(1.6);

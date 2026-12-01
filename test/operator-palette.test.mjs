@@ -207,6 +207,15 @@ test('the glass chrome guards its motion and pays its layout debt', async () => 
   assert.ok(glass.includes('pointer-events: none;'), 'the transparent frame never eats a click meant for the page')
 })
 
+test('the glass pill insets on a phone by shrinking, so it never overflows the viewport', async () => {
+  const disney = await loadData('disney')
+  const glass = chromeCss(disney.site)
+  const mobile = glass.match(/@media \(max-width: 860px\) \{[\s\S]*?\n\}/)
+  assert.ok(mobile, 'the chrome carries a mobile block')
+  // .shell pins the inner to width:100%; a margin without width:auto made it 100% + 18px on a 375px phone.
+  assert.match(mobile[0], /\.site-header__inner \{ margin-inline: \.55rem; width: auto; \}/)
+})
+
 test('an unknown chrome value fails the build instead of styling nothing', async () => {
   const disney = await loadData('disney')
   const typo = structuredClone(disney.site)
