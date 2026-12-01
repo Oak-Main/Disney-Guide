@@ -68,7 +68,7 @@ function assertWindowsAgree (page) {
     const rows = rowsFor(page, name)
     assert.equal(rows.length, 1, name)
     const [entry] = rows
-    assert.ok(entry.includes(`>Scheduled closure: ${window}</span>`), name)
+    assert.ok(entry.includes(`>Closure window: ${window}</span>`), name)
     assert.match(entry, />Not announced</)
     assert.match(entry, /Closure dates are inclusive/)
     assert.doesNotMatch(entry, new RegExp(`December (?:${otherEnd}|19), 2026`))
@@ -89,7 +89,11 @@ test('Carlsbad tracker and index keep one dated label per ride across the Pacifi
     assert.equal(pages.status, fixed.status)
     assert.match(pages.tracker, /Checked November 2026/)
     assert.match(row(pages.tracker, 'X2'), /Permanently closed/)
-    assert.match(row(pages.tracker, 'Montezooma&#39;s Revenge'), /Closed indefinitely/)
+    assert.doesNotMatch(pages.tracker, /Montezooma&#39;s Revenge/)
+    assert.match(pages.tracker, /MonteZOOMa: The Forbidden Fortress as reopened, with a height range of 48–79 inches/)
+    const reopened = pages.data.parkBySlug.get('knotts-berry-farm').attractionBySlug.get('montezoomas-revenge')
+    assert.equal(reopened.isOpen, true)
+    assert.deepEqual([reopened.heightIn, reopened.heightMaxIn], [48, 79])
   }
 })
 
@@ -132,8 +136,8 @@ test('a dated row linked to a catalog ride gets the same label on the status boa
   tracker.items.find((item) => item.name === TECHNIC).attractionSlug = 'coastersaurus'
   for (const [instant] of boundaryCases) {
     const html = statusParkPage(park, data, seasonal, new Date(instant)).html
-    assert.ok(statusRow(html, 'The Dragon').includes(`>Scheduled closure: ${RIVER_WINDOW}</span>`))
-    assert.ok(statusRow(html, 'Coastersaurus').includes(`>Scheduled closure: ${TECHNIC_WINDOW}</span>`))
+    assert.ok(statusRow(html, 'The Dragon').includes(`>Closure window: ${RIVER_WINDOW}</span>`))
+    assert.ok(statusRow(html, 'Coastersaurus').includes(`>Closure window: ${TECHNIC_WINDOW}</span>`))
   }
 })
 

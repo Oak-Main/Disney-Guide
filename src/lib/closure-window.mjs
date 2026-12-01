@@ -66,5 +66,5 @@ export function presentClosureItem (item, day) {
 export function scheduledClosureLabel (item) {
   if (item.status !== 'scheduled-window') return ''
   const range = closureDateFormat.formatRange(new Date(item.closedFrom), new Date(item.closedThrough))
-  return `Scheduled closure: ${range.replace(/\s*–\s*/u, '–')}`
+  return `Closure window: ${range.replace(/\s*–\s*/u, '–')}`
 }

@@ -32,7 +32,7 @@
   ],
   "stats": {
     "attractionCount": 12,
-    "ridesWithHeightRequirements": 4,
+    "ridesWithHeightRequirements": 5,
     "tallestRequirement": 48,
     "typicalFullDayHours": "8–10 hours",
     "minimumDaysRecommended": 1
@@ -297,8 +297,8 @@
       "a": "Yes, comfortably — the park is compact and the loop is short. A full day covers the coasters with re-rides plus Ghost Town's atmosphere. October days run shorter hours for haunt setup, so check the calendar."
     },
     {
-      "q": "Is Montezooma's Revenge open?",
-      "a": "It has been closed amid Fiesta Village's redevelopment — the 1978 flywheel-loop shuttle is one of the last of its kind anywhere and its return has been long-awaited. Check the park's current attraction list and this site's closure tracker before promising anyone a ride."
+      "q": "Is MonteZOOMa: The Forbidden Fortress open?",
+      "a": "Knott’s lists the reopened Fiesta Village coaster as MonteZOOMa: The Forbidden Fortress. Riders must be 48–79 inches tall. Check the official park app for day-of availability."
     },
     {
       "q": "How far is Knott's from Disneyland?",
