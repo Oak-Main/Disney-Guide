@@ -567,7 +567,12 @@ export function careerLadderPage (data) {
         <p class="muted field-note">${payload.note} Minimums are screening rules; maximum heights, accompaniment and other restrictions apply separately. Attraction staff make the final eligibility determination.</p>
       `,
     })}
-    <script type="application/json" id="career-data">${raw(JSON.stringify(payload))}</script>
+    <script type="application/json" id="career-data">${raw(JSON.stringify(payload))}</script>${site.operator === 'coasterguide' ? html`
+    <template data-career-links>
+      <a data-career-manage class="btn btn--ghost" href="${urls.myRiders()}"></a>
+      ${payload.creditCorrections.map(correction => html`
+        <a data-career-source="${correction.id}" href="${correction.sourceUrl}" target="_blank" rel="noopener">Official ride source</a>`)}
+    </template>` : ''}
   `
 
   return {

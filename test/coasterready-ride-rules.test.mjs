@@ -1,10 +1,12 @@
 import assert from 'node:assert/strict'
+import { readFile } from 'node:fs/promises'
 import test from 'node:test'
+import { runInNewContext } from 'node:vm'
 import { loadData, attractionCoverage } from '../src/lib/data.mjs'
 import { eligibilityPayload, heightStatus } from '../src/lib/eligibility.mjs'
 import { loadSeasonal } from '../src/lib/seasonal-data.mjs'
 import { ridesPage, heightsPage, parkHub, accessibilityPage } from '../src/pages/park.mjs'
-import { heightCheckerPage } from '../src/pages/tools.mjs'
+import { careerLadderPage, heightCheckerPage } from '../src/pages/tools.mjs'
 
 const data = await loadData('coasterguide')
 const seasonal = await loadSeasonal('coasterguide', data)
@@ -50,4 +52,24 @@ test('Galacticoaster keeps adult and unaccompanied height conditions distinct', 
   assert.equal(heightStatus(36, ride, { accompanied: true }), 'review')
   assert.equal(heightStatus(47.99, ride), 'companion')
   assert.equal(heightStatus(48, ride), 'review')
+})
+
+test('the CoasterReady Career Ladder requires an adult only within Galacticoaster’s accompanied height range', async () => {
+  const script = await readFile(new URL('../data/coasterguide/assets/js/career-ladder.js', import.meta.url), 'utf8')
+  const { rideNote, statusFor } = runInNewContext(script + '\nCareerLadder._internals')
+  const page = careerLadderPage(data)
+  const ladder = JSON.parse(page.html.match(/id="career-data">([\s\S]+?)<\/script>/)[1])
+  const coaster = ladder.coasters.find(ride => ride.id === 'legoland-florida/galacticoaster')
+  assert.ok(coaster)
+  assert.equal(statusFor(35.99, coaster), 'near')
+  assert.equal(rideNote(35.99, coaster), '')
+  for (const height of [36, 40, 47.99]) {
+    assert.equal(statusFor(height, coaster), 'companion')
+    assert.equal(rideNote(height, coaster), ' · adult required from 36 to under 48 inches')
+  }
+  assert.equal(statusFor(48, coaster), 'review')
+  assert.match(rideNote(48, coaster), /check rider restrictions/)
+  assert.equal(rideNote(40, { ...coaster, companionType: undefined }), ' · supervising companion required below 48 in')
+  assert.match(page.html, /src="\/assets\/js\/career-ladder\.js\?v=33\.1"/)
+  assert.match(page.html, /<template data-career-links>/)
 })

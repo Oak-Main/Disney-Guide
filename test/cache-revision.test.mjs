@@ -29,6 +29,8 @@ for (const operator of ['disney', 'universal', 'coasterguide']) {
       assert.ok(precache.includes(`/assets/js/live-park-data.js?v=${ASSET_VERSION}`), 'the live-panel enhancement must be available to render unavailable states offline')
       const checkerScript = page.html.match(/src="(\/assets\/js\/height-checker\.js\?[^"]+)"/)[1]
       assert.ok(precache.includes(checkerScript), 'installed clients must precache the same height checker used by the page')
+      const ladderScript = operator === 'coasterguide' ? '/assets/js/career-ladder.js?v=33.1' : `/assets/js/career-ladder.js?v=${ASSET_VERSION}`
+      assert.equal(precache.filter(url => url === ladderScript).length, 1)
       if (operator === 'coasterguide') {
         assert.notEqual(checkerScript, '/assets/js/height-checker.js?v=33', 'the old immutable URL serves a script which ignores the adult toggle')
         assert.match(page.html, /id="height-slider" type="range" min="28" max="84"/)
