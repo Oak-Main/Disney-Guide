@@ -1,0 +1,29 @@
+[
+  {
+    "parkSlug": "legoland-california",
+    "name": "LEGOLAND Castle Hotel",
+    "note": "The 2026 closure dates are November 30, December 1–2 and December 7–9. The notice covers Castle Hotel and its amenities. The separate LEGOLAND Hotel has its own availability.",
+    "source": "https://www.legoland.com/california/plan-your-visit/know-before-you-go/temporary-closures/",
+    "checked": "2026-11-26",
+    "until": "2026-12-09"
+  },
+  {
+    "parkSlug": "legoland-california",
+    "name": "LEGOLAND Water Park",
+    "note": "The November 2026 park notice lists the water park as closed for the season. Check the operator’s calendar for water-park dates. SEA LIFE aquarium has separate admission options.",
+    "source": "https://www.legoland.com/california/plan-your-visit/know-before-you-go/temporary-closures/",
+    "checked": "2026-11-26",
+    "status": "seasonal",
+    "until": "2026-12-31"
+  },
+  {
+    "parkSlug": "legoland-florida",
+    "name": "LEGOLAND Florida Water Park",
+    "note": "Closed for the 2026 season. The operator plans to reopen February 13, 2027, subject to change. Check the calendar before choosing a water-park ticket.",
+    "source": "https://florida-support.legoland.com/hc/en-us/articles/115000830051-When-is-the-LEGOLAND-Florida-Water-Park-open-or-closed",
+    "checked": "2026-11-26",
+    "status": "seasonal",
+    "reopening": "February 13, 2027 (planned)",
+    "until": "2027-02-12"
+  }
+]

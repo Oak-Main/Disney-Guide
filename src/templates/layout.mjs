@@ -9,6 +9,10 @@ import { ga4LoaderId } from '../lib/ga4.mjs'
 export const ASSET_VERSION = '33'
 const v = (path, version = ASSET_VERSION) => `${path}?v=${version}`
 
+export function scriptUrl (site, path) {
+  return v(path, site.scriptVersions?.[path] || ASSET_VERSION)
+}
+
 const TITLE_MAX = 66
 
 /**
@@ -225,11 +229,11 @@ ${body}
 </main>
 ${siteFooter(site)}
 ${searchDialog()}
-<script defer src="${v('/assets/js/app.js')}"></script>
-${scripts.map((src) => html`<script defer src="${v(src)}"></script>`)}
+<script defer src="${scriptUrl(site, '/assets/js/app.js')}"></script>
+${scripts.map((src) => html`<script defer src="${scriptUrl(site, src)}"></script>`)}
 ${site.analytics && site.analytics.enabled && site.analytics.token ? html`
 <script id="analytics-config" type="application/json" data-token="${site.analytics.token}">{ "provider": "${site.analytics.provider || 'cloudflare-web-analytics'}" }</script>
-<script defer src="${v('/assets/js/analytics.js')}"></script>` : ''}
+<script defer src="${scriptUrl(site, '/assets/js/analytics.js')}"></script>` : ''}
 </body>
 </html>
 `.toString()

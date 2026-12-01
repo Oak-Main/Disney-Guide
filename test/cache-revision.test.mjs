@@ -27,6 +27,22 @@ for (const operator of ['disney', 'universal', 'coasterguide']) {
       const precache = JSON.parse(worker.match(/var PRECACHE_URLS = (\[[^\n]+\])/)[1])
       assert.equal(precache.filter(url => url === href).length, 1, 'offline cache keys must include the same stylesheet query version as the page')
       assert.ok(precache.includes(`/assets/js/live-park-data.js?v=${ASSET_VERSION}`), 'the live-panel enhancement must be available to render unavailable states offline')
+      const checkerScript = page.html.match(/src="(\/assets\/js\/height-checker\.js\?[^"]+)"/)[1]
+      assert.ok(precache.includes(checkerScript), 'installed clients must precache the same height checker used by the page')
+      const ladderScript = operator === 'coasterguide' ? '/assets/js/career-ladder.js?v=33.1' : `/assets/js/career-ladder.js?v=${ASSET_VERSION}`
+      assert.equal(precache.filter(url => url === ladderScript).length, 1)
+      if (operator === 'coasterguide') {
+        assert.notEqual(checkerScript, '/assets/js/height-checker.js?v=33', 'the old immutable URL serves a script which ignores the adult toggle')
+        assert.match(page.html, /id="height-slider" type="range" min="28" max="84"/)
+        assert.match(page.html, /<input type="checkbox" data-height-adult>/)
+        const parkLinks = page.html.match(/<template data-height-park-links>([\s\S]+?)<\/template>/)[1]
+        const heightData = JSON.parse(page.html.match(/id="height-data">([\s\S]+?)<\/script>/)[1])
+        for (const park of heightData.parks) assert.ok(parkLinks.includes(`href="${park.url}"`))
+      } else {
+        assert.equal(checkerScript, `/assets/js/height-checker.js?v=${ASSET_VERSION}`)
+        assert.match(page.html, /id="height-slider" type="range" min="28" max="56"/)
+        assert.doesNotMatch(page.html, /data-height-adult|data-height-park-links/)
+      }
       if (font) assert.equal(precache.filter(url => url === font).length, 1, 'the selected display face must be available even if its first request preceded worker activation')
     } finally {
       assert.ok(resolve(dist).startsWith(resolve(tmpdir()) + sep + 'disney-release-worker-'))

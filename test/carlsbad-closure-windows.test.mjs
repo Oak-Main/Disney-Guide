@@ -24,7 +24,7 @@ const boundaryCases = [
 ]
 
 function rowsFor (html, name) {
-  const rows = html.match(/<tr>[\s\S]*?<\/tr>/g) || []
+  const rows = html.match(/<tr\b[^>]*>[\s\S]*?<\/tr>/g) || []
   return rows.filter((entry) => entry.includes(`>${name}<`))
 }
 
@@ -39,8 +39,8 @@ function statusRow (html, name) {
 
 async function surfaces (instant) {
   const data = await loadData('coasterguide')
-  const seasonal = await loadSeasonal('coasterguide', data)
   const when = instant === undefined ? undefined : new Date(instant)
+  const seasonal = await loadSeasonal('coasterguide', data, when)
   const southern = seasonal.closuresByResort.get('southern-california')
   const orlando = seasonal.closuresByResort.get('orlando')
   const park = data.parkBySlug.get('legoland-california')
@@ -83,8 +83,10 @@ test('Carlsbad tracker and index keep one dated label per ride across the Pacifi
     for (const page of [pages.tracker, pages.index]) {
       assertWindowsAgree(page)
     }
-    assert.equal(pages.tracker, fixed.tracker)
-    assert.equal(pages.index, fixed.index)
+    for (const ride of [RIVER, TECHNIC]) {
+      assert.equal(row(pages.tracker, ride), row(fixed.tracker, ride))
+      assert.equal(row(pages.index, ride), row(fixed.index, ride))
+    }
     assert.equal(pages.floridaTracker, fixed.floridaTracker)
     assert.equal(pages.status, fixed.status)
     assert.match(pages.tracker, /Checked November 2026/)
@@ -189,10 +191,10 @@ test('an unaffected attraction, Florida, and hotels do not receive the Carlsbad 
   assert.match(coastersaurus, /No closure listed/)
   assert.doesNotMatch(dragon, /November 30|Closed for these dates/)
   assert.doesNotMatch(coastersaurus, /November 30|Closed for these dates/)
-  for (const page of [pages.status, pages.rides, pages.dragon, pages.coastersaurus, pages.hub, pages.floridaHub, pages.floridaTracker, pages.floridaStatus]) {
+  for (const page of [pages.status, pages.rides, pages.dragon, pages.coastersaurus, pages.floridaHub, pages.floridaTracker, pages.floridaStatus]) {
     assert.doesNotMatch(page, /Explorer River Quest|LEGO Technic Coaster|November 30–December 17|November 30–December 18/)
   }
-  for (const page of [pages.tracker, pages.index, pages.hub, pages.floridaHub]) {
+  for (const page of [pages.tracker, pages.index, pages.floridaHub]) {
     assert.doesNotMatch(page, /Castle Hotel|LEGOLAND Hotel/)
   }
   assert.equal(pages.data.parkBySlug.get('legoland-california').attractionBySlug.has('explorer-river-quest'), false)

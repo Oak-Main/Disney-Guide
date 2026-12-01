@@ -462,6 +462,7 @@ export function closureTable (items, { caption } = {}) {
   return dataTable({
     caption,
     columns: [{ label: 'Attraction' }, { label: 'Park' }, { label: 'Status' }, { label: 'Expected back' }, { label: 'Notes' }],
+    rowAttrs: arr.map(i => i.until ? { 'data-season-until': i.until, 'data-season-time-zone': i.timeZone } : {}),
     rows: arr.map((i) => [
       i.url ? html`<a href="${i.url}">${i.name}</a>` : i.name,
       i.parkName || f.titleize(i.parkSlug || ''),

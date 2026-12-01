@@ -2,6 +2,35 @@
   "park": "legoland-florida",
   "attractions": [
     {
+      "slug": "galacticoaster",
+      "name": "Galacticoaster",
+      "land": null,
+      "landNote": "LEGO Galaxy is outside the guide’s land directory.",
+      "landLabel": "LEGO Galaxy",
+      "type": "roller-coaster",
+      "status": "open",
+      "heightIn": 36,
+      "accompaniedBelowIn": 48,
+      "companionType": "adult",
+      "heightNote": "36 inches with an adult. At 48 inches riders meet the height threshold to ride unaccompanied. Other rider requirements still apply.",
+      "lightningLane": "multi-pass",
+      "queueParticipation": "listed",
+      "queueParticipationNote": "Listed for Platinum Fastrack and the separate ride-specific One-Shot, subject to availability.",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "Design a spacecraft before boarding this indoor coaster in LEGO Galaxy. Riders must be at least 36 inches with an adult or 48 inches to ride unaccompanied.",
+      "description": [
+        "The [official Galacticoaster page](https://www.legoland.com/florida/things-to-do/theme-park/rides-attractions/galacticoaster/) describes the spacecraft design station and space-themed ride.",
+        "The pre-show introduces the mission before riders board."
+      ],
+      "tips": [
+        "Measure before the visit.",
+        "An adult must ride with someone who meets the 36-inch minimum but is under 48 inches.",
+        "Check the [official ride page](https://www.legoland.com/florida/things-to-do/theme-park/rides-attractions/galacticoaster/) and follow staff directions."
+      ],
+      "lastVerified": "2026-11"
+    },
+    {
       "slug": "the-dragon",
       "name": "The Dragon",
       "land": "castle-hill",
@@ -10,7 +39,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": null,
-      "heightNote": "Low minimum with supervision provisions — verify the current figure on the park's own attraction page. This site states no Legoland heights on purpose.",
+      "heightNote": "Check the park’s current height and supervision rules for The Dragon.",
       "durationMinutes": 3,
       "lightningLane": "none",
       "singleRider": false,
@@ -70,7 +99,7 @@
         },
         {
           "q": "What is the height requirement?",
-          "a": "Low with supervision provisions; this site deliberately states no Legoland heights because the bands are age-and-supervision based and change. Check the park's own attraction page."
+          "a": "Check the park’s own ride page for The Dragon’s height and supervision rules."
         },
         {
           "q": "How long is the Dragon's ride?",

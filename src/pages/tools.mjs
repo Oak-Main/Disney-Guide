@@ -205,6 +205,9 @@ export function heightCheckerPage (data) {
       .filter((p) => p.rides.length),
   }
 
+  const coasterReady = data.operator === 'coasterguide'
+  const adultScreen = coasterReady && payload.parks.some(park => park.rides.some(ride => ride.companionType === 'adult'))
+  const extendedRange = coasterReady && payload.parks.some(park => park.rides.some(ride => ride.max >= 56))
   const allHeights = data.allHeightAttractions
 
   const body = html`
@@ -226,10 +229,11 @@ export function heightCheckerPage (data) {
               <span class="hchecker__cm" data-height-cm>102 cm</span>
             </div>
             <label class="visually-hidden" for="height-slider">Child height in inches</label>
-            <input id="height-slider" type="range" min="28" max="56" step="any" value="40" data-height-slider>
+            <input id="height-slider" type="range" min="28" max="${extendedRange ? 84 : 56}" step="any" value="40" data-height-slider>
             <div class="hchecker__scale" aria-hidden="true">
-              <span>28"</span><span>34"</span><span>40"</span><span>46"</span><span>52"</span><span>56"</span>
-            </div>
+              ${(extendedRange ? [28, 42, 56, 70, 84] : [28, 34, 40, 46, 52, 56]).map(value => html`<span>${value}"</span>`)}
+            </div>${adultScreen ? html`
+            <label><input type="checkbox" data-height-adult> An adult will ride with this rider</label>` : ''}
             <div class="hchecker__save-rider" data-save-rider-hook></div>
             <div class="hchecker__summary">
               <div class="hchecker__stat"><b data-height-can>—</b><span>height conditions met</span></div>
@@ -320,7 +324,8 @@ export function heightCheckerPage (data) {
       { href: data.link.bestForYoungChildren, label: 'Best park for young children', summary: 'Where short riders get the most' },
     ])}
 
-    <script type="application/json" id="height-data">${raw(JSON.stringify(payload))}</script>
+    <script type="application/json" id="height-data">${raw(JSON.stringify(payload))}</script>${coasterReady ? html`
+    <template data-height-park-links>${payload.parks.map(park => html`<a href="${park.url}"></a>`)}</template>` : ''}
   `
 
   return {
@@ -562,7 +567,12 @@ export function careerLadderPage (data) {
         <p class="muted field-note">${payload.note} Minimums are screening rules; maximum heights, accompaniment and other restrictions apply separately. Attraction staff make the final eligibility determination.</p>
       `,
     })}
-    <script type="application/json" id="career-data">${raw(JSON.stringify(payload))}</script>
+    <script type="application/json" id="career-data">${raw(JSON.stringify(payload))}</script>${site.operator === 'coasterguide' ? html`
+    <template data-career-links>
+      <a data-career-manage class="btn btn--ghost" href="${urls.myRiders()}"></a>
+      ${payload.creditCorrections.map(correction => html`
+        <a data-career-source="${correction.id}" href="${correction.sourceUrl}" target="_blank" rel="noopener">Official ride source</a>`)}
+    </template>` : ''}
   `
 
   return {

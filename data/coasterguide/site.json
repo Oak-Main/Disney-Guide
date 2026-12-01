@@ -1,5 +1,9 @@
 {
   "operator": "coasterguide",
+  "scriptVersions": {
+    "/assets/js/height-checker.js": "33.3",
+    "/assets/js/career-ladder.js": "33.1"
+  },
   "brand": {
     "name": "CoasterReady",
     "shortName": "CoasterReady",

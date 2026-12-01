@@ -1,0 +1,262 @@
+/* =========================================================================
+   Height Checker
+   Reads the ride/height dataset embedded in the page and answers the single
+   most-searched theme-park question there is: "what can my kid actually ride?"
+   Works without JS as a plain table; the slider is an enhancement.
+   ========================================================================= */
+
+(function () {
+  'use strict'
+
+  function knownHeight (value) {
+    return typeof value === 'number' && Number.isFinite(value) && value >= 0
+  }
+
+  function heightStatus (inches, ride, adultRiding) {
+    if ((ride.s || 'open') !== 'open') return 'closed'
+    if (!knownHeight(ride.h) || !knownHeight(inches)) return 'unknown'
+    if (knownHeight(ride.max) && inches > ride.max) return 'over'
+    if (inches < ride.h) return ride.h - inches <= 2 ? 'near' : 'later'
+    if (knownHeight(ride.accompaniedBelow) && inches < ride.accompaniedBelow && !(ride.companionType === 'adult' && adultRiding)) return 'companion'
+    if (ride.restrictionsKnown === false || !Array.isArray(ride.restrictions) || ride.restrictions.some(function (rule) { return typeof rule !== 'string' || !rule.trim() }) || ride.restrictions.length) return 'review'
+    return 'now'
+  }
+
+  function gapLabel (gap) {
+    // Round only the display, and keep every positive shortfall visibly nonzero.
+    return gap > 0 && gap < 0.01 ? '<0.01 in' : '+' + Number(gap.toFixed(2)) + ' in'
+  }
+
+  function ready (fn) {
+    if (document.readyState !== 'loading') fn()
+    else document.addEventListener('DOMContentLoaded', fn)
+  }
+
+  ready(function () {
+    var node = document.getElementById('height-data')
+    var slider = document.querySelector('[data-height-slider]')
+    if (!node || !slider) return
+
+    var data
+    try { data = JSON.parse(node.textContent) } catch (e) { return }
+    var parks = data.parks || []
+    var adult = document.querySelector('[data-height-adult]')
+    var parkLinks = new Map()
+    var linkTemplate = document.querySelector('template[data-height-park-links]')
+    if (linkTemplate) {
+      linkTemplate.content.querySelectorAll('a[href]').forEach(function (link) {
+        parkLinks.set(link.getAttribute('href'), link)
+      })
+    }
+
+    var valueEl = document.querySelector('[data-height-value]')
+    var cmEl = document.querySelector('[data-height-cm]')
+    var canEl = document.querySelector('[data-height-can]')
+    var cantEl = document.querySelector('[data-height-cant]')
+    var unknownEl = document.querySelector('[data-height-unknown]')
+    var results = document.querySelector('[data-height-results]')
+    var announce = document.querySelector('[data-height-announce]')
+    var unitToggle = document.querySelector('[data-height-unit]')
+    var useMetric = false
+    var announceTimer = null
+
+    /* Dragging the slider fires `input` on every pixel. Announcing each one would talk over the
+       previous sentence and never finish one; this waits for the value to settle instead. */
+    function announceResult (text) {
+      if (!announce) return
+      if (announceTimer) clearTimeout(announceTimer)
+      announceTimer = setTimeout(function () { announce.textContent = text }, 400)
+    }
+
+    function persist (inches) {
+      try { localStorage.setItem('rrg-height', String(inches)) } catch (e) { /* ignore */ }
+    }
+    function restore () {
+      try {
+        var stored = Number(localStorage.getItem('rrg-height'))
+        if (stored >= Number(slider.min) && stored <= Number(slider.max)) return stored
+      } catch (e) { /* ignore */ }
+      return Number(slider.value)
+    }
+
+    var REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)')
+    var toast = null
+    var toastTimer = null
+
+    /* A quiet line of prose, not a popup: one unlock at a time, gone in two and a half
+       seconds. Ported from the height-checker comp's milestone moment, minus everything
+       that would have turned it into a celebration. */
+    function announceUnlock (ride) {
+      if (!ride || REDUCED.matches) return
+      if (!toast) {
+        var host = document.querySelector('.hchecker') || document.body
+        toast = document.createElement('p')
+        toast.className = 'hchecker__toast'
+        toast.setAttribute('role', 'status')
+        host.appendChild(toast)
+      }
+      toast.textContent = ride.n + ' now meets the verified height conditions. Staff make the final decision.'
+      toast.setAttribute('data-open', '')
+      clearTimeout(toastTimer)
+      toastTimer = setTimeout(function () { toast.removeAttribute('data-open') }, 2500)
+    }
+
+    function render (inches, prevInches) {
+      var cm = Math.round(inches * 2.54)
+      if (valueEl) valueEl.textContent = useMetric ? String(cm) : String(inches)
+      if (cmEl) cmEl.textContent = useMetric ? inches + ' inches' : cm + ' cm'
+
+      var totalCan = 0
+      var totalCant = 0
+      var totalUnknown = 0
+      var unlocked = null
+
+      var output = document.createDocumentFragment()
+      parks.forEach(function (park) {
+        var can = []
+        var cant = []
+        var unknown = []
+        park.rides.forEach(function (ride) {
+          var status = heightStatus(inches, ride, adult && adult.checked)
+          if (status === 'closed') return
+          ride._heightStatus = status
+          if (status === 'unknown' || status === 'companion' || status === 'review') {
+            unknown.push(ride)
+            totalUnknown++
+          } else if (status === 'now') {
+            can.push(ride)
+            totalCan++
+            /* Crossing a threshold on this movement is the unlock moment; the tallest such
+               ride is the one worth naming. */
+            if (prevInches != null && heightStatus(prevInches, ride, adult && adult.checked) !== 'now') {
+              if (!unlocked || ride.h > unlocked.h) unlocked = ride
+            }
+          }
+          else {
+            cant.push(ride)
+            totalCant++
+          }
+        })
+        /* Sorted by how close they are, so the nearest miss reads first — that is the one that
+           decides whether a family waits a season or books now. */
+        var nearMiss = cant.filter(function (r) { return r._heightStatus === 'near' })
+          .sort(function (a, b) { return a.h - b.h })
+        var section = element('section', 'hchecker__park')
+        var heading = element('h3')
+        // The embedded ride data can select a build-rendered link by URL.
+        var link = parkLinks.get(park.url)
+        var parkName = link ? link.cloneNode(false) : element('span')
+        parkName.textContent = park.name
+        var count = can.length + ' height conditions met' +
+          (unknown.length ? ' · ' + unknown.length + ' need checking' : '')
+        heading.append(parkName, ' ', element('small', '', count))
+        section.append(heading)
+
+        if (nearMiss.length) {
+          var near = element('div', 'nearmiss')
+          var title = nearMiss.length === 1 ? 'One ride is just out of reach' : nearMiss.length + ' rides are just out of reach'
+          var nearList = element('ul', 'nearmiss__list')
+          nearMiss.forEach(function (r) {
+            var gap = r.h - inches
+            // Show the fraction of the minimum height already reached.
+            var pct = Math.max(4, Math.min(96, Math.round((inches / r.h) * 100)))
+            var bar = element('span', 'nearmiss__bar')
+            bar.setAttribute('aria-hidden', 'true')
+            var fill = element('span', 'nearmiss__fill')
+            fill.style.width = pct + '%'
+            bar.append(fill)
+            var item = element('li', 'nearmiss__item')
+            item.append(element('span', 'nearmiss__gap', gapLabel(gap)), ' ' + r.n, bar,
+              element('span', 'nearmiss__pct', pct + '% of the way there'))
+            nearList.append(item)
+          })
+          near.append(element('p', 'nearmiss__title', title), nearList)
+          section.append(near)
+        }
+
+        var rides = element('ul', 'ride-chiplist')
+        can.forEach(function (r) {
+          var item = element('li', '', r.n)
+          if (unlocked && r.n === unlocked.n && r.h === unlocked.h) item.setAttribute('data-unlocked', '')
+          rides.append(item)
+        })
+        cant.forEach(function (r) {
+          var note = r._heightStatus === 'over' ? ' · exceeds ' + r.max + ' in maximum' : ''
+          var item = element('li', '', r.n + note)
+          item.setAttribute('data-blocked', '')
+          item.setAttribute('data-need', String(r.h))
+          rides.append(item)
+        })
+        unknown.forEach(function (r) {
+          var reason = r._heightStatus === 'companion'
+            ? (r.companionType === 'adult' ? 'adult required below ' : 'supervising companion required below ') + r.accompaniedBelow + ' in'
+            : r._heightStatus === 'review' ? 'check rider restrictions: ' + (Array.isArray(r.restrictions) && r.restrictions.length ? r.restrictions.filter(function (rule) { return typeof rule === 'string' && rule.trim() }).join('; ') : 'current rider restrictions need verification') : 'height unverified'
+          var item = element('li', '', r.n + ' · ' + reason)
+          item.setAttribute('data-unverified', '')
+          rides.append(item)
+        })
+        section.append(rides)
+        output.append(section)
+      })
+
+      if (results) results.replaceChildren(output)
+      if (canEl) canEl.textContent = String(totalCan)
+      if (cantEl) cantEl.textContent = String(totalCant)
+      if (unknownEl) unknownEl.textContent = String(totalUnknown)
+
+      announceResult(
+        (useMetric ? cm + ' centimetres' : inches + ' inches') + ': ' +
+        totalCan + ' meet verified height conditions, ' + totalCant + ' outside height limits, ' +
+        totalUnknown + ' need checking. Attraction staff make the final eligibility determination.'
+      )
+
+      if (unlocked) announceUnlock(unlocked)
+      /* C5: the one moment of earned warmth */
+      if (totalCan > 0 && totalCant === 0 && totalUnknown === 0 && !window.__rrkAllClear) {
+        window.__rrkAllClear = true
+        var allClear = document.createElement('p')
+        allClear.className = 'hchecker__toast'
+        allClear.setAttribute('role', 'status')
+        allClear.textContent = 'All listed height conditions are met. Attraction staff make the final eligibility determination.'
+        document.querySelector('.hchecker') && document.querySelector('.hchecker').appendChild(allClear)
+        setTimeout(function () { allClear.removeAttribute('data-open') }, 3000)
+        setTimeout(function () { allClear.setAttribute('data-open', '') }, 50)
+        setTimeout(function () { allClear.remove() }, 4500)
+      }
+    }
+
+    function element (tag, className, content) {
+      var node = document.createElement(tag)
+      if (className) node.className = className
+      if (content !== undefined) node.textContent = content
+      return node
+    }
+
+    slider.addEventListener('input', function () {
+      var inches = Number(slider.value)
+      var prevValue = slider.getAttribute('data-prev')
+      var prev = prevValue == null ? null : Number(prevValue)
+      persist(inches)
+      render(inches, isNaN(prev) ? null : prev)
+      slider.setAttribute('data-prev', String(inches))
+    })
+
+    if (adult) adult.addEventListener('change', function () { render(Number(slider.value)) })
+
+    if (unitToggle) {
+      unitToggle.addEventListener('click', function () {
+        useMetric = !useMetric
+        unitToggle.textContent = useMetric ? 'Show inches' : 'Show centimetres'
+        unitToggle.setAttribute('aria-pressed', String(useMetric))
+        var unitLabel = document.querySelector('[data-height-unit-label]')
+        if (unitLabel) unitLabel.textContent = useMetric ? 'cm' : 'inches'
+        render(Number(slider.value))
+      })
+    }
+
+    var initial = restore()
+    slider.value = String(initial)
+    slider.setAttribute('data-prev', String(initial))
+    render(initial)
+  })
+})()

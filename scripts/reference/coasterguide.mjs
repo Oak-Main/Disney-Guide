@@ -78,20 +78,16 @@ export const HEIGHTS = {
 
   /* Buena Park, California. */
   'knotts-berry-farm': {
+    'montezooma: the forbidden fortress': 48,
     ghostrider: 48,
     xcelerator: 48,
     hangtime: 48,
     jaguar: 42,
   },
 
-  /*
-   * Legoland parks: NO heights asserted, on purpose. Legoland's minimums are low, frequently
-   * supervision-based rather than stick-measured, and I would not stake a build on any specific
-   * figure. The dataset should carry no heightIn for Legoland attractions and let "not stated"
-   * send the reader to the park — that is the instructed behaviour, not an omission.
-   */
+  // LEGOLAND minimums may have a separate unaccompanied threshold.
   'legoland-california': {},
-  'legoland-florida': {},
+  'legoland-florida': { galacticoaster: 36 },
 
   /* San Diego, California. */
   'seaworld-san-diego': {
