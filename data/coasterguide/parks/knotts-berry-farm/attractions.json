@@ -371,14 +371,15 @@
     },
     {
       "slug": "montezoomas-revenge",
-      "name": "Montezooma's Revenge",
+      "name": "MonteZOOMa: The Forbidden Fortress",
+      "aliases": ["Montezooma's Revenge"],
       "land": "fiesta-village",
       "type": "roller-coaster",
       "opened": 1978,
-      "status": "closed",
-      "closedNote": "Closed amid the Fiesta Village redevelopment and not operating as of this site's last check. The 1978 Schwarzkopf flywheel-loop shuttle — one of the last of its kind in the world — is expected to return as part of the reimagined section, but the timeline has extended repeatedly. Verify on Knott's current attraction list before planning around it; this site's closure tracker follows it.",
-      "heightIn": null,
-      "heightNote": null,
+      "status": "open",
+      "heightIn": 48,
+      "heightMaxIn": 79,
+      "heightNote": "Maximum height 79 inches.",
       "durationMinutes": null,
       "lightningLane": "none",
       "singleRider": false,
@@ -403,26 +404,20 @@
       "hasSeasonalOverlay": false,
       "photoPass": false,
       "accessibility": {
-        "transfer": "must-transfer",
-        "audioDescription": false,
-        "handheldCaptioning": false,
-        "assistiveListening": false,
-        "signLanguage": false,
         "serviceAnimals": false,
-        "notes": "Historical record; the ride is not operating."
+        "notes": "Knott’s Guest Accessibility Guide directs guests using a service animal to leave it with a non-riding member of their party for this coaster. Check the [park’s accessibility guidance](https://www.sixflags.com/knotts/accessibility) for transfer and restraint requirements."
       },
       "tier": "major",
       "standalonePage": false,
-      "summary": "Closed for the Fiesta Village rework — the 1978 flywheel-loop shuttle, one of the last of its kind anywhere, awaiting its return.",
+      "summary": "Knott’s reopened the Fiesta Village shuttle coaster as MonteZOOMa: The Forbidden Fortress.",
       "description": [
         "Montezooma's Revenge opened in 1978 as one of the first loop coasters in California: a flywheel catapult to 55 miles per hour through a single vertical loop, up a spike, and back through the loop in reverse. Thirty-six seconds, twice through the same loop, a genre of one.",
-        "It has been closed during the Fiesta Village redevelopment, and its return has been expected and delayed across multiple seasons. The ride is a protected piece of coaster history — Schwarzkopf flywheel shuttles have nearly vanished worldwide — which is why the park's plans for it carry weight beyond one park.",
-        "The entry stays on this site, closed, because the search demand is real and the comeback story is genuinely uncertain. Verify before promising anyone a ride."
+        "The coaster closed during the Fiesta Village redevelopment and has since reopened under its current name. The park lists a 48-inch minimum and a 79-inch maximum height."
       ],
       "tips": [
-        "Do not plan around it — check the park's current attraction list first.",
-        "If it returns, ride immediately: flywheel launches are a lost art and the queue will be enormous.",
-        "Follow the park's social channels for reopening news — this is the one closure at this park with a genuine comeback storyline."
+        "Check Knott’s park app for day-of availability.",
+        "Measure riders against both posted limits: 48 inches minimum and 79 inches maximum.",
+        "Ask a ride attendant about restraint fit before entering the queue."
       ],
       "bestTime": null,
       "typicalWait": null,
@@ -432,7 +427,7 @@
         "sol-spin"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-11"
     },
     {
       "slug": "calico-mine-ride",

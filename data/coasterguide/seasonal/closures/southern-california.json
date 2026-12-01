@@ -7,19 +7,10 @@
   "description": "The closure tracker for Magic Mountain, Knott's, Legoland California and SeaWorld San Diego — only what we can support, honestly framed.",
   "intro": [
     "This tracker lists only closures this site can support with confidence. Where nothing qualifies, it says so and stays empty — an honest empty tracker beats a confidently wrong one, and every park here has a current attraction list on its own site that outranks any third-party summary.",
-    "Retirement items remain as historical planning warnings. The October 2026 update adds X2 and Superman: Escape from Krypton from the owner’s October 9 findings; it does not reverify the unrelated Montezooma’s Revenge entry."
+    "Retirement items remain as historical planning warnings. The October 2026 update adds X2 and Superman: Escape from Krypton from the owner’s October 9 findings; the other retirement entries retain their original source dates."
   ],
+  "note": "Knott’s Berry Farm lists MonteZOOMa: The Forbidden Fortress as reopened, with a height range of 48–79 inches. [Official ride information](https://www.sixflags.com/knotts/attractions/montezooma-the-forbidden-fortress).",
   "items": [
-    {
-      "name": "Montezooma's Revenge",
-      "parkSlug": "knotts-berry-farm",
-      "attractionSlug": "montezoomas-revenge",
-      "status": "indefinite",
-      "since": "2023-02",
-      "reopening": "as part of the Fiesta Village redevelopment",
-      "reopeningConfidence": "expected",
-      "note": "The 1978 flywheel-loop shuttle closed amid Fiesta Village's reimagining, and its return timeline has extended repeatedly. The park has indicated the ride is expected back; treat that as intention rather than schedule, and check the park's attraction list before promising anyone a ride."
-    },
     {
       "name": "X2",
       "parkSlug": "magic-mountain",
@@ -69,7 +60,7 @@
   "freshness": {
     "verified": "2026-11",
     "confidence": "expected",
-    "sourceNote": "X2’s official Six Flags retirement announcement and Hometown Station’s March 2025 reported park confirmation of Superman’s permanent closure were retrieved through verified HTTPS in October 2026. The Superman report attributes confirmation to Magic Mountain President Jeff Harris through the Orange County Register; it is not a closure announcement on the legacy official attraction page. The existing Montezooma’s Revenge entry was not reverified in this batch. The November 28, 2026 addition is limited to dated LEGOLAND California ride rows; each row carries its own operator window, and those dates are not copied onto hotels or other parks.",
+    "sourceNote": "X2’s official Six Flags retirement announcement and Hometown Station’s March 2025 reported park confirmation of Superman’s permanent closure were retrieved through verified HTTPS in October 2026. The Superman report attributes confirmation to Magic Mountain President Jeff Harris through the Orange County Register; it is not a closure announcement on the legacy official attraction page. Knott’s official ride page confirms the renamed coaster reopened and lists a 48–79-inch height range. The November 28, 2026 addition is limited to dated LEGOLAND California ride rows; each row carries its own operator window, and those dates are not copied onto hotels or other parks.",
     "reviewBy": "2026-12",
     "cycle": "rolling"
   }

@@ -32,7 +32,7 @@
   ],
   "stats": {
     "attractionCount": 12,
-    "ridesWithHeightRequirements": 4,
+    "ridesWithHeightRequirements": 5,
     "tallestRequirement": 48,
     "typicalFullDayHours": "8–10 hours",
     "minimumDaysRecommended": 1
@@ -66,18 +66,18 @@
       "slug": "fiesta-village",
       "name": "Fiesta Village",
       "order": 2,
-      "summary": "The reimagined Mexican-heritage section, home to classic coasters and the long-running Montezooma's redevelopment.",
+      "summary": "The reimagined Mexican-heritage section is home to Jaguar! and MonteZOOMa: The Forbidden Fortress.",
       "description": [
-        "Fiesta Village is Knott's celebration of Southern California's Mexican heritage, reimagined in the 2020s with new theming and investment. It holds several classic rides and the site of Montezooma's Revenge — the 1978 Schwarzkopf flywheel-loop shuttle that defined the park's thrill tier for four decades and has been closed amid the section's redevelopment.",
+        "Fiesta Village is Knott's celebration of Southern California's Mexican heritage, reimagined in the 2020s with new theming and investment. The shuttle coaster that opened here in 1978 as Montezooma's Revenge has reopened as MonteZOOMa: The Forbidden Fortress.",
         "The reworked village carries the park's most colorful theming and a cluster of family rides. Sol Spin's spinner and the Jaguar! coaster's figure-track give the section its motion.",
-        "Check the current status of Montezooma's return before promising any coaster-history pilgrim a ride — the redevelopment has been multi-year, and this site's closure tracker follows it."
+        "MonteZOOMa riders must be 48–79 inches tall. Check the Knott’s app for day-of availability."
       ],
-      "vibe": "Bright, reworked village theming wrapped around classic rides and one long-awaited comeback.",
+      "vibe": "Bright, reworked village theming wrapped around classic rides.",
       "anchorAttraction": "jaguar",
       "highlights": [
         "Jaguar's steeplechase-style circuit",
         "Sol Spin's spinner",
-        "The Montezooma's Revenge site"
+        "MonteZOOMa: The Forbidden Fortress"
       ],
       "eatHere": [],
       "tips": [
@@ -290,15 +290,15 @@
     },
     {
       "q": "What are the height requirements at Knott's?",
-      "a": "GhostRider, Xcelerator and HangTime at 48 inches; Jaguar at 42. Camp Snoopy carries the family tier below that. As always on this site, confirm the current figure on Knott's own page before promising a rider."
+      "a": "GhostRider, Xcelerator and HangTime have a 48-inch minimum. Jaguar’s minimum is 42 inches. Riders on MonteZOOMa: The Forbidden Fortress must be 48–79 inches tall. Camp Snoopy carries the family tier below that. As always on this site, confirm the current figure on Knott's own page before promising a rider."
     },
     {
       "q": "Can you do Knott's in one day?",
       "a": "Yes, comfortably — the park is compact and the loop is short. A full day covers the coasters with re-rides plus Ghost Town's atmosphere. October days run shorter hours for haunt setup, so check the calendar."
     },
     {
-      "q": "Is Montezooma's Revenge open?",
-      "a": "It has been closed amid Fiesta Village's redevelopment — the 1978 flywheel-loop shuttle is one of the last of its kind anywhere and its return has been long-awaited. Check the park's current attraction list and this site's closure tracker before promising anyone a ride."
+      "q": "Is MonteZOOMa: The Forbidden Fortress open?",
+      "a": "Knott’s lists the reopened Fiesta Village coaster as MonteZOOMa: The Forbidden Fortress. Riders must be 48–79 inches tall. Check the official park app for day-of availability."
     },
     {
       "q": "How far is Knott's from Disneyland?",
