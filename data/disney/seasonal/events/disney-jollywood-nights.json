@@ -223,10 +223,10 @@
         "Tickets are $169–$199 plus tax; event PhotoPass downloads are included, while specialty food and drink cost extra."
       ],
       "freshness": {
-        "verified": "2026-09",
+        "verified": "2026-12",
         "confidence": "confirmed",
-        "sourceNote": "2026–27 dates, complete 15-night list, prices, hours, early entry and ticket inclusions checked September 26, 2026 against https://disneyworld.disney.go.com/en_CA/events-tours/hollywood-studios/jollywood-nights/",
-        "reviewBy": "2026-11",
+        "sourceNote": "The 15-night list, 7:30 p.m.–12:30 a.m. hours, 5:30 p.m. entry and ticket inclusions re-checked December 2, 2026 against https://disneyworld.disney.go.com/events-tours/hollywood-studios/jollywood-nights/ (prices are as published at the September 26, 2026 check; the page lists no sell-out).",
+        "reviewBy": "2027-03",
         "cycle": "annual"
       }
     },
@@ -251,10 +251,10 @@
     }
   ],
   "freshness": {
-    "verified": "2026-09",
+    "verified": "2026-12",
     "confidence": "confirmed",
-    "sourceNote": "2026–27 dates, prices, hours, 15-night list and inclusions checked September 26, 2026 against https://disneyworld.disney.go.com/en_CA/events-tours/hollywood-studios/jollywood-nights/",
-    "reviewBy": "2026-11",
+    "sourceNote": "Dates, the 15-night list, hours and inclusions re-checked December 2, 2026 against https://disneyworld.disney.go.com/events-tours/hollywood-studios/jollywood-nights/; prices are as published at the September 26, 2026 check. Tickets remain on sale: the page lists no sell-out.",
+    "reviewBy": "2027-03",
     "cycle": "annual"
   }
 }

@@ -17,11 +17,14 @@
  * trade: the alternative is structured data that says something we cannot stand behind, and a
  * structured-data penalty is far more expensive than a missing one.
  *
- * The second choice: `offers` is dropped from any node whose page has gone stale. A price is the
- * fastest-decaying fact on this site and the one a search surface is most likely to quote back.
+ * The second choice: `offers` is dropped from any node whose page has gone stale, and from any
+ * edition the operator has declared sold out. A price is the fastest-decaying fact on this site and
+ * the one a search surface is most likely to quote back, and an offer for a sold-out season is a
+ * false one however recently it was checked.
  */
 
 import { truncate, plain } from './html.mjs'
+import { isSoldOut } from './availability.mjs'
 
 const abs = (site, path) => `${site.brand.origin}${path}`
 
@@ -79,8 +82,8 @@ export function event (site, ev, edition, { stale = false } = {}) {
     isAccessibleForFree: false,
     organizer: undefined, // Deliberately absent: we are not the organiser and will not imply it.
     // Prices decay fastest and are the most likely thing to be quoted back at a reader, so a page
-    // past its review date publishes no offer at all.
-    offers: !stale && Array.isArray(edition.priceRangeUsd)
+    // past its review date publishes no offer at all — nor does an edition that has sold out.
+    offers: !stale && !isSoldOut(edition) && Array.isArray(edition.priceRangeUsd)
       ? {
           '@type': 'AggregateOffer',
           priceCurrency: 'USD',

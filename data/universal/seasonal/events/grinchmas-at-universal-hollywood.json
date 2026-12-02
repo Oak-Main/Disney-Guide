@@ -9,8 +9,8 @@
   "summary": "The best value in the Universal Studios Hollywood year, because none of it costs anything beyond a regular ticket: a live Grinch show, a redressed Upper Lot, and the Wizarding World's castle projection after dark. It is also the season that makes this park worth a day with young children, which it otherwise is not.",
   "h1": "Grinchmas at Universal Studios Hollywood: what runs, when to go, and what the season does not change",
   "title": "Grinchmas at Universal Studios Hollywood",
-  "titleTail": ": What's Included & When To Go",
-  "description": "Grinchmas at Universal Studios Hollywood is included with admission. What runs, where it sits in the park, which dates to pick, and what it does not change.",
+  "titleTail": ": Nov 21–Jan 3",
+  "description": "Grinchmas at Universal Studios Hollywood runs daily November 21, 2026 – January 3, 2027, included with admission. What runs, where it sits in the park, which dates to pick, and what it does not change.",
 
   "typicalWindow": {
     "startsAround": "late November or early December",
@@ -127,7 +127,7 @@
     },
     {
       "q": "When does Grinchmas run?",
-      "a": "Late November or early December into the first days of January, on every operating day within that window. The decoration is complete from the opening days rather than being phased in. As of July 2026 we have not verified an announcement of this cycle's start or its entertainment schedule, so no dates are stated on this page."
+      "a": "Late November or early December into the first days of January, on every operating day within that window. The decoration is complete from the opening days rather than being phased in. For 2026–27 Universal has confirmed daily operation from November 21, 2026 through January 3, 2027 (announcement of October 8, 2026, re-checked December 2, 2026)."
     },
     {
       "q": "Can I meet the Grinch?",
@@ -167,6 +167,26 @@
 
   "editions": [
     {
+      "year": 2026,
+      "status": "announced",
+      "dates": "November 21, 2026 – January 3, 2027 (daily)",
+      "startDate": "2026-11-21",
+      "endDate": "2027-01-03",
+      "titleTail": ": Nov 21–Jan 3",
+      "freshness": {
+        "verified": "2026-12",
+        "confidence": "confirmed",
+        "sourceNote": "Dates from Universal Studios Hollywood's announcement of October 8, 2026: https://media.universalparksusa.com/press-releases/universal-studios-hollywood-dazzles-with-festive-decor-and-experiences-as-the-theme-park-celebrates-the-holidays-with-grinchmas-illuminations-merry-minions/ Daily operation November 21, 2026 – January 3, 2027, included with theme park admission, confirmed again in the November 18, 2026 release and re-read December 2, 2026.",
+        "reviewBy": "2027-03",
+        "cycle": "annual"
+      },
+      "changes": [
+        "Runs daily from Saturday, November 21, 2026 through Sunday, January 3, 2027, included with theme park admission.",
+        "The announcement names a 65-foot tree in Universal Plaza, tree-lighting with a snowfall flurry several times each evening, Grinch, Max and Who meets, Cindy-Lou Who reading How the Grinch Stole Christmas, and the Fah-Who 4 A's singing. It does not name a Who-liday stage show, so read the stage-show paragraphs on the main page as last cycle's lineup until the park's daily entertainment schedule confirms them.",
+        "New for 2026: Illumination's Merry Minions in Minion Land, holiday décor in SUPER NINTENDO WORLD, and a 40-foot tree at Universal CityWalk. The Magic of Christmas at Hogwarts Castle nighttime show returns in The Wizarding World of Harry Potter."
+      ]
+    },
+    {
       "year": 2025,
       "status": "past",
       "changes": [
@@ -185,10 +205,10 @@
   ],
 
   "freshness": {
-    "verified": "2026-07",
-    "confidence": "expected",
-    "sourceNote": "Grinchmas has run at Universal Studios Hollywood from late November or early December into the first days of January for many consecutive seasons, with a live stage show, Grinch and Max meets, a redressed Upper Lot, and the Wizarding World's castle projection show, all included with regular admission and none of it ticketed separately. That pattern is strong enough to plan around at the level of a fortnight. As of July 2026 we have not verified an announcement of this cycle's dates or its entertainment schedule, so neither is stated here.",
-    "reviewBy": "2026-11",
+    "verified": "2026-12",
+    "confidence": "confirmed",
+    "sourceNote": "2026–27 dates from Universal Studios Hollywood's announcement of October 8, 2026: https://media.universalparksusa.com/press-releases/universal-studios-hollywood-dazzles-with-festive-decor-and-experiences-as-the-theme-park-celebrates-the-holidays-with-grinchmas-illuminations-merry-minions/ Daily November 21, 2026 – January 3, 2027, included with admission; the seasonal food and merchandise release of November 18, 2026 repeats the window: https://media.universalparksusa.com/press-releases/universal-studios-hollywood-delivers-seasonal-treats-and-festive-merchandise-to-celebrate-holidays-beginning-this-saturday-november-21-and-running-daily-through-sunday-january-3/ The announcement does not name a stage show, so the stage-show paragraphs below describe the pattern from earlier cycles rather than this one.",
+    "reviewBy": "2027-03",
     "cycle": "annual"
   }
 }

@@ -23,9 +23,10 @@ import { fileURLToPath } from 'node:url'
 
 import { loadData } from '../src/lib/data.mjs'
 import { evergreenUrlSet, urls } from '../src/lib/seasonal-data.mjs'
-import { BUILD_MONTH } from '../src/lib/staleness.mjs'
+import { BUILD_MONTH, BUILD_DATE } from '../src/lib/staleness.mjs'
 import { isCalendarDay } from '../src/lib/closure-window.mjs'
 import { bandCovers } from '../src/seasonal/core.mjs'
+import { availabilityProblems } from '../src/lib/availability.mjs'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 let DATA = join(ROOT, 'data')
@@ -184,6 +185,19 @@ function checkNoExactDates (value, where, confidence) {
   const dm = scrubbed.match(DAY_MONTH) || scrubbed.match(MONTH_DAY)
   if (dm) {
     err(where, `contains the exact date "${dm[0]}" at confidence "${confidence}" — use a prose window ("mid-August") instead`)
+  }
+}
+
+/**
+ * Ticket availability on an announced edition (docs/SEASONAL-SCHEMA.md §4).
+ *
+ * The rule itself lives in src/lib/availability.mjs so the tests exercise the same function; this
+ * only routes its findings to the error and warning lists.
+ */
+function checkAvailability (ed, edFr, scope) {
+  const aScope = `${scope} → availability`
+  for (const p of availabilityProblems(ed, edFr, { buildDate: BUILD_DATE })) {
+    (p.warn ? warn : err)(aScope, p.message)
   }
 }
 
@@ -393,6 +407,7 @@ async function validateEvents (s1Urls, s1Data) {
       if (ed.description != null && (typeof ed.description !== 'string' || ed.description.length < 80 || ed.description.length > 175)) {
         err(scope, `"description" override must be a string of 80–175 chars`)
       }
+      checkAvailability(ed, edFr, scope)
       if (ed.lineup != null) {
         const L = ed.lineup
         if (!L.heading || typeof L.heading !== 'string') err(scope, 'lineup needs a string "heading"')

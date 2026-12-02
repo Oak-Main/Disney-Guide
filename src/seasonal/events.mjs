@@ -17,6 +17,7 @@ import * as S from '../lib/schema.mjs'
 import * as SS from '../lib/seasonal-schema.mjs'
 import { urls } from '../lib/seasonal-data.mjs'
 import * as f from '../lib/format.mjs'
+import { isSoldOut, soldOutEdition } from '../lib/availability.mjs'
 
 /** Resort slug → label, built per operator. `both` is a scope rather than a resort name. */
 function resortLabels (site) {
@@ -53,6 +54,9 @@ export function eventPage (event, data) {
   const stale = state.state === 'stale'
 
   const latest = event.editions.find((e) => e.status === 'announced') || event.editions[0] || null
+  // An edition the operator has sold out keeps its dates and published prices and loses the ticket
+  // box: "where we buy tickets" under a price that cannot be paid is the one misleading thing here.
+  const soldOut = soldOutEdition(event)
 
   const heroMeta = [
     { label: 'Where', value: event.parkInfo ? event.parkInfo.name : labels[event.resort] || event.resort },
@@ -77,6 +81,7 @@ export function eventPage (event, data) {
     ${C.section({
       children: html`
         ${SC.stalenessBanner(state)}
+        ${SC.soldOutBanner(soldOut)}
         ${SC.windowStrip(event.typicalWindow)}
       `,
     })}
@@ -115,7 +120,7 @@ export function eventPage (event, data) {
               ].filter(Boolean), { columns: 2 })}
               ${event.pricing.notes && event.pricing.notes.length ? C.bulletList(event.pricing.notes) : ''}
             `}
-          ${C.affiliateBox(site, { kind: 'tickets' })}
+          ${soldOut ? '' : C.affiliateBox(site, { kind: 'tickets' })}
         </div>
       `,
     }) : ''}
@@ -198,20 +203,23 @@ export function editionPage (event, edition, data) {
   const url = urls.edition(event.slug, edition.year)
   const state = edition.staleness
   const stale = state.state === 'stale'
+  const soldOut = isSoldOut(edition)
 
   const body = html`
     ${C.breadcrumbs(edition.breadcrumbTrail)}
     ${C.hero({
       eyebrow: event.name,
       title: `${event.shortName || event.name} ${edition.year}`,
-      lede: edition.status === 'announced'
-        ? `Confirmed detail for the ${edition.year} run. The permanent guide to how this event works lives on the [main ${event.shortName || event.name} page](${event.url}).`
-        : `${edition.year} is not announced. Everything below is either the pattern or the last confirmed cycle, labeled as such — see the [main ${event.shortName || event.name} page](${event.url}) for how the event works.`,
+      lede: soldOut
+        ? `Every ${edition.year} date is sold out. What follows is the confirmed record of the run — dates, nights and the prices the operator published — not an offer. The permanent guide to how this event works lives on the [main ${event.shortName || event.name} page](${event.url}).`
+        : edition.status === 'announced'
+          ? `Confirmed detail for the ${edition.year} run. The permanent guide to how this event works lives on the [main ${event.shortName || event.name} page](${event.url}).`
+          : `${edition.year} is not announced. Everything below is either the pattern or the last confirmed cycle, labeled as such — see the [main ${event.shortName || event.name} page](${event.url}) for how the event works.`,
       meta: [
-        { label: 'Status', value: f.titleize(edition.status || 'expected') },
+        { label: 'Status', value: soldOut ? 'Sold out' : f.titleize(edition.status || 'expected') },
         edition.nights ? { label: 'Nights', value: String(edition.nights) } : null,
         Array.isArray(edition.priceRangeUsd)
-          ? { label: 'Price', value: `${f.price(edition.priceRangeUsd[0])}–${f.price(edition.priceRangeUsd[1])}` }
+          ? { label: soldOut ? 'Published price' : 'Price', value: `${f.price(edition.priceRangeUsd[0])}–${f.price(edition.priceRangeUsd[1])}` }
           : null,
       ].filter(Boolean),
       aside: SC.freshnessRibbon(edition.freshness, state),
@@ -220,6 +228,7 @@ export function editionPage (event, edition, data) {
     ${C.section({
       children: html`
         ${SC.stalenessBanner(state)}
+        ${SC.soldOutBanner(edition)}
         ${edition.dates
           ? C.factPanel([{ label: 'Dates', value: edition.dates }], { columns: 1 })
           : C.callout({
@@ -268,8 +277,10 @@ export function editionPage (event, edition, data) {
         // Fests, three Howl-O-Screams), and "Fright Fest 2026" x4 is four pages splitting one
         // search result. event.title carries the venue; the hero below stays short and human.
         title: `${event.title || event.name} ${edition.year}`,
-        titleTail: edition.titleTail ?? (edition.status === 'announced' ? ': Dates & Prices' : ': What We Know'),
-        description: edition.description ?? `${edition.status === 'announced' ? 'Confirmed' : 'Expected'} detail for ${event.name} ${edition.year} — dates, nights, and pricing, with the confidence level stated on the page.`,
+        titleTail: edition.titleTail ?? (soldOut ? ': All Dates Sold Out' : edition.status === 'announced' ? ': Dates & Prices' : ': What We Know'),
+        description: edition.description ?? (soldOut
+          ? `Every ${event.name} ${edition.year} date is sold out. The confirmed dates, nights and published pricing of the ${edition.year} run, kept as the record of the season.`
+          : `${edition.status === 'announced' ? 'Confirmed' : 'Expected'} detail for ${event.name} ${edition.year} — dates, nights, and pricing, with the confidence level stated on the page.`),
         trail: edition.breadcrumbTrail,
         modified: `${edition.freshness.verified}-01`,
         ogType: 'article',

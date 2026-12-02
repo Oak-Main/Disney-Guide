@@ -15,6 +15,7 @@ import { pill, callout, dataTable, card, bulletList } from './components.mjs'
 import * as f from '../lib/format.mjs'
 import { scheduledClosureLabel } from '../lib/closure-window.mjs'
 import { parkTimeZone } from '../lib/park-time-zone.mjs'
+import { isSoldOut, soldOutEdition, availabilityDate } from '../lib/availability.mjs'
 
 /* ------------------------------------------------------------------ *
  * Freshness — the flagship
@@ -71,6 +72,23 @@ export function stalenessBanner (state) {
     type: 'warning',
     title: 'Some details on this page are past their review date',
     body: `We last checked this ${state.monthsOverdue ? `${f.pluralize(state.monthsOverdue, 'month')} ` : ''}after the date we set to re-check it, so treat the dated figures below as a starting point rather than current fact. The permanent detail — how the event works, what it is like, who it suits — is unaffected.`,
+  })
+}
+
+/**
+ * Rendered above the content of an edition the operator has declared sold out.
+ *
+ * The dates and the published price band stay on the page as the record of the season; what goes is
+ * the impression that a ticket can still be bought. The statement is dated and linked because it is
+ * the operator's, not ours.
+ */
+export function soldOutBanner (edition) {
+  if (!isSoldOut(edition)) return raw('')
+  const A = edition.availability
+  return callout({
+    type: 'warning',
+    title: `Every ${edition.year} date is sold out`,
+    body: `${A.note} The dates and published prices on this page are the record of the season, not an offer. Read on the operator's own page on ${availabilityDate(A.asOf)}: [official page](${A.sourceUrl}).`,
   })
 }
 
@@ -208,6 +226,7 @@ export function pricingMeta (pricing) {
 }
 
 export function eventCard (event, state) {
+  const soldOut = soldOutEdition(event)
   return card({
     href: event.url,
     eyebrow: `${categoryLabel(event.category)}${event.parkName ? ` · ${event.parkName}` : event.resortName ? ` · ${event.resortName}` : ''}`,
@@ -215,6 +234,7 @@ export function eventCard (event, state) {
     summary: event.summary,
     badges: [
       state && state.confidence ? { label: state.confidenceLabel, tone: `conf-${state.confidence}` } : null,
+      soldOut ? { label: `${soldOut.year} sold out`, tone: 'closed' } : null,
       event.pricing && event.pricing.model === 'included' ? { label: 'With eligible admission', tone: 'good' } : null,
     ].filter(Boolean),
     meta: [
@@ -278,7 +298,7 @@ export function editionList (editions, { eventUrl } = {}) {
         <li class="editions__item">
           <div class="editions__head">
             <h3>${e.year}</h3>
-            ${pill(f.titleize(e.status || 'expected'), EDITION_TONE[e.status] || '')}
+            ${pill(isSoldOut(e) ? 'Sold out' : f.titleize(e.status || 'expected'), isSoldOut(e) ? 'closed' : EDITION_TONE[e.status] || '')}
           </div>
           ${e.dates ? html`<p class="editions__dates">${e.dates}</p>` : html`<p class="editions__dates editions__dates--none">${e.status === 'past' ? 'Exact dates not recorded here.' : 'Dates not announced.'}</p>`}
           <ul class="editions__meta">

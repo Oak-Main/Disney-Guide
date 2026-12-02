@@ -24,7 +24,8 @@ import { loadData, resolveTargets, operatorDir, urls, foodTrackerOrder, ROOT, DI
 import { paletteCss, chromeCss } from './lib/palette.mjs'
 import { faviconSvg, iconPngs } from './lib/icons.mjs'
 import { loadSeasonal, assertIntegrity, MONTHS } from './lib/seasonal-data.mjs'
-import { BUILD_MONTH } from './lib/staleness.mjs'
+import { BUILD_MONTH, BUILD_DATE } from './lib/staleness.mjs'
+import { isSoldOut } from './lib/availability.mjs'
 import { buildAsOf } from './lib/closure-window.mjs'
 import { plain, truncate } from './lib/html.mjs'
 import { renderParkMap } from './lib/map.mjs'
@@ -200,8 +201,12 @@ function buildSearchIndex (data, seasonal) {
     push(event.name, event.url, `${event.parkInfo ? event.parkInfo.name : 'Seasonal'} · Event`,
       `${event.category} ${event.season} ${plain(event.summary)}`)
     for (const edition of event.editions) {
-      push(`${event.shortName || event.name} ${edition.year}`, edition.url, 'Event edition',
-        `${edition.status} dates prices ${edition.year}`)
+      // The search UI renders only the title and this context line, so a sold-out edition has to say
+      // so here — its page's own keywords would otherwise still introduce it as "announced".
+      const soldOut = isSoldOut(edition)
+      push(`${event.shortName || event.name} ${edition.year}`, edition.url,
+        soldOut ? 'Event edition · Sold out' : 'Event edition',
+        soldOut ? `sold out ${edition.year} all dates sold out published prices` : `${edition.status} dates prices ${edition.year}`)
     }
   }
   for (const m of MONTHS) {
@@ -225,7 +230,9 @@ function buildSearchIndex (data, seasonal) {
   push('Editorial policy', urls.editorial(), 'Site', 'editorial policy ai disclosure')
   push('Privacy policy', urls.privacy(), 'Site', 'privacy cookies ccpa gdpr')
 
-  return { generated: '2026-07-01', count: items.length, items }
+  // The stamp moves with the edition constant rather than the clock, for the same reason BUILD_MONTH
+  // does: two runs of one commit must produce one file. A literal here claimed July in a December build.
+  return { generated: BUILD_DATE, count: items.length, items }
 }
 
 /* ------------------------------------------------------------------ *
@@ -767,9 +774,14 @@ async function buildOperator (operator) {
   const staleUrls = new Set()
   const lastmodByUrl = new Map()
   for (const entity of [...seasonal.events, ...seasonal.months, ...seasonal.holidays, ...seasonal.prices, ...seasonal.closures]) {
-    if (entity.staleness.state === 'stale') staleUrls.add(entity.url)
-    const verified = entity.freshness && entity.freshness.verified
-    if (verified && MONTH_RE.test(verified)) lastmodByUrl.set(entity.url, verified)
+    // A page owes the same demotion, and earns the same lastmod, as the freshness block it renders
+    // its banner from. An edition carries its own block, so it is tracked alongside its pattern page:
+    // otherwise a finished season's edition page sat at 0.6 above its own demoted pattern page.
+    for (const page of [entity, ...(entity.editions || [])]) {
+      if (page.staleness.state === 'stale') staleUrls.add(page.url)
+      const verified = page.freshness && page.freshness.verified
+      if (verified && MONTH_RE.test(verified)) lastmodByUrl.set(page.url, verified)
+    }
   }
 
   const seen = new Set()

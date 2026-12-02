@@ -5,16 +5,16 @@
   "titleTail": ": Both Resorts, Tickets & Extras",
   "h1": "Universal at Christmas: what runs on each coast, and the ten days worth booking",
   "description": "Holiday overlays at Universal Orlando and Universal Studios Hollywood: what regular admission includes, the optional paid Holiday Tour, and when to go.",
-  "summary": "Universal Orlando has confirmed its 2026 holiday season, with park entertainment included with admission and an optional paid Holiday Tour. Hollywood’s 2026 holiday event guide gives only a November–December window, so its exact dates still need confirmation. See the Orlando event guide for its confirmed dates.",
+  "summary": "Both resorts have confirmed 2026–27 holiday dates: Universal Orlando November 14, 2026 – January 3, 2027, and Universal Studios Hollywood daily November 21, 2026 – January 3, 2027. Park entertainment is included with admission at both; Orlando also sells an optional Holiday Tour.",
   "typicalWindow": {
-    "startsAround": "the middle of November in Orlando, late November or early December in Hollywood",
-    "endsAround": "early January in Orlando; Hollywood's exact end varies by year"
+    "startsAround": "the middle of November in Orlando, the third week of November in Hollywood",
+    "endsAround": "early January at both resorts"
   },
   "sections": [
     {
       "heading": "The short answer",
       "body": [
-        "Consider the first ten days of December once your chosen park has published its holiday dates. Crowds and prices often rise toward the end of the month, while Hollywood's exact 2026 holiday dates remain unannounced.",
+        "Consider the first ten days of December once your chosen park has published its holiday dates. Crowds and prices often rise toward the end of the month; Hollywood's program runs daily from November 21, 2026 through January 3, 2027.",
         "There is no hard-ticket Christmas party at Universal. The core parades, shows, castle projection and seasonal decoration run with regular park admission at the relevant park. Universal Orlando's optional 2026 Holiday Tour runs on select dates during its confirmed holiday season, starts at $69.99 plus tax, and requires separate same-day two-park, park-to-park admission to Universal Studios Florida and Islands of Adventure. Check our Orlando event page for its exact dates.",
         "Universal Orlando has historically offered ticketed New Year's Eve experiences as another separate purchase. Check the current year's official program before planning around one."
       ]
@@ -49,7 +49,7 @@
       "body": [
         "No separately ticketed Christmas party has been announced at either resort. Core park holiday entertainment is included with admission to the relevant park. Orlando's Holiday Tour is one optional paid add-on; seasonal food, drinks, merchandise and other offered upgrades also cost extra.",
         "No snow-globe weather either. Orlando in December runs low 70s afternoons and the Los Angeles valley runs high 60s, so the holiday content is being delivered in mild weather at both resorts. That is pleasant and it is not what the marketing photography suggests.",
-        "Holiday overlays have historically ended in early January, but exact dates vary. Orlando's current end is confirmed in its event guide; Hollywood's has not been announced. Check the current calendar before planning a January trip around holiday content."
+        "Holiday overlays have historically ended in early January, but exact dates vary. Both 2026–27 seasons end January 3, 2027, per Universal's announcements. Check the current calendar before planning a January trip around holiday content."
       ]
     }
   ],
@@ -66,7 +66,7 @@
       "events": [
         "grinchmas-at-universal-hollywood"
       ],
-      "note": "Universal Studios Hollywood's 2026 event guide lists Grinchmas and the Wizarding World castle projection show in a November–December window but has not published exact start or end dates. Both are regular-admission offerings in the published program. Earlier seasons have extended into early January; verify this year's dates before planning a January visit. The park is compact and performance times should shape the day."
+      "note": "Universal Studios Hollywood's holidays run daily from November 21, 2026 through January 3, 2027, included with theme park admission: Grinchmas in Universal Plaza, Christmas in The Wizarding World of Harry Potter with its castle nighttime show, and — new for 2026 — Illumination's Merry Minions in Minion Land and holiday décor in SUPER NINTENDO WORLD (Universal's announcements of October 8 and November 18, 2026). The park is compact and performance times should shape the day."
     }
   },
   "crossLinks": [
@@ -107,7 +107,7 @@
     },
     {
       "q": "When is the cheapest time to see the holiday content?",
-      "a": "Early December is often a lower-cost holiday window than Christmas week, once the program has begun. Check Hollywood's as-yet-unannounced 2026 dates and both resorts' date-specific tickets before booking; Orlando's hotel, admission and Express prices can all rise later in the month."
+      "a": "Early December is often a lower-cost holiday window than Christmas week, once the program has begun; Hollywood's begins November 21, 2026. Check both resorts' date-specific tickets before booking; Orlando's hotel, admission and Express prices can all rise later in the month."
     },
     {
       "q": "How bad is the fortnight after Christmas, honestly?",
@@ -119,7 +119,7 @@
     },
     {
       "q": "When does the holiday content start and finish?",
-      "a": "Universal Orlando’s 2026 dates are confirmed on our Orlando holiday event page and Universal’s official calendar. Universal Studios Hollywood’s 2026 event guide currently identifies the holiday period only as November–December, without exact dates. Confirm Hollywood dates on its official calendar before booking around Grinchmas."
+      "a": "Universal Orlando’s 2026 dates are confirmed on our Orlando holiday event page and Universal’s official calendar. Universal Studios Hollywood’s 2026–27 holidays run daily November 21, 2026 – January 3, 2027, per Universal's announcement of October 8, 2026, so a Grinchmas visit can be booked around those dates with confidence."
     },
     {
       "q": "Do I need Express Pass in December?",
@@ -127,10 +127,10 @@
     }
   ],
   "freshness": {
-    "verified": "2026-09",
-    "confidence": "expected",
-    "sourceNote": "Mixed status: Orlando dates and program confirmed by https://media.universalparksusa.com/press-releases/universal-orlando-resort-holidays-2026-080626/; Hollywood’s official 2026 event guide gives only a November–December window (https://www.universalstudioshollywood.com/tridiondata/ush/en/us/files/documents/2026-event-guide.pdf). Page-level confidence remains expected because Hollywood exact dates are not announced.",
-    "reviewBy": "2026-11",
+    "verified": "2026-12",
+    "confidence": "confirmed",
+    "sourceNote": "Orlando dates and program per Universal's release of August 6, 2026: https://media.universalparksusa.com/press-releases/universal-orlando-resort-holidays-2026-080626/ Hollywood dates per Universal's releases of October 8 and November 18, 2026 (daily November 21, 2026 – January 3, 2027): https://media.universalparksusa.com/press-releases/universal-studios-hollywood-dazzles-with-festive-decor-and-experiences-as-the-theme-park-celebrates-the-holidays-with-grinchmas-illuminations-merry-minions/ Both re-read December 2, 2026.",
+    "reviewBy": "2027-03",
     "cycle": "annual"
   }
 }

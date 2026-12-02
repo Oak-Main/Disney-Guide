@@ -15,14 +15,14 @@
       "heading": "The short answer",
       "body": [
         "For the 2026–27 Anaheim season, Disney confirms Holidays at the Disneyland Resort from November 13 through January 6. Book November 13 or later for the advertised holiday program and check the daily calendar for showtimes and ride operations.",
-        "For 2026–27, Mickey’s Very Merry Christmas Party has 25 select Magic Kingdom nights November 8–December 22, priced $189–$229 plus tax. Disney Jollywood Nights has 15 Hollywood Studios nights November 7–January 5, priced $169–$199 plus tax. EPCOT Festival of the Holidays runs November 27–December 30 with valid park admission.",
+        "For 2026–27, Mickey’s Very Merry Christmas Party has 25 select Magic Kingdom nights November 8–December 22, priced $189–$229 plus tax. Disney Jollywood Nights has 15 Hollywood Studios nights November 7–January 5, priced $169–$199 plus tax. EPCOT Festival of the Holidays runs November 27–December 30 with valid park admission. Every 2026 Very Merry date has sold out, Disney says; Jollywood tickets are still sold.",
         "The Disneyland Resort holiday program is included with regular park admission and a same-day reservation. It includes “it’s a small world” Holiday, Haunted Mansion Holiday, the two Cars Land overlays, A Christmas Fantasy Parade, holiday fireworks, World of Color – Season of Light and Disney Festival of Holidays. Festival food costs extra."
       ]
     },
     {
       "heading": "What the paid nights cost, and what they replace",
       "body": [
-        "The two 2026–27 Walt Disney World party schedules differ: Very Merry has 25 select nights November 8–December 22 at Magic Kingdom; Jollywood has 15 select nights November 7–January 5 at Hollywood Studios. Tickets cost $189–$229 and $169–$199, respectively, plus tax.",
+        "The two 2026–27 Walt Disney World party schedules differ: Very Merry has 25 select nights November 8–December 22 at Magic Kingdom; Jollywood has 15 select nights November 7–January 5 at Hollywood Studios. Published tickets were $189–$229 and $169–$199, respectively, plus tax. Every 2026 Very Merry date has since sold out, so Jollywood is the only one of the two a ticket can still be bought for.",
         "A valid party ticket admits guests early without a separate day ticket or park reservation: 4 p.m. for Very Merry and 5:30 p.m. for Jollywood. Both parties are separately ticketed; food and drink terms differ.",
         "Very Merry is the family purchase: a parade, a fireworks show, complimentary hot chocolate and cookies, and party-advertised ride versions such as holiday Space Mountain, Tomorrowland Speedway and Mad Tea Party. Jingle Cruise is also available during ordinary Magic Kingdom hours; do not assume the other named ride versions run then. Jollywood Nights is the adult purchase: it runs fewer nights, prices slightly lower, and trades the parade for lounge shows and a food-and-drink offering that is priced separately on top of the ticket.",
         "Very Merry ends December 22. Jollywood has no dates December 24–January 2, then returns January 3 and 5. If you are traveling over Christmas week, check the exact date list before expecting a hard-ticket party."
@@ -47,7 +47,7 @@
     {
       "heading": "Booking order and sell-out risk",
       "body": [
-        "Book in this order: the party night first, the hotel second, the flights third. Very Merry and Jollywood Nights tickets have historically gone on sale in the summer for the following winter, with an annual passholder and Disney Vacation Club presale ahead of general sale. December weekend nights sell out; November midweek nights rarely do.",
+        "Book in this order: the party night first, the hotel second, the flights third. Very Merry and Jollywood Nights tickets have historically gone on sale in the summer for the following winter, with an annual passholder and Disney Vacation Club presale ahead of general sale. December weekend nights sell out first and November midweek nights rarely do; in 2026 every night had sold out by December 2, Disney's event page says.",
         "Candlelight Processional dining packages at EPCOT sell out further ahead than the party tickets do, particularly for the narrator names that draw a crowd. If a specific narrator is the point of the trip, that booking drives your dates.",
         "Disney has published the 2026–27 Walt Disney World party, EPCOT festival and resort-wide holiday dates. Confirm ticket availability and daily entertainment on each official event page before booking."
       ]
@@ -69,7 +69,7 @@
         "disney-jollywood-nights",
         "epcot-festival-of-the-holidays"
       ],
-      "note": "The official 2026–27 Walt Disney World holiday season runs November 13–January 6. Very Merry: 25 select nights November 8–December 22, $189–$229 plus tax, ticket entry 4 p.m. Jollywood: 15 select nights November 7–January 5, $169–$199 plus tax, ticket entry 5:30 p.m. EPCOT Festival of the Holidays: November 27–December 30, included with valid EPCOT admission. No party dates are listed December 24–January 2; Jollywood returns January 3 and 5."
+      "note": "The official 2026–27 Walt Disney World holiday season runs November 13–January 6. Very Merry: 25 select nights November 8–December 22, published tickets $189–$229 plus tax, ticket entry 4 p.m.; all 2026 dates sold out (Disney's event page, read December 2, 2026). Jollywood: 15 select nights November 7–January 5, $169–$199 plus tax, ticket entry 5:30 p.m. EPCOT Festival of the Holidays: November 27–December 30, included with valid EPCOT admission. No party dates are listed December 24–January 2; Jollywood returns January 3 and 5."
     },
     "disneyland": {
       "verdict": "One of the strongest holiday programs included with regular park admission. A valid ticket and same-day reservation are still required; no separate holiday party ticket is needed.",
@@ -122,7 +122,7 @@
     },
     {
       "q": "Very Merry or Jollywood Nights?",
-      "a": "Very Merry runs 25 select Magic Kingdom nights November 8–December 22, 2026, at $189–$229 plus tax, with parade and fireworks. Jollywood runs 15 select Hollywood Studios nights November 7–January 5 at $169–$199 plus tax, with event entertainment, characters and PhotoPass downloads; specialty food and drinks cost extra. Choose by your dates and priorities."
+      "a": "Very Merry ran 25 select Magic Kingdom nights November 8–December 22, 2026, at published prices of $189–$229 plus tax, with parade and fireworks; every 2026 date is sold out. Jollywood runs 15 select Hollywood Studios nights November 7–January 5 at $169–$199 plus tax, with event entertainment, characters and PhotoPass downloads; specialty food and drinks cost extra. Choose by your dates and priorities."
     },
     {
       "q": "Is the Candlelight Processional worth a dining package?",
@@ -134,10 +134,10 @@
     }
   ],
   "freshness": {
-    "verified": "2026-09",
+    "verified": "2026-12",
     "confidence": "confirmed",
-    "sourceNote": "Disneyland 2026–27 holiday dates checked September 26 against its official event page. Walt Disney World resort season, Very Merry, Jollywood and EPCOT Festival dates/prices checked against https://disneyworld.disney.go.com/en_CA/events-tours/holidays/ https://disneyworld.disney.go.com/events-tours/magic-kingdom/mickeys-very-merry-christmas-party/ https://disneyworld.disney.go.com/en_CA/events-tours/hollywood-studios/jollywood-nights/ https://disneyworld.disney.go.com/en_CA/events-tours/epcot/holiday-festival/ Disneyland source page: https://disneyland.disney.go.com/events-tours/holidays-at-the-disneyland-resort/ Earlier Nov 18 start corrected to Nov 13 in Disney Parks Blog: https://disneyparksblog.com/dlr/disneyland-resort-2026-calendar-events-and-offers/",
-    "reviewBy": "2026-11",
+    "sourceNote": "Both resorts' 2026–27 dates and the EPCOT festival re-checked December 2, 2026 against their official pages; Disneyland's were first checked September 26 against its official event page. Walt Disney World resort season, Very Merry, Jollywood and EPCOT Festival dates/prices checked against https://disneyworld.disney.go.com/en_CA/events-tours/holidays/ https://disneyworld.disney.go.com/events-tours/magic-kingdom/mickeys-very-merry-christmas-party/ https://disneyworld.disney.go.com/en_CA/events-tours/hollywood-studios/jollywood-nights/ https://disneyworld.disney.go.com/en_CA/events-tours/epcot/holiday-festival/ Disneyland source page: https://disneyland.disney.go.com/events-tours/holidays-at-the-disneyland-resort/ Earlier Nov 18 start corrected to Nov 13 in Disney Parks Blog: https://disneyparksblog.com/dlr/disneyland-resort-2026-calendar-events-and-offers/ Very Merry sold out: https://disneyworld.disney.go.com/events-tours/magic-kingdom/mickeys-very-merry-christmas-party/",
+    "reviewBy": "2027-03",
     "cycle": "annual"
   }
 }

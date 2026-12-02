@@ -205,13 +205,41 @@ The **pattern page** is canonical. Editions are subordinate and optional.
       "nights": 38,
       "priceRangeUsd": [129, 229],
       "changes": ["What is different this year"],
-      "freshness": { … }                      // editions carry their OWN freshness block
+      "availability": { … }                     // optional; see below. Only when every date is sold out.
+      "freshness": { … }                        // editions carry their OWN freshness block
     }
   ],
 
   "freshness": { … }
 }
 ```
+
+### Edition availability — when the operator has sold the season out
+
+An operator can sell out a whole season while the edition is still `announced`, with its dates and
+its published price band intact. A page that keeps those facts, its "buy it" verdict and its ticket
+link is then telling a reader to buy something that cannot be bought — so availability is a dated,
+sourced fact on the edition, not a sentence someone remembers to edit:
+
+```jsonc
+"availability": {
+  "status": "sold-out",                         // the only value the contract defines
+  "asOf": "2026-12-02",                         // the calendar day the operator's statement was read
+  "sourceUrl": "https://…",                     // the https page it was read on
+  "note": "What the operator said, 30–240 chars — this is printed on the page."
+}
+```
+
+What it changes, with nothing else edited: the pattern page and the edition page carry a warning
+banner (`Every 2026 date is sold out`) quoting the note, the date and the link; the event card wears a
+`2026 sold out` badge; the edition list says `Sold out` instead of `Announced`; the ticket box is
+withheld from the event page; and no `offers` block is published in the structured data, stale or
+not. The dates and the price band stay on the page as the record of the season — the edition page
+relabels the price as the *published* price and its `titleTail` must say "sold out" so the search
+snippet does not introduce the season as still running.
+
+The rule lives in `src/lib/availability.mjs` (`availabilityProblems`) so the validator and the tests
+enforce the same thing.
 
 **Validator rules**
 
@@ -225,6 +253,11 @@ The **pattern page** is canonical. Editions are subordinate and optional.
   error regardless of confidence — prices vary by night everywhere on this site.
 - `editions[].status: "announced"` requires the edition's own `freshness.confidence === "confirmed"`.
 - `editions[].dates` is forbidden unless `status === "announced"`.
+- `editions[].availability` is only permitted on an `announced` edition whose own
+  `freshness.confidence` is `confirmed`; `status` must be from the contract's list, `asOf` a real
+  calendar day no later than the build date and no later than the month the edition was `verified`
+  (otherwise the ribbon reads "Checked September" beside a December observation), `sourceUrl` https,
+  `note` 30–240 chars, and a sold-out edition's `titleTail` must say "sold out".
 - `whatYouDont` may not be empty. A page that only lists upsides is marketing.
 
 ---

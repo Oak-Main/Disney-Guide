@@ -9,8 +9,8 @@
   "summary": "A costly party whose value depends on what you want: seasonal decorations and Jingle Cruise are available during ordinary park hours, while Disney lists holiday Space Mountain, Tomorrowland Speedway and Mad Tea Party among its party attractions alongside the parade, fireworks and character meets.",
   "h1": "Mickey's Very Merry Christmas Party: what it is and whether it's worth it",
   "title": "Mickey's Very Merry Christmas Party",
-  "titleTail": ": Starts Nov 8",
-  "description": "2026 Magic Kingdom Christmas party: 25 select nights November 8–December 22, 7 p.m.–midnight, with entry from 4 p.m. Tickets cost $189–$229 plus tax.",
+  "titleTail": ": 2026 Sold Out",
+  "description": "Every 2026 Mickey's Very Merry Christmas Party date is sold out. The record of the season: 25 select nights November 8–December 22, 7 p.m.–midnight, with entry from 4 p.m. and published tickets of $189–$229 plus tax.",
   "typicalWindow": {
     "startsAround": "early November",
     "endsAround": "shortly before Christmas",
@@ -40,7 +40,7 @@
     "priciestNights": "The Friday and weekend nights in the final two weeks before Christmas",
     "notes": [
       "Tax is additional.",
-      "The 2026 published price band is $189–$229 plus tax; prices vary by event night.",
+      "The 2026 published price band was $189–$229 plus tax, varying by event night. Disney has since announced that all 2026 dates sold out, so no ticket can be bought for any remaining night.",
       "Disney lists a $10 discount per ticket for children ages 3–9; guests under 3 do not need a ticket.",
       "Eligible Annual Passholders and DVC members can save $10 on select 2026 nights November 8–20 and November 29–December 3."
     ]
@@ -65,7 +65,7 @@
     "The nights people want — the two weeks before Christmas — sell out first and are also the nights when Magic Kingdom is at its most crowded before the party even starts, so your 16:00 head start is worth much less."
   ],
   "verdict": {
-    "short": "Buy it if the parade, fireworks, characters or party ride versions are the point of the trip. Seasonal décor and Jingle Cruise alone do not require the party ticket; the event's price floor is high.",
+    "short": "Worth it if the parade, fireworks, characters or party ride versions are the point of the trip. Every 2026 date is sold out, so this is the case for 2027. Décor and Jingle Cruise need no ticket.",
     "worthItIf": [
       "You want Santa and the holiday-costumed characters specifically, and you understand that this is the only reliable way to get them at Magic Kingdom.",
       "You are traveling in early November and want the holiday park at the bottom of the price band, before the pre-Christmas crowd arrives.",
@@ -88,7 +88,7 @@
       "body": [
         "Before you compare party nights, compare the event against an ordinary park-admission evening. General decorations and Jingle Cruise are available outside the party, but specific entertainment and attraction versions differ by date; check Disney's calendar rather than assuming every holiday feature is available by day.",
         "The ticket adds a parade, fireworks, a stage show, snacks, exclusive character meets and advertised ride versions such as holiday Space Mountain and Tomorrowland Speedway. If those offerings are not priorities for your group, consider a regular admission day instead.",
-        "The test that settles it: name the one thing at the party you would be disappointed to miss. If the answer is Santa, or the parade in the snow, buy the ticket. If the answer is the atmosphere, you already have it.",
+        "The test that settles it: name the one thing at the party you would be disappointed to miss. If the answer is Santa, or the parade in the snow, the ticket is worth it. If the answer is the atmosphere, you already have it.",
         "One genuine cost nobody accounts for: on party nights the park closes to day guests at 18:00, so if Magic Kingdom is on your itinerary that day without a party ticket, you lose the evening entirely. Check the party calendar before you assign parks to days, not after."
       ]
     },
@@ -125,7 +125,7 @@
         "The value end of this calendar is the opening week in early November, and it is a better night than its reputation suggests. The park is already fully decorated by the first party — Disney turns the Halloween layer over to the holiday layer in a matter of days — so the earliest party gets identical content at the bottom of the band with the smallest crowd of the run.",
         "Sunday and Monday nights hold up through the first half of the season. By the last two weeks, every night is expensive and every night sells hard, so the choice at that point is about your itinerary rather than about value.",
         "Avoid stacking the party against a Candlelight Processional evening at EPCOT or a full day at Hollywood Studios. The party's payoff is between 21:00 and midnight, and it does not survive being the second half of an already long day.",
-        "Buy early if your dates fall after the first week of December. Those nights sell out, and the party sells out earlier than most people expect because the season is short."
+        "For 2027, buy early if your dates fall after the first week of December. Every 2026 date sold out, and the late nights go first because the season is short."
       ]
     }
   ],
@@ -152,7 +152,7 @@
     },
     {
       "q": "What are the confirmed 2026 party dates?",
-      "a": "Disney lists 25 select nights from November 8 through December 22, 2026: November 8, 9, 12, 13, 15, 17, 19, 20, 24, 25, 27, 29 and December 1, 3, 4, 6, 8, 10, 11, 13, 15, 17, 18, 20, 22. Party hours are 7 p.m.–midnight; a valid party ticket admits you from 4 p.m. without a separate day ticket or park reservation."
+      "a": "Disney lists 25 select nights from November 8 through December 22, 2026: November 8, 9, 12, 13, 15, 17, 19, 20, 24, 25, 27, 29 and December 1, 3, 4, 6, 8, 10, 11, 13, 15, 17, 18, 20, 22. Party hours are 7 p.m.–midnight; a valid party ticket admits you from 4 p.m. without a separate day ticket or park reservation. Disney's event page states that all 2026 event dates have sold out (read December 2, 2026)."
     },
     {
       "q": "Which is better, this or Mickey's Not-So-Scary Halloween Party?",
@@ -212,13 +212,19 @@
       "dates": "November 8 – December 22, 2026 (select nights)",
       "startDate": "2026-11-08",
       "endDate": "2026-12-22",
+      "availability": {
+        "status": "sold-out",
+        "asOf": "2026-12-02",
+        "sourceUrl": "https://disneyworld.disney.go.com/events-tours/magic-kingdom/mickeys-very-merry-christmas-party/",
+        "note": "Disney's event page states that all 2026 event dates have sold out, and the resort's Holidays page repeats it: this year's offering has sold out, so check back next year for 2027 event dates."
+      },
 
-      "titleTail": ": Starts Nov 8",
+      "titleTail": ": All Dates Sold Out",
       "freshness": {
-        "verified": "2026-09",
+        "verified": "2026-12",
         "confidence": "confirmed",
-        "sourceNote": "2026 dates, complete 25-night list, prices, hours, early entry and attractions checked September 26, 2026 against https://disneyworld.disney.go.com/events-tours/magic-kingdom/mickeys-very-merry-christmas-party/",
-        "reviewBy": "2026-11",
+        "sourceNote": "Dates, the complete 25-night list, hours, early entry and attractions re-checked December 2, 2026 against https://disneyworld.disney.go.com/events-tours/magic-kingdom/mickeys-very-merry-christmas-party/; prices are as published at the September 26, 2026 check. The page now states that all 2026 event dates have sold out.",
+        "reviewBy": "2027-03",
         "cycle": "annual"
       },
       "nights": 25,
@@ -228,8 +234,9 @@
       ],
       "changes": [
         "25 select nights November 8–December 22, 2026; 7 p.m.–midnight with ticket entry from 4 p.m.",
-        "Tickets are $189–$229 plus tax; children ages 3–9 save $10 per ticket.",
-        "Disney confirms Jingle Cruise at Magic Kingdom during the party and ordinary park hours, alongside other party-specific holiday ride versions."
+        "Published tickets were $189–$229 plus tax; children ages 3–9 saved $10 per ticket.",
+        "Disney confirms Jingle Cruise at Magic Kingdom during the party and ordinary park hours, alongside other party-specific holiday ride versions.",
+        "Sold out: Disney's event page states that all 2026 event dates have sold out (read December 2, 2026). The dates and prices here are the record of the season, not an offer."
       ]
     },
     {
@@ -253,10 +260,10 @@
     }
   ],
   "freshness": {
-    "verified": "2026-09",
+    "verified": "2026-12",
     "confidence": "confirmed",
-    "sourceNote": "2026 dates, ticket prices, hours and 25-night list checked September 26, 2026 against https://disneyworld.disney.go.com/events-tours/magic-kingdom/mickeys-very-merry-christmas-party/",
-    "reviewBy": "2026-11",
+    "sourceNote": "Dates, the 25-night list, hours and 4 p.m. entry re-checked December 2, 2026 against https://disneyworld.disney.go.com/events-tours/magic-kingdom/mickeys-very-merry-christmas-party/ (prices are as published at the September 26, 2026 check). The same page now states that all 2026 event dates have sold out, repeated on https://disneyworld.disney.go.com/events-tours/holidays/.",
+    "reviewBy": "2027-03",
     "cycle": "annual"
   }
 }

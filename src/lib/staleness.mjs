@@ -17,7 +17,7 @@ import { humanDate } from './format.mjs'
  * its own output between two runs of the same commit, so a page could go stale in production with no
  * diff, no review, and nothing for the audit to catch.
  */
-export const BUILD_MONTH = '2026-11'
+export const BUILD_MONTH = '2026-12'
 
 /**
  * The calendar day dated closure windows are evaluated against.
@@ -27,7 +27,7 @@ export const BUILD_MONTH = '2026-11'
  * instant the closure tracker and ride-status pages receive. Bump it, then rebuild, when a window
  * should move from scheduled to closed or drop after its last day.
  */
-export const BUILD_DATE = '2026-11-28'
+export const BUILD_DATE = '2026-12-02'
 
 const MONTH_PATTERN = /^\d{4}-(0[1-9]|1[0-2])$/
 

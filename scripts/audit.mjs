@@ -8,9 +8,10 @@
  * Three of these only matter because part of the site expires:
  *
  *   1. Every page carrying a dated claim renders a freshness ribbon.
- *   2. Every page past its review date renders the staleness banner, and the banner and the ribbon
+ *   2. Every page past its review date renders the staleness banner, the banner and the ribbon
  *      agree — they come from one call, so a disagreement means something is rendering the banner
- *      from data rather than from the build month.
+ *      from data rather than from the build month — and a page carrying it that is listed in the
+ *      sitemap is demoted, editions included.
  *   3. No page emits an `Event` JSON-LD node without a `startDate`, and no stale page emits `offers`.
  *      Structured data is what an answer engine quotes back, so it is the last place an unconfirmed
  *      date or an expired price should survive.
@@ -74,9 +75,11 @@ async function auditOperator (slug) {
   // link graph says nothing about another's.
   const titles = new Map()
   const descriptions = new Map()
+  const bannerPages = new Set()
   let totalLinks = 0
   let ribbons = 0
   let banners = 0
+  let soldOuts = 0
   let noindexPages = 0
   let eventNodes = 0
 
@@ -87,6 +90,14 @@ async function auditOperator (slug) {
    * phrase alone flags every page on the site.
    */
   const STALE_BANNER = /Some details on this page are past their review date/
+
+  /**
+   * The sold-out banner, matched by its own title for the same reason. A page carrying it must not
+   * also publish an offer or the ticket box: both would tell a reader to buy what the operator has
+   * said cannot be bought.
+   */
+  const SOLD_OUT_BANNER = /Every \d{4} date is sold out/
+  const EVENT_PAGE = /^\/events\/[^/]+\/$/
 
   /** Sections whose leaf pages make dated claims and therefore owe the reader a provenance strip. */
   const DATED_SECTIONS = ['/events/', '/when-to-go/', '/holidays/', '/prices/', '/closures/']
@@ -150,6 +161,9 @@ async function auditOperator (slug) {
           if (node.offers && STALE_BANNER.test(html)) {
             fail(page, 'stale page still publishes an offers block')
           }
+          if (node.offers && SOLD_OUT_BANNER.test(html)) {
+            fail(page, 'sold-out edition still publishes an offers block')
+          }
         }
       } catch (e) {
         fail(page, `JSON-LD does not parse — ${e.message}`)
@@ -164,10 +178,17 @@ async function auditOperator (slug) {
     if (hasRibbon) ribbons++
     if (hasBanner) {
       banners++
+      bannerPages.add(page)
       // Both come from one staleness() call, so a disagreement means something is rendering the
       // banner from authored data rather than from the build month.
       if (!/freshness--danger|freshness--stale/.test(html)) {
         fail(page, 'staleness banner without a stale ribbon — the two are computed together and must agree')
+      }
+    }
+    if (SOLD_OUT_BANNER.test(html)) {
+      soldOuts++
+      if (EVENT_PAGE.test(page) && /<aside class="affiliate">/.test(html)) {
+        fail(page, 'sold-out event page still renders the ticket box')
       }
     }
 
@@ -266,12 +287,20 @@ async function auditOperator (slug) {
   // A stale page keeps its place in the index but loses its crawl priority; if banners exist and no
   // entry was demoted, the two halves of that rule have come apart.
   const sitemapXml = await readFile(join(DIST, 'sitemap.xml'), 'utf8')
-  const demoted = [...sitemapXml.matchAll(/<priority>([\d.]+)<\/priority>/g)].filter(([, p]) => p === '0.3').length
+  const entries = [...sitemapXml.matchAll(/<url>\s*<loc>([^<]+)<\/loc>([\s\S]*?)<\/url>/g)]
+  const demoted = entries.filter(([, , rest]) => /<priority>0\.3<\/priority>/.test(rest)).length
   if (banners && !demoted) fail('sitemap.xml', `${banners} page(s) carry a staleness banner but none were demoted in the sitemap`)
+  // … and the rule is per page. An edition carries its own freshness block and its own banner, so
+  // it has to be demoted on its own account: a stale edition at 0.6 above its demoted pattern page
+  // is the crawler being told the expired half of a topic is the half to prefer.
+  const priorityOf = new Map(entries.map(([, loc, rest]) => [new URL(loc).pathname, (rest.match(/<priority>([\d.]+)<\/priority>/) || [])[1] || '']))
+  for (const page of bannerPages) {
+    if (priorityOf.has(page) && priorityOf.get(page) !== '0.3') fail('sitemap.xml', `${page} carries a staleness banner but is listed at priority ${priorityOf.get(page)}`)
+  }
 
   console.log(`
     ${slug} — ${htmlFiles.length} pages · ${totalLinks} internal links · ${(bytes / 1024 / 1024).toFixed(2)} MB
-    ${ribbons} freshness ribbons · ${banners} staleness banner${banners === 1 ? '' : 's'} · ${demoted} sitemap demotion${demoted === 1 ? '' : 's'} · ${eventNodes} Event JSON-LD node${eventNodes === 1 ? '' : 's'}`)
+    ${ribbons} freshness ribbons · ${banners} staleness banner${banners === 1 ? '' : 's'}${soldOuts ? ` · ${soldOuts} sold-out banner${soldOuts === 1 ? '' : 's'}` : ''} · ${demoted} sitemap demotion${demoted === 1 ? '' : 's'} · ${eventNodes} Event JSON-LD node${eventNodes === 1 ? '' : 's'}`)
 
 }
 

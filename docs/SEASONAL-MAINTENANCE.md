@@ -64,6 +64,31 @@ and `dates` on anything other than an announced edition fails. Only then does th
 `Event` node with `startDate` — until then it publishes as an `Article` about a recurring event,
 which is what it honestly is.
 
+### Marking an edition sold out
+
+Re-verifying an announced hard-ticket edition means reading the operator's page for *availability*,
+not only for dates and prices. Disney World's 2026 Very Merry Christmas Party sold out every date
+while its dates and price band stayed published, and the page kept its "buy it" verdict and ticket
+box — the error survived two November builds because nothing in the data could say so. When the
+operator says the season is gone, record it on the edition:
+
+```jsonc
+"availability": {
+  "status": "sold-out",
+  "asOf": "2026-12-02",                  // the day the statement was read
+  "sourceUrl": "https://disneyworld.disney.go.com/…",
+  "note": "Disney's event page states that all 2026 event dates have sold out."
+}
+```
+
+Move the edition's `freshness.verified` to the month of `asOf` — the validator requires it, because
+the ribbon beside the banner would otherwise claim an older check — and make the edition's
+`titleTail` say "sold out". The banner, the card badge, the withheld ticket box and the withheld
+`offers` block all follow from the block; `scripts/audit.mjs` fails if a sold-out page still renders
+the ticket box or an offer. The pattern page's prose (`verdict`, the pricing note, the FAQ) is not
+derived from the block and has to be rewritten by hand: `npm run audit:site` counts sold-out
+banners so the two are hard to leave out of step.
+
 ---
 
 ---
