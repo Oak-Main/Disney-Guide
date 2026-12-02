@@ -60,7 +60,7 @@
     {
       "publisher": "Six Flags Magic Mountain Holiday in the Park",
       "url": "https://www.sixflags.com/magicmountain/events/holiday-in-the-park",
-      "retrieved": "2026-11-19"
+      "retrieved": "2026-12-02"
     },
     {
       "publisher": "Visit Santa Clarita",
@@ -76,7 +76,7 @@
   "freshness": {
     "verified": "2026-11",
     "confidence": "confirmed",
-    "sourceNote": "Checked November 18, 2026. The [Magic Mountain calendar](https://www.sixflags.com/magicmountain/events) lists select dates from November 26 through January 3, 2027. The [official event guide](https://www.sixflags.com/magicmountain/events/holiday-in-the-park) lists this year's shows, including Magic of the Holidays, which Six Flags calls brand-new.",
+    "sourceNote": "The [official event guide](https://www.sixflags.com/magicmountain/events/holiday-in-the-park) lists select dates from November 26, 2026, through January 3, 2027, and confirms the New Year's Eve celebration. Check the [Magic Mountain calendar](https://www.sixflags.com/magicmountain/events) for your visit date.",
     "reviewBy": "2026-12",
     "cycle": "annual",
     "showVerifiedDay": true
@@ -120,7 +120,7 @@
     },
     {
       "q": "Is there a New Year's Eve event at Holiday in the Park?",
-      "a": "Six Flags has not posted New Year's Eve details on its Holiday in the Park page as of November 18, 2026. Check the Magic Mountain calendar for December 31 hours."
+      "a": "Yes. Six Flags lists a New Year's Eve celebration with fireworks from 10:30 a.m. on December 31, 2026, to 12:30 a.m. on January 1, 2027, local time."
     }
   ],
   "strategy": [
@@ -143,7 +143,7 @@
       "body": [
         "Check that your chosen day appears on the holiday calendar before making travel plans. Park operating hours and event dates can differ.",
         "The announced window ends January 3, 2027. Choose a listed event day if you plan to visit in January.",
-        "New Year's Eve: as of November 18, Six Flags has not posted New Year's Eve plans on its Holiday in the Park page. Check the park calendar for December 31 hours before you plan a countdown there."
+        "For New Year's Eve, check the park's December 31 hours and entertainment schedule before heading out."
       ]
     },
     {
