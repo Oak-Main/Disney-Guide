@@ -69,15 +69,15 @@
     }
   ],
   "factCheck": {
-    "verified": "2026-11-19",
-    "method": "Checked the park calendar and admission terms against the official Magic Mountain event page. Visit Santa Clarita independently lists the same opening and closing dates.",
-    "notes": "The announced window covers select dates from November 26, 2026 through January 3, 2027. Daily admission, passes and memberships must be valid for the visit. Food, drinks, merchandise and select activities cost extra."
+    "verified": "2026-12-02",
+    "method": "Rechecked the schedule and confirmed the December 31 celebration on the official Magic Mountain event page. The November review checked admission terms and cross-checked the season dates with Visit Santa Clarita.",
+    "notes": "The announced window covers select dates from November 26, 2026 through January 3, 2027. Six Flags confirms a December 31 celebration with fireworks. Daily admission, passes and memberships must be valid for the visit. Food, drinks, merchandise and select activities cost extra."
   },
   "freshness": {
-    "verified": "2026-11",
+    "verified": "2026-12",
     "confidence": "confirmed",
     "sourceNote": "The [official event guide](https://www.sixflags.com/magicmountain/events/holiday-in-the-park) lists select dates from November 26, 2026, through January 3, 2027, and confirms the New Year's Eve celebration. Check the [Magic Mountain calendar](https://www.sixflags.com/magicmountain/events) for your visit date.",
-    "reviewBy": "2026-12",
+    "reviewBy": "2027-01",
     "cycle": "annual",
     "showVerifiedDay": true
   },
