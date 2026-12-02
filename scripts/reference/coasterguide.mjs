@@ -246,8 +246,11 @@ export const SNACK_PRICES = []
  * haunt and gets an enormous amount of search. Its dates, mazes and prices change every year, so
  * one canonical owner, under data/coasterguide/seasonal/.
  */
-// Evergreen travel and queue advice may link to the canonical event page; event details stay there.
-export const SEASONAL_REFERENCES = { 'fright fest': '/events/fright-fest-magic-mountain/' }
+// Evergreen advice may link to canonical event pages. Event details stay there.
+export const SEASONAL_REFERENCES = {
+  'fright fest': '/events/fright-fest-magic-mountain/',
+  'holiday in the park at magic mountain guide': '/events/holiday-in-the-park-magic-mountain/',
+}
 
 export const SEASONAL = [
   "knott's scary farm", 'knotts scary farm', 'scary farm',
