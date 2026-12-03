@@ -99,7 +99,7 @@
       "name": "Indoor attractions and shade",
       "winner": "usf",
       "cells": {
-        "usf": "Substantially more indoor square footage. The screen rides are all in buildings, Diagon Alley's interiors absorb a lot of people, and the Horror Make-Up Show is 25 air-conditioned minutes on a published schedule in a theatre that almost never fills.",
+        "usf": "Substantially more indoor square footage. The screen rides are all in buildings, Diagon Alley's interiors absorb a lot of people.",
         "ioa": "Exposed. Marvel Super Hero Island has no shade worth the name, Toon Lagoon is open, and the coasters that stop for lightning are all outdoor. The Lost Continent's stone colonnades and Seuss Landing are the reliable cool corners."
       },
       "note": "Central Florida gets a thunderstorm on most summer afternoons. Islands of Adventure loses more of its ride list to one than the park across the walkway does."
@@ -108,7 +108,7 @@
       "name": "Live shows",
       "winner": "usf",
       "cells": {
-        "usf": "The stronger bench, and the reason a midday here is survivable. Universal Orlando's Horror Make-Up Show has run since 1990 and is a two-hander about practical effects that is funnier than it needs to be. Most first-time guests walk straight past the door.",
+        "usf": "The Bourne Stuntacular is a seated show in Hollywood. Check the Universal Orlando app for the day’s entertainment schedule.",
         "ioa": "Thin. The Lost Continent has had no show attraction since 2018 and no ride since Poseidon's Fury closed permanently in 2023, which leaves the island with a talking fountain and a restaurant. Ollivanders and the Hogsmeade street performers are the rest of the park's staged content."
       },
       "note": "Neither park runs a nightly fireworks routine that holds crowds in place, so posted waits at both fall sharply in the last hour rather than staying flat."
@@ -251,7 +251,7 @@
           ],
           [
             "Theatre shows",
-            "Universal Orlando's Horror Make-Up Show, running since 1990, plus The Bourne Stuntacular and Animal Actors on Location",
+            "The Bourne Stuntacular",
             "No theatre show since The Lost Continent's closed in 2018 — Ollivanders and the Hogsmeade street performers are all that is staged"
           ]
         ]
