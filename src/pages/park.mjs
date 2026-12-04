@@ -292,7 +292,7 @@ export function ridesPage (park, data) {
           rows: park.closedAttractions.map((a) => [
             a.hasPage ? html`<a href="${a.url}">${a.name}</a>` : a.retirementSource ? html`<span id="${a.slug}">${a.name}</span>` : a.name,
             a.landInfo ? a.landInfo.name : 'Historical location unverified',
-            a.retirementSource ? html`${a.closedNote} <a href="${a.retirementSource}">Disney’s closure announcement</a>` : a.closedNote || 'Not listed as current in this catalog; check the park for details.',
+            a.retirementSource ? html`${a.closedNote} <a href="${a.retirementSource}">${edition ? 'Universal Orlando’s retirement notice' : 'Disney’s closure announcement'}</a>` : a.closedNote || 'Not listed as current in this catalog; check the park for details.',
           ]),
         })}
       `,

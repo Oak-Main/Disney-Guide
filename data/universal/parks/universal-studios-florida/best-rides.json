@@ -2,8 +2,8 @@
   "park": "universal-studios-florida",
   "criteria": "Ranked on what the attraction does to you between the load and the unload, how much of it is physically built rather than projected onto a screen, and whether it survives a second and fifth go. Posted waits, Express Pass eligibility and single rider availability were kept out of the ordering entirely; where they matter they are argued in the text instead.",
   "intro": [
-    "Universal Studios Florida has nine substantial rides and a great many of them are screens. Any ranking of this park that pretends otherwise is not being straight with you, so the shows, the walkthroughs and the wand medallions are ranked against the rides on identical terms: what is built, what happens to you, and whether you would go back. A make-up demonstration that has run since 1990 gets judged the same way a launch coaster does, and it finishes higher than most of the coasters.",
-    "The other thing shaping this list is screen fatigue, which is a real planning constraint at this park rather than a preference. Transformers, Minion Mayhem, The Simpsons Ride and Fast & Furious are all a moving seat in front of a projection, and doing several in a row degrades every one of them — the third simulator of the morning is worse than the first even when it is the better attraction. That is why the two best things in this park are a coaster in the dark and a stage show, and why several unqueued, unheralded corners of Diagon Alley outrank rides with hour-long boards.",
+    "Universal Studios Florida has nine substantial rides and a great many of them are screens. Any ranking of this park that pretends otherwise is not being straight with you, so the shows, the walkthroughs and the wand medallions are ranked against the rides on identical terms: what is built, what happens to you, and whether you would go back.",
+    "The other thing shaping this list is screen fatigue, which is a real planning constraint at this park rather than a preference. Transformers, Minion Mayhem, The Simpsons Ride and Fast & Furious are all a moving seat in front of a projection, and doing several in a row degrades every one of them — the third simulator of the morning is worse than the first even when it is the better attraction. That is why a coaster in the dark and a stage show rank highly, and why several unqueued, unheralded corners of Diagon Alley outrank rides with hour-long boards.",
     "Hollywood Rip Ride Rockit closed permanently in August 2025 and is excluded from the current ranking."
   ],
   "ranking": [
@@ -39,16 +39,6 @@
     },
     {
       "rank": 4,
-      "slug": "universal-orlandos-horror-make-up-show",
-      "headline": "Twenty-five minutes about practical effects that is funnier than most of the rides and never fills.",
-      "why": [
-        "A host and a make-up artist demonstrate how practical special effects are actually built, taking apart prosthetics on a table in front of you, and the script is loose enough that the pair improvise heavily with each other and with the audience. It has run since 1990 and the performers are good enough that it does not read as a script being delivered for the four thousandth time. Two moments are engineered to make the room jump, and both are then explained.",
-        "It ranks this high because of what it does to your day rather than only what it does in the theatre. This park has a brutal middle afternoon: no shade, screen rides that compound on each other, and queues at their worst. A cool theatre that seats a large number of people, runs on a published schedule and almost never turns anyone away is doing structural work in a way a fourth simulator cannot. It is also, straightforwardly, the funniest thing here. Most first-time guests walk straight past the door."
-      ],
-      "skipIf": "Skip it with a child under about eight who is startled easily; two moments are built to make the room jump."
-    },
-    {
-      "rank": 5,
       "slug": "hogwarts-express-kings-cross-station",
       "headline": "Four minutes each way, a different show in each direction, and the reason to buy park-to-park.",
       "why": [
@@ -58,27 +48,27 @@
       "skipIf": "Skip it if you hold a one-park ticket, because you will not be allowed on regardless of how long you queue."
     },
     {
-      "rank": 6,
+      "rank": 5,
       "slug": "transformers-the-ride-3d",
       "headline": "The best-executed screen ride at the resort, and the one most likely to make you ill.",
       "why": [
         "A motion-base vehicle runs a track through alternating physical sets and enormous 3D screens, with the vehicle's own movement synchronised to the image so precisely that you cannot reliably tell where the built set ends. Four and a half minutes of running combat with no let-up: falls down the sides of buildings, a bridge collapse, fire, robots arriving at close range. Judged purely on execution it is among the two or three best things in this park.",
-        "It sits sixth because it is entirely a screen, entirely fixed, and physically punishing in a way that costs you the rest of your morning if you get the ordering wrong. The outer seats in each row are thrown noticeably harder than the middle, and doing this in the same hour as The Simpsons Ride or Minion Mayhem is the most common self-inflicted injury at this park. Its single rider line is excellent and frequently runs at a quarter of standby, which is the right way to ride it a second time. Minimum height is 40 inches."
+        "It sits fifth because it is entirely a screen, entirely fixed, and physically punishing in a way that costs you the rest of your morning if you get the ordering wrong. The outer seats in each row are thrown noticeably harder than the middle, and doing this in the same hour as The Simpsons Ride or Minion Mayhem is the most common self-inflicted injury at this park. Its single rider line is excellent and frequently runs at a quarter of standby, which is the right way to ride it a second time. Minimum height is 40 inches."
       ],
       "skipIf": "Skip it if simulators are a known problem for you; this is the hardest-throwing screen ride at Universal Orlando."
     },
     {
-      "rank": 7,
+      "rank": 6,
       "slug": "the-bourne-stuntacular",
       "headline": "Live stunt performers handing off to a moving LED wall mid-motion, with no visible seam.",
       "why": [
         "The premise is that the boundary between a live performer and a screen image should be invisible, and for stretches of this show it genuinely is. A performer runs into the wall and a filmed double picks up the motion without a cut; a fight starts on screen and continues in front of it. Add practical stunts, wire work, a motorcycle and concussive pyrotechnics, and it is the most technically accomplished thing staged at Universal Orlando.",
-        "It is eighth because the story is a functional excuse and the effect depends entirely on where you sit. The LED wall is calibrated for a straight-on viewing angle and the illusion visibly fails from the far sides, which means a substantial share of the audience on any given performance is watching a lesser version of the show than the one being described here. Sit in the middle third. It is loud enough that ear defenders are a reasonable call for a child, and the theatre almost never fills."
+        "It is sixth because the story is a functional excuse and the effect depends entirely on where you sit. The LED wall is calibrated for a straight-on viewing angle and the illusion visibly fails from the far sides, which means a substantial share of the audience on any given performance is watching a lesser version of the show than the one being described here. Sit in the middle third. It is loud enough that ear defenders are a reasonable call for a child, and the theatre almost never fills."
       ],
       "skipIf": "Skip it if you cannot get a seat in the middle third; from the sides it is a different and much worse show."
     },
     {
-      "rank": 8,
+      "rank": 7,
       "slug": "knockturn-alley",
       "headline": "A covered, unlit side street with the best window displays in the park and nobody in it.",
       "why": [
@@ -88,17 +78,17 @@
       "skipIf": null
     },
     {
-      "rank": 9,
+      "rank": 8,
       "slug": "the-simpsons-ride",
       "headline": "The best-written attraction in the park and the most reliable way to end your day early.",
       "why": [
         "Eight minutes of properly written comedy with the real voice cast, staged on an eighty-foot dome with motion-base vehicles suspended in front of it. The jokes are about theme parks rather than about the series, which means they land harder on somebody who has spent the morning queueing than on a fan. The queue video is written to the same standard as the ride, which is unusual and worth not scrolling through.",
-        "It sits tenth for one reason: it is the worst motion-sickness offender at Universal Orlando and it is not close. The dome fills your entire peripheral vision while the motion base runs continuously rather than in discrete bursts, which is the specific combination that makes people unwell. There is no single rider line and no stationary seating, so there is no way to take the edge off it. Ride it before you eat, put a show between it and any other simulator, and sit in the back row where you are further from the screen. Minimum height is 40 inches."
+        "It sits eighth for one reason: it is the worst motion-sickness offender at Universal Orlando and it is not close. The dome fills your entire peripheral vision while the motion base runs continuously rather than in discrete bursts, which is the specific combination that makes people unwell. There is no single rider line and no stationary seating, so there is no way to take the edge off it. Ride it before you eat, put a show between it and any other simulator, and sit in the back row where you are further from the screen. Minimum height is 40 inches."
       ],
       "skipIf": "Skip it if you have already ridden Transformers or Minion Mayhem today; the third simulator is the one that gets you."
     },
     {
-      "rank": 10,
+      "rank": 9,
       "slug": "illuminations-villain-con-minion-blast",
       "headline": "A moving-walkway shooting gallery with no height stick, no motion base and a score saved to your ticket.",
       "why": [
@@ -108,7 +98,7 @@
       "skipIf": "Skip it if noise and constant bright light are a problem; there is no quiet stretch and no obvious place to step off."
     },
     {
-      "rank": 11,
+      "rank": 10,
       "slug": "e-t-adventure",
       "headline": "The last opening-day ride still running, with a 34-inch stick and not a single screen in it.",
       "why": [
@@ -118,7 +108,7 @@
       "skipIf": "Skip it if you cannot manage stepping up and swinging a leg over the seat; the boarding is harder than the ride."
     },
     {
-      "rank": 12,
+      "rank": 11,
       "slug": "ollivanders-wand-shop",
       "headline": "Six minutes, free, running all day, and one child per group gets chosen.",
       "why": [
@@ -128,7 +118,7 @@
       "skipIf": "Skip it if you only want to buy a wand; the shop is open to walk into without doing the ceremony."
     },
     {
-      "rank": 13,
+      "rank": 12,
       "slug": "interactive-wand-experiences",
       "headline": "The only thing you can buy here that still works on your next trip.",
       "why": [
@@ -138,7 +128,7 @@
       "skipIf": "Skip it if you are not buying an interactive wand; the standard wands do nothing at all at the medallions."
     },
     {
-      "rank": 14,
+      "rank": 13,
       "slug": "despicable-me-minion-mayhem",
       "headline": "A straightforward 3D simulator, and the only ride here with a real no-motion option.",
       "why": [
@@ -148,7 +138,7 @@
       "skipIf": "Skip the moving seats and ask for stationary seating if you are at all unsure; the film is exactly the same."
     },
     {
-      "rank": 15,
+      "rank": 14,
       "slug": "celestina-warbeck-and-the-banshees",
       "headline": "A wizarding torch singer and three backing vocalists, and the best free thing most guests walk past.",
       "why": [
@@ -158,7 +148,7 @@
       "skipIf": "Skip it in the middle of the afternoon; the square is unshaded and fifteen minutes standing in it costs more than the show gives."
     },
     {
-      "rank": 16,
+      "rank": 15,
       "slug": "cinesational-a-symphonic-spectacular",
       "headline": "Fountains, fire and projection across the lagoon, priced at roughly an hour of your evening.",
       "why": [
@@ -168,7 +158,7 @@
       "skipIf": "Skip it if you have seen it before; the riding window it creates across the rest of the park is worth more than a second viewing."
     },
     {
-      "rank": 17,
+      "rank": 16,
       "slug": "trolls-trollercoaster",
       "headline": "Sixty seconds, 36 inches, and the first roller coaster a great many children will ever ride.",
       "why": [
@@ -193,10 +183,6 @@
     }
   ],
   "underrated": [
-    {
-      "slug": "universal-orlandos-horror-make-up-show",
-      "why": "Dismissed as an old show, which gets it backwards. It is twenty-five minutes of largely improvised comedy about how practical effects are actually built, in a cold theatre that almost never fills, running since 1990. It is funnier than anything else at this resort and most first-time guests never open the door."
-    },
     {
       "slug": "revenge-of-the-mummy",
       "why": "The best ride at Universal Orlando hides behind a New York facade with no visible track, so guests assume it is a dark ride and walk past. It consistently posts the shortest queue among the headliners and has the best single rider line at the resort. The gap between its quality and its reputation is the biggest at either original park."

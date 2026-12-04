@@ -1186,7 +1186,7 @@
       "description": [
         "Celestina Warbeck is a singer mentioned in passing in the books, and Universal built her a full act: a lead performer in a sequinned gown, three backing vocalists called the Banshees, and a set of original songs written in a 1940s big-band style with wizarding lyrics.",
         "It should not work as well as it does. The songs are properly written and properly sung, the arrangements are good, and the performers commit to it completely. Fifteen minutes, several times a day, alternating with the puppet show on the same stage.",
-        "It is the piece of Diagon Alley that most guests walk past because a stage in a square looks like filler. It is the best free entertainment in this park after the Horror Make-Up Show."
+        "It is the piece of Diagon Alley that most guests walk past because a stage in a square looks like filler. It is the best free entertainment in this park."
       ],
       "tips": [
         "Check the times board in Carkitt Market. The two shows alternate on the same stage and the gap between them is longer than you would guess.",
@@ -2010,8 +2010,8 @@
       "land": "hollywood",
       "type": "show",
       "opened": 1990,
-      "status": "open",
-      "closedNote": null,
+      "status": "closed",
+      "closedNote": "The original production is closed. Universal announced December 11, 2026 for Universal Horror Make-Up Show featuring Blumhouse.",
       "heightIn": null,
       "heightNote": null,
       "durationMinutes": 25,
@@ -2027,7 +2027,7 @@
         "speed": 1,
         "loudness": 3,
         "startles": 4,
-        "notes": "The show is comedic for roughly ninety per cent of its length and deliberately shocking for two short moments, one of which involves a prosthetic effect performed live on stage and one of which is a straightforward jump scare. Blood and severed limbs are shown as props and explained as props. Children over about eight generally find it funny; younger ones are startled by the two set pieces rather than upset by the content."
+        "notes": "The original production used staged blood, prosthetics and two brief scares as part of its comedy and live demonstrations."
       },
       "motionSickness": "none",
       "getsWet": "none",
@@ -2044,20 +2044,18 @@
         "assistiveListening": true,
         "signLanguage": false,
         "serviceAnimals": true,
-        "notes": "Level access to a theatre with fixed bench seating and designated wheelchair positions. The show is dialogue-driven and partly ad-libbed, so it is one of the harder attractions here to follow with hearing loss; ask about assistive listening at the door before the house opens."
+        "notes": "The original production used a theatre with level access, fixed bench seating and designated wheelchair positions. Its performance was dialogue-driven and partly ad-libbed."
       },
       "tier": "major",
       "standalonePage": true,
-      "summary": "A twenty-five minute two-hander about practical special effects that has run since 1990, is genuinely funny, and almost never fills.",
+      "summary": "The original 1990 live show about practical horror effects, preserved here as a historical reference.",
       "description": [
-        "The Horror Make-Up Show has been running since the park opened in 1990, which makes it the longest-running attraction here alongside E.T. Adventure. It is a live two-hander: a host and a make-up artist demonstrate practical special-effects techniques from Universal's horror films, with props, prosthetics and a lot of ad-libbing.",
-        "It is a comedy show that happens to be about severed limbs. The script is loose enough that the performers improvise heavily with each other and with the audience, and the pair are usually good enough that it does not feel like a script being read for the four thousandth time. The material about how the effects are actually built is genuinely interesting.",
-        "It runs on a published schedule in a cool theatre that seats a large number of people and almost never fills. In a park where the mid-afternoon is a wall of screens and heat, twenty-five minutes of this is the highest-value use of time available, and most first-time guests walk straight past the door."
+        "The Horror Make-Up Show opened with the park in 1990. A host and a make-up artist demonstrated practical special-effects techniques from Universal's horror films, with props, prosthetics and a lot of ad-libbing.",
+        "It was a comedy show about how practical horror effects were made. The loose script let the two performers improvise with each other and with the audience."
       ],
       "experience": [
-        "The theatre is in the Hollywood boulevard buildings and the queue is short and indoors. Seating is bench-style and unreserved, and the house opens a few minutes before each performance.",
-        "The show alternates between demonstration and comedy. Real prosthetic pieces are shown and explained, a volunteer is sometimes brought up, and there are two moments engineered to make the audience jump — one involving a live prosthetic effect on stage and one a straightforward scare. Everything is explained as a technique rather than played straight.",
-        "It ends earlier than you expect and the pacing never sags. Sitting toward the middle gets you the best view of the make-up table without being close enough to be picked on."
+        "The original show took place in the Hollywood boulevard theatre, with bench seating and an indoor queue.",
+        "The show alternated between demonstrations and comedy. The performers explained prosthetic pieces, sometimes brought up a volunteer and staged two brief scares."
       ],
       "tips": [
         "This is the most underused attraction in the park. Twenty-five minutes, air conditioned, almost never fills, and better than several of the rides.",
@@ -2153,10 +2151,9 @@
         "Sit in the middle third of the theatre. The screen effect is built for a straight-on angle and it visibly fails from the far sides.",
         "The pyrotechnics are felt as much as heard. Consider ear defenders for a noise-sensitive child, and sit further back rather than closer.",
         "The theatre almost never fills. Arriving ten minutes before a performance is enough on all but the busiest days.",
-        "It offers very little to a guest with significant vision loss, since the effect is entirely visual. The Horror Make-Up Show is the better choice in that case.",
-        "Pair it with the Horror Make-Up Show in the same afternoon. Both are cool, both are close together, and together they cover the two worst hours of the day."
+        "It offers very little to a guest with significant vision loss, since the effect is entirely visual."
       ],
-      "bestTime": "Mid-afternoon, back to back with the Horror Make-Up Show a few minutes' walk away.",
+      "bestTime": "Check the Universal Orlando app for performances on your visit.",
       "typicalWait": "No standby queue; arrive 10 minutes before a performance and you will be seated.",
       "faqs": [
         {
@@ -2189,8 +2186,9 @@
       "name": "Animal Actors on Location!",
       "land": "hollywood",
       "type": "show",
-      "status": "open",
-      "closedNote": null,
+      "status": "closed",
+      "closedNote": "Universal lists this show as retired and says it closed in 2026.",
+      "retirementSource": "https://www.universalorlando.com/web/en/us/plan-your-visit/retired-attractions",
       "heightIn": null,
       "heightNote": null,
       "durationMinutes": 20,
@@ -2227,7 +2225,7 @@
       },
       "tier": "minor",
       "standalonePage": false,
-      "summary": "A covered-amphitheatre show of trained animals performing film and television behaviours, and the safest twenty minutes in the park for a small child.",
+      "summary": "A former covered-amphitheatre show in which trained animals performed behaviours used in film and television.",
       "description": [
         "Animal Actors on Location is a live show in a covered amphitheatre in which dogs, birds, pigs and other trained animals perform the kinds of behaviours used in film and television work, introduced by a presenter who explains how each one is trained.",
         "It is unpretentious and it is popular for a straightforward reason: in a park built around screens, height sticks and volume, this is twenty minutes in which nothing happens that could frighten anybody. For a family with a child under 40 inches, it is one of the most useful attractions here.",
