@@ -267,6 +267,13 @@ async function validatePark (meta) {
     if (a.heightIn != null && (!Number.isInteger(a.heightIn) || (a.heightIn !== 0 && (a.heightIn < 24 || a.heightIn > 60)))) {
       err(at, `heightIn must be 0 for a verified no-minimum rule, or an integer between 24 and 60 (got ${JSON.stringify(a.heightIn)})`)
     }
+    if (a.companionMinimum != null) {
+      const { age, heightIn } = a.companionMinimum
+      if (!Number.isInteger(age) || age < 0 || !isKnownHeight(heightIn) || heightIn < 24 || heightIn > 96 ||
+          !isKnownHeight(a.accompaniedBelowIn) || !isKnownHeight(a.heightIn) || a.accompaniedBelowIn <= a.heightIn) {
+        err(at, 'companionMinimum requires an age in whole years, a height in inches, and an accompanied range below the solo minimum')
+      }
+    }
     for (const key of ['heightMaxIn', 'accompaniedBelowIn']) {
       if (a[key] != null && (!isKnownHeight(a[key]) || a[key] < 24 || a[key] > 96)) {
         err(at, `${key} must be a finite number between 24 and 96 (got ${JSON.stringify(a[key])})`)

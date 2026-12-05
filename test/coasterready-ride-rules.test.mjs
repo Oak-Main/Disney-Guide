@@ -42,6 +42,27 @@ test('MonteZOOMa retains its historical anchor as a single current attraction', 
   assert.deepEqual([47.99, 48, 79, 79.01].map(h => heightStatus(h, ride)), ['near', 'review', 'review', 'over'])
 })
 
+test('Captain Cranky screens the rider and companion using separate height and age limits', () => {
+  const park = data.parkBySlug.get('legoland-california')
+  const ride = park.attractionBySlug.get('captain-crankys-challenge')
+  const entry = payload.parks.find(p => p.url === park.url).rides.find(r => r.n === ride.name)
+  assert.deepEqual(entry.companionMinimum, { age: 14, heightIn: 42 })
+  assert.equal(entry.h, 34)
+  assert.equal(entry.accompaniedBelow, 42)
+  assert.match(checker, /data-height-companion-age/)
+  assert.match(checker, /data-height-companion-inches/)
+
+  for (const candidate of [ride, entry]) {
+    const heights = [33, 34, 41, 42]
+    const qualifying = { companion: { age: 14, heightIn: 42 } }
+    assert.deepEqual(heights.map(h => heightStatus(h, candidate)), ['near', 'companion', 'companion', 'review'])
+    assert.deepEqual(heights.map(h => heightStatus(h, candidate, qualifying)), ['near', 'review', 'review', 'review'])
+    assert.equal(heightStatus(41, candidate, { companion: { age: 13, heightIn: 42 } }), 'companion')
+    assert.equal(heightStatus(41, candidate, { companion: { age: 14, heightIn: 41 } }), 'companion')
+    assert.equal(heightStatus(41, candidate, { accompanied: true }), 'companion')
+  }
+})
+
 test('Galacticoaster keeps adult and unaccompanied height conditions distinct', () => {
   const park = data.parkBySlug.get('legoland-florida')
   const ride = park.attractionBySlug.get('galacticoaster')

@@ -596,8 +596,10 @@
       "opened": 2007,
       "status": "open",
       "closedNote": null,
-      "heightIn": 42,
-      "heightNote": "34 inches with a supervising companion; 42 inches to ride alone (LEGOLAND access guide).",
+      "heightIn": 34,
+      "accompaniedBelowIn": 42,
+      "companionMinimum": { "age": 14, "heightIn": 42 },
+      "heightNote": "34 inches with a supervising companion who is at least 14 years old and at least 42 inches tall. Riders 42 inches or taller may ride alone (LEGOLAND California).",
       "durationMinutes": null,
       "lightningLane": "none",
       "singleRider": false,
@@ -632,10 +634,10 @@
       },
       "tier": "minor",
       "standalonePage": true,
-      "summary": "Pirate Shores' dry ride — a Rockin'Tug boat that rocks a U-track and spins, the 42-inch-and-up pirate badge for young riders.",
+      "summary": "Pirate Shores' dry ride — a Rockin'Tug boat that rocks a U-track and spins. The minimum is 34 inches with a qualifying companion or 42 inches solo.",
       "description": [
         "Captain Cranky's Challenge is the one dry ride in Pirate Shores: a tug-styled pirate boat that rocks back and forth along a short U-shaped half-pipe, adding a gentle spin as it swings. It opened with Pirate Shores in 2007 and has been the area's non-soaking option ever since — the ride you put the youngest pirates on while the rest of the party queues for Splash Battle.",
-        "The minimum is 34 inches riding with a supervising companion, or 42 inches to ride alone. The motion is mild — the boat tilts and rotates but never inverts and never builds real speed — which makes it the classic first 'big-kid ride' at Legoland: dramatic enough to feel earned, gentle enough that the height chart is the only real gate."
+        "The minimum is 34 inches with a supervising companion who is at least 14 years old and at least 42 inches tall. Riders 42 inches or taller can ride alone. The boat tilts and rotates without inverting."
       ],
       "faqs": [
         {
@@ -644,7 +646,7 @@
         },
         {
           "q": "What is the height requirement for Captain Cranky's Challenge?",
-          "a": "34 inches to ride with a supervising companion, 42 inches to ride alone, per Legoland's access guide. It's one of the friendlier minimums in the park and among the few rides that works for a just-turned-three pirate."
+          "a": "LEGOLAND California lists a 34-inch minimum. Riders from 34 inches to under 42 inches need a supervising companion who is at least 14 years old and at least 42 inches tall. Riders 42 inches or taller can ride alone."
         },
         {
           "q": "Do you get wet on Captain Cranky's Challenge?",
@@ -667,7 +669,7 @@
       ],
       "tips": [
         "Ride it before Splash Battle, not after — it is the only dry bench in Pirate Shores and the one place a phone is safe.",
-        "Under 42 inches means a supervising companion rides too; the bench seats a family of four without splitting.",
+        "Riders from 34 inches to under 42 inches need a supervising companion who is at least 14 years old and at least 42 inches tall.",
         "Pair it with the Dragon in the first hour: Pirate Shores soaks build the afternoon queue, and Cranky stays walk-on longest before noon."
       ]
     }

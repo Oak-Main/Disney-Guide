@@ -12,14 +12,29 @@
     return typeof value === 'number' && Number.isFinite(value) && value >= 0
   }
 
-  function heightStatus (inches, ride, adultRiding) {
+  function heightStatus (inches, ride, companion) {
     if ((ride.s || 'open') !== 'open') return 'closed'
     if (!knownHeight(ride.h) || !knownHeight(inches)) return 'unknown'
     if (knownHeight(ride.max) && inches > ride.max) return 'over'
     if (inches < ride.h) return ride.h - inches <= 2 ? 'near' : 'later'
-    if (knownHeight(ride.accompaniedBelow) && inches < ride.accompaniedBelow && !(ride.companionType === 'adult' && adultRiding)) return 'companion'
+    if (knownHeight(ride.accompaniedBelow) && inches < ride.accompaniedBelow) {
+      var limits = ride.companionMinimum
+      var confirmed = limits
+        ? Number.isInteger(companion.age) && companion.age >= limits.age &&
+          knownHeight(companion.heightIn) && companion.heightIn >= limits.heightIn
+        : ride.companionType === 'adult' && companion.adult
+      if (!confirmed) return 'companion'
+    }
     if (ride.restrictionsKnown === false || !Array.isArray(ride.restrictions) || ride.restrictions.some(function (rule) { return typeof rule !== 'string' || !rule.trim() }) || ride.restrictions.length) return 'review'
     return 'now'
+  }
+
+  function companionRequirement (ride) {
+    if (ride.companionMinimum) {
+      return 'below ' + ride.accompaniedBelow + ' in, ride with a companion aged ' +
+        ride.companionMinimum.age + '+ and at least ' + ride.companionMinimum.heightIn + ' in tall'
+    }
+    return (ride.companionType === 'adult' ? 'adult required below ' : 'supervising companion required below ') + ride.accompaniedBelow + ' in'
   }
 
   function gapLabel (gap) {
@@ -41,6 +56,8 @@
     try { data = JSON.parse(node.textContent) } catch (e) { return }
     var parks = data.parks || []
     var adult = document.querySelector('[data-height-adult]')
+    var companionAge = document.querySelector('[data-height-companion-age]')
+    var companionHeight = document.querySelector('[data-height-companion-inches]')
     var parkLinks = new Map()
     var linkTemplate = document.querySelector('template[data-height-park-links]')
     if (linkTemplate) {
@@ -106,6 +123,11 @@
       if (valueEl) valueEl.textContent = useMetric ? String(cm) : String(inches)
       if (cmEl) cmEl.textContent = useMetric ? inches + ' inches' : cm + ' cm'
 
+      var companion = {
+        adult: adult && adult.checked,
+        age: companionAge && companionAge.valueAsNumber,
+        heightIn: companionHeight && companionHeight.valueAsNumber,
+      }
       var totalCan = 0
       var totalCant = 0
       var totalUnknown = 0
@@ -117,7 +139,7 @@
         var cant = []
         var unknown = []
         park.rides.forEach(function (ride) {
-          var status = heightStatus(inches, ride, adult && adult.checked)
+          var status = heightStatus(inches, ride, companion)
           if (status === 'closed') return
           ride._heightStatus = status
           if (status === 'unknown' || status === 'companion' || status === 'review') {
@@ -128,7 +150,7 @@
             totalCan++
             /* Crossing a threshold on this movement is the unlock moment; the tallest such
                ride is the one worth naming. */
-            if (prevInches != null && heightStatus(prevInches, ride, adult && adult.checked) !== 'now') {
+            if (prevInches != null && heightStatus(prevInches, ride, companion) !== 'now') {
               if (!unlocked || ride.h > unlocked.h) unlocked = ride
             }
           }
@@ -188,8 +210,10 @@
           rides.append(item)
         })
         unknown.forEach(function (r) {
-          var reason = r._heightStatus === 'companion'
-            ? (r.companionType === 'adult' ? 'adult required below ' : 'supervising companion required below ') + r.accompaniedBelow + ' in'
+          var reason = r._heightStatus === 'review' && r.companionMinimum
+            ? 'recorded height and companion rules met. Check other rider restrictions with the park.'
+            : r._heightStatus === 'companion'
+            ? companionRequirement(r)
             : r._heightStatus === 'review' ? 'check rider restrictions: ' + (Array.isArray(r.restrictions) && r.restrictions.length ? r.restrictions.filter(function (rule) { return typeof rule === 'string' && rule.trim() }).join('; ') : 'current rider restrictions need verification') : 'height unverified'
           var item = element('li', '', r.n + ' · ' + reason)
           item.setAttribute('data-unverified', '')
@@ -242,6 +266,10 @@
     })
 
     if (adult) adult.addEventListener('change', function () { render(Number(slider.value)) })
+
+    function refreshCompanion () { render(Number(slider.value)) }
+    if (companionAge) companionAge.addEventListener('input', refreshCompanion)
+    if (companionHeight) companionHeight.addEventListener('input', refreshCompanion)
 
     if (unitToggle) {
       unitToggle.addEventListener('click', function () {
