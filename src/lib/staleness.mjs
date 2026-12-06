@@ -11,7 +11,7 @@
 import { humanDate } from './format.mjs'
 
 /**
- * The month the site is built for. This is the one place to bump it.
+ * The shared build month.
  *
  * Deliberately a constant rather than the system clock: a build that read the real date would change
  * its own output between two runs of the same commit, so a page could go stale in production with no
@@ -28,6 +28,9 @@ export const BUILD_MONTH = '2026-11'
  * should move from scheduled to closed or drop after its last day.
  */
 export const BUILD_DATE = '2026-11-28'
+
+// This build date applies only to the Ride Ready After Dark pattern page.
+const AFTER_DARK_BUILD_DATE = '2026-12-06'
 
 const MONTH_PATTERN = /^\d{4}-(0[1-9]|1[0-2])$/
 
@@ -60,6 +63,13 @@ export function compareMonths (a, b) {
     throw new TypeError(`compareMonths expects two YYYY-MM strings, received ${JSON.stringify(a)} and ${JSON.stringify(b)}`)
   }
   return a < b ? -1 : a > b ? 1 : 0
+}
+
+/** Use the shared month again once it reaches the event's pinned month. */
+export function buildMonthForEvent (operatorSlug, eventSlug) {
+  if (operatorSlug !== 'disney' || eventSlug !== 'disneyland-after-dark') return BUILD_MONTH
+  const eventMonth = AFTER_DARK_BUILD_DATE.slice(0, 7)
+  return compareMonths(eventMonth, BUILD_MONTH) > 0 ? eventMonth : BUILD_MONTH
 }
 
 /* ------------------------------------------------------------------ *
@@ -131,14 +141,14 @@ function result (state, label, monthsOverdue, meta) {
  * "no review date" as "no problem" would let an unstamped file ship looking as trustworthy as a
  * verified one, and unstamped files are the ones most likely to be wrong.
  */
-export function staleness (freshness) {
+export function staleness (freshness, buildMonth = BUILD_MONTH) {
   const meta = confidenceMeta(freshness && freshness.confidence)
   const reviewBy = freshness && freshness.reviewBy
   const verified = freshness && freshness.verified
 
   if (!isMonth(reviewBy)) return result('stale', 'No review date recorded', null, meta)
 
-  const overdue = ordinal(BUILD_MONTH) - ordinal(reviewBy)
+  const overdue = ordinal(buildMonth) - ordinal(reviewBy)
   if (overdue < 0) {
     return result('fresh', isMonth(verified) ? `Verified ${humanDate(verified)}` : `Next review ${humanDate(reviewBy)}`, 0, meta)
   }

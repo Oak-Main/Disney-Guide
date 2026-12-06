@@ -6,31 +6,31 @@
   "parkSlug": null,
   "category": "after-hours",
   "season": "year-round",
-  "summary": "A series of separately ticketed themed nights rather than one recurring event, and the theme is what you are actually paying for - the short ride waits are a side effect, not the product. Buy it when the night's theme is something you would pay for on its own, and never buy it as a way to skip lines.",
-  "h1": "Disneyland After Dark: what the ticket buys, and when it is the wrong purchase",
-  "title": "Disneyland After Dark",
-  "titleTail": ": Prices, Themes & Verdict",
-  "description": "Disneyland Resort's ticketed after-hours series — what a night includes, the 2025 price band, how tickets sell, and why buying it for short waits is a mistake.",
+  "summary": "Sweethearts’ Nite runs on ten nights at Disneyland Park from Jan. 24 to Feb. 16, 2027. The party runs 9 p.m. to 1 a.m. with entry from 6 p.m., and tickets start at $159. The Inspire Key presale begins Dec. 8, 2026, the all-Magic-Key presale Dec. 9, and the public sale Dec. 10.",
+  "h1": "Disneyland After Dark and Sweethearts’ Nite 2027",
+  "title": "Disneyland After Dark 2027",
+  "titleTail": ": Dates & Tickets",
+  "description": "Sweethearts’ Nite runs select nights Jan. 24–Feb. 16, 2027, from $159. Inspire Key presale Dec. 8, all Magic Keys Dec. 9, public sale Dec. 10.",
 
   "typicalWindow": {
     "startsAround": "late January",
     "endsAround": "late June",
     "nightsTypical": 12,
     "nightsRange": [6, 20],
-    "daysOfWeek": ["Tue", "Wed", "Thu"],
-    "hours": "Roughly 21:00 - 01:00 on most events, with ticketed entry about three hours before the event itself starts"
+    "daysOfWeek": ["Sun", "Tue", "Thu"],
+    "hours": "Disney’s announced 2027 parties run 9 p.m. to 1 a.m. Pacific, with park entry from 6 p.m."
   },
 
   "pricing": {
     "model": "per-night",
-    "rangeUsd": [139, 209],
-    "asOf": "2025 season",
-    "cheapestNights": "The lower-profile themes, which sell more slowly and occasionally still have inventory in the final week before the date",
-    "priciestNights": "The marquee themes, which sell out first and price at the top of the band",
+    "rangeUsd": [159, 185],
+    "asOf": "Sweethearts’ Nite 2027",
+    "cheapestNights": "$159 on Jan. 26 and 28 and Feb. 2 and 16.",
+    "priciestNights": "$185 on Feb. 7 and 11.",
     "notes": [
-      "Tax additional.",
-      "Prices vary by theme rather than by day of the week, which is the opposite of how the resort's Halloween party prices work.",
-      "Magic Key holders get an earlier purchase window on most events, and on the marquee themes that window is where the inventory actually goes.",
+      "Sweethearts’ Nite ticket prices vary by date and apply to guests ages 3 and older.",
+      "The historical range for the 2025 Disneyland After Dark series was $139–$209 per person, per night.",
+      "Check the sale announcement for the theme and night you want.",
       "A ticket covers one park on one night. It is not a park hopper and it does not include the following day.",
       "Parking is not included. Standard Disneyland Resort parking ran $35 to $40 as of July 2026."
     ]
@@ -46,11 +46,11 @@
   ],
 
   "whatYouDont": [
-    "A cheap way to skip lines. Measured per hour, this is the most expensive park time Disneyland Resort sells - three event hours at $139 to $209 works out around $50 to $70 an hour, when a quiet weekday in January or September delivers comparable waits across a twelve-hour day for the price of a regular ticket.",
+    "A cheap way to shorten waits. At the published Sweethearts’ Nite 2027 prices, the four party hours cost about $40 to $46 per hour before parking.",
     "Unlimited snacks and drinks. The Walt Disney World after-hours product is built around them; the Disneyland series is not, and that is the single biggest structural difference between the two. You are buying the theme and the crowd level, and the food is priced normally.",
     "A guaranteed attraction list. Each event runs a subset of the park's roster, and that subset is published close to the date rather than when tickets go on sale.",
     "Both parks. Each event is hosted at one park, stated at announcement, and the ticket does not cross the esplanade.",
-    "Any consistency year to year. The themes, the number of events, and the host parks all change, and a night that ran last spring may simply not come back. There is no season to plan around, which is why this page carries no edition list.",
+    "Any consistency year to year. The themes, the number of events, and the host parks all change, and a night that ran last spring may simply not come back.",
     "A workable evening for young children. The events end after midnight and the best hours are the last two, which is a poor fit for anyone who needs to be at rope drop the next morning."
   ],
 
@@ -76,7 +76,7 @@
     {
       "heading": "Buy for the theme, and do the per-hour math first",
       "body": [
-        "The event hours are the small part of what you are paying for, and running the arithmetic before you buy prevents the most common regret about this series. Three event hours at the 2025 band of $139 to $209 is roughly $50 to $70 an hour of park time, before tax and before parking.",
+        "For the per-hour comparison, divide the ticket price by the four party hours from 9 p.m. to 1 a.m. Count the 6 to 9 p.m. entry window separately, when the park is still open to regular guests.",
         "Compare that with the alternative honestly. A regular weekday ticket in this resort's quiet months - January, February, and the first half of September - buys twelve hours in the same park at waits that are frequently in the same range as the event delivers, for less than a single After Dark ticket. If short lines are the entire goal, that is the better purchase and it is not close.",
         "What the quiet weekday cannot give you is the character roster, the themed entertainment, and the specific social atmosphere of a park full of people who all chose the same theme. Those are real products and some of them are genuinely not available any other way. Decide which one you are buying before you look at the price.",
         "The one case where the math flips: if you would otherwise buy a park ticket and Lightning Lane for the same evening, the gap narrows considerably. Run that comparison rather than comparing the event against a bare ticket."
@@ -101,12 +101,10 @@
       ]
     },
     {
-      "heading": "How the tickets actually sell",
+      "heading": "Sweethearts’ Nite 2027 tickets",
       "body": [
-        "Events are announced individually rather than as a season, which is why no site can give you a reliable annual calendar for this series and why this page does not try. Each announcement names the theme, the host park, the date, and the price at the same time, and the on-sale usually follows within a week or two.",
-        "Magic Key holders get an earlier purchase window on most events. For the marquee themes, that window is where the inventory goes - general sale opens with a much thinner set of remaining tickets, and the most in-demand nights have not reached it in quantity.",
-        "The practical consequence: if a specific theme matters to you, the thing to monitor is the announcement rather than a dates page. By the time a dates page is accurate, the decision has been made for you.",
-        "The lower-profile themes behave completely differently and sometimes still have inventory in the final week. If your interest is in the format rather than in one particular night, waiting is a viable strategy and occasionally a cheap one."
+        "Inspire Key holders get the first presale on December 8, 2026. Presale opens to all Magic Key holders on December 9. Both presales start no earlier than 9 a.m. Pacific. [Disney Parks Blog](https://disneyparksblog.com/dlr/dates-and-details-for-disneyland-after-dark-events/) separately confirms that the December 10 public sale also starts no earlier than 9 a.m. Pacific. Tickets are separate from regular admission and subject to availability.",
+        "Sweethearts’ Nite runs at Disneyland Park on January 24, 26, 28 and 31 and February 2, 4, 7, 9, 11 and 16, 2027. Each party runs from 9 p.m. to 1 a.m. Pacific, with entry from 6 p.m. Tickets start at $159 for guests ages 3 and older. See [Disneyland’s After Dark listing](https://disneyland.disney.go.com/events-tours/after-dark/) and [Disney’s price for each night](https://disneyland.disney.go.com/events-tours/after-dark-sweethearts-nite/)."
       ]
     },
     {
@@ -123,7 +121,7 @@
   "faqs": [
     {
       "q": "Is Disneyland After Dark worth the money?",
-      "a": "Only if you want the theme. The events deliver short waits, but at roughly $50 to $70 per hour of park time on the 2025 price band, they are the most expensive way to get them at this resort - a midweek day in January, February, or early September gets comparable waits across a full day for the price of a regular ticket. What the events uniquely sell is rare character meets and one-night entertainment."
+      "a": "The ticket is easiest to justify if you want the theme, character encounters or entertainment. At Sweethearts’ Nite 2027 prices, the four party hours cost roughly $40 to $46 per hour before parking."
     },
     {
       "q": "Which park is Disneyland After Dark held at?",
@@ -131,7 +129,7 @@
     },
     {
       "q": "Does the ticket include the whole day?",
-      "a": "No. It admits you roughly three hours before the event starts, and those hours run at ordinary crowd levels with the ordinary crowd still in the park. If you want a full day, you need a separate regular ticket, and most people who do that find the late night is not worth the early start."
+      "a": "A Sweethearts’ Nite ticket admits you to Disneyland Park from 6 p.m. The party runs from 9 p.m. to 1 a.m. Pacific. Full-day admission requires a separate park ticket."
     },
     {
       "q": "Does Disneyland After Dark include free snacks like the Florida after-hours event?",
@@ -139,15 +137,19 @@
     },
     {
       "q": "How many Disneyland After Dark events are there each year?",
-      "a": "It varies, and that is the honest answer rather than an evasive one. Recent years have run somewhere between six and twenty nights across a handful of themes, announced individually across the winter and spring rather than published as a season. There is no reliable annual calendar for this series."
+      "a": "The number of themes and nights varies by year. See [Disneyland’s After Dark listing](https://disneyland.disney.go.com/events-tours/after-dark/) for the announced 2027 lineup."
     },
     {
       "q": "Do Disneyland After Dark events sell out?",
-      "a": "The marquee themes do, usually inside the Magic Key holder purchase window before general sale opens properly. Lower-profile themes sell more slowly and occasionally still have inventory in the final week. If one specific night matters to you, watch for the announcement rather than checking availability later."
+      "a": "Ticket quantities are limited. Check Disney’s listing for the specific theme and night you want."
     },
     {
       "q": "Are the dates for the coming events confirmed?",
-      "a": "Not on this page. As of July 2026 we have not verified announcements for any upcoming event in this series, so no dates, themes, host parks, or prices for future nights are stated here. This page carries the shape of the product and the last confirmed price band, and deliberately carries no edition list, because the series is announced one night at a time."
+      "a": "Disney lists ten Sweethearts’ Nite parties at Disneyland Park from Jan. 24 through Feb. 16, 2027. The parties run 9 p.m. to 1 a.m. Pacific, with entry from 6 p.m. Tickets start at $159 for guests ages 3 and older. See [Disney’s date and price list](https://disneyland.disney.go.com/events-tours/after-dark-sweethearts-nite/)."
+    },
+    {
+      "q": "When do Sweethearts’ Nite 2027 tickets go on sale?",
+      "a": "Inspire Key holders can buy during the Dec. 8, 2026 presale. All Magic Key holders can buy in the Dec. 9 presale. Both start no earlier than 9 a.m. Pacific. Disney Parks Blog confirms public sales start Dec. 10, no earlier than 9 a.m. Pacific."
     }
   ],
 
@@ -161,11 +163,14 @@
   ],
   "related": ["oogie-boogie-bash", "halloween-time-at-the-disneyland-resort"],
 
+  "factCheck": {
+    "verified": "2026-12-06"
+  },
   "freshness": {
-    "verified": "2026-07",
-    "confidence": "historical",
-    "sourceNote": "Disneyland After Dark is a rolling series announced one event at a time rather than as a season, with themes, host parks, and the number of nights all changing between years. The figures here describe the 2025 cycle, when tickets sat in the $139 to $209 per-night band. As of July 2026 we have not verified announcements for any upcoming event, so this page states no future dates, themes, or prices and carries no edition list rather than guess at one.",
-    "reviewBy": "2026-12",
+    "verified": "2026-12",
+    "confidence": "confirmed",
+    "sourceNote": "Disney confirmed the Sweethearts’ Nite 2027 dates, ticket prices, event hours and sale windows. The separate $139–$209 range describes the 2025 series.",
+    "reviewBy": "2027-01",
     "cycle": "rolling"
   }
 }

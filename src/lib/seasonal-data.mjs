@@ -20,7 +20,7 @@ import { join } from 'node:path'
 import { loadData, operatorDir, urls } from './data.mjs'
 import { buildAsOf, parkCalendarDate, scheduledClosureLabel } from './closure-window.mjs'
 import { parkTimeZone } from './park-time-zone.mjs'
-import { staleness } from './staleness.mjs'
+import { buildMonthForEvent, staleness } from './staleness.mjs'
 
 export const MONTHS = [
   { month: 1, name: 'January', slug: 'january' },
@@ -184,7 +184,7 @@ export async function loadSeasonal (operatorSlug = 'disney', evergreenData, asOf
     }
   }
 
-  const seasonal = index({ site: site1Data.site, events, months, holidays, prices, closures, calendar, site1Data, site1Urls })
+  const seasonal = index({ site: site1Data.site, events, months, holidays, prices, closures, calendar, site1Data, site1Urls }, operatorSlug)
   // Resolved photo slots ride along so seasonal index heroes can carry imagery the same way
   // evergreen pages do; null per slot when a file is absent, same as the evergreen side.
   seasonal.photo = site1Data.photo || {}
@@ -208,7 +208,7 @@ function group (items, keysOf) {
   return map
 }
 
-function index (data) {
+function index (data, operatorSlug) {
   const { events, months, holidays, prices, closures, calendar, site1Data, site1Urls } = data
 
   const integrity = []
@@ -226,10 +226,10 @@ function index (data) {
    * unconditional on purpose: an entity with no freshness block resolves to `stale`, so a file that
    * skipped the contract cannot render as though it had met it.
    */
-  const decorate = (entity, id, url, trail) => {
+  const decorate = (entity, id, url, trail, buildMonth) => {
     entity.url = url
     entity.breadcrumbTrail = trail
-    entity.staleness = staleness(entity.freshness)
+    entity.staleness = staleness(entity.freshness, buildMonth)
     if (!entity.freshness) flag(id, 'freshness', null, 'No freshness block, so the page renders as stale until one is added.')
   }
 
@@ -250,7 +250,7 @@ function index (data) {
       home,
       { label: 'Events', href: urls.eventsIndex() },
       { label: event.shortName || event.name, href: urls.event(event.slug) },
-    ])
+    ], buildMonthForEvent(operatorSlug, event.slug))
 
     event.parkInfo = null
     event.parkUrl = null

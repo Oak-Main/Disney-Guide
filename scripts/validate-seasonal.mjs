@@ -23,7 +23,7 @@ import { fileURLToPath } from 'node:url'
 
 import { loadData } from '../src/lib/data.mjs'
 import { evergreenUrlSet, urls } from '../src/lib/seasonal-data.mjs'
-import { BUILD_MONTH } from '../src/lib/staleness.mjs'
+import { BUILD_MONTH, buildMonthForEvent } from '../src/lib/staleness.mjs'
 import { isCalendarDay } from '../src/lib/closure-window.mjs'
 import { bandCovers } from '../src/seasonal/core.mjs'
 
@@ -120,13 +120,13 @@ function monthIndex (ym) {
  * The freshness contract — §3
  * ------------------------------------------------------------------ */
 
-function checkFreshness (obj, where, { requireWindow = false, hasWindow = false } = {}) {
+function checkFreshness (obj, where, { requireWindow = false, hasWindow = false, buildMonth = BUILD_MONTH } = {}) {
   const fr = obj.freshness
   if (!fr || typeof fr !== 'object') { err(where, 'missing required "freshness" block'); return }
 
   const scope = `${where} → freshness`
   if (!MONTH_RE.test(fr.verified || '')) err(scope, `"verified" must be YYYY-MM (got ${JSON.stringify(fr.verified)})`)
-  else if (fr.verified > BUILD_MONTH) err(scope, `verification month ${fr.verified} is after build month ${BUILD_MONTH}`)
+  else if (fr.verified > buildMonth) err(scope, `verification month ${fr.verified} is after build month ${buildMonth}`)
   if (!MONTH_RE.test(fr.reviewBy || '')) err(scope, `"reviewBy" must be YYYY-MM (got ${JSON.stringify(fr.reviewBy)})`)
   oneOf(fr, 'confidence', CONFIDENCE, scope)
   oneOf(fr, 'cycle', CYCLE, scope)
@@ -258,7 +258,7 @@ function checkRange (value, where, key) {
  * Events — §4
  * ------------------------------------------------------------------ */
 
-async function validateEvents (s1Urls, s1Data) {
+async function validateEvents (s1Urls, s1Data, operatorSlug) {
   const dir = join(DATA, 'events')
   const files = await listJson(dir)
   if (!files.length) { warn('events', 'no event files found'); return new Set() }
@@ -346,7 +346,11 @@ async function validateEvents (s1Urls, s1Data) {
       if (!slugs.has(rel)) err(where, `"related" entry "${rel}" is not an event on this site`)
     }
 
-    const fr = checkFreshness(ev, where, { requireWindow: true, hasWindow: Boolean(win) })
+    const fr = checkFreshness(ev, where, {
+      requireWindow: true,
+      hasWindow: Boolean(win),
+      buildMonth: buildMonthForEvent(operatorSlug, expected),
+    })
     if (ev.factCheck?.verified != null) {
       const day = ev.factCheck.verified
       const date = new Date(`${day}T00:00:00Z`)
@@ -721,7 +725,7 @@ async function validateOperator (operatorSlug) {
 
   const { set: s1Urls, data: s1Data } = await site1UrlSet(operatorSlug)
 
-  const eventSlugs = await validateEvents(s1Urls, s1Data)
+  const eventSlugs = await validateEvents(s1Urls, s1Data, operatorSlug)
   await validateNav(eventSlugs, s1Urls)
   const listings = await validateMonths(s1Urls, eventSlugs)
   await validateHolidays(s1Urls, eventSlugs)
