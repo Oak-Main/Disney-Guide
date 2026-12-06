@@ -6,7 +6,7 @@ import { urls, attractionCoverage } from '../lib/data.mjs'
 import { renderParkMap } from '../lib/map.mjs'
 import { riderDataPayload } from './tools.mjs'
 import * as f from '../lib/format.mjs'
-import { isCurrentAttraction, isKnownHeight, eligibilityPayload } from '../lib/eligibility.mjs'
+import { isCurrentAttraction, isKnownHeight, eligibilityPayload, heightBandMinimum } from '../lib/eligibility.mjs'
 import { isHollywoodEdition } from '../lib/palette.mjs'
 import { rideSpecItems } from '../lib/ride-specs.mjs'
 
@@ -618,8 +618,9 @@ export function heightsPage (park, data) {
   const { site } = data
   const riderPayload = riderDataPayload(data)
   const trail = crumbs(park, { label: 'Height requirements', href: urls.heights(park) })
-  const thresholds = [...new Set(park.heightAttractions.map((a) => a.heightIn))].sort((a, b) => a - b)
+  const thresholds = [...new Set(park.heightAttractions.map(heightBandMinimum))].sort((a, b) => a - b)
 
+  const hasMeasuredCompanion = park.heightAttractions.some((a) => a.companionMinimum)
   const body = html`
     ${C.breadcrumbs(trail)}
     ${C.hero({
@@ -667,19 +668,21 @@ export function heightsPage (park, data) {
       tone: 'tint',
       title: 'What can my child ride?',
       kicker: 'By height',
-      intro: 'Each band counts verified numerical minimums met at that height. A minimum alone does not establish permission: maximum height, accompanied-rider and other restrictions apply separately.',
+      intro: 'Each band counts verified numerical minimums met at that height. ' +
+        (hasMeasuredCompanion ? 'Rides with recorded companion measurements use the solo threshold here. See the table for accompanied minimums. ' : '') +
+        'A minimum alone does not establish permission: maximum height, accompanied-rider and other restrictions apply separately.',
       children: html`
         ${thresholds.map((threshold) => {
-          const unlocked = park.heightAttractions.filter((a) => a.heightIn <= threshold)
-          const blocked = park.heightAttractions.filter((a) => a.heightIn > threshold)
-          const justUnlocked = park.heightAttractions.filter((a) => a.heightIn === threshold)
+          const unlocked = park.heightAttractions.filter((a) => heightBandMinimum(a) <= threshold)
+          const blocked = park.heightAttractions.filter((a) => heightBandMinimum(a) > threshold)
+          const justUnlocked = park.heightAttractions.filter((a) => heightBandMinimum(a) === threshold)
           return html`
             <div class="doc-section" id="height-${threshold}">
               <h2>At ${threshold} inches (${Math.round(threshold * 2.54)}cm)</h2>
               <p>A child who measures ${threshold} inches meets <strong>${unlocked.length}</strong> of the ${park.heightAttractions.length} verified numerical minimums at ${park.name}. Another ${park.noHeightAttractions.length} attractions have no verified height figure here; check them with the park.</p>
               <p><strong>Minimum first met at this height:</strong> ${f.list(justUnlocked.map((a) => a.name))}.</p>
               ${blocked.length
-                ? html`<p><strong>Still too short for:</strong> ${f.list(blocked.map((a) => `${a.name} (${a.heightIn}")`))}.</p>`
+                ? html`<p><strong>Still too short for:</strong> ${f.list(blocked.map((a) => `${a.name} (${heightBandMinimum(a)}")`))}.</p>`
                 : html`<p>At ${threshold} inches your child meets every <strong>verified numerical minimum</strong> listed here. Check any unverified restrictions and other rider rules with the park.</p>`}
             </div>
           `

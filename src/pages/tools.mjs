@@ -207,6 +207,7 @@ export function heightCheckerPage (data) {
 
   const coasterReady = data.operator === 'coasterguide'
   const adultScreen = coasterReady && payload.parks.some(park => park.rides.some(ride => ride.companionType === 'adult'))
+  const companionScreen = coasterReady && payload.parks.some(park => park.rides.some(ride => ride.companionMinimum))
   const extendedRange = coasterReady && payload.parks.some(park => park.rides.some(ride => ride.max >= 56))
   const allHeights = data.allHeightAttractions
 
@@ -233,7 +234,15 @@ export function heightCheckerPage (data) {
             <div class="hchecker__scale" aria-hidden="true">
               ${(extendedRange ? [28, 42, 56, 70, 84] : [28, 34, 40, 46, 52, 56]).map(value => html`<span>${value}"</span>`)}
             </div>${adultScreen ? html`
-            <label><input type="checkbox" data-height-adult> An adult will ride with this rider</label>` : ''}
+            <label><input type="checkbox" data-height-adult> An adult will ride with this rider</label>` : ''}${companionScreen ? html`
+            <fieldset aria-describedby="height-companion-help">
+              <legend>Supervising companion (optional)</legend>
+              <p id="height-companion-help">Enter both values if the companion will ride with the child.</p>
+              <label for="height-companion-age">Age in years</label>
+              <input id="height-companion-age" type="number" min="0" step="1" data-height-companion-age>
+              <label for="height-companion-inches">Height in inches</label>
+              <input id="height-companion-inches" type="number" min="0" step="any" data-height-companion-inches>
+            </fieldset>` : ''}
             <div class="hchecker__save-rider" data-save-rider-hook></div>
             <div class="hchecker__summary">
               <div class="hchecker__stat"><b data-height-can>—</b><span>height conditions met</span></div>

@@ -5,6 +5,7 @@ import * as C from '../templates/components.mjs'
 import * as S from '../lib/schema.mjs'
 import { urls } from '../lib/data.mjs'
 import * as f from '../lib/format.mjs'
+import { heightBandMinimum } from '../lib/eligibility.mjs'
 
 const CATEGORY_LABEL = {
   planning: 'Planning',
@@ -36,9 +37,10 @@ function heightAppendix (data) {
       f.attractionType(a.type),
     ])
 
+  const hasMeasuredCompanion = data.allHeightAttractions.some((a) => a.companionMinimum)
   const bands = data.heightThresholds.map((threshold) => {
-    const unlocked = data.allHeightAttractions.filter((a) => a.heightIn <= threshold)
-    const justNow = data.allHeightAttractions.filter((a) => a.heightIn === threshold)
+    const unlocked = data.allHeightAttractions.filter((a) => heightBandMinimum(a) <= threshold)
+    const justNow = data.allHeightAttractions.filter((a) => heightBandMinimum(a) === threshold)
     return [
       html`<span data-value="${threshold}">${threshold}" · ${Math.round(threshold * 2.54)}cm</span>`,
       html`<span data-value="${unlocked.length}">${unlocked.length}</span>`,
@@ -64,7 +66,9 @@ function heightAppendix (data) {
       <h3 class="mt-6">Minimums met at each height</h3>
       ${C.dataTable({
         className: 'data-table--stack',
-        caption: 'Counting current attractions with verified numerical minimums. Unknown figures are not cleared; maximum height, accompaniment and other rider restrictions apply separately. Attraction staff make the final eligibility determination.',
+        caption: 'Counting current attractions with verified numerical minimums. ' +
+          (hasMeasuredCompanion ? 'Rides with recorded companion measurements use the solo threshold here. See the ride table for accompanied minimums. ' : '') +
+          'Unknown figures are not cleared; maximum height, accompaniment and other rider restrictions apply separately. Attraction staff make the final eligibility determination.',
         columns: [{ label: 'Height', align: 'num', sort: 'number' }, { label: 'Numerical minimums met', align: 'num', sort: 'number' }, 'Minimum first met at this height'],
         rows: bands,
       })}
