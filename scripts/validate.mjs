@@ -10,7 +10,7 @@ import { readFile, readdir } from 'node:fs/promises'
 import { existsSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { isKnownHeight, isCurrentAttraction } from '../src/lib/eligibility.mjs'
+import { isKnownHeight, isCurrentAttraction, heightBandMinimum } from '../src/lib/eligibility.mjs'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 
@@ -403,7 +403,7 @@ async function validatePark (meta) {
     if (park.stats.scope != null && !['all-records', 'operating'].includes(park.stats.scope)) err(P, 'stats.scope must be all-records or operating')
     const countedAttractions = park.stats.scope === 'operating' ? attractions.filter(isCurrentAttraction) : attractions
     const withHeight = countedAttractions.filter((a) => isKnownHeight(a.heightIn))
-    const tallest = withHeight.reduce((max, a) => Math.max(max, a.heightIn), 0)
+    const tallest = withHeight.reduce((max, a) => Math.max(max, heightBandMinimum(a)), 0)
     if (park.stats.attractionCount != null && park.stats.attractionCount !== countedAttractions.length) {
       err(P, `stats.attractionCount is ${park.stats.attractionCount} but its ${park.stats.scope || 'all-records'} scope has ${countedAttractions.length}`)
     }
@@ -411,7 +411,7 @@ async function validatePark (meta) {
       err(P, `stats.ridesWithHeightRequirements is ${park.stats.ridesWithHeightRequirements} but ${withHeight.length} attractions have a heightIn`)
     }
     if (tallest && park.stats.tallestRequirement != null && park.stats.tallestRequirement !== tallest) {
-      err(P, `stats.tallestRequirement is ${park.stats.tallestRequirement} but the tallest heightIn is ${tallest}`)
+      err(P, `stats.tallestRequirement is ${park.stats.tallestRequirement} but the tallest height band is ${tallest}`)
     }
   } else {
     warn(P, 'no "stats" block')

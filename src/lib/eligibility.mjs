@@ -14,6 +14,11 @@ export function hasVerifiedRestrictions (ride) {
   return Array.isArray(rules) && rules.every((rule) => typeof rule === 'string' && rule.trim())
 }
 
+/** Keep the solo threshold in the static bands when the companion can be screened separately. */
+export function heightBandMinimum (ride) {
+  return ride.companionMinimum && isKnownHeight(ride.accompaniedBelowIn) ? ride.accompaniedBelowIn : ride.heightIn
+}
+
 /** Shared build contract for the standalone browser tools. Zero is a verified no-minimum rule. */
 export function eligibilityPayload (attraction) {
   const verified = hasVerifiedRestrictions(attraction)

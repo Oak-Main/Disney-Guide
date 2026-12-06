@@ -49,6 +49,10 @@ test('Captain Cranky screens the rider and companion using separate height and a
   assert.deepEqual(entry.companionMinimum, { age: 14, heightIn: 42 })
   assert.equal(entry.h, 34)
   assert.equal(entry.accompaniedBelow, 42)
+  const staticHeights = heightsPage(park, data).html
+  assert.doesNotMatch(staticHeights, /id="height-34"/)
+  assert.match(staticHeights, /id="height-42"[\s\S]*Minimum first met at this height:<\/strong> Captain Cranky/)
+  assert.match(staticHeights, /Rides with recorded companion measurements use the solo threshold here/)
   assert.match(checker, /data-height-companion-age/)
   assert.match(checker, /data-height-companion-inches/)
 
