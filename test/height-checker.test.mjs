@@ -80,6 +80,73 @@ test('height checker never treats an unverified minimum as rider eligibility', a
   assert.match(html, /data-unverified>Tidal Twister · height unverified/)
 })
 
+test('the CoasterReady browser checker screens Captain Cranky companion inputs', async () => {
+  const page = heightCheckerPage(await loadData('coasterguide')).html
+  const payload = JSON.parse(page.match(/id="height-data">([\s\S]*?)<\/script>/)[1])
+  const park = payload.parks.find((entry) => entry.name === 'LEGOLAND California')
+  const ride = park.rides.find((entry) => entry.n === "Captain Cranky's Challenge")
+  const rendered = []
+  const events = {}
+  const slider = {
+    value: '33', min: '28', max: '84',
+    addEventListener (_, handler) { events.slider = handler },
+    getAttribute () { return null }, setAttribute () {},
+  }
+  function input (name) {
+    return {
+      valueAsNumber: NaN,
+      addEventListener (_, handler) { events[name] = handler },
+    }
+  }
+  const age = input('age')
+  const companionHeight = input('height')
+  const elements = {
+    '[data-height-slider]': slider,
+    '[data-height-companion-age]': age,
+    '[data-height-companion-inches]': companionHeight,
+    '[data-height-results]': { replaceChildren () {} },
+  }
+  function element (tag) {
+    return {
+      style: {},
+      setAttribute () {},
+      append () {},
+      set textContent (text) { if (tag === 'li') rendered.push(text) },
+    }
+  }
+  const document = {
+    readyState: 'complete',
+    getElementById () { return { textContent: JSON.stringify({ parks: [{ ...park, rides: [ride] }] }) } },
+    querySelector (selector) { return elements[selector] ?? null },
+    createElement: element,
+    createDocumentFragment: () => element(),
+  }
+  const source = await readFile(new URL('./data/coasterguide/assets/js/height-checker.js', root), 'utf8')
+  new Function('window', 'document', 'localStorage', source)(
+    { matchMedia: () => ({ matches: true }) }, document,
+    { getItem () { return null }, setItem () {} },
+  )
+
+  function move (height) {
+    slider.value = String(height)
+    events.slider()
+    return rendered.at(-1)
+  }
+  assert.equal(rendered.at(-1), ride.n)
+  assert.match(move(34), /companion aged 14\+ and at least 42 in/)
+  age.valueAsNumber = 13
+  companionHeight.valueAsNumber = 42
+  events.height()
+  assert.match(rendered.at(-1), /companion aged 14\+/)
+  age.valueAsNumber = 14
+  events.age()
+  assert.match(rendered.at(-1), /recorded height and companion rules met/)
+  companionHeight.valueAsNumber = 41
+  events.height()
+  assert.match(move(41), /companion aged 14\+/)
+  assert.match(move(42), /solo height requirement met/)
+})
+
 test('near-miss labels remove float noise while every positive shortfall remains blocked', async () => {
   const page = heightCheckerPage(await loadData('coasterguide')).html
   const payload = JSON.parse(page.match(/<script type="application\/json" id="height-data">([\s\S]*?)<\/script>/)[1])

@@ -211,7 +211,8 @@
         })
         unknown.forEach(function (r) {
           var reason = r._heightStatus === 'review' && r.companionMinimum
-            ? 'recorded height and companion rules met. Check other rider restrictions with the park.'
+            ? (inches < r.accompaniedBelow ? 'recorded height and companion rules met.' : 'solo height requirement met.') +
+              ' Check other rider restrictions with the park.'
             : r._heightStatus === 'companion'
             ? companionRequirement(r)
             : r._heightStatus === 'review' ? 'check rider restrictions: ' + (Array.isArray(r.restrictions) && r.restrictions.length ? r.restrictions.filter(function (rule) { return typeof rule === 'string' && rule.trim() }).join('; ') : 'current rider restrictions need verification') : 'height unverified'
