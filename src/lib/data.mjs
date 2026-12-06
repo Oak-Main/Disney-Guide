@@ -12,7 +12,7 @@ import { readFile, readdir } from 'node:fs/promises'
 import { existsSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { isKnownHeight, isCurrentAttraction } from './eligibility.mjs'
+import { isKnownHeight, isCurrentAttraction, heightBandMinimum } from './eligibility.mjs'
 
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..')
 export const DATA_DIR = join(ROOT, 'data')
@@ -396,7 +396,7 @@ function index (data) {
   data.allHeightAttractions = parks.flatMap((p) => p.heightAttractions)
 
   // Distinct height thresholds across the whole site, ascending.
-  data.heightThresholds = [...new Set(data.allHeightAttractions.map((a) => a.heightIn))]
+  data.heightThresholds = [...new Set(data.allHeightAttractions.map(heightBandMinimum))]
     .sort((a, b) => a - b)
 
   // The queue product's own name and guide slug, for the pages that reference it in prose.

@@ -7,6 +7,7 @@ import { eligibilityPayload, heightStatus } from '../src/lib/eligibility.mjs'
 import { loadSeasonal } from '../src/lib/seasonal-data.mjs'
 import { ridesPage, heightsPage, parkHub, accessibilityPage } from '../src/pages/park.mjs'
 import { careerLadderPage, heightCheckerPage } from '../src/pages/tools.mjs'
+import { guidePage } from '../src/pages/docs.mjs'
 
 const data = await loadData('coasterguide')
 const seasonal = await loadSeasonal('coasterguide', data)
@@ -53,6 +54,12 @@ test('Captain Cranky screens the rider and companion using separate height and a
   assert.doesNotMatch(staticHeights, /id="height-34"/)
   assert.match(staticHeights, /id="height-42"[\s\S]*Minimum first met at this height:<\/strong> Captain Cranky/)
   assert.match(staticHeights, /Rides with recorded companion measurements use the solo threshold here/)
+  const guide = guidePage(data.guideBySlug.get('height-requirements'), data).html
+  const table = guide.split('Minimums met at each height')[1].split('</table>')[0]
+  const bands = table.match(/<tr[^>]*>[\s\S]+?<\/tr>/g)
+  const captainBand = bands.filter(row => row.includes("Captain Cranky"))
+  assert.equal(captainBand.length, 1)
+  assert.match(captainBand[0], /data-value="42"/)
   assert.match(checker, /data-height-companion-age/)
   assert.match(checker, /data-height-companion-inches/)
 
