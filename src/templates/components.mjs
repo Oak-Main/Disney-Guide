@@ -61,7 +61,7 @@ export function hero ({ eyebrow, title, lede, meta, actions, tone = 'default', a
           <div class="hero__scrim"></div>
         </div>` : ''}
       <div class="shell hero__inner">
-        <div class="hero__body">
+        <div class="hero__body" data-pagefind-body>
           ${eyebrow ? html`<p class="hero__eyebrow">${eyebrow}</p>` : ''}
           <h1 class="hero__title">${title}</h1>${afterTitle || ''}
           ${lede ? html`<p class="hero__lede">${inline(lede)}</p>` : ''}
