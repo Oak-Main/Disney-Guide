@@ -6,34 +6,26 @@
  *
  * Runs as npm's `postbuild` hook, so `npm run build` (the command every Cloudflare Pages project
  * runs) indexes each site after it renders, and `npm run build -- universal` still builds only that
- * operator: npm passes the argument to the build, the hook indexes whatever dist/ subtrees exist.
+ * operator: the renderer removes that output first; the hook skips siblings with an existing index.
  *
  * Each Cloudflare Pages project serves a single dist/<slug>/ subtree, so each index is built from
- * that subtree alone and written into it at /pagefind/. No operator's pages can reach another
- * operator's index. Only the page masthead (<div class="hero__body" data-pagefind-body>: title and
- * lede, plus any masthead extras such as a price block) is indexed, which keeps each pagefind/ dir
- * under its 300 KB budget (a warning, not a failure, flags an overrun so a deploy is never blocked);
- * pages marked noindex (and 404/offline shells) are skipped so search never surfaces what crawlers may not.
- *
- * The index ships without a search UI: the layout freeze rules out new visible UI, and the
- * Pagefind runtime needs 'wasm-unsafe-eval' in script-src, which the current CSP does not allow.
- * The bundled Pagefind UI files are therefore removed so only the search runtime and index ship.
+ * that subtree alone and written into it at /pagefind/. Eligible pages contribute their main
+ * content. The total on-disk corpus is reported separately from the cold-search transfer limit.
  */
 import { rm, readdir, readFile, stat } from 'node:fs/promises'
 import { existsSync } from 'node:fs'
 import { join, relative, sep } from 'node:path'
 import * as pagefind from 'pagefind'
 import { resolveTargets, DIST_DIR } from '../src/lib/data.mjs'
+import { addTransferBudget } from './pagefind-transfer.mjs'
 
-// The UI bundles are unused (no UI shipped), and wasm.unknown is the fallback runtime for pages
+// The stock UI bundles are unused, and wasm.unknown is the fallback runtime for pages
 // with no detected language; every page is indexed as English, so only wasm.en is ever fetched.
 const UNUSED = /^(pagefind-(ui|modular-ui|component-ui|highlight)\b|wasm\.unknown\.pagefind$)/
-// Inside the masthead, index the title and lede only. The eyebrow (park · land), fact chips and
-// button labels repeat what the title and lede already say and would push the largest index (Ride
-// Ready, ~384 pages) past the 300 KB budget. Excluded by config rather than markup so the built HTML
-// carries a single attribute.
-const EXCLUDE = ['.hero__eyebrow', '.hero__meta', '.hero__actions']
-const BUDGET = 300_000
+// Repeated chrome, data appendices and utility panels duplicate the same facts across pages.
+// Keep authored descriptions, experiences, scare/accessibility notes, tips, guide prose and FAQs.
+const EXCLUDE = ['nav', 'footer', '.hero__aside', '.doc-layout__aside',
+  '.link-grid', '[data-print-hide]', 'img', 'svg']
 const NOINDEX = /<meta\s+name="robots"\s+content="[^"]*noindex/i
 
 async function htmlFiles (dir) {
@@ -43,7 +35,7 @@ async function htmlFiles (dir) {
     if (entry.isDirectory()) found.push(...await htmlFiles(path))
     else if (entry.name.endsWith('.html')) found.push(path)
   }
-  return found
+  return found.sort()
 }
 
 async function dirBytes (dir) {
@@ -59,8 +51,7 @@ async function indexOperator (operator) {
   const site = join(DIST_DIR, operator.slug)
   if (!existsSync(site)) { console.log(`  pagefind: ${operator.slug} — not built, skipped`); return }
   const out = join(site, 'pagefind')
-  await rm(out, { recursive: true, force: true })
-
+  if (process.env.npm_lifecycle_event === 'postbuild' && existsSync(out)) return
   const { index, errors } = await pagefind.createIndex({ forceLanguage: 'en', excludeSelectors: EXCLUDE })
   if (errors.length) throw new Error(errors.join('\n'))
   let pages = 0
@@ -74,18 +65,20 @@ async function indexOperator (operator) {
     if (added.errors.length) throw new Error(`${rel}: ${added.errors.join('\n')}`)
     pages++
   }
+  await rm(out, { recursive: true, force: true })
   const written = await index.writeFiles({ outputPath: out })
   if (written.errors.length) throw new Error(written.errors.join('\n'))
 
   for (const name of await readdir(out)) {
     if (UNUSED.test(name)) await rm(join(out, name), { recursive: true, force: true })
   }
+  const transfer = await addTransferBudget(site, out)
   const bytes = await dirBytes(out)
-  console.log(`  pagefind: ${operator.slug} — ${pages} pages indexed (${skipped} noindex/shell skipped), ${(bytes / 1000).toFixed(1)} kB in dist/${operator.slug}/pagefind/`)
-  if (bytes >= BUDGET) console.warn(`  pagefind: WARNING ${operator.slug} index is ${bytes} bytes, over the ${BUDGET}-byte budget`)
+  console.log(JSON.stringify({ operator: operator.slug, pages, bytes, skipped, ...transfer }))
+  await index.deleteIndex()
 }
 
-const targets = await resolveTargets(process.argv.slice(2).filter((a) => !a.startsWith('-')), { label: 'node scripts/pagefind.mjs' })
+const targets = await resolveTargets(process.argv.slice(2), { label: 'node scripts/pagefind.mjs' })
 try {
   for (const operator of targets) await indexOperator(operator)
 } finally {

@@ -10,7 +10,7 @@ export const ASSET_VERSION = '33'
 const v = (path, version = ASSET_VERSION) => `${path}?v=${version}`
 
 export function scriptUrl (site, path) {
-  return v(path, site.scriptVersions?.[path] || ASSET_VERSION)
+  return v(path, site.scriptVersions?.[path] || (path === '/assets/js/app.js' ? '33.search2' : ASSET_VERSION))
 }
 
 const TITLE_MAX = 66
@@ -89,7 +89,7 @@ function metaTags (site, page) {
 
 function siteHeader (site, page) {
   return html`
-    <header class="site-header" data-nav${hasChrome(site) ? raw(` data-chrome="${site.brand.chrome}"`) : ''}>
+    <header class="site-header" data-pagefind-ignore data-nav${hasChrome(site) ? raw(` data-chrome="${site.brand.chrome}"`) : ''}>
       <div class="shell site-header__inner">
         <a class="brandmark" href="/">
           <span class="brandmark__mark" aria-hidden="true">${site.brand.logoMark}</span>
@@ -123,16 +123,16 @@ function siteHeader (site, page) {
   `
 }
 
-function searchDialog () {
+function searchDialog (site) {
   return html`
-    <div class="search-overlay" data-search-overlay hidden>
-      <div class="search-panel" role="dialog" aria-modal="true" aria-label="Search Ride Ready Guide">
+    <div class="search-overlay" data-pagefind-ignore data-search-overlay hidden>
+      <div class="search-panel" role="dialog" aria-modal="true" aria-label="Search ${site.brand.name}">
         <div class="search-panel__field">
           <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="9" cy="9" r="6"/><path d="M13.5 13.5 18 18"/></svg>
-          <input type="search" data-search-input placeholder="Search rides, restaurants, snacks, guides…" autocomplete="off" spellcheck="false" aria-label="Search">
+          <input type="search" data-search-input placeholder="Search rides, restaurants, snacks, guides…" autocomplete="off" spellcheck="false" aria-label="Search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-results">
           <button type="button" class="search-panel__close" data-search-close aria-label="Close search">Esc</button>
         </div>
-        <div class="search-panel__results" data-search-results role="listbox" aria-label="Search results">
+        <div class="search-panel__results" id="site-search-results" data-search-results role="listbox" aria-label="Search results" aria-live="polite">
           <p class="search-panel__hint">Start typing — every ride, restaurant, snack, and guide on the site is searchable.</p>
         </div>
       </div>
@@ -145,7 +145,7 @@ function siteFooter (site) {
   // wrong on January 1 while the staleness contract still reads current.
   const year = Number(BUILD_MONTH.slice(0, 4))
   return html`
-    <footer class="site-footer">
+    <footer class="site-footer" data-pagefind-ignore>
       <div class="shell">
         <div class="site-footer__grid">
           <div class="site-footer__brand">
@@ -224,11 +224,11 @@ ${ga4LoaderId(site) ? html`<!-- ga4:start --><script async src="${v('/ga4.js')}"
 <body class="${page.bodyClass || ''}">
 <a class="skip-link" href="#main">Skip to content</a>
 ${siteHeader(site, page)}
-<main id="main" tabindex="-1">
+<main id="main" tabindex="-1"${raw(page.noindex || /^\/(?:404\.html|offline\/|privacy\/|terms\/|affiliate-disclosure\/|editorial-policy\/|contact\/|about\/)$/.test(page.url) ? ' data-pagefind-ignore' : ' data-pagefind-body')}>
 ${body}
 </main>
 ${siteFooter(site)}
-${searchDialog()}
+${searchDialog(site)}
 <script defer src="${scriptUrl(site, '/assets/js/app.js')}"></script>
 ${scripts.map((src) => html`<script defer src="${scriptUrl(site, src)}"></script>`)}
 ${site.analytics && site.analytics.enabled && site.analytics.token ? html`

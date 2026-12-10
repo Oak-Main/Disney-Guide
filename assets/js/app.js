@@ -74,17 +74,28 @@
 
   /* ---------- Search ------------------------------------------------------ */
 
-  var searchIndex = null
-  var searchLoading = null
+  var searchIndexes = {}
+  var searchLoads = {}
 
-  function loadIndex () {
-    if (searchIndex) return Promise.resolve(searchIndex)
-    if (searchLoading) return searchLoading
-    searchLoading = fetch('/search-index.json')
-      .then(function (r) { return r.ok ? r.json() : { items: [] } })
-      .then(function (data) { searchIndex = data.items || []; return searchIndex })
-      .catch(function () { searchIndex = []; return searchIndex })
-    return searchLoading
+  function loadIndex (cold) {
+    var compressed = Boolean(cold && window.DecompressionStream)
+    var url = compressed ? '/search-index.json.gz' : '/search-index.json'
+    if (searchIndexes[url]) return Promise.resolve(searchIndexes[url])
+    if (searchLoads[url]) return searchLoads[url]
+    searchLoads[url] = fetch(url).then(function (r) {
+      if (!r.ok) throw new Error('Search index unavailable')
+      if (compressed) return new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).json()
+      return r.json()
+    }).then(function (data) {
+      if (!Array.isArray(data.items)) throw new Error('Invalid search index')
+      searchIndexes[url] = data.items
+      return data.items
+    }).catch(function (error) {
+      delete searchLoads[url]
+      if (!compressed && searchIndexes['/search-index.json.gz']) return searchIndexes['/search-index.json.gz']
+      throw error
+    })
+    return searchLoads[url]
   }
 
   function scoreItem (item, query) {
@@ -101,18 +112,44 @@
     return qi === query.length ? 15 : -1
   }
 
-  function highlight (text, query) {
-    var lower = text.toLowerCase()
-    var i = lower.indexOf(query)
-    if (i < 0) return escapeHtml(text)
-    return escapeHtml(text.slice(0, i)) + '<mark>' + escapeHtml(text.slice(i, i + query.length)) +
-      '</mark>' + escapeHtml(text.slice(i + query.length))
+  // Keep module syntax out of this classic script so older browsers can use legacy search.
+  var pagefindLoading = null
+  function loadPagefind () {
+    if (pagefindLoading) return pagefindLoading
+    pagefindLoading = new Promise(function (resolve, reject) {
+      var script = document.createElement('script')
+      if (!('noModule' in script) || !window.WebAssembly || !window.Worker || !window.DecompressionStream) {
+        reject(new Error('Full-text search is unsupported'))
+        return
+      }
+      script.type = 'module'
+      script.src = '/assets/js/search-pagefind.js?v=2'
+      script.onload = function () {
+        if (window.parkSearch) resolve(window.parkSearch)
+        else reject(new Error('Full-text search unavailable'))
+      }
+      script.onerror = function () { reject(new Error('Full-text search unavailable')) }
+      document.head.appendChild(script)
+    })
+    return pagefindLoading
   }
 
-  function escapeHtml (s) {
-    return String(s).replace(/[&<>"']/g, function (c) {
-      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]
+  function deadline (promise) {
+    return new Promise(function (resolve, reject) {
+      var timer = setTimeout(function () { reject(new Error('Search timed out')) }, 8000)
+      promise.then(function (value) { clearTimeout(timer); resolve(value) }, function (error) {
+        clearTimeout(timer); reject(error)
+      })
     })
+  }
+
+  function safeSearchUrl (value) {
+    // Results belong to this standalone site, never a merged index or another origin.
+    if (typeof value !== 'string' || !/^\/(?!\/)/.test(value) || /[\\\s\u0000-\u001f]/.test(value)) return null
+    try {
+      var url = new URL(value, location.href)
+      return url.origin === location.origin ? url.pathname + url.search + url.hash : null
+    } catch (_) { return null }
   }
 
   function initSearch () {
@@ -123,53 +160,131 @@
 
     var lastFocus = null
     var active = -1
+    var revision = 0
+    var timer = null
+    var focused = false
+    var firstSearchPresented = false
+    var previousOverflow = ''
 
     function open () {
       lastFocus = document.activeElement
       overlay.hidden = false
+      previousOverflow = document.body.style.overflow
       document.body.style.overflow = 'hidden'
-      loadIndex()
-      setTimeout(function () { input.focus() }, 10)
+      setTimeout(function () { if (!overlay.hidden) input.focus() }, 10)
     }
     function close () {
+      revision++
+      clearTimeout(timer)
       overlay.hidden = true
-      document.body.style.overflow = ''
+      document.body.style.overflow = previousOverflow
       input.removeAttribute('aria-activedescendant')
+      input.setAttribute('aria-expanded', 'false')
       if (lastFocus && lastFocus.focus) lastFocus.focus()
     }
 
-    function render (query) {
-      var q = query.trim().toLowerCase()
+    function reset () {
       active = -1
-      if (q.length < 2) {
-        results.innerHTML = '<p class="search-panel__hint">Start typing — every ride, restaurant, snack, and guide on the site is searchable.</p>'
-        return
-      }
-      var scored = []
-      for (var i = 0; i < (searchIndex || []).length; i++) {
-        var s = scoreItem(searchIndex[i], q)
-        if (s > 0) scored.push({ item: searchIndex[i], score: s })
-      }
-      scored.sort(function (a, b) { return b.score - a.score })
-      var top = scored.slice(0, 24)
-      if (!top.length) {
-        results.innerHTML = '<p class="search-panel__hint">Nothing matched “' + escapeHtml(query) + '”.</p>'
-        return
-      }
-      results.innerHTML = top.map(function (entry, i) {
-        return '<a class="search-result" role="option" id="search-result-' + i + '" href="' + escapeHtml(entry.item.u) + '">' +
-          '<strong>' + highlight(entry.item.t, q) + '</strong>' +
-          '<span>' + escapeHtml(entry.item.c || '') + '</span></a>'
-      }).join('')
+      results.textContent = ''
+      results.removeAttribute('data-search-engine')
       input.removeAttribute('aria-activedescendant')
+      input.setAttribute('aria-expanded', 'false')
+    }
+
+    function hint (text) {
+      var p = document.createElement('p')
+      p.className = 'search-panel__hint'
+      p.textContent = text
+      results.appendChild(p)
+    }
+
+    function render (items, query, engine) {
+      reset()
+      results.setAttribute('data-search-engine', engine)
+      firstSearchPresented = true
+      items.forEach(function (item) {
+        var href = safeSearchUrl(item.u)
+        if (!href) return
+        var a = document.createElement('a')
+        a.className = 'search-result'
+        a.setAttribute('role', 'option')
+        a.setAttribute('aria-selected', 'false')
+        a.id = 'search-result-' + results.children.length
+        a.href = href
+        var title = document.createElement('strong')
+        var text = String(item.t || '')
+        var at = text.toLowerCase().indexOf(query.toLowerCase())
+        if (at < 0) title.textContent = text
+        else {
+          title.appendChild(document.createTextNode(text.slice(0, at)))
+          var mark = document.createElement('mark')
+          mark.textContent = text.slice(at, at + query.length)
+          title.appendChild(mark)
+          title.appendChild(document.createTextNode(text.slice(at + query.length)))
+        }
+        var detail = document.createElement('span')
+        detail.textContent = item.c || ''
+        a.appendChild(title)
+        a.appendChild(detail)
+        results.appendChild(a)
+      })
+      input.setAttribute('aria-expanded', String(results.children.length > 0))
+      if (!results.children.length) hint('Nothing matched “' + query + '”.')
+    }
+
+    function legacy (query) {
+      return deadline(loadIndex(!firstSearchPresented)).then(function (items) {
+        var q = query.toLowerCase()
+        return items.map(function (item) { return { item: item, score: scoreItem(item, q) } })
+          .filter(function (entry) { return entry.score > 0 })
+          .sort(function (a, b) { return b.score - a.score })
+          .slice(0, 24).map(function (entry) { return entry.item })
+      })
+    }
+
+    function search () {
+      var request = ++revision
+      clearTimeout(timer)
+      reset()
+      var query = input.value.trim()
+      if (query.length < 2) {
+        hint('Start typing — every ride, restaurant, snack, and guide on the site is searchable.')
+        return
+      }
+      hint('Searching…')
+      timer = setTimeout(function () {
+        var current = function () { return request === revision && !overlay.hidden }
+        var recover = function (engine) {
+          if (!current()) return
+          return legacy(query).then(function (items) {
+            if (current()) render(items, query, engine)
+          })
+        }
+        deadline(loadPagefind().then(function (engine) { return engine(query, firstSearchPresented) }))
+          .then(function (items) {
+            if (!current()) return
+            if (items.length) render(items, query, 'pagefind')
+            else return recover('legacy-recovery')
+          }, function () { return recover('legacy-fallback') }).catch(function () {
+            if (!current()) return
+            reset()
+            results.setAttribute('data-search-engine', 'error')
+            firstSearchPresented = true
+            hint('Search is unavailable. Check your connection and try again.')
+          })
+      }, 120)
     }
 
     function move (delta) {
       var nodes = results.querySelectorAll('.search-result')
       if (!nodes.length) return
-      if (active > -1 && nodes[active]) nodes[active].removeAttribute('data-active')
-      active = (active + delta + nodes.length) % nodes.length
+      if (active > -1 && nodes[active]) {
+        nodes[active].removeAttribute('data-active')
+        nodes[active].setAttribute('aria-selected', 'false')
+      }
+      active = active < 0 ? (delta > 0 ? 0 : nodes.length - 1) : (active + delta + nodes.length) % nodes.length
       nodes[active].setAttribute('data-active', '')
+      nodes[active].setAttribute('aria-selected', 'true')
       nodes[active].scrollIntoView({ block: 'nearest' })
       /* The highlight is a custom attribute, so without this the listbox looks navigable but
          announces nothing: focus never leaves the input and no option is ever "current". */
@@ -180,9 +295,13 @@
     document.querySelectorAll('[data-search-close]').forEach(function (b) { b.addEventListener('click', close) })
     overlay.addEventListener('click', function (e) { if (e.target === overlay) close() })
 
-    input.addEventListener('input', function () {
-      loadIndex().then(function () { render(input.value) })
+    input.addEventListener('focus', function () {
+      focused = true
+      deadline(loadPagefind().then(function (engine) { return engine(null) })).catch(function () {})
+      search()
     })
+    input.addEventListener('input', function () { if (focused) search() })
+    window.addEventListener('online', function () { if (focused && !overlay.hidden) search() })
     input.addEventListener('keydown', function (e) {
       if (e.key === 'ArrowDown') { e.preventDefault(); move(1) }
       else if (e.key === 'ArrowUp') { e.preventDefault(); move(-1) }
@@ -194,9 +313,16 @@
 
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && !overlay.hidden) { close(); return }
+      if (e.key === 'Tab' && !overlay.hidden) {
+        var controls = overlay.querySelectorAll('input, button, a[href]')
+        var first = controls[0]
+        var last = controls[controls.length - 1]
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus() }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus() }
+      }
       if ((e.key === '/' || (e.key === 'k' && (e.metaKey || e.ctrlKey))) && overlay.hidden) {
         var tag = (document.activeElement && document.activeElement.tagName) || ''
-        if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || document.activeElement.isContentEditable) return
         e.preventDefault()
         open()
       }
