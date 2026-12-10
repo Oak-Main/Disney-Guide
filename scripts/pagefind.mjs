@@ -1,8 +1,12 @@
 /**
  * Post-build static search index (Pagefind), one index per operator.
  *
- *   node scripts/pagefind.mjs              → every live operator
+ *   node scripts/pagefind.mjs              → every live operator with a built dist/<slug>/
  *   node scripts/pagefind.mjs universal    → just that one
+ *
+ * Runs as npm's `postbuild` hook, so `npm run build` (the command every Cloudflare Pages project
+ * runs) indexes each site after it renders, and `npm run build -- universal` still builds only that
+ * operator: npm passes the argument to the build, the hook indexes whatever dist/ subtrees exist.
  *
  * Each Cloudflare Pages project serves a single dist/<slug>/ subtree, so each index is built from
  * that subtree alone and written into it at /pagefind/. No operator's pages can reach another
@@ -16,6 +20,7 @@
  * The bundled Pagefind UI files are therefore removed so only the search runtime and index ship.
  */
 import { rm, readdir, readFile, stat } from 'node:fs/promises'
+import { existsSync } from 'node:fs'
 import { join, relative, sep } from 'node:path'
 import * as pagefind from 'pagefind'
 import { resolveTargets, DIST_DIR } from '../src/lib/data.mjs'
@@ -52,6 +57,7 @@ async function dirBytes (dir) {
 
 async function indexOperator (operator) {
   const site = join(DIST_DIR, operator.slug)
+  if (!existsSync(site)) { console.log(`  pagefind: ${operator.slug} — not built, skipped`); return }
   const out = join(site, 'pagefind')
   await rm(out, { recursive: true, force: true })
 
