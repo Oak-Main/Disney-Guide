@@ -1,0 +1,6 @@
+---
+// Requires the destination project's existing @astrojs/react integration.
+import SiteSearch from './SiteSearch.jsx'
+const { label = 'Search the site', placeholder = 'Search', legacyIndexPath } = Astro.props
+---
+<SiteSearch client:load label={label} placeholder={placeholder} legacyIndexPath={legacyIndexPath} />

@@ -14,7 +14,7 @@ export function shell (content, className = '') {
 export function breadcrumbs (trail) {
   if (!trail || trail.length < 2) return raw('')
   return html`
-    <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <nav class="breadcrumbs" aria-label="Breadcrumb" data-pagefind-ignore>
       <div class="shell">
         <ol>
           ${trail.map((crumb, i) => html`
@@ -61,18 +61,18 @@ export function hero ({ eyebrow, title, lede, meta, actions, tone = 'default', a
           <div class="hero__scrim"></div>
         </div>` : ''}
       <div class="shell hero__inner">
-        <div class="hero__body" data-pagefind-body>
-          ${eyebrow ? html`<p class="hero__eyebrow">${eyebrow}</p>` : ''}
+        <div class="hero__body">
+          ${eyebrow ? html`<p class="hero__eyebrow" data-pagefind-ignore>${eyebrow}</p>` : ''}
           <h1 class="hero__title">${title}</h1>${afterTitle || ''}
           ${lede ? html`<p class="hero__lede">${inline(lede)}</p>` : ''}
           ${meta && meta.length ? html`
-            <ul class="hero__meta">
+            <ul class="hero__meta" data-pagefind-ignore>
               ${meta.filter(Boolean).map((m) => html`
                 <li><span class="hero__meta-label">${m.label}</span><span class="hero__meta-value">${m.value}</span></li>
               `)}
             </ul>` : ''}
           ${actions && actions.length ? html`
-            <div class="hero__actions">
+            <div class="hero__actions" data-pagefind-ignore>
               ${actions.filter(Boolean).map((a) => html`
                 <a class="btn ${a.primary ? 'btn--primary' : 'btn--ghost'}" href="${a.href}">${a.label}</a>
               `)}
@@ -169,7 +169,7 @@ export function heightRequirementCell (attraction, { centimetres = false, disclo
 
 export function lastVerified (date, label = 'Last verified') {
   if (!date) return raw('')
-  return html`<p class="verified"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 8.5 6 12l8-8"/></svg> ${label} ${f.humanDate(date)}</p>`
+  return html`<p class="verified" data-pagefind-ignore><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 8.5 6 12l8-8"/></svg> ${label} ${f.humanDate(date)}</p>`
 }
 
 export function callout ({ type = 'note', title, body, children }) {
@@ -181,7 +181,7 @@ export function callout ({ type = 'note', title, body, children }) {
     legal: 'M8 1.5 2 4v4.5c0 3.5 2.4 5.6 6 6.5 3.6-.9 6-3 6-6.5V4L8 1.5Z',
   }
   return html`
-    <aside class="callout callout--${type}">
+    <aside class="callout callout--${type}"${type === 'legal' ? raw(' data-pagefind-ignore') : ''}>
       <svg class="callout__icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="${icons[type] || icons.note}"/></svg>
       <div class="callout__body">
         ${title ? html`<p class="callout__title">${title}</p>` : ''}
@@ -597,7 +597,7 @@ export function tableOfContents (sections, { title = 'On this page' } = {}) {
   const arr = (sections || []).filter((s) => s && s.id && s.heading)
   if (arr.length < 3) return raw('')
   return html`
-    <nav class="toc" aria-label="${title}">
+    <nav class="toc" aria-label="${title}" data-pagefind-ignore>
       <p class="toc__title">${title}</p>
       <ol>${arr.map((s) => html`<li><a href="#${s.id}">${inline(s.heading)}</a></li>`)}</ol>
     </nav>
@@ -612,7 +612,7 @@ export function affiliateBox (site, { kind = 'tickets', heading, body }) {
   const partner = site.affiliates[kind]
   if (!partner) return raw('')
   return html`
-    <aside class="affiliate">
+    <aside class="affiliate" data-pagefind-ignore>
       <p class="affiliate__disclosure">${site.legal.affiliateDisclosure}</p>
       <div class="affiliate__body">
         <h3>${heading || 'Where we buy tickets'}</h3>
@@ -627,7 +627,7 @@ export function relatedLinks (links, { title = 'Keep reading' } = {}) {
   const arr = (links || []).filter((l) => l && l.href)
   if (!arr.length) return raw('')
   return html`
-    <section class="band band--tint">
+    <section class="band band--tint" data-pagefind-ignore>
       <div class="shell">
         <h2 class="related__title">${title}</h2>
         ${linkGrid(arr, { columns: arr.length >= 4 ? 4 : 3 })}

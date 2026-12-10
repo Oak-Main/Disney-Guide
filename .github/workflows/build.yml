@@ -15,8 +15,11 @@ jobs:
         with:
           node-version: 22
 
-      # No dependencies by design — test, validate, build, then audit the rendered output.
+      # Pagefind is a pinned production dependency, including on Pages with --omit=dev.
       # Every step runs across every operator in data/operators.json.
+      - name: Install locked dependencies
+        run: npm ci
+
       - name: Unit tests
         run: npm test
 
@@ -38,7 +41,13 @@ jobs:
             || (echo "::error::Audio scripts are stale. Run: node scripts/audio-script.mjs disney" && exit 1)
 
       - name: Build site
-        run: npm run build:fast
+        run: npm run build
+
+      - name: Install browser for search regression
+        run: npx playwright-core install --with-deps chromium
+
+      - name: Verify standalone search, fallback, isolation and cold transfer budget
+        run: node scripts/verify-search.mjs
 
       - name: Audit rendered site
         run: npm run audit:site

@@ -544,7 +544,14 @@ function redirectTables (site, urlSet) {
 export function buildHeaders () {
   const security = Object.entries(SECURITY_HEADERS).map(([k, v]) => `  ${k}: ${v}`).join('\n')
   const blocks = CACHE_RULES.map((r) => `${r.path}\n  Cache-Control: ${r.value}\n${security}\n`)
+  blocks.push(`/pagefind/*\n  Cache-Control: public, max-age=0, must-revalidate\n${security}\n`)
+  blocks.push(`/search-index.json.gz\n  Cache-Control: public, max-age=0, must-revalidate\n  Content-Type: application/gzip\n${security}\n`)
   blocks.push(`/*\n${security}\n`)
+  // Pages joins headers from all matching rules. Detach AFTER the catch-all, then replace:
+  // only Pagefind's same-origin worker can compile WASM; documents retain the original CSP.
+  const workerPolicy = CSP.replace("script-src 'self'", "script-src 'self' 'wasm-unsafe-eval'")
+  const workerHeaders = security.replace(`  Content-Security-Policy: ${CSP}`, `  ! Content-Security-Policy\n  Content-Security-Policy: ${workerPolicy}`)
+  blocks.push(`/pagefind/pagefind-worker.js\n${workerHeaders}\n`)
   return blocks.join('\n')
 }
 

@@ -90,10 +90,15 @@ test('the CSP admits GA4 and the Cloudflare beacon by exact origin, and nothing 
   }
 })
 
-test('every _headers rule, including the HTML catch-all, serves the same CSP', () => {
+test('only the Pagefind worker replaces the common CSP with the WASM allowance', () => {
   const lines = buildHeaders().split('\n').filter((l) => l.includes('Content-Security-Policy:'))
   assert.ok(lines.length >= 5)
-  assert.equal(new Set(lines).size, 1)
+  assert.equal(new Set(lines.slice(0, -1)).size, 1)
+  assert.equal(lines.at(-1).replace(" 'wasm-unsafe-eval'", ''), lines[0])
+  const worker = buildHeaders().split('\n\n').find(b => b.startsWith('/pagefind/pagefind-worker.js\n'))
+  assert.match(worker, /! Content-Security-Policy\n  Content-Security-Policy:/)
+  assert.ok(buildHeaders().indexOf(worker) > buildHeaders().indexOf('/*\n'))
   const catchAll = buildHeaders().split('\n\n').find((b) => b.startsWith('/*\n'))
+  assert.doesNotMatch(catchAll, /wasm-unsafe-eval/)
   assert.match(catchAll, /Content-Security-Policy: .*https:\/\/www\.googletagmanager\.com/)
 })
