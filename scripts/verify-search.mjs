@@ -174,7 +174,7 @@ try {
     assert.ok(await page.locator('[data-search-open]').evaluate(el => el === document.activeElement))
     await page.keyboard.press('/')
     await page.waitForFunction(() => document.activeElement.matches('[data-search-input]'))
-    await query(page, 'zzzz-no-such-ride-92761', 'legacy-recovery')
+    await query(page, 'zzzznosuchride92761', 'legacy-recovery')
     assert.match(await page.locator('[data-search-results]').innerText(), /Nothing matched/)
     if (entry.slug === 'disney') await shot(page, 'disney-no-results')
     await context.close()
@@ -226,7 +226,7 @@ try {
   const started = stale.page.waitForRequest(request => new URL(request.url()).pathname.startsWith('/pagefind/fragment/'))
   await stale.page.locator('[data-search-input]').fill('musical mausoleum')
   await started
-  await query(stale.page, 'zzzz-no-such-ride-92761', 'legacy-recovery')
+  await query(stale.page, 'zzzznosuchride92761', 'legacy-recovery')
   const expected = await stale.page.locator('[data-search-results]').innerText()
   release(); held = null
   await stale.page.waitForTimeout(500)
