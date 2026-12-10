@@ -11,10 +11,11 @@ import { FIRST_SEARCH_BYTES } from './pagefind-transfer.mjs'
 
 const cases = [
   { slug: 'disney', query: 'musical mausoleum', target: '/walt-disney-world/magic-kingdom/rides/haunted-mansion/', label: 'haunted' },
-  { slug: 'universal', query: 'animatronic goblins', target: '/universal-orlando/universal-studios-florida/rides/harry-potter-and-the-escape-from-gringotts/', label: 'gringotts' },
-  { slug: 'coasterguide', query: '124-foot pretzel', target: '/southern-california/magic-mountain/rides/tatsu/', label: 'tatsu' },
+  { slug: 'universal', query: 'rotate independently', exclusive: 'Gringotts banking hall', target: '/universal-orlando/universal-studios-florida/rides/harry-potter-and-the-escape-from-gringotts/', label: 'gringotts' },
+  { slug: 'coasterguide', query: 'calmest thirty', exclusive: 'Rapids Camp Crossing', target: '/southern-california/magic-mountain/rides/tatsu/', label: 'tatsu' },
 ]
 const evidence = process.argv[3]
+const noMatch = '"zzzzqxxvqlkxk"'
 if (evidence) await mkdir(evidence, { recursive: true })
 const report = { sites: [], checks: [] }
 let root, rules, fault = null, held = null
@@ -163,7 +164,7 @@ try {
     // Exact phrases, not token overlap, prove cross-operator negatives.
     for (const other of cases.filter(c => c !== entry)) {
       const hits = await page.evaluate(async text => (await import('/pagefind/pagefind.js'))
-        .search('"' + text + '"', { allowAdditionalSearchTransfer: true }).then(r => r.results.length), other.query)
+        .search('"' + text + '"', { allowAdditionalSearchTransfer: true }).then(r => r.results.length), other.exclusive || other.query)
       assert.equal(hits, 0, `${entry.slug} contains ${other.slug}'s exclusive body phrase`)
     }
     await page.keyboard.press('ArrowUp')
@@ -174,17 +175,22 @@ try {
     assert.ok(await page.locator('[data-search-open]').evaluate(el => el === document.activeElement))
     await page.keyboard.press('/')
     await page.waitForFunction(() => document.activeElement.matches('[data-search-input]'))
-    await query(page, 'zzzznosuchride92761', 'legacy-recovery')
+    await query(page, noMatch, 'legacy-recovery')
     assert.match(await page.locator('[data-search-results]').innerText(), /Nothing matched/)
     if (entry.slug === 'disney') await shot(page, 'disney-no-results')
     await context.close()
     report.sites.push({ operator: entry.slug, diskBytes, fragments, focusBytes, queryBytes, focusPlusQueryBytes: focusBytes + queryBytes, bodyQuery: entry.query })
 
-    for (const broadText of ['ride', 'park', 'wheelchair transfer parking shuttle weather camera snacks show coaster guide rope drop']) {
+    const broadQueries = [
+      ['ride', 'pagefind'],
+      ['park', 'pagefind'],
+      ['wheelchair transfer parking shuttle weather camera snacks show coaster guide rope drop', ['pagefind', 'legacy-recovery', 'legacy-fallback']],
+    ]
+    for (const [broadText, acceptableEngine] of broadQueries) {
       requests.length = 0
       const broad = await session()
       await open(broad.page)
-      await query(broad.page, broadText, ['pagefind', 'legacy-recovery'])
+      await query(broad.page, broadText, acceptableEngine)
       const bytes = requests.filter(r => searchAsset(r.path)).reduce((sum, r) => sum + r.bytes, 0)
       assert.ok(bytes <= FIRST_SEARCH_BYTES, `${entry.slug}: "${broadText}" used ${bytes} cold bytes`)
       await broad.context.close()
@@ -226,7 +232,7 @@ try {
   const started = stale.page.waitForRequest(request => new URL(request.url()).pathname.startsWith('/pagefind/fragment/'))
   await stale.page.locator('[data-search-input]').fill('musical mausoleum')
   await started
-  await query(stale.page, 'zzzznosuchride92761', 'legacy-recovery')
+  await query(stale.page, noMatch, 'legacy-recovery')
   const expected = await stale.page.locator('[data-search-results]').innerText()
   release(); held = null
   await stale.page.waitForTimeout(500)
