@@ -1,0 +1,19 @@
+[
+  {
+    "parkSlug": "disneyland-park",
+    "name": "2027 Southern California resident ticket",
+    "note": "Disney lists a three-day Park Hopper for $249 total per guest ages 3 and up, valid January 4–May 27, 2027. Residents in ZIP codes 90000–93599 need proof of residency, including valid government-issued photo ID, at purchase and admission. The three visit days can be nonconsecutive. [Check Disney’s offer-specific reservation availability](https://disneyland.disney.go.com/experience-updates/park-reservations/) before buying. Each visit requires a reservation from the offer’s allocation. Disney [announced a separate $354 Park Hopper option with Lightning Lane Multi Pass](https://disneyparksblog.com/dlr/disneyland-2027-calendar-events-and-offers/). Confirm current ticket options at checkout.",
+    "source": "https://disneyland.disney.go.com/offers-discounts/southern-california-resident-ticket-2027/",
+    "priceSlug": "park-tickets",
+    "checked": "2026-12-11",
+    "until": "2027-05-27"
+  },
+  {
+    "parkSlug": "california-adventure",
+    "name": "Anaheim Ducks Day",
+    "note": "Disney lists Anaheim Ducks Day for February 22, 2027, at Disney California Adventure, the day after [Lunar New Year](/events/lunar-new-year-at-disney-california-adventure/) ends. Check the [park’s daily schedule](https://disneyland.disney.go.com/calendars/disney-california-adventure/) for the specific activities and times.",
+    "source": "https://disneyland.disney.go.com/events-tours/anaheim-ducks-day/",
+    "checked": "2026-12-11",
+    "until": "2027-02-22"
+  }
+]

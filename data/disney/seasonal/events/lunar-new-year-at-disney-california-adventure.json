@@ -133,7 +133,7 @@
     },
     {
       "q": "When does the Lunar New Year festival run at Disneyland Resort?",
-      "a": "Roughly mid-January to mid-February, for about a month. Disney sets the window rather than aligning it exactly to the lunar calendar, so it does not move as much year to year as the holiday itself does. As of July 2026 we have not verified an announcement of the coming cycle's dates, so none are stated here."
+      "a": "Disney confirms January 22 through February 21, 2027, for [Lunar New Year at Disney California Adventure](https://disneyland.disney.go.com/events-tours/lunar-new-year/). Use [Disney’s daily calendar](https://disneyland.disney.go.com/calendars/disney-california-adventure/) for your visit’s entertainment times."
     },
     {
       "q": "Is it worth planning a trip around?",
@@ -168,6 +168,25 @@
 
   "editions": [
     {
+      "year": 2027,
+      "status": "announced",
+      "dates": "January 22–February 21, 2027",
+      "startDate": "2027-01-22",
+      "endDate": "2027-02-21",
+      "changes": [
+        "Disney California Adventure hosts Lunar New Year from January 22 through February 21, 2027.",
+        "[Anaheim Ducks Day](https://disneyland.disney.go.com/events-tours/anaheim-ducks-day/) follows on February 22 as a separate event.",
+        "Use [Disney’s daily schedule](https://disneyland.disney.go.com/calendars/disney-california-adventure/) for your visit. Marketplace examples elsewhere in this guide are from earlier coverage."
+      ],
+      "freshness": {
+        "verified": "2026-12",
+        "confidence": "confirmed",
+        "sourceNote": "2027 dates checked December 11, 2026, against [Disney’s Lunar New Year event page](https://disneyland.disney.go.com/events-tours/lunar-new-year/) and [Disney’s 2027 resort calendar](https://disneyparksblog.com/dlr/disneyland-2027-calendar-events-and-offers/).",
+        "reviewBy": "2027-01",
+        "cycle": "annual"
+      }
+    },
+    {
       "year": 2026,
       "status": "past",
       "changes": [
@@ -186,10 +205,10 @@
   ],
 
   "freshness": {
-    "verified": "2026-07",
-    "confidence": "expected",
-    "sourceNote": "The festival has run in Paradise Gardens Park at Disney California Adventure every January and February since 2019, apart from the 2021 park closure, using the same small-marketplace format and the same procession. As of July 2026 we have not verified an announcement of the coming cycle's dates or its marketplace menu, so neither is stated here and the food list is labeled to the cycle it came from.",
-    "reviewBy": "2026-12",
+    "verified": "2026-12",
+    "confidence": "confirmed",
+    "sourceNote": "Disney’s [official event page](https://disneyland.disney.go.com/events-tours/lunar-new-year/) confirms January 22–February 21, 2027, checked December 11, 2026. Marketplace examples and price ranges are labeled to the previous coverage.",
+    "reviewBy": "2027-01",
     "cycle": "annual"
   }
 }
