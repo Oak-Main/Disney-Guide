@@ -258,11 +258,12 @@ function index (data, operatorSlug) {
 
   for (const event of events) {
     const id = `events/${event.slug}`
+    const buildMonth = buildMonthForEvent(operatorSlug, event.slug)
     decorate(event, id, urls.event(event.slug), [
       home,
       { label: 'Events', href: urls.eventsIndex() },
       { label: event.shortName || event.name, href: urls.event(event.slug) },
-    ], buildMonthForEvent(operatorSlug, event.slug))
+    ], buildMonth)
 
     event.parkInfo = null
     event.parkUrl = null
@@ -281,7 +282,7 @@ function index (data, operatorSlug) {
         { label: 'Events', href: urls.eventsIndex() },
         { label: event.shortName || event.name, href: urls.event(event.slug) },
         { label: String(edition.year), href: urls.edition(event.slug, edition.year) },
-      ])
+      ], buildMonth)
       edition.eventSlug = event.slug
     }
   }

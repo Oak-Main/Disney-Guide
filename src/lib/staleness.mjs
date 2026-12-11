@@ -29,8 +29,11 @@ export const BUILD_MONTH = '2026-11'
  */
 export const BUILD_DATE = '2026-11-28'
 
-// This build date applies only to the Ride Ready After Dark pattern page.
-const AFTER_DARK_BUILD_DATE = '2026-12-06'
+// These Ride Ready event pages have verified updates ahead of the shared review month.
+const DISNEY_EVENT_BUILD_MONTHS = new Map([
+  ['disneyland-after-dark', '2026-12'],
+  ['lunar-new-year-at-disney-california-adventure', '2026-12'],
+])
 
 const MONTH_PATTERN = /^\d{4}-(0[1-9]|1[0-2])$/
 
@@ -67,8 +70,9 @@ export function compareMonths (a, b) {
 
 /** Use the shared month again once it reaches the event's pinned month. */
 export function buildMonthForEvent (operatorSlug, eventSlug) {
-  if (operatorSlug !== 'disney' || eventSlug !== 'disneyland-after-dark') return BUILD_MONTH
-  const eventMonth = AFTER_DARK_BUILD_DATE.slice(0, 7)
+  if (operatorSlug !== 'disney') return BUILD_MONTH
+  const eventMonth = DISNEY_EVENT_BUILD_MONTHS.get(eventSlug)
+  if (!eventMonth) return BUILD_MONTH
   return compareMonths(eventMonth, BUILD_MONTH) > 0 ? eventMonth : BUILD_MONTH
 }
 

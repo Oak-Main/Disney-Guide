@@ -346,10 +346,11 @@ async function validateEvents (s1Urls, s1Data, operatorSlug) {
       if (!slugs.has(rel)) err(where, `"related" entry "${rel}" is not an event on this site`)
     }
 
+    const buildMonth = buildMonthForEvent(operatorSlug, expected)
     const fr = checkFreshness(ev, where, {
       requireWindow: true,
       hasWindow: Boolean(win),
-      buildMonth: buildMonthForEvent(operatorSlug, expected),
+      buildMonth,
     })
     if (ev.factCheck?.verified != null) {
       const day = ev.factCheck.verified
@@ -370,7 +371,7 @@ async function validateEvents (s1Urls, s1Data, operatorSlug) {
       const scope = `${where} → editions[${i}]`
       if (typeof ed.year !== 'number') err(scope, 'needs a numeric "year"')
       oneOf(ed, 'status', EDITION_STATUS, scope)
-      const edFr = checkFreshness(ed, scope)
+      const edFr = checkFreshness(ed, scope, { buildMonth })
       if (ed.status === 'announced' && (!edFr || edFr.confidence !== 'confirmed')) {
         err(scope, 'status "announced" requires this edition\'s own freshness.confidence to be "confirmed"')
       }
