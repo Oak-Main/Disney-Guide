@@ -1,4 +1,4 @@
-import { html, raw, paragraphs, inline, attrs } from '../lib/html.mjs'
+import { html, raw, paragraphs, inline } from '../lib/html.mjs'
 import { renderPage } from '../templates/layout.mjs'
 import * as C from '../templates/components.mjs'
 import * as S from '../lib/schema.mjs'
@@ -25,11 +25,6 @@ function coverageNotice (park, data) {
     title: 'What this guide covers',
     body: `${data.site.brand.shortName} covers ${counts.currentCount} current attractions at ${park.name} and keeps ${counts.nonCurrentCount} non-current records (${counts.catalogCount} catalog records in total). These counts describe this guide’s coverage, not the park’s complete official inventory. A current catalog record does not confirm availability today: temporary closures and day-of operations are separate. Check the park’s current attraction list and same-day operations before your visit.`,
   })
-}
-
-function visitNotes (notes = []) {
-  return notes.map(({ name, note, until, timeZone }) => html`
-              <p${attrs(until ? { 'data-season-until': until, 'data-season-time-zone': timeZone } : {})}><strong>${name}.</strong> ${inline(note)}</p>`)
 }
 
 /* ------------------------------------------------------------------ *
@@ -82,7 +77,7 @@ export function parkHub (park, data) {
           <div class="prose prose--lede">
             ${paragraphs(park.intro)}
             ${coverageNotice(park, data)}
-            ${C.lastVerified(park.lastVerified)}${visitNotes(park.visitNotes)}
+            ${C.lastVerified(park.lastVerified)}${C.visitNotes(park.visitNotes)}
           </div>
           <div class="split__aside">
             <div data-live-wait="${park.slug}" data-live-weather="${park.slug}" aria-live="polite">
@@ -926,7 +921,7 @@ export function firstTimerPage (park, data) {
       children: html`
         <div class="doc-layout">
           <div>
-            <div class="prose prose--lede">${paragraphs(ft.intro)}${visitNotes(park.visitNotes?.filter(note => note.showInFirstTimer))}</div>
+            <div class="prose prose--lede">${paragraphs(ft.intro)}${C.visitNotes(park.visitNotes?.filter(note => note.showInFirstTimer))}</div>
 
             ${ft.ifYouOnlyHaveOneDay && ft.ifYouOnlyHaveOneDay.length ? html`
               ${C.keyPoints(ft.ifYouOnlyHaveOneDay, 'If you only have one day, do exactly this')}
