@@ -2,6 +2,7 @@ import assert from 'node:assert/strict'
 import test from 'node:test'
 import { loadData } from '../src/lib/data.mjs'
 import { loadSeasonal } from '../src/lib/seasonal-data.mjs'
+import { resortPages } from '../src/pages/core.mjs'
 import { parkHub } from '../src/pages/park.mjs'
 import { eventPage } from '../src/seasonal/events.mjs'
 import { pricePage } from '../src/seasonal/reference.mjs'
@@ -17,6 +18,8 @@ test('the Anaheim park overview and its FAQ direct visitors to the current Monor
   assert.match(answer, /board in Downtown Disney for Tomorrowland/)
   assert.match(answer, /walk via the main entrance Esplanade/)
   assert.doesNotMatch(page, /closed for refurbishment since March 30, 2026|closed for refurbishment as of July 2026/)
+  const resort = resortPages(data).find(page => page.url === '/disneyland/')
+  assert.match(resort.html, /href="https:\/\/disneyland\.disney\.go\.com\/attractions\/disneyland\/disneyland-monorail\/"[^>]*>official Monorail hours<\/a>/)
 })
 
 test('the resident offer expires after May 27 in Anaheim without changing the price bands', async () => {

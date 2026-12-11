@@ -699,7 +699,7 @@ export function resortPages (data) {
           <div class="split">
             <div class="prose prose--lede">${paragraphs(resort.intro)}</div>
             <div>
-              ${C.factPanel(resort.practical.map((p) => ({ label: p.title, value: p.body })), { title: 'The practical bits', columns: 1 })}
+              ${C.factPanel(resort.practical.map((p) => ({ label: p.title, value: inline(p.body) })), { title: 'The practical bits', columns: 1 })}
             </div>
           </div>
         `,
