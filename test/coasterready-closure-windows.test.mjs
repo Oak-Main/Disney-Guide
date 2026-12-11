@@ -10,11 +10,16 @@ async function surfaces (instant, parkSlug) {
   const seasonal = await loadSeasonal('coasterguide', data, new Date(instant))
   const park = data.parkBySlug.get(parkSlug)
   const tracker = seasonal.closuresByResort.get(park.resort)
-  return [parkHub(park, data).html, closuresPage(tracker, seasonal).html, closuresIndex(seasonal).html, firstTimerPage(park, data).html]
+  return {
+    hub: parkHub(park, data).html,
+    tracker: closuresPage(tracker, seasonal).html,
+    index: closuresIndex(seasonal).html,
+    itinerary: firstTimerPage(park, data).html,
+  }
 }
 
 test('Carlsbad hub derives its two expiring ride notices from the durable tracker rows', async () => {
-  const [hub, tracker, index] = await surfaces('2026-11-27T03:00:00Z', 'legoland-california')
+  const { hub, tracker, index } = await surfaces('2026-11-27T03:00:00Z', 'legoland-california')
   for (const [name, end] of [['Explorer River Quest', 17], ['LEGO Technic Coaster', 18]]) {
     assert.equal(hub.split(name).length - 1, 1, name)
     assert.ok(hub.includes(`<strong>${name}.</strong> Closure window: November 30–December ${end}, 2026`))
@@ -24,16 +29,16 @@ test('Carlsbad hub derives its two expiring ride notices from the durable tracke
   assert.match(hub, /data-season-until="2026-12-09" data-season-time-zone="America\/Los_Angeles"/)
   for (const page of [tracker, index]) assert.doesNotMatch(page, /LEGOLAND Castle Hotel/)
 
-  const [hotelEnded] = await surfaces('2026-12-10T08:00:00Z', 'legoland-california')
+  const { hub: hotelEnded } = await surfaces('2026-12-10T08:00:00Z', 'legoland-california')
   assert.doesNotMatch(hotelEnded, /LEGOLAND Castle Hotel/)
   assert.match(hotelEnded, /Explorer River Quest/)
-  const [riverLast] = await surfaces('2026-12-18T07:59:59Z', 'legoland-california')
+  const { hub: riverLast } = await surfaces('2026-12-18T07:59:59Z', 'legoland-california')
   assert.match(riverLast, /Explorer River Quest/)
   assert.match(riverLast, /LEGO Technic Coaster/)
-  const [riverEnded] = await surfaces('2026-12-18T08:00:00Z', 'legoland-california')
+  const { hub: riverEnded } = await surfaces('2026-12-18T08:00:00Z', 'legoland-california')
   assert.doesNotMatch(riverEnded, /Explorer River Quest/)
   assert.match(riverEnded, /LEGO Technic Coaster/)
-  const [afterBoth, trackerAfterBoth, indexAfterBoth] = await surfaces('2026-12-19T08:00:00Z', 'legoland-california')
+  const { hub: afterBoth, tracker: trackerAfterBoth, index: indexAfterBoth } = await surfaces('2026-12-19T08:00:00Z', 'legoland-california')
   assert.doesNotMatch(afterBoth, /Explorer River Quest|LEGO Technic Coaster/)
   for (const page of [trackerAfterBoth, indexAfterBoth]) {
     assert.match(page, /Explorer River Quest/)
@@ -42,12 +47,13 @@ test('Carlsbad hub derives its two expiring ride notices from the durable tracke
 })
 
 test('the Florida seasonal window expires without declaring the water park open', async () => {
-  const before = await surfaces('2027-02-13T04:59:59Z', 'legoland-florida')
-  const after = await surfaces('2027-02-13T05:00:00Z', 'legoland-florida')
-  for (const page of before.slice(0, 3)) {
+  const { hub, tracker, index, itinerary } = await surfaces('2027-02-13T04:59:59Z', 'legoland-florida')
+  for (const page of [hub, tracker, index]) {
     assert.match(page, /plans to reopen February 13, 2027, subject to change/)
   }
-  for (const page of after.slice(0, 3)) {
+  assert.doesNotMatch(itinerary, /plans to reopen February 13/)
+  const after = await surfaces('2027-02-13T05:00:00Z', 'legoland-florida')
+  for (const page of Object.values(after)) {
     assert.doesNotMatch(page, /plans to reopen February 13|Water Park is (now )?open/)
   }
 })
@@ -59,14 +65,14 @@ test('December visitor notes expire after the final park-local day', async () =>
     ['great-adventure', '2027-01-04T05:00:00Z', /El Toro will not operate during Holiday in the Park/],
   ]
   for (const [slug, expires, notice] of cases) {
-    const [before, , , itineraryBefore] = await surfaces(new Date(Date.parse(expires) - 1), slug)
-    const [after, , , itineraryAfter] = await surfaces(expires, slug)
-    assert.match(before, notice)
-    assert.doesNotMatch(after, notice)
+    const before = await surfaces(new Date(Date.parse(expires) - 1), slug)
+    const after = await surfaces(expires, slug)
+    assert.match(before.hub, notice)
+    assert.doesNotMatch(after.hub, notice)
     if (slug === 'great-adventure') {
-      assert.match(itineraryBefore, notice)
-      assert.doesNotMatch(itineraryAfter, notice)
-      assert.match(itineraryAfter, /El Toro at rope drop, twice\./)
+      assert.match(before.itinerary, notice)
+      assert.doesNotMatch(after.itinerary, notice)
+      assert.match(after.itinerary, /El Toro at rope drop, twice\./)
     }
   }
 })
