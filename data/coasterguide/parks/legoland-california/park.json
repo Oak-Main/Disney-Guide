@@ -32,8 +32,8 @@
   ],
   "stats": {
     "attractionCount": 8,
-    "ridesWithHeightRequirements": 1,
-    "tallestRequirement": 42,
+    "ridesWithHeightRequirements": 3,
+    "tallestRequirement": 48,
     "typicalFullDayHours": "7–9 hours",
     "minimumDaysRecommended": 1
   },
