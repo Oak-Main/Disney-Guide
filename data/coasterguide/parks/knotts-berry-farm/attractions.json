@@ -99,7 +99,8 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 48,
-      "heightNote": null,
+      "heightMaxIn": 77,
+      "heightNote": "Maximum height 77 inches.",
       "durationMinutes": 2,
       "lightningLane": "multi-pass",
       "singleRider": false,
@@ -138,7 +139,7 @@
       "description": [
         "HangTime is a Gerstlauer infinity coaster, the type known for its beyond-vertical first drops, and its 96-degree opening remains among the steepest in the country. The train crests the lift, tips past vertical, and pauses — a deliberate hold that makes the drop a genuine freefall beat — before releasing into a compact, inversion-heavy layout over the Boardwalk.",
         "The ride is the park's most modern thrills-per-foot: five inversions including a zero-g stall, all visible from the midway and photogenic in the way the Boardwalk demands.",
-        "It shares the 48-inch tier with GhostRider and Xcelerator, forming a trio that makes Knott's genuinely strong for the 48-to-54 crowd — no ride in the park's headliner tier demands more than 48."
+        "HangTime has a 48-inch minimum and a 77-inch maximum. GhostRider also has a 48-inch minimum, and Xcelerator requires 52 inches."
       ],
       "experience": [
         "The lift climbs the Boardwalk's skyline. At the crest the train tips forward past vertical — 96 degrees, past straight-down — and holds. The release is a fall, not a drop, and the layout below spends it immediately on a dive loop.",
@@ -159,7 +160,7 @@
         },
         {
           "q": "What is the height requirement for HangTime?",
-          "a": "48 inches. Knott's headliner trio (GhostRider, Xcelerator, HangTime) all sit at 48 — unusually generous for rides this intense, and the reason the park works so well for the 48-to-54 bracket."
+          "a": "Knott’s lists a 48-inch minimum and a 77-inch maximum for HangTime. Check the posted requirements before riding."
         },
         {
           "q": "Where does HangTime rank at Knott's?",
@@ -172,7 +173,7 @@
         "silver-bullet"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "xcelerator",
@@ -182,7 +183,7 @@
       "opened": 2002,
       "status": "open",
       "closedNote": null,
-      "heightIn": 48,
+      "heightIn": 52,
       "heightNote": null,
       "durationMinutes": 1,
       "lightningLane": "multi-pass",
@@ -222,7 +223,7 @@
       "description": [
         "Xcelerator is the Boardwalk's hot-rod: an Intamin accelerator coaster themed to 1950s dragsters, launching to 82 miles per hour in 2.3 seconds up a 205-foot twisting top hat and down into two airtime hills. When it opened in 2002 it was among the fastest launches anywhere, and the launch still out-accelerates nearly everything on the West Coast.",
         "The cycle is a minute and the launch is most of it. The chrome-and-fins station theming commits fully to the bit, and the ride's footprint is small enough that the whole park hears every launch.",
-        "At 48 inches it completes the headliner trio. For launch-coaster fans it is the park's must-ride; for anyone else it is the fastest sixty seconds in Buena Park."
+        "The ride requires a minimum height of 52 inches. For launch-coaster fans it is the park's must-ride; for anyone else it is the fastest sixty seconds in Buena Park."
       ],
       "tips": [
         "Ride first in the Boardwalk order — its queue grows fastest of the three.",
@@ -237,7 +238,7 @@
         "ghostrider"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "silver-bullet",
@@ -312,7 +313,7 @@
       "opened": 1995,
       "status": "open",
       "closedNote": null,
-      "heightIn": 42,
+      "heightIn": 48,
       "heightNote": null,
       "durationMinutes": 2,
       "lightningLane": "none",
@@ -348,14 +349,14 @@
       },
       "tier": "minor",
       "standalonePage": false,
-      "summary": "The family coaster spiraling around Fiesta Village's ziggurat — the 42-inch entry to the park's coaster ladder.",
+      "summary": "The family coaster spiraling around Fiesta Village's ziggurat, with a 48-inch minimum.",
       "description": [
         "Jaguar! is Fiesta Village's family coaster, climbing inside and around the section's Mayan-ziggurat centerpiece before dropping into a spiral course around the village. The theming integration — the coaster and the ziggurat are one structure — is the most complete ride-environment blend at the park.",
-        "At 42 inches it is the first rung of Knott's coaster ladder: the ride kids do before the 48-inch trio, with enough speed and one real drop to count as a coaster with a capital C to a seven-year-old.",
+        "At a 48-inch minimum, Jaguar! is a gentler option than several of Knott’s coasters in the same height tier.",
         "The queue is short and the cycle pleasant. For coaster-counting families it is the kid-credit that starts the collection."
       ],
       "tips": [
-        "The 42-inch bar makes this the park's best first 'real' coaster.",
+        "Check the posted 48-inch minimum before joining the queue.",
         "The queue moves fast — a reliable stop between the bigger rides with younger kids in tow.",
         "The spiral finale circles the whole village — wave to the queue on the way down."
       ],
@@ -367,7 +368,7 @@
         "sierra-sidewinder"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "montezoomas-revenge",

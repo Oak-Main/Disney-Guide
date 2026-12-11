@@ -1,0 +1,27 @@
+[
+  {
+    "parkSlug": "knotts-berry-farm",
+    "name": "Merry Farm on Saturday, December 12",
+    "note": "Plan for a 5:30 p.m. PT overlap between Snoopy’s Merry Christmas Follies at the Walter Knott Theater and the first Snow and Glow in Ghost Town. If you want to see both, check the Knott’s app for a different ice-show performance and confirm both times on the day.",
+    "source": "https://www.sixflags.com/knotts/events/merry-farm",
+    "checked": "2026-12-11",
+    "until": "2026-12-12"
+  },
+  {
+    "parkSlug": "great-adventure",
+    "name": "Holiday in the Park",
+    "note": "El Toro will not operate during Holiday in the Park, which runs on select dates through January 3, 2027. Check the [seasonal ride list](https://www.sixflags.com/greatadventure/holiday-in-the-park-ride-availability) before planning your day. Ride availability depends on weather and temperature.",
+    "source": "https://www.sixflags.com/blog/holiday-in-the-park-returns-bigger-brighter-and-more-immersive-than-ever-at-six-flags-great-adventure",
+    "showInFirstTimer": true,
+    "checked": "2026-12-11",
+    "until": "2027-01-03"
+  },
+  {
+    "parkSlug": "legoland-california",
+    "name": "Christmas Bricktacular, December 12–13",
+    "note": "The theme park is scheduled for 10 a.m.–7 p.m. PT on Saturday and 10 a.m.–6 p.m. PT on Sunday. Fireworks are scheduled for Saturday only this weekend. Some attractions close early for fireworks. Check the [official ride closures and early closing times](https://www.legoland.com/california/plan-your-visit/know-before-you-go/temporary-closures/) before heading out.",
+    "source": "https://www.legoland.com/california/plan-your-visit/planning-tools/opening-hours/",
+    "checked": "2026-12-11",
+    "until": "2026-12-13"
+  }
+]

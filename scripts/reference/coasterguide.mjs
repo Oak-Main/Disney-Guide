@@ -76,13 +76,14 @@ export const HEIGHTS = {
     whizzer: 42,
   },
 
-  /* Buena Park, California. */
+  /* Buena Park, California. Knott's official ride pages checked 2026-12-11:
+     /knotts/attractions/jaguar, /xcelerator-the-ride-, and /hangtime. */
   'knotts-berry-farm': {
     'montezooma: the forbidden fortress': 48,
     ghostrider: 48,
-    xcelerator: 48,
+    xcelerator: 52,
     hangtime: 48,
-    jaguar: 42,
+    jaguar: 48,
   },
 
   // LEGOLAND minimums may have a separate unaccompanied threshold.

@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import test from 'node:test'
 import { loadData } from '../src/lib/data.mjs'
 import { loadSeasonal } from '../src/lib/seasonal-data.mjs'
-import { parkHub } from '../src/pages/park.mjs'
+import { firstTimerPage, parkHub } from '../src/pages/park.mjs'
 import { closuresPage, closuresIndex } from '../src/seasonal/reference.mjs'
 
 async function surfaces (instant, parkSlug) {
@@ -10,7 +10,7 @@ async function surfaces (instant, parkSlug) {
   const seasonal = await loadSeasonal('coasterguide', data, new Date(instant))
   const park = data.parkBySlug.get(parkSlug)
   const tracker = seasonal.closuresByResort.get(park.resort)
-  return [parkHub(park, data).html, closuresPage(tracker, seasonal).html, closuresIndex(seasonal).html]
+  return [parkHub(park, data).html, closuresPage(tracker, seasonal).html, closuresIndex(seasonal).html, firstTimerPage(park, data).html]
 }
 
 test('Carlsbad hub derives its two expiring ride notices from the durable tracker rows', async () => {
@@ -42,10 +42,31 @@ test('Carlsbad hub derives its two expiring ride notices from the durable tracke
 })
 
 test('the Florida seasonal window expires without declaring the water park open', async () => {
-  for (const page of await surfaces('2027-02-13T04:59:59Z', 'legoland-florida')) {
+  const before = await surfaces('2027-02-13T04:59:59Z', 'legoland-florida')
+  const after = await surfaces('2027-02-13T05:00:00Z', 'legoland-florida')
+  for (const page of before.slice(0, 3)) {
     assert.match(page, /plans to reopen February 13, 2027, subject to change/)
   }
-  for (const page of await surfaces('2027-02-13T05:00:00Z', 'legoland-florida')) {
+  for (const page of after.slice(0, 3)) {
     assert.doesNotMatch(page, /plans to reopen February 13|Water Park is (now )?open/)
+  }
+})
+
+test('December visitor notes expire after the final park-local day', async () => {
+  const cases = [
+    ['knotts-berry-farm', '2026-12-13T08:00:00Z', /5:30 p\.m\. PT overlap/],
+    ['legoland-california', '2026-12-14T08:00:00Z', /Christmas Bricktacular, December 12–13/],
+    ['great-adventure', '2027-01-04T05:00:00Z', /El Toro will not operate during Holiday in the Park/],
+  ]
+  for (const [slug, expires, notice] of cases) {
+    const [before, , , itineraryBefore] = await surfaces(new Date(Date.parse(expires) - 1), slug)
+    const [after, , , itineraryAfter] = await surfaces(expires, slug)
+    assert.match(before, notice)
+    assert.doesNotMatch(after, notice)
+    if (slug === 'great-adventure') {
+      assert.match(itineraryBefore, notice)
+      assert.doesNotMatch(itineraryAfter, notice)
+      assert.match(itineraryAfter, /El Toro at rope drop, twice\./)
+    }
   }
 })
