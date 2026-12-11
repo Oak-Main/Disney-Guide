@@ -2,16 +2,26 @@
   {
     "parkSlug": "knotts-berry-farm",
     "name": "Merry Farm on Saturday, December 12",
-    "note": "Plan for a 5:30 p.m. PT overlap between Snoopy’s Merry Christmas Follies at the Walter Knott Theater and the first Snow and Glow in Ghost Town. If you want to see both, check the Knott’s app for a different ice-show performance and confirm both times on the day.",
+    "note": "Plan for a 5:30 p.m. PT overlap between Snoopy’s Merry Christmas Follies at the Walter Knott Theater and the first Snow and Glow in Ghost Town. To see both, pick an earlier or later ice show on [Saturday’s park calendar](https://www.sixflags.com/knotts/park-hours?date=2026-12-12) and confirm the times in the Knott’s app before you leave.",
     "source": "https://www.sixflags.com/knotts/events/merry-farm",
+    "showInFirstTimer": true,
     "checked": "2026-12-11",
     "until": "2026-12-12"
   },
   {
     "parkSlug": "great-adventure",
     "name": "Holiday in the Park",
-    "note": "El Toro will not operate during Holiday in the Park, which runs on select dates through January 3, 2027. Check the [seasonal ride list](https://www.sixflags.com/greatadventure/holiday-in-the-park-ride-availability) before planning your day. Ride availability depends on weather and temperature.",
+    "note": "El Toro will not operate during Holiday in the Park. The holiday lineup also excludes Jersey Devil Coaster, Runaway Train, Tango and Bugs Bunny National Park. Use the [seasonal ride list](https://www.sixflags.com/greatadventure/holiday-in-the-park-ride-availability) to plan a holiday visit. Weather and temperature affect availability. The event runs on select dates through January 3, 2027. Six Flags added December 18, 21, 22 and 24 and changed the hours for December 23. Confirm your date on the [park calendar](https://www.sixflags.com/greatadventure/park-hours).",
     "source": "https://www.sixflags.com/blog/holiday-in-the-park-returns-bigger-brighter-and-more-immersive-than-ever-at-six-flags-great-adventure",
+    "showInFirstTimer": true,
+    "checked": "2026-12-11",
+    "until": "2027-01-03"
+  },
+  {
+    "parkSlug": "great-adventure",
+    "name": "Wild Safari Adventure",
+    "note": "The safari is a separate visit from Holiday in the Park and is closed for the season. Its 2026 season ended November 8.",
+    "source": "https://www.sixflags.com/blog/november-brings-final-wild-safari-visits-and-veterans-day-celebration-to-six-flags-great-adventure",
     "showInFirstTimer": true,
     "checked": "2026-12-11",
     "until": "2027-01-03"
@@ -21,7 +31,27 @@
     "name": "Christmas Bricktacular, December 12–13",
     "note": "The theme park is scheduled for 10 a.m.–7 p.m. PT on Saturday and 10 a.m.–6 p.m. PT on Sunday. Fireworks are scheduled for Saturday only this weekend. Some attractions close early for fireworks. Check the [official ride closures and early closing times](https://www.legoland.com/california/plan-your-visit/know-before-you-go/temporary-closures/) before heading out.",
     "source": "https://www.legoland.com/california/plan-your-visit/planning-tools/opening-hours/",
+    "showInFirstTimer": true,
+    "showInMonth": 12,
     "checked": "2026-12-11",
     "until": "2026-12-13"
+  },
+  {
+    "parkSlug": "six-flags-over-texas",
+    "name": "Holiday in the Park",
+    "note": "The Arlington event runs on select days through January 5, 2027. Before following the regular ride plan below, check the [park calendar](https://www.sixflags.com/overtexas/park-hours) and use the Six Flags app for same-day ride availability.",
+    "source": "https://www.sixflags.com/overtexas/events/holiday-in-the-park",
+    "showInFirstTimer": true,
+    "checked": "2026-12-11",
+    "until": "2027-01-05"
+  },
+  {
+    "parkSlug": "knotts-berry-farm",
+    "name": "Knott’s December Gold and Prestige renewal offer",
+    "note": "Knott’s advertises one Daily Fast Lane for eligible 2027 Gold and Prestige renewals made December 1–31, 2026. It is usable February 1 through Labor Day 2027. The renewal bonus is separate from the Prestige Single Use Fast Lane benefit and the All Season Fast Lane add-on. Check the final cart, your visit date and participating rides before buying.",
+    "source": "https://www.sixflags.com/knotts/season-passes",
+    "priceSlug": "line-skip",
+    "checked": "2026-12-11",
+    "until": "2026-12-31"
   }
 ]

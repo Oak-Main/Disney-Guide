@@ -165,7 +165,10 @@ export async function loadSeasonal (operatorSlug = 'disney', evergreenData, asOf
   }
   for (const notice of notices) {
     const park = site1Data.parkBySlug.get(notice.parkSlug)
+    const month = notice.showInMonth && months.find(month => month.month === notice.showInMonth)
+    const price = notice.priceSlug && prices.find(price => price.slug === notice.priceSlug)
     if (!park || !notice.name || !notice.note || !/^https:\/\//.test(notice.source) ||
+        (notice.showInMonth && !month) || (notice.priceSlug && !price) ||
         !/^\d{4}-\d{2}-\d{2}$/.test(notice.checked) ||
         (notice.until && !/^\d{4}-\d{2}-\d{2}$/.test(notice.until))) {
       throw new Error(`Invalid seasonal visit note: ${notice.name || notice.parkSlug}`)
@@ -175,8 +178,17 @@ export async function loadSeasonal (operatorSlug = 'disney', evergreenData, asOf
     if (notice.until && today > notice.until) continue
     const note = `${notice.note} [Park source](${notice.source}) (checked ${notice.checked}).`
     const row = { ...notice, note, timeZone }
+    if (price) {
+      price.visitNotes ??= []
+      price.visitNotes.push(row)
+      continue
+    }
     park.visitNotes ??= []
     park.visitNotes.push(row)
+    if (month) {
+      month.visitNotes ??= []
+      month.visitNotes.push(row)
+    }
     if (notice.status) {
       const tracker = closures.find(c => c.resort === park.resort)
       if (!tracker) throw new Error(`Missing closure tracker for ${notice.parkSlug}`)

@@ -55,6 +55,7 @@ export function monthPage (month, data) {
       children: html`
         ${SC.stalenessBanner(state)}
         ${SC.freshnessRibbon(month.freshness, state)}
+        ${month.visitNotes?.length ? html`<div class="prose">${C.visitNotes(month.visitNotes)}</div>` : ''}
       `,
     })}
 

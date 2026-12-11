@@ -162,6 +162,7 @@ export function pricePage (price, data) {
           title: price.priceNote?.title || 'Every figure here is a range',
           body: price.priceNote?.body || `Prices vary by date, park, and demand ${scopeOf(site).venuePhrase}, so a single number would be wrong for almost everyone reading it. Each row carries the cycle it was checked against.`,
         })}
+        ${price.visitNotes?.length ? html`<div class="prose">${C.visitNotes(price.visitNotes)}</div>` : ''}
       `,
     })}
 

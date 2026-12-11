@@ -3,7 +3,8 @@ import test from 'node:test'
 import { loadData } from '../src/lib/data.mjs'
 import { loadSeasonal } from '../src/lib/seasonal-data.mjs'
 import { firstTimerPage, parkHub } from '../src/pages/park.mjs'
-import { closuresPage, closuresIndex } from '../src/seasonal/reference.mjs'
+import { closuresPage, closuresIndex, pricePage } from '../src/seasonal/reference.mjs'
+import { monthPage } from '../src/seasonal/months.mjs'
 
 async function surfaces (instant, parkSlug) {
   const data = await loadData('coasterguide')
@@ -63,16 +64,32 @@ test('December visitor notes expire after the final park-local day', async () =>
     ['knotts-berry-farm', '2026-12-13T08:00:00Z', /5:30 p\.m\. PT overlap/],
     ['legoland-california', '2026-12-14T08:00:00Z', /Christmas Bricktacular, December 12–13/],
     ['great-adventure', '2027-01-04T05:00:00Z', /El Toro will not operate during Holiday in the Park/],
+    ['six-flags-over-texas', '2027-01-06T06:00:00Z', /Arlington event runs on select days through January 5, 2027/],
   ]
   for (const [slug, expires, notice] of cases) {
     const before = await surfaces(new Date(Date.parse(expires) - 1), slug)
     const after = await surfaces(expires, slug)
     assert.match(before.hub, notice)
     assert.doesNotMatch(after.hub, notice)
+    assert.match(before.itinerary, notice)
+    assert.doesNotMatch(after.itinerary, notice)
     if (slug === 'great-adventure') {
-      assert.match(before.itinerary, notice)
-      assert.doesNotMatch(after.itinerary, notice)
+      assert.match(before.itinerary, /Wild Safari Adventure.*closed for the season/)
+      assert.doesNotMatch(after.itinerary, /Wild Safari Adventure.*closed for the season/)
       assert.match(after.itinerary, /El Toro at rope drop, twice\./)
     }
+  }
+})
+
+test('the Carlsbad weekend notice and Knott’s renewal offer expire on their own pages', async () => {
+  for (const [end, render, notice, time] of [
+    ['2026-12-13', data => monthPage(data.monthByNumber.get(12), data), /Christmas Bricktacular, December 12–13/, '2026-12-14T08:00:00Z'],
+    ['2026-12-31', data => pricePage(data.prices.find(price => price.slug === 'line-skip'), data), /Gold and Prestige renewal offer/, '2027-01-01T08:00:00Z'],
+  ]) {
+    const before = await loadSeasonal('coasterguide', undefined, new Date(Date.parse(time) - 1))
+    const after = await loadSeasonal('coasterguide', undefined, new Date(time))
+    assert.match(render(before).html, notice)
+    assert.ok(render(before).html.includes(`data-season-until="${end}" data-season-time-zone="America/Los_Angeles"`))
+    assert.doesNotMatch(render(after).html, notice)
   }
 })
