@@ -43,6 +43,22 @@ test('MonteZOOMa retains its historical anchor as a single current attraction', 
   assert.deepEqual([47.99, 48, 79, 79.01].map(h => heightStatus(h, ride)), ['near', 'review', 'review', 'over'])
 })
 
+test('Knott’s corrected heights reach the checker, including HangTime’s inclusive maximum', () => {
+  const park = data.parkBySlug.get('knotts-berry-farm')
+  const entries = payload.parks.find(p => p.url === park.url).rides
+  for (const [slug, min, max] of [['jaguar', 48, null], ['xcelerator', 52, null], ['hangtime', 48, 77]]) {
+    const ride = park.attractionBySlug.get(slug)
+    const entry = entries.find(r => r.n === ride.name)
+    assert.equal(entry.h, min)
+    assert.equal(entry.max, max)
+    assert.equal(heightStatus(min - 1, entry), 'near')
+    assert.match(heightStatus(min, entry), /^(meets|review)$/)
+  }
+  const hangtime = entries.find(r => r.n === 'HangTime')
+  assert.match(heightStatus(77, hangtime), /^(meets|review)$/)
+  assert.equal(heightStatus(78, hangtime), 'over')
+})
+
 test('Captain Cranky screens the rider and companion using separate height and age limits', () => {
   const park = data.parkBySlug.get('legoland-california')
   const ride = park.attractionBySlug.get('captain-crankys-challenge')

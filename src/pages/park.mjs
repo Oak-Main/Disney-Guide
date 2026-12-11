@@ -27,6 +27,11 @@ function coverageNotice (park, data) {
   })
 }
 
+function visitNotes (notes = []) {
+  return notes.map(({ name, note, until, timeZone }) => html`
+              <p${attrs(until ? { 'data-season-until': until, 'data-season-time-zone': timeZone } : {})}><strong>${name}.</strong> ${inline(note)}</p>`)
+}
+
 /* ------------------------------------------------------------------ *
  * Park hub
  * ------------------------------------------------------------------ */
@@ -77,8 +82,7 @@ export function parkHub (park, data) {
           <div class="prose prose--lede">
             ${paragraphs(park.intro)}
             ${coverageNotice(park, data)}
-            ${C.lastVerified(park.lastVerified)}${(park.visitNotes || []).map(n => html`
-              <p${attrs(n.until ? { 'data-season-until': n.until, 'data-season-time-zone': n.timeZone } : {})}><strong>${n.name}.</strong> ${inline(n.note)}</p>`)}
+            ${C.lastVerified(park.lastVerified)}${visitNotes(park.visitNotes)}
           </div>
           <div class="split__aside">
             <div data-live-wait="${park.slug}" data-live-weather="${park.slug}" aria-live="polite">
@@ -922,7 +926,7 @@ export function firstTimerPage (park, data) {
       children: html`
         <div class="doc-layout">
           <div>
-            <div class="prose prose--lede">${paragraphs(ft.intro)}</div>
+            <div class="prose prose--lede">${paragraphs(ft.intro)}${visitNotes(park.visitNotes?.filter(note => note.showInFirstTimer))}</div>
 
             ${ft.ifYouOnlyHaveOneDay && ft.ifYouOnlyHaveOneDay.length ? html`
               ${C.keyPoints(ft.ifYouOnlyHaveOneDay, 'If you only have one day, do exactly this')}
