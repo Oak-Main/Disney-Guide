@@ -21,7 +21,8 @@ test('Grinchmas shows the confirmed edition in the guide and on the homepage', (
   assert.match(page, /November 21, 2026 through January 3, 2027/)
   assert.match(page, /href="https:\/\/www\.universalstudioshollywood\.com\/web\/en\/us\/calendar-and-hours\//)
   assert.doesNotMatch(page, /not yet announced/)
-  assert.match(homePage(data, seasonal).html, /Grinchmas runs November 21, 2026–January 3, 2027/)
+  const home = homePage(data, seasonal).html
+  assert.match(home, /data-season-until="2027-01-03"[^>]*>[\s\S]*?Grinchmas runs November 21, 2026–January 3, 2027/)
 })
 
 test('Orlando rollout and launch figures appear above the historical annual-pass prices', () => {

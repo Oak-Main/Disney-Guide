@@ -118,10 +118,10 @@
     }
   ],
   "freshness": {
-    "verified": "2026-07",
-    "confidence": "expected",
-    "sourceNote": "The existence and general shape of the ticketed CityWalk celebration at Universal Orlando reflects recent cycles rather than an announcement for any future one, and no tier pricing is published here because it is set per cycle and varies widely between tiers. Capacity closures during the peak December fortnight are described from past cycles. The date on which the holiday overlays are struck is not published far ahead at either resort.",
-    "reviewBy": "2026-11",
+    "verified": "2026-12",
+    "confidence": "confirmed",
+    "sourceNote": "Hollywood’s EVE celebration and admission terms were checked in December 2026 against [Universal’s event listing](https://www.universalstudioshollywood.com/web/en/us/things-to-do/events-and-seasonal-activities/eve-at-universal-studios-hollywood). Orlando’s CityWalk descriptions reflect past cycles.",
+    "reviewBy": "2027-01",
     "cycle": "annual"
   }
 }

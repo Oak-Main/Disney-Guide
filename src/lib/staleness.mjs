@@ -29,11 +29,15 @@ export const BUILD_MONTH = '2026-11'
  */
 export const BUILD_DATE = '2026-11-28'
 
-// These event pages have verified updates ahead of the shared review month.
-const EVENT_BUILD_MONTHS = new Map([
-  ['disney:disneyland-after-dark', '2026-12'],
-  ['disney:lunar-new-year-at-disney-california-adventure', '2026-12'],
-  ['universal:grinchmas-at-universal-hollywood', '2026-12'],
+// These pages have verified updates ahead of the shared review month.
+const PAGE_BUILD_MONTHS = new Map([
+  ['disney:events/disneyland-after-dark', '2026-12'],
+  ['disney:events/lunar-new-year-at-disney-california-adventure', '2026-12'],
+  ['universal:home', '2026-12'],
+  ['universal:events/grinchmas-at-universal-hollywood', '2026-12'],
+  ['universal:holidays/christmas-and-holidays', '2026-12'],
+  ['universal:holidays/new-years-eve', '2026-12'],
+  ['universal:prices/annual-passes', '2026-12'],
 ])
 
 const MONTH_PATTERN = /^\d{4}-(0[1-9]|1[0-2])$/
@@ -69,11 +73,11 @@ export function compareMonths (a, b) {
   return a < b ? -1 : a > b ? 1 : 0
 }
 
-/** Use the shared month again once it reaches the event's pinned month. */
-export function buildMonthForEvent (operatorSlug, eventSlug) {
-  const eventMonth = EVENT_BUILD_MONTHS.get(`${operatorSlug}:${eventSlug}`)
-  if (!eventMonth) return BUILD_MONTH
-  return compareMonths(eventMonth, BUILD_MONTH) > 0 ? eventMonth : BUILD_MONTH
+/** Use the shared month again once it reaches the page's pinned month. */
+export function buildMonthForPage (operatorSlug, pageId) {
+  const pageMonth = PAGE_BUILD_MONTHS.get(`${operatorSlug}:${pageId}`)
+  if (!pageMonth) return BUILD_MONTH
+  return compareMonths(pageMonth, BUILD_MONTH) > 0 ? pageMonth : BUILD_MONTH
 }
 
 /* ------------------------------------------------------------------ *

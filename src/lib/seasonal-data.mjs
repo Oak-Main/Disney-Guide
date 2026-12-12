@@ -20,7 +20,7 @@ import { join } from 'node:path'
 import { loadData, operatorDir, urls } from './data.mjs'
 import { buildAsOf, parkCalendarDate, scheduledClosureLabel } from './closure-window.mjs'
 import { parkTimeZone } from './park-time-zone.mjs'
-import { buildMonthForEvent, staleness } from './staleness.mjs'
+import { buildMonthForPage, staleness } from './staleness.mjs'
 
 export const MONTHS = [
   { month: 1, name: 'January', slug: 'january' },
@@ -258,7 +258,7 @@ function index (data, operatorSlug) {
 
   for (const event of events) {
     const id = `events/${event.slug}`
-    const buildMonth = buildMonthForEvent(operatorSlug, event.slug)
+    const buildMonth = buildMonthForPage(operatorSlug, id)
     decorate(event, id, urls.event(event.slug), [
       home,
       { label: 'Events', href: urls.eventsIndex() },
@@ -353,7 +353,7 @@ function index (data, operatorSlug) {
       home,
       { label: 'Holidays', href: urls.holidaysIndex() },
       { label: holiday.shortName || holiday.title || holiday.slug, href: urls.holiday(holiday.slug) },
-    ])
+    ], buildMonthForPage(operatorSlug, id))
     checkCrossLinks(holiday, id)
   }
 
@@ -364,7 +364,7 @@ function index (data, operatorSlug) {
       home,
       { label: 'Prices', href: urls.pricesIndex() },
       { label: price.shortName || price.title || price.slug, href: urls.price(price.slug) },
-    ])
+    ], buildMonthForPage(operatorSlug, id))
     checkCrossLinks(price, id)
   }
 

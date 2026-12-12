@@ -165,10 +165,10 @@
     }
   ],
   "freshness": {
-    "verified": "2026-07",
-    "confidence": "historical",
+    "verified": "2026-12",
+    "confidence": "confirmed",
     "sourceNote": "Bands describe pass pricing observed as of July 2026 and are deliberately wide because Universal restructures pass tiers, names and bundled benefits more often than it changes ticket pricing. We deliberately describe tiers as entry, middle and top rather than by product name, because those names have changed across recent cycles. The December 2026 Orlando rollout and separately dated launch prices above are sourced from Universal’s current member guide and launch announcement.",
-    "reviewBy": "2026-12",
+    "reviewBy": "2027-01",
     "cycle": "rolling"
   }
 }
