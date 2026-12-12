@@ -153,7 +153,7 @@
     },
     {
       "q": "Does an Orlando annual pass cover Epic Universe?",
-      "a": "That has differed by tier since the park opened and it is the one detail on this page we would verify directly with the operator before buying. Do not assume a pass covers all three Orlando parks equally, and do not assume terms you remember from a previous year still apply. The difference is large enough to change which tier you want."
+      "a": "Universal introduced Orlando passes that include Epic Universe. Existing members should check their upgrade eligibility. Epic visits begin January 4, 2027 for eligible passholders with a separate date reservation. Capacity and blockout dates apply."
     },
     {
       "q": "Can I upgrade a day ticket to a pass?",
@@ -161,13 +161,13 @@
     },
     {
       "q": "Are these prices reliable?",
-      "a": "They are wide observed bands as of July 2026, not quotes. Universal restructures its pass tiers more often than it restructures its tickets, tier names change, and what is bundled into each tier changes with them. Treat this page as a guide to the shape of the line-up and check the operator's own page for the figure that will be charged to your card."
+      "a": "The table shows historical July 2026 price bands. The December Orlando figures above are starting prices announced at launch. Check the price for your chosen product or upgrade directly with Universal."
     }
   ],
   "freshness": {
     "verified": "2026-07",
     "confidence": "historical",
-    "sourceNote": "Bands describe pass pricing observed as of July 2026 and are deliberately wide because Universal restructures pass tiers, names and bundled benefits more often than it changes ticket pricing. We deliberately describe tiers as entry, middle and top rather than by product name, because those names have changed across recent cycles. Whether and how Universal Orlando's tiers cover Epic Universe is flagged on the page as unverified and is the detail most likely to be out of date here.",
+    "sourceNote": "Bands describe pass pricing observed as of July 2026 and are deliberately wide because Universal restructures pass tiers, names and bundled benefits more often than it changes ticket pricing. We deliberately describe tiers as entry, middle and top rather than by product name, because those names have changed across recent cycles. The December 2026 Orlando rollout and separately dated launch prices above are sourced from Universal’s current member guide and launch announcement.",
     "reviewBy": "2026-12",
     "cycle": "rolling"
   }

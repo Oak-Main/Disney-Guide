@@ -29,10 +29,11 @@ export const BUILD_MONTH = '2026-11'
  */
 export const BUILD_DATE = '2026-11-28'
 
-// These Ride Ready event pages have verified updates ahead of the shared review month.
-const DISNEY_EVENT_BUILD_MONTHS = new Map([
-  ['disneyland-after-dark', '2026-12'],
-  ['lunar-new-year-at-disney-california-adventure', '2026-12'],
+// These event pages have verified updates ahead of the shared review month.
+const EVENT_BUILD_MONTHS = new Map([
+  ['disney:disneyland-after-dark', '2026-12'],
+  ['disney:lunar-new-year-at-disney-california-adventure', '2026-12'],
+  ['universal:grinchmas-at-universal-hollywood', '2026-12'],
 ])
 
 const MONTH_PATTERN = /^\d{4}-(0[1-9]|1[0-2])$/
@@ -70,8 +71,7 @@ export function compareMonths (a, b) {
 
 /** Use the shared month again once it reaches the event's pinned month. */
 export function buildMonthForEvent (operatorSlug, eventSlug) {
-  if (operatorSlug !== 'disney') return BUILD_MONTH
-  const eventMonth = DISNEY_EVENT_BUILD_MONTHS.get(eventSlug)
+  const eventMonth = EVENT_BUILD_MONTHS.get(`${operatorSlug}:${eventSlug}`)
   if (!eventMonth) return BUILD_MONTH
   return compareMonths(eventMonth, BUILD_MONTH) > 0 ? eventMonth : BUILD_MONTH
 }
