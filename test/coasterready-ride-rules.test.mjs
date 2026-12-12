@@ -13,11 +13,11 @@ const data = await loadData('coasterguide')
 const seasonal = await loadSeasonal('coasterguide', data)
 const checker = heightCheckerPage(data).html
 const payload = JSON.parse(checker.match(/id="height-data">([\s\S]+?)<\/script>/)[1])
-function checkCatalog (park, ride, count, minimums) {
+function checkCatalog (park, ride, count, minimums, nonCurrent = 0) {
   const catalog = attractionCoverage(park)
   assert.equal(catalog.currentCount, count)
   assert.equal(park.heightAttractions.length, minimums)
-  assert.equal(catalog.nonCurrentCount, 0)
+  assert.equal(catalog.nonCurrentCount, nonCurrent)
   const directory = ridesPage(park, data).html
   const graph = JSON.parse(directory.match(/<script type="application\/ld\+json">([\s\S]+?)<\/script>/)[1])['@graph']
   const list = graph.find(item => item['@type'] === 'ItemList')
@@ -35,12 +35,28 @@ function checkCatalog (park, ride, count, minimums) {
 test('MonteZOOMa retains its historical anchor as a single current attraction', () => {
   const park = data.parkBySlug.get('knotts-berry-farm')
   const ride = park.attractionBySlug.get('montezoomas-revenge')
-  checkCatalog(park, ride, 12, 5)
+  checkCatalog(park, ride, 11, 5, 1)
   assert.deepEqual(ride.aliases, ["Montezooma's Revenge"])
   assert.equal(ride.name, 'MonteZOOMa: The Forbidden Fortress')
   const listed = seasonal.closuresByResort.get('southern-california').items
   assert.ok(listed.every(item => !/montezooma/i.test(item.name)))
-  assert.deepEqual([47.99, 48, 79, 79.01].map(h => heightStatus(h, ride)), ['near', 'review', 'review', 'over'])
+  assert.deepEqual([47.99, 48, 79, 79.01, 80].map(h => heightStatus(h, ride)), ['near', 'review', 'review', 'over', 'over'])
+})
+
+test('Knott’s preserves the Iron Reef anchor in the archive and excludes it from current lists', () => {
+  const park = data.parkBySlug.get('knotts-berry-farm')
+  const ride = park.attractionBySlug.get('voyage-to-the-iron-reef')
+  const directory = ridesPage(park, data).html
+  const graph = JSON.parse(directory.match(/<script type="application\/ld\+json">([\s\S]+?)<\/script>/)[1])['@graph']
+  const listing = graph.find(item => item['@type'] === 'ItemList')
+  const entries = payload.parks.find(p => p.url === park.url).rides
+  assert.equal(ride.status, 'closed')
+  assert.equal(listing.itemListElement.some(item => item.name === ride.name), false)
+  assert.equal(entries.some(item => item.n === ride.name), false)
+  const archive = directory.split('Closed and non-current catalog records')[1]
+  assert.match(archive, /id="voyage-to-the-iron-reef">Voyage to the Iron Reef<\/span>/)
+  assert.match(archive, /Closed January 5, 2020\..*Bear-y Tales: Return to the Fair\./)
+  assert.ok(archive.includes(ride.retirementSource))
 })
 
 test('Knott’s corrected heights reach the checker, including HangTime’s inclusive maximum', () => {

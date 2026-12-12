@@ -212,6 +212,8 @@ export function ridesPage (park, data) {
   const counts = attractionCoverage(park)
 
   const edition = isHollywoodEdition(site)
+  const retirementSourceLabel = coverageMode(data) ? 'Closure source'
+    : edition ? 'Universal Orlando’s retirement notice' : 'Disney’s closure announcement'
   const rows = open.map((a) => {
     const name = a.hasPage ? html`<a href="${a.url}">${a.name}</a>` : html`<a href="#${a.slug}">${a.name}</a>`
     const land = a.landInfo ? html`<a href="${a.landInfo.url}">${a.landInfo.name}</a>` : a.landLabel || 'Location unverified'
@@ -291,7 +293,7 @@ export function ridesPage (park, data) {
           rows: park.closedAttractions.map((a) => [
             a.hasPage ? html`<a href="${a.url}">${a.name}</a>` : a.retirementSource ? html`<span id="${a.slug}">${a.name}</span>` : a.name,
             a.landInfo ? a.landInfo.name : 'Historical location unverified',
-            a.retirementSource ? html`${a.closedNote} <a href="${a.retirementSource}">${edition ? 'Universal Orlando’s retirement notice' : 'Disney’s closure announcement'}</a>` : a.closedNote || 'Not listed as current in this catalog; check the park for details.',
+            a.retirementSource ? html`${a.closedNote} <a href="${a.retirementSource}">${retirementSourceLabel}</a>` : a.closedNote || 'Not listed as current in this catalog; check the park for details.',
           ]),
         })}
       `,
