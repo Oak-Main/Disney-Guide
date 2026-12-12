@@ -1,7 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 
-import { staleness, isStale, compareMonths, confidenceMeta, isMonth, BUILD_MONTH, buildMonthForEvent } from '../src/lib/staleness.mjs'
+import { staleness, isStale, compareMonths, confidenceMeta, isMonth, BUILD_MONTH, buildMonthForPage } from '../src/lib/staleness.mjs'
 import { bandCovers } from '../src/seasonal/core.mjs'
 import { weatherScore } from '../src/seasonal/tools.mjs'
 
@@ -38,12 +38,15 @@ test('a review date in the future is fresh, the build month is due, the past is 
   assert.equal(staleness(fresh('2025-01')).monthsOverdue, monthsBetween(BUILD_MONTH, '2025-01'))
 })
 
-test('the December pin applies only to the Disney After Dark pattern', () => {
-  const afterDark = buildMonthForEvent('disney', 'disneyland-after-dark')
+test('the December pin applies only to the named page and operator', () => {
+  const afterDark = buildMonthForPage('disney', 'events/disneyland-after-dark')
   const december = '2026-12'
   assert.equal(afterDark, compareMonths(BUILD_MONTH, december) < 0 ? december : BUILD_MONTH)
-  assert.equal(buildMonthForEvent('disney', 'oogie-boogie-bash'), BUILD_MONTH)
-  assert.equal(buildMonthForEvent('universal', 'disneyland-after-dark'), BUILD_MONTH)
+  assert.equal(buildMonthForPage('universal', 'home'), afterDark)
+  assert.equal(buildMonthForPage('universal', 'prices/annual-passes'), afterDark)
+  assert.equal(buildMonthForPage('disney', 'home'), BUILD_MONTH)
+  assert.equal(buildMonthForPage('disney', 'events/oogie-boogie-bash'), BUILD_MONTH)
+  assert.equal(buildMonthForPage('universal', 'events/disneyland-after-dark'), BUILD_MONTH)
   assert.equal(staleness(fresh(afterDark), afterDark).state, 'due')
 })
 

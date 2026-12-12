@@ -23,7 +23,7 @@ import { fileURLToPath } from 'node:url'
 
 import { loadData } from '../src/lib/data.mjs'
 import { evergreenUrlSet, urls } from '../src/lib/seasonal-data.mjs'
-import { BUILD_MONTH, buildMonthForEvent } from '../src/lib/staleness.mjs'
+import { BUILD_MONTH, buildMonthForPage } from '../src/lib/staleness.mjs'
 import { isCalendarDay } from '../src/lib/closure-window.mjs'
 import { bandCovers } from '../src/seasonal/core.mjs'
 
@@ -346,7 +346,7 @@ async function validateEvents (s1Urls, s1Data, operatorSlug) {
       if (!slugs.has(rel)) err(where, `"related" entry "${rel}" is not an event on this site`)
     }
 
-    const buildMonth = buildMonthForEvent(operatorSlug, expected)
+    const buildMonth = buildMonthForPage(operatorSlug, `events/${expected}`)
     const fr = checkFreshness(ev, where, {
       requireWindow: true,
       hasWindow: Boolean(win),
@@ -514,7 +514,7 @@ async function validateMonths (s1Urls, eventSlugs) {
  * Holidays, prices, closures, calendar — §6
  * ------------------------------------------------------------------ */
 
-async function validateHolidays (s1Urls, eventSlugs) {
+async function validateHolidays (s1Urls, eventSlugs, operatorSlug) {
   const dir = join(DATA, 'holidays')
   for (const file of await listJson(dir)) {
     const where = `holidays/${file}`
@@ -533,14 +533,14 @@ async function validateHolidays (s1Urls, eventSlugs) {
         if (!eventSlugs.has(slug)) err(scope, `event "${slug}" does not exist`)
       }
     }
-    const fr = checkFreshness(h, where)
+    const fr = checkFreshness(h, where, { buildMonth: buildMonthForPage(operatorSlug, `holidays/${h.slug}`) })
     checkCrossLinks(h, where, s1Urls, { min: 1 })
     checkScope(h, where)
     if (fr) checkNoExactDates(h, where, fr.confidence)
   }
 }
 
-async function validatePrices (s1Urls) {
+async function validatePrices (s1Urls, operatorSlug) {
   const dir = join(DATA, 'prices')
   for (const file of await listJson(dir)) {
     const where = `prices/${file}`
@@ -559,7 +559,7 @@ async function validatePrices (s1Urls) {
       str(row, 'asOf', scope)
     }
     arr(p, 'howToSave', where, { min: 3 })
-    checkFreshness(p, where)
+    checkFreshness(p, where, { buildMonth: buildMonthForPage(operatorSlug, `prices/${p.slug}`) })
     checkCrossLinks(p, where, s1Urls, { min: 1 })
     checkScope(p, where)
   }
@@ -729,8 +729,8 @@ async function validateOperator (operatorSlug) {
   const eventSlugs = await validateEvents(s1Urls, s1Data, operatorSlug)
   await validateNav(eventSlugs, s1Urls)
   const listings = await validateMonths(s1Urls, eventSlugs)
-  await validateHolidays(s1Urls, eventSlugs)
-  await validatePrices(s1Urls)
+  await validateHolidays(s1Urls, eventSlugs, operatorSlug)
+  await validatePrices(s1Urls, operatorSlug)
   await validateClosures(s1Data)
   await validateCalendar(eventSlugs, listings)
   return { size: eventSlugs.size, urls: s1Urls.size }

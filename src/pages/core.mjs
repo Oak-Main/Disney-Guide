@@ -7,7 +7,7 @@ import * as f from '../lib/format.mjs'
 import * as SC from '../templates/seasonal-components.mjs'
 import { bandCovers, ganttBands } from '../seasonal/core.mjs'
 import { riderDataPayload } from './tools.mjs'
-import { BUILD_MONTH } from '../lib/staleness.mjs'
+import { BUILD_MONTH, buildMonthForPage } from '../lib/staleness.mjs'
 import { MONTHS } from '../lib/seasonal-data.mjs'
 import { latestParkTimeZone } from '../lib/park-time-zone.mjs'
 import { isCurrentAttraction } from '../lib/eligibility.mjs'
@@ -174,7 +174,7 @@ function landingBats (until, timeZone, buildMonth) {
   `
 }
 
-export function homePage (data, seasonal, buildMonth = BUILD_MONTH) {
+export function homePage (data, seasonal, buildMonth = buildMonthForPage(data.operator, 'home')) {
   const { site, parks } = data
   const monthNumber = Number(buildMonth.slice(5, 7))
   const copy = homeCopy(site, {
@@ -223,12 +223,14 @@ export function homePage (data, seasonal, buildMonth = BUILD_MONTH) {
   const runningNow = bands.filter((b) => bandCovers(b, monthNumber)).map((b) => b.event)
   const haunt = hauntBand(runningNow, buildMonth)
   const halloweenEnd = latestSeasonEnd(runningNow.filter((e) => e.season === 'halloween'))
-  const otherRunning = runningNow.filter((e) => !haunt.claimed.includes(e))
+  const otherRunning = runningNow.filter((e) => !haunt.claimed.includes(e)).slice(0, 6)
   const thisMonth = seasonal.monthByNumber.get(monthNumber)
   const nextMonth = seasonal.monthByNumber.get(monthNumber === 12 ? 1 : monthNumber + 1)
   const buildMonthEnd = `${buildMonth}-${new Date(Date.UTC(Number(buildMonth.slice(0, 4)), monthNumber, 0)).getUTCDate()}`
 
   const hollywood = isHollywoodEdition(site)
+  const confirmedEnd = hollywood ? latestSeasonEnd(otherRunning).date : undefined
+  const seasonalBandEnd = confirmedEnd && confirmedEnd > buildMonthEnd ? confirmedEnd : buildMonthEnd
   const destinationChoice = hollywood ? html`
         <div class="hrg-destinations">
           ${(site.resorts || []).map((resort) => html`
@@ -350,11 +352,11 @@ export function homePage (data, seasonal, buildMonth = BUILD_MONTH) {
       label: copy('photoBand.label'),
     })}
 
-    ${otherRunning.length ? html`<div data-season-until="${buildMonthEnd}" data-season-time-zone="${latestParkTimeZone(otherRunning.slice(0, 6))}">${C.section({
+    ${otherRunning.length ? html`<div data-season-until="${seasonalBandEnd}" data-season-time-zone="${latestParkTimeZone(otherRunning)}">${C.section({
       title: copy('seasonal.title'),
       kicker: copy('seasonal.kicker'),
       intro: copy('seasonal.intro'),
-      children: C.cardGrid(otherRunning.slice(0, 6).map((e) => SC.eventCard(e, e.staleness)), { columns: 3 }),
+      children: C.cardGrid(otherRunning.map((e) => SC.eventCard(e, e.staleness)), { columns: 3 }),
     })}</div>` : ''}
 
     ${thisMonth || nextMonth ? C.section({

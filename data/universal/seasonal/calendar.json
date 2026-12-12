@@ -4,7 +4,7 @@
   "titleTail": ": Every Seasonal Event at Both Resorts, Year at a Glance",
   "h1": "The Universal event calendar: every seasonal event at both resorts, month by month",
   "description": "A year-at-a-glance timeline of every recurring seasonal event at Universal Orlando and Universal Studios Hollywood, with each band labelled by confidence.",
-  "summary": "The five detailed event guides on this calendar include confirmed 2026 Halloween Horror Nights dates on both coasts and confirmed Orlando holiday dates. Other event windows remain estimates until their own 2026 schedules are announced.",
+  "summary": "The five detailed event guides on this calendar include confirmed Halloween Horror Nights and holiday dates on both coasts. Bands without announced dates are marked as estimates.",
   "bands": [
     {
       "eventSlug": "universal-orlando-mardi-gras",
@@ -39,7 +39,7 @@
       "startMonth": 11,
       "endMonth": 1,
       "resort": "universal-hollywood",
-      "confidence": "expected"
+      "confidence": "confirmed"
     }
   ],
   "notes": [
@@ -47,7 +47,8 @@
     "Two bands wrap the year. The holiday overlays at both resorts start in November and finish in the first days of January, encoded here as month 11 to month 1 rather than clamped to December, because clamping them would hide the reason the first days of January are worth knowing about.",
     "This calendar details five recurring guides, not every limited-time event. Universal also publishes shorter seasonal programs; check each resort’s official events page for the current full lineup.",
     "The two Halloween Horror Nights bands require separate event admission. Mardi Gras and the holiday park overlays are included with regular park admission; optional holiday tours or other add-ons may cost extra.",
-    "Confirmed 2026 bands: Halloween Horror Nights Orlando (August 28–November 1), Halloween Horror Nights Hollywood (September 3–November 1), and Orlando Holidays (November 14–January 3, 2027). The Hollywood holiday window remains unconfirmed."
+    "Confirmed holiday dates: Orlando Holidays, November 14, 2026–January 3, 2027, and Grinchmas at Universal Studios Hollywood, November 21, 2026–January 3, 2027.",
+    "[Universal Fan Fest Nights](https://www.universalstudioshollywood.com/hhn/en/us/things-to-do/events-and-seasonal-activities/fan-fest-nights) is a separately ticketed Hollywood event on select dates April 16–May 16, 2027."
   ],
   "crossLinks": [
     {

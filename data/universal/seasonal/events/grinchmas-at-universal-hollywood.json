@@ -6,7 +6,7 @@
   "parkSlug": "universal-studios-hollywood",
   "category": "overlay",
   "season": "holidays",
-  "summary": "The best value in the Universal Studios Hollywood year, because none of it costs anything beyond a regular ticket: a live Grinch show, a redressed Upper Lot, and the Wizarding World's castle projection after dark. It is also the season that makes this park worth a day with young children, which it otherwise is not.",
+  "summary": "Grinchmas runs November 21, 2026–January 3, 2027 at Universal Studios Hollywood. Whoville, the tree lighting and character meets are included with valid park admission. Pass blockouts apply. Merry Minions and the Wizarding World holiday show are separate parts of the wider holiday program.",
   "h1": "Grinchmas at Universal Studios Hollywood: what runs, when to go, and what the season does not change",
   "title": "Grinchmas at Universal Studios Hollywood",
   "titleTail": ": What's Included & When To Go",
@@ -18,7 +18,7 @@
     "nightsTypical": 37,
     "nightsRange": [30, 45],
     "daysOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
-    "hours": "Every operating day in the window, during regular park hours. The decoration is up throughout; the stage show, the tree lighting, and the character meets sit on a daily entertainment schedule with a limited number of performances."
+    "hours": "Park hours and entertainment times vary by day. Check Universal’s calendar and app before building your day around a performance."
   },
 
   "pricing": {
@@ -28,7 +28,7 @@
     "cheapestNights": "Weekdays in the first half of December, before the Los Angeles school holidays start",
     "priciestNights": "The week between Christmas and New Year, which is the busiest and highest-priced stretch of this park's year",
     "notes": [
-      "There is no Grinchmas ticket. The show, the character meets, the decoration, and the Wizarding World's seasonal entertainment are all included with regular park admission.",
+      "Grinchmas is included with valid park admission or an eligible pass. Pass blockouts apply.",
       "The range above is not an admission price. It is roughly what a seasonal food or drink item has run, and that is the only spend the season adds beyond merchandise.",
       "Ticket prices at this park are date-based, and the late-December dates sit in the top tier. That is the closest thing this season has to a price.",
       "Express Pass is priced by date here and rises with the December calendar. It is a convenience on a weekday in early December and close to necessary in the week after Christmas.",
@@ -37,16 +37,16 @@
   },
 
   "whatYouGet": [
-    "A live Grinchmas stage show in the Upper Lot, with a cast of Whos, live music, and a Grinch performance that is the best character work this park does in any season.",
-    "A redressed Upper Lot built around a large tree, with a nightly lighting moment and snow effects on the plaza after dark.",
-    "Christmas in The Wizarding World of Harry Potter: a decorated Hogsmeade and the castle projection show, which runs several times each evening once it is dark.",
-    "Grinch and Max character meets on a published daily schedule, which are the single most popular thing in the park with young children during the season.",
+    "Grinchmas in the Upper Lot includes Whoville, tree lighting with music and snowfall, and scheduled character appearances.",
+    "A redressed Upper Lot built around the Grinchmas tree.",
+    "The wider holiday program also includes Merry Minions and Christmas in The Wizarding World of Harry Potter. Check the park app for the separate Hogwarts castle show schedule.",
+    "Universal lists a Grinch meet and Cindy-Lou Who storytime. Check the app for the day’s times.",
     "Seasonal food and drink through the Upper Lot and the Wizarding World, priced per item.",
-    "All of it included with regular admission. There is no separate ticket, no evening event, and no upcharge seating for anything."
+    "Grinchmas is included with valid park admission. December 31’s EVE celebration has its own admission terms."
   ],
 
   "whatYouDont": [
-    "A whole-park overlay. Grinchmas is concentrated in the Upper Lot and the Wizarding World. The Lower Lot gets decoration and very little else, which matters because that is where most of the coasters are.",
+    "A whole-park Grinchmas overlay. Whoville is in the Upper Lot. Look for The Wizarding World and other seasonal activities under their own names in the park app.",
     "A show that runs continuously. The stage show and the character meets sit on a daily schedule with a limited number of performances, and there is no standby version of one you missed.",
     "Any change to the Studio Tour. The tram runs its standard route and script through the season. The seasonal tram overlay at this park belongs to the Halloween event, not this one.",
     "Any change to the rides. Nothing in the ride lineup is re-themed for the season, so the attraction day is the ordinary attraction day with decoration around it.",
@@ -76,7 +76,7 @@
     {
       "heading": "Get the show times before you do anything else",
       "body": [
-        "The stage show, the tree lighting, and the character meets all run a limited number of times a day, and the schedule is the constraint your whole day hangs off. Pick it up at the gate or in the app in the first five minutes and build around it rather than checking it at noon.",
+        "Check [Universal’s park hours](https://www.universalstudioshollywood.com/web/en/us/calendar-and-hours/) and use the app for the tree lighting, storytime, character meets and other performance times on your visit date.",
         "Take an earlier performance rather than a later one. The last showing of the day draws everyone who spent the afternoon meaning to get to it, and on a December Saturday that is a substantially worse crowd for the identical show.",
         "The character meets are the item that runs out. Queues for the Grinch build through the morning and get cut when the scheduled window ends, so that is the thing to do first rather than the thing to do after lunch.",
         "Everything that is decoration rather than entertainment is available all day and needs no planning at all. Spend your scheduling effort on the three or four timed items and let the rest happen."
@@ -94,7 +94,7 @@
     {
       "heading": "The Wizarding World after dark",
       "body": [
-        "The castle projection show is the strongest single item of this season and it needs no queue, which makes it the easiest good decision on the page. It runs several times once it is properly dark and it is short.",
+        "The Hogwarts castle projection show belongs to the separate Wizarding World holiday program. Check the app for posted performances after dark.",
         "Stand toward the far end of the Hogsmeade street rather than directly beneath the castle. The projection is designed to read from a distance, and the crush at the front is the worst crowd position in the park on a December evening.",
         "Take a later showing. The first one after dark collects everyone who has been waiting for sunset; two showings later the same street holds a fraction of the people.",
         "Hogsmeade is also the most thoroughly decorated part of the park and is worth walking through in daylight as well, when it is doing nothing in particular and nobody is standing still in it."
@@ -123,11 +123,11 @@
   "faqs": [
     {
       "q": "Is Grinchmas included with a regular ticket?",
-      "a": "Yes, all of it. The stage show, the character meets, the tree, the snow effects, the decoration, and the Wizarding World's seasonal entertainment are included with regular park admission. There is no Grinchmas ticket, no evening event to buy, and no upcharge seating for the show, which makes this the best-value season this park runs."
+      "a": "Yes. Grinchmas is included with valid park admission or an eligible annual or seasonal pass. Pass blockout dates apply."
     },
     {
       "q": "When does Grinchmas run?",
-      "a": "Late November or early December into the first days of January, on every operating day within that window. The decoration is complete from the opening days rather than being phased in. As of July 2026 we have not verified an announcement of this cycle's start or its entertainment schedule, so no dates are stated on this page."
+      "a": "Universal confirms November 21, 2026 through January 3, 2027. Check [park hours](https://www.universalstudioshollywood.com/web/en/us/calendar-and-hours/) and the Universal Studios Hollywood app for your date’s performances."
     },
     {
       "q": "Can I meet the Grinch?",
@@ -139,7 +139,7 @@
     },
     {
       "q": "Is the Hogwarts castle show worth planning around?",
-      "a": "Yes, and it costs nothing to see. The projection show runs several times each evening once it is dark, it needs no queue, and it is the strongest single item of the season. Take a later showing and stand toward the far end of the Hogsmeade street; the first showing after sunset collects a crowd that the third one does not."
+      "a": "It is included with valid admission as part of Christmas in The Wizarding World of Harry Potter. Check the Universal Studios Hollywood app for your date’s performance times."
     },
     {
       "q": "When is the least crowded time to go?",
@@ -147,7 +147,7 @@
     },
     {
       "q": "Is there a separate holiday evening event here?",
-      "a": "No. Unlike the Halloween season at the same park, the holidays here run entirely inside regular operating hours on a regular ticket. There is no hard-ticket night, no after-hours version, and consequently no paid route into a quieter evening. What you can buy is Express Pass, which is priced by date and rises steeply through late December."
+      "a": "Grinchmas is included with valid park admission. Universal’s separate [EVE celebration](https://www.universalstudioshollywood.com/web/en/us/things-to-do/events-and-seasonal-activities/eve-at-universal-studios-hollywood) takes place December 31 and continues until 2 a.m. Pacific on January 1."
     }
   ],
 
@@ -167,6 +167,25 @@
 
   "editions": [
     {
+      "year": 2026,
+      "status": "announced",
+      "dates": "November 21, 2026–January 3, 2027",
+      "startDate": "2026-11-21",
+      "endDate": "2027-01-03",
+      "changes": [
+        "Grinchmas is included with valid Universal Studios Hollywood admission or an eligible pass. Pass blockout dates apply.",
+        "Grinchmas, Merry Minions and Christmas in The Wizarding World of Harry Potter are distinct parts of the park’s holiday program. Use the Universal Studios Hollywood app for performance times.",
+        "The separate [CityWalk 5 Towers holiday concerts](https://blog.discoveruniversal.com/events/universal-citywalk-hollywood-holiday-concert-lineup/amp/) are scheduled December 11–12 and 18–19, 7–10 p.m. Pacific. The concerts are free and parking is separate."
+      ],
+      "freshness": {
+        "verified": "2026-12",
+        "confidence": "confirmed",
+        "sourceNote": "Verified December 11, 2026 against [Universal’s Grinchmas page](https://www.universalstudioshollywood.com/web/en/us/things-to-do/events-and-seasonal-activities/grinchmas/) and [Hollywood’s holiday program](https://www.universalstudioshollywood.com/web/en/us/things-to-do/events-and-seasonal-activities/holidays-at-universal-studios-hollywood/).",
+        "reviewBy": "2027-01",
+        "cycle": "annual"
+      }
+    },
+    {
       "year": 2025,
       "status": "past",
       "changes": [
@@ -185,10 +204,10 @@
   ],
 
   "freshness": {
-    "verified": "2026-07",
-    "confidence": "expected",
-    "sourceNote": "Grinchmas has run at Universal Studios Hollywood from late November or early December into the first days of January for many consecutive seasons, with a live stage show, Grinch and Max meets, a redressed Upper Lot, and the Wizarding World's castle projection show, all included with regular admission and none of it ticketed separately. That pattern is strong enough to plan around at the level of a fortnight. As of July 2026 we have not verified an announcement of this cycle's dates or its entertainment schedule, so neither is stated here.",
-    "reviewBy": "2026-11",
+    "verified": "2026-12",
+    "confidence": "confirmed",
+    "sourceNote": "Verified December 11, 2026 against [Universal’s Grinchmas page](https://www.universalstudioshollywood.com/web/en/us/things-to-do/events-and-seasonal-activities/grinchmas/) and [Hollywood’s holiday program](https://www.universalstudioshollywood.com/web/en/us/things-to-do/events-and-seasonal-activities/holidays-at-universal-studios-hollywood/).",
+    "reviewBy": "2027-01",
     "cycle": "annual"
   }
 }

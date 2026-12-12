@@ -1,0 +1,54 @@
+[
+  {
+    "parkSlug": "epic-universe",
+    "name": "Epic Universe access for existing Orlando passholders",
+    "note": "Universal’s revised upgrade and renewal schedule for eligible existing passholders lists December 1 for Platinum (formerly Premier), December 9 for Gold (Preferred), December 19 for Silver (Power), and December 21 for Bronze (Seasonal). Epic Universe visits with an eligible pass start January 4, 2027, and require a separate park reservation. Passholders may hold two active Epic reservations at a time. Capacity and [blockout dates](https://www.universalorlando.com/web/en/us/tickets-packages/annual-passes/blockout-dates/) apply.",
+    "source": "https://blog.discoveruniversal.com/news/a-new-chapter-of-uoap-annual-passes-with-universal-epic-universe-coming-soon/",
+    "priceSlug": "annual-passes",
+    "checked": "2026-12-11"
+  },
+  {
+    "parkSlug": "epic-universe",
+    "name": "December 1 launch prices for the three-park Orlando passes",
+    "note": "Universal announced starting prices before tax of $449.99 Bronze, $579.99 Silver, $799.99 Gold and $1,199.99 Platinum for passes covering Universal Studios Florida, Islands of Adventure and Epic Universe. Check your account for current upgrade options and reservation availability. The July price table below covers historical products.",
+    "source": "https://media.universalparksusa.com/press-releases/universal-orlando-resort-begins-rollout-of-new-annual-and-season-passes-featuring-universal-epic-universe-120126/",
+    "priceSlug": "annual-passes",
+    "checked": "2026-12-11"
+  },
+  {
+    "parkSlug": "islands-of-adventure",
+    "name": "Jurassic Park River Adventure refurbishment",
+    "note": "Universal lists River Adventure as temporarily closed, with January 27, 2027 as its planned reopening date. Check the park app for operating status before putting it in your itinerary.",
+    "source": "https://www.universalorlando.com/web/en/gb/plan-your-visit/hours-information/park-hours",
+    "showInFirstTimer": true,
+    "checked": "2026-12-11",
+    "until": "2027-01-27"
+  },
+  {
+    "parkSlug": "islands-of-adventure",
+    "name": "January Toon Lagoon refurbishments",
+    "note": "Universal lists Dudley Do-Right’s Ripsaw Falls closed January 4–8 and Popeye & Bluto’s Bilge-Rat Barges closed January 9–February 2, 2027. Check your visit date before planning the two rides back to back.",
+    "source": "https://www.universalorlando.com/web/en/gb/plan-your-visit/hours-information/park-hours",
+    "showInFirstTimer": true,
+    "checked": "2026-12-11",
+    "until": "2027-02-02"
+  },
+  {
+    "parkSlug": "epic-universe",
+    "name": "Fyre Drill refurbishment",
+    "note": "Universal lists Fyre Drill closed January 25–February 4, 2027. Check the park app for same-day operating status when planning time in Isle of Berk.",
+    "source": "https://www.universalorlando.com/web/en/gb/plan-your-visit/hours-information/park-hours",
+    "showInFirstTimer": true,
+    "checked": "2026-12-11",
+    "until": "2027-02-04"
+  },
+  {
+    "parkSlug": "universal-studios-florida",
+    "name": "Volcano Bay seasonal maintenance",
+    "note": "Universal lists Volcano Bay closed for maintenance and plans to reopen it on or before April 1, 2027. Check the water park’s calendar before buying a ticket or planning a winter water-park day.",
+    "source": "https://www.universalorlando.com/web/en/us/theme-parks/volcano-bay",
+    "priceSlug": "park-tickets",
+    "checked": "2026-12-11",
+    "until": "2027-04-01"
+  }
+]
