@@ -489,8 +489,7 @@
       "typicalWait": "10–25 minutes.",
       "faqs": [],
       "relatedSlugs": [
-        "ghostrider",
-        "voyage-to-the-iron-reef"
+        "ghostrider"
       ],
       "image": null,
       "lastVerified": "2026-07"
@@ -501,8 +500,9 @@
       "land": "the-boardwalk",
       "type": "interactive-game",
       "opened": 2015,
-      "status": "open",
-      "closedNote": null,
+      "status": "closed",
+      "retirementSource": "https://amusementtoday.com/issues/2020/202002/",
+      "closedNote": "Closed January 5, 2020. The ride was rethemed as Knott’s Bear-y Tales: Return to the Fair.",
       "heightIn": null,
       "heightNote": null,
       "durationMinutes": 4,
@@ -539,25 +539,25 @@
       },
       "tier": "minor",
       "standalonePage": false,
-      "summary": "The interactive 3D dark ride under the Boardwalk — laser blasters, steampunk sea creatures, and the family crowd-pleaser.",
+      "summary": "A former interactive dark ride on the Boardwalk, since rethemed as Knott’s Bear-y Tales: Return to the Fair.",
       "description": [
-        "Voyage to the Iron Reef is the Boardwalk's interactive dark ride: riders board vehicles with mounted blasters and shoot at animated sea creatures through a 3D-projection course. It is the park's best bad-weather and heat-refuge ride, and the competitive scoring makes it repeatable in a way flat dark rides are not.",
-        "The whole-family appeal is the point — no height drama, no intensity, and siblings keep score for the rest of the day."
+        "Voyage to the Iron Reef took riders through an underwater 3D course with mounted blasters and competitive scoring.",
+        "Knott’s closed the ride in January 2020 to prepare for the Bear-y Tales retheme."
       ],
       "tips": [
-        "The midday heat hour is its natural slot — indoors and cool.",
-        "Aim for the gold-highlighted targets; the scoring rewards streaks.",
-        "Compare scores at unload; the leaderboard resets each cycle and the rematch sells itself."
+        "Riders used vehicle-mounted blasters to hit animated targets.",
+        "The game used gold-highlighted targets and rewarded scoring streaks.",
+        "Riders could compare their scores at the end."
       ],
-      "bestTime": "Midday heat or rain.",
-      "typicalWait": "10–30 minutes.",
+      "bestTime": null,
+      "typicalWait": null,
       "faqs": [],
       "relatedSlugs": [
         "calico-mine-ride",
         "hangtime"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "sol-spin",
