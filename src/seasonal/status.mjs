@@ -63,6 +63,15 @@ const PARK_CLOSURES = {
 
 /** The standing disclaimer. Persistent, above the fold, and repeated in the footer of the page. */
 function statusDisclaimer (site) {
+  if (site.operator === 'disney') {
+    return html`
+      <div class="callout callout--note status-disclaimer" role="note">
+        <h3>Before you rely on a ride report</h3>
+        <p>${site.brand.name} is independent of Disney. Our dated trackers show <strong>scheduled closures</strong>. <strong>Guest reports</strong> are unverified and may be wrong or duplicated. We count reports from the past twelve hours. Check the park’s official app for current operations.</p>
+        <p>Reporting a closure sends the park, ride and a daily browser ID when available. We use an IP address hash to limit duplicates and request a Cloudflare bot check. <a href="${urls.privacy()}#ride-reports">How we handle ride reports</a></p>
+      </div>
+    `
+  }
   return html`
     <div class="callout callout--note status-disclaimer" role="note">
       <h3>Read this first: what this page can and cannot tell you</h3>
@@ -115,7 +124,9 @@ export function statusIndex (data, seasonal) {
     ${C.hero({
       eyebrow: 'Live-ish, and honest about which parts',
       title: 'Ride status',
-      lede: 'Check when each regional closure tracker was reviewed. Guest reports from inside the park expire after twelve hours. Consult the park’s own app for today’s ride availability.',
+      lede: site.operator === 'disney'
+        ? 'Check the last review of each closure tracker and see reports from the past twelve hours. Consult the park’s own app for today’s ride availability.'
+        : 'Check when each regional closure tracker was reviewed. Guest reports from inside the park expire after twelve hours. Consult the park’s own app for today’s ride availability.',
       tone: 'compact',
     })}
 
@@ -138,12 +149,13 @@ export function statusIndex (data, seasonal) {
       children: html`
         <div class="split split--even">
           <div class="prose">
-            <p>Anyone at the park can tap <em>report closed</em> on a ride — no account, no name, nothing tracked. When <strong>two people</strong> report the same ride within <strong>two hours</strong>, the page shows an amber advisory: guests are reporting it down, be aware. When <strong>seven or more</strong> report it within <strong>twelve hours</strong>, the line turns red and reads as confirmed by guests — guests, not us, and never the operator.</p>
-            <p>Reports carry a plain-English price: they are anecdotes, not data. The tiers exist because one person's one-off is noise and seven strangers agreeing within a morning is signal — strong enough to act on, weak enough to verify against the operator's app before you walk across a park.</p>
+            ${site.operator === 'disney' ? html`<p>You can choose <em>Report closed</em> without a name or account. <strong>Two reports in two hours</strong> trigger an amber advisory. <strong>Seven or more reports in twelve hours</strong> trigger a red notice.</p>
+            <p>Even when several people agree, the reports are still unverified. Check the official park app before walking to a ride.</p>` : html`<p>Anyone at the park can tap <em>report closed</em> on a ride — no account, no name, nothing tracked. When <strong>two people</strong> report the same ride within <strong>two hours</strong>, the page shows an amber advisory: guests are reporting it down, be aware. When <strong>seven or more</strong> report it within <strong>twelve hours</strong>, the line turns red and reads as confirmed by guests — guests, not us, and never the operator.</p>
+            <p>Reports carry a plain-English price: they are anecdotes, not data. The tiers exist because one person's one-off is noise and seven strangers agreeing within a morning is signal — strong enough to act on, weak enough to verify against the operator's app before you walk across a park.</p>`}
           </div>
           <div>
             ${C.callout({ type: 'tip', title: 'Why we will never say "confirmed closed"', body: 'The site\'s whole value is that "confirmed" means verified against a named source. A guest report is never that. The red tier says reported by seven or more guests — the operator\'s app is the only place the word confirmed belongs.' })}
-            ${C.callout({ type: 'note', title: 'Reset and freshness', body: 'Every report expires exactly twelve hours after it was made, so each morning starts clean and nothing from yesterday can colour today. This is a rolling window by design — fresher than a single nightly reset.' })}
+            ${C.callout({ type: 'note', title: 'Reset and freshness', body: site.operator === 'disney' ? 'Each report stops counting after twelve hours. Deleting the underlying record happens separately.' : 'Every report expires exactly twelve hours after it was made, so each morning starts clean and nothing from yesterday can colour today. This is a rolling window by design — fresher than a single nightly reset.' })}
           </div>
         </div>
       `,
@@ -159,7 +171,9 @@ export function statusIndex (data, seasonal) {
         ...(isHollywoodEdition(site) ? { bodyClass: 'hrg-seasonal' } : {}),
         title: 'Ride status',
         titleTail: ' — scheduled closures and guest reports',
-        description: 'Find scheduled ride closures by park, each regional tracker’s last review, and anonymous guest reports from the past twelve hours.',
+        description: site.operator === 'disney'
+          ? 'Find scheduled ride closures by park, closure tracker reviews and guest reports from the past twelve hours.'
+          : 'Find scheduled ride closures by park, each regional tracker’s last review, and anonymous guest reports from the past twelve hours.',
         trail,
         modified: lastCheck && `${lastCheck}-01`,
       },

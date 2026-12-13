@@ -203,11 +203,15 @@ export function renderPage ({ site, page, body, schema = [], scripts = [] }) {
   ].filter(Boolean)
 
   const jsonLd = S.serialize(graph)
+  // Keep rider details out of URLs if the local save handler fails to load.
+  const localFormPolicy = site.operator === 'disney' && page.url === urls.myRiders()
+    ? html`<meta http-equiv="Content-Security-Policy" content="form-action 'none'">\n`
+    : ''
 
   return '<!doctype html>\n' + html`<html lang="en"${isHollywoodEdition(site) ? raw(' class="hrg-edition"') : ''}>
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+${localFormPolicy}<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="${palettePaper(site) || '#100f0c'}">
 <meta name="color-scheme" content="dark">
 ${metaTags(site, page)}${site.brand?.motif === 'studio-call-sheet' && site.brand.font?.format === 'woff2' ? html`<link rel="preload" href="${site.brand.font.file}" as="font" type="font/woff2" crossorigin>` : ''}
