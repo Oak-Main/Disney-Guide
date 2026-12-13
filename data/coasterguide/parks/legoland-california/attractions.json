@@ -9,8 +9,10 @@
       "opened": 1999,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
-      "heightNote": "Check the park’s current height and supervision rules for The Dragon.",
+      "heightIn": 40,
+      "accompaniedBelowIn": 48,
+      "companionMinimum": { "age": 14, "heightIn": 48 },
+      "heightNote": "Riders must be at least 40 inches. Riders between 40 and 48 inches must ride with a companion who is at least 14 years old and at least 48 inches tall; riders 48 inches or taller may ride alone. Source: LEGOLAND California, The Dragon ride page, checked December 10, 2026.",
       "durationMinutes": 3,
       "lightningLane": "none",
       "queueParticipation": "listed",
@@ -84,7 +86,7 @@
         "driving-school"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "coastersaurus",
@@ -94,8 +96,10 @@
       "opened": 2004,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
-      "heightNote": "Low family minimum — verify the current figure on the park's own attraction page.",
+      "heightIn": 36,
+      "accompaniedBelowIn": 48,
+      "companionType": "adult",
+      "heightNote": "Riders must be at least 36 inches. Riders between 36 and 48 inches must ride with an adult at least 18 years old; riders 48 inches or taller may ride alone. Source: LEGOLAND California, Coastersaurus ride page, checked December 10, 2026.",
       "durationMinutes": 2,
       "lightningLane": "none",
       "queueParticipation": "listed",
@@ -168,7 +172,7 @@
         "ninjago-the-ride"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "driving-school",
@@ -179,7 +183,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": null,
-      "heightNote": "Age-banded rather than height-based — check the park's own page for the current bands.",
+      "heightNote": "Age rule, not a height rule: riders must be 6 to 13 years old. No height minimum is published for this attraction. Source: LEGOLAND California rides directory, checked December 10, 2026.",
       "durationMinutes": 8,
       "lightningLane": "none",
       "queueParticipation": "listed",
@@ -253,7 +257,7 @@
         "fun-town-fire-academy"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "fun-town-fire-academy",
