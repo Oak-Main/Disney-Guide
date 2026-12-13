@@ -19,6 +19,7 @@ import { renderPage, networkLinksColumn } from '../templates/layout.mjs'
 import * as C from '../templates/components.mjs'
 import { urls } from '../lib/data.mjs'
 import { ga4Ids } from '../lib/ga4.mjs'
+import { rideReadyPrivacy, RIDE_READY_PRIVACY_DATE } from './ride-ready-privacy.mjs'
 import { isHollywoodEdition } from '../lib/palette.mjs'
 
 /**
@@ -75,6 +76,7 @@ function docPage (data, { url, title, titleTail, h1, description, lede, sections
 
 export function legalPages (data, seasonal = null) {
   const { site } = data
+  const isRideReady = site.operator === 'disney'
   const isCoaster = site.operator === 'coasterguide'
   const scope = scopeOf(site)
   const pages = []
@@ -463,7 +465,7 @@ export function legalPages (data, seasonal = null) {
   // GA4 is disclosed whenever the layout loads it (src/lib/ga4.mjs), so the copy cannot drift
   // from the tag.
   const usesGa4 = ga4Ids(site).length > 0
-  pages.push(docPage(data, {
+  pages.push(docPage(data, isRideReady ? rideReadyPrivacy(site) : {
     url: urls.privacy(),
     title: 'Privacy policy',
     h1: 'Privacy policy',
@@ -609,6 +611,7 @@ export function legalPages (data, seasonal = null) {
   /* ---------------- Terms ---------------- */
   pages.push(docPage(data, {
     url: urls.terms(),
+    updated: isRideReady ? RIDE_READY_PRIVACY_DATE : UPDATED,
     title: 'Terms of use',
     h1: 'Terms of use',
     description: 'The terms that apply to using Ride Ready Guide, including the accuracy position, the trademark position, and what you may do with the content and the maps.',
@@ -631,7 +634,9 @@ export function legalPages (data, seasonal = null) {
           site.legal.accuracyNote,
           'The confidence labels are a description of what we know, not a warranty of what will happen. An entry marked expected is our reading of a pattern and may be wrong. An entry marked confirmed was accurate against an announcement at the time somebody checked it, and operators move dates, change prices, close attractions, and cancel events without notice.',
           'Anything that would ruin a trip if it turned out to be wrong — a height requirement you are counting on, a party night you are flying in for, a price you are budgeting against, an attraction you are going specifically to ride — should be confirmed with the operator before you commit money to it. We accept no liability for decisions taken on the basis of what is published here.',
-          'That applies doubly to the ride status pages. Scheduled closures there come from the operator’s published calendars, but guest reports are anonymous, unverified submissions from park visitors: they may be wrong, duplicated, or out of date, they expire on a twelve-hour rolling window, and they are provided as-is with no warranty of any kind. We do not confirm, moderate in real time, or endorse any guest report, and we accept no liability for acting or failing to act on one. The operator’s own app and channels are authoritative; the status pages link to them from every park.',
+          isRideReady
+            ? `Guest reports on the ride status pages are unverified and may be wrong, duplicated or out of date. The public counts cover up to twelve hours. Our [privacy policy](${urls.privacy()}#ride-reports) explains how we process reports and remove older records. We do not confirm, moderate in real time or endorse guest reports. They carry no warranty and we accept no liability for acting or failing to act on them. Consult the operator’s official channels for current ride status.`
+            : 'That applies doubly to the ride status pages. Scheduled closures there come from the operator’s published calendars, but guest reports are anonymous, unverified submissions from park visitors: they may be wrong, duplicated, or out of date, they expire on a twelve-hour rolling window, and they are provided as-is with no warranty of any kind. We do not confirm, moderate in real time, or endorse any guest report, and we accept no liability for acting or failing to act on one. The operator’s own app and channels are authoritative; the status pages link to them from every park.',
         ],
       },
       {
@@ -690,6 +695,7 @@ export function legalPages (data, seasonal = null) {
   /* ---------------- Contact ---------------- */
   pages.push(docPage(data, {
     url: urls.contact(),
+    updated: isRideReady ? RIDE_READY_PRIVACY_DATE : UPDATED,
     title: 'Contact & corrections',
     h1: 'Contact and corrections',
     description: 'How to report an error on Ride Ready Guide, what happens to it, and how long each step takes.',
@@ -698,6 +704,7 @@ export function legalPages (data, seasonal = null) {
       {
         body: [
           `Corrections go to [${corrections}](mailto:${corrections}). Everything else goes to [${hello}](mailto:${hello}).`,
+          ...(isRideReady ? [`For a [privacy request](${urls.privacy()}#rights), use the general address above. Leave out children’s details, health information, payment details and booking codes.`] : []),
           'A correction is the most useful thing anybody sends us. It changes a data file rather than a page, so it improves every page that used the figure at once, and it is the only external check this site has on whether the verified stamp is doing its job.',
         ],
       },

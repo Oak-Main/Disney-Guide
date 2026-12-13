@@ -789,7 +789,9 @@ export function myRidersPage (data) {
     ${C.hero({
       eyebrow: 'Tool · the height passport',
       title: 'My Riders',
-      lede: `Save each child once — name, birthday, height, measured with shoes on. From then on this site knows your family: every height table labels the recorded conditions for your riders, and growth bands estimate when they may reach each minimum.`,
+      lede: site.operator === 'disney'
+        ? 'Save a nickname and height in this browser to compare ride requirements. A birthday is optional and helps estimate growth.'
+        : `Save each child once — name, birthday, height, measured with shoes on. From then on this site knows your family: every height table labels the recorded conditions for your riders, and growth bands estimate when they may reach each minimum.`,
       tone: 'compact',
       meta: [
         { label: 'Riders', value: 'On this device' },
@@ -804,8 +806,10 @@ export function myRidersPage (data) {
         <div class="rider-layout">
           <form class="rider-form" data-rider-form>
             <h2 class="rider-form__title">${'Add or update a rider'}</h2>
-            <div class="field-inline">
-              <label for="rider-name">Name</label>
+            ${site.operator === 'disney' ? html`<p class="field-note muted">Use a nickname on a shared device. Anyone using this browser profile can see saved riders. <a href="${urls.privacy()}#local">How to remove saved details</a></p>
+            <noscript><p>Turn on JavaScript to save a rider on this device.</p></noscript>
+            ` : ''}<div class="field-inline">
+              <label for="rider-name">${site.operator === 'disney' ? 'Name or nickname' : 'Name'}</label>
               <input id="rider-name" name="name" type="text" maxlength="40" autocomplete="off" required placeholder="Maya">
             </div>
             <div class="field-inline">
