@@ -17,7 +17,7 @@ export async function onRequestGet ({ request }) {
   const unavailable = () => response({error:'waits_unavailable'}, 503)
   try {
     const r = await fetch('https://ingest.oakandmain.dev/data/queue-times/parks/'+id+'/queue_times.json',
-      {redirect:'error', signal:AbortSignal.timeout(7000)})
+      {redirect:'manual', signal:AbortSignal.timeout(7000)})
     if (!r.ok) return unavailable()
     const {api,data,fetchedAt,ttlSeconds,stale} = await r.json()
     if (api !== 'queue-times' || !Array.isArray(data?.rides) || typeof fetchedAt !== 'string' ||
