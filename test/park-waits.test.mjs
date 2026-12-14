@@ -32,3 +32,11 @@ test('the same-site view strips extra fields, limits rows, and fails closed on e
   feed.data = null
   assert.equal((await read('park=5')).status,503)
 })
+
+test('use the Workers manual redirect mode and never follow an upstream redirect', async t => {
+  const mock = t.mock.method(globalThis, 'fetch', async () => Response.redirect('https://example.test/'))
+  const res = await read('park=6')
+  assert.equal(res.status,503)
+  assert.equal(mock.mock.callCount(),1)
+  assert.equal(mock.mock.calls[0].arguments[1].redirect,'manual')
+})
