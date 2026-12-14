@@ -29,7 +29,7 @@ function client (slug = 'magic-kingdom') {
     querySelectorAll: selector => ['[data-live-wait]', '[data-live-weather]'].includes(selector) ? [container] : [],
   }
   new Function('window', 'document', 'fetch', 'URLSearchParams', source)({ console: { log () {} } }, document, fetch, URLSearchParams)
-  const wait = requests.find(x => x.url.includes('/queue-times/'))
+  const wait = requests.find(x => x.url.startsWith('/api/park-waits?park='))
   const weather = requests.find(x => x.url.includes('/park-weather/'))
   async function respond (request, data, metadata = {}) {
     assert.ok(request, 'expected source request')
@@ -85,9 +85,9 @@ for (const order of ['weather-first', 'wait-first']) {
   })
 }
 
-test('EPCOT receives independent Orlando weather and its verified queue request or a stuck loader', async () => {
+test('EPCOT receives independent Orlando weather and its verified queue request without a stuck loader', async () => {
   const c = client('epcot')
-  assert.match(c.wait.url, /parks\/5\//)
+  assert.match(c.wait.url, /\?park=5$/)
   await c.respond(c.wait, rides(ride('Spaceship', 0)))
   assert.match(c.weather?.url || '', /park-weather\/28\.39/)
   await c.respond(c.weather, weatherData)
@@ -96,8 +96,8 @@ test('EPCOT receives independent Orlando weather and its verified queue request 
 })
 
 test('Universal queue requests retain the provider-confirmed Islands 64 and Studios 65 mappings', () => {
-  assert.match(client('islands-of-adventure').wait.url, /parks\/64\//)
-  assert.match(client('universal-studios-florida').wait.url, /parks\/65\//)
+  assert.match(client('islands-of-adventure').wait.url, /\?park=64$/)
+  assert.match(client('universal-studios-florida').wait.url, /\?park=65$/)
 })
 
 test('stale and unknown freshness are visible without a fabricated refresh cadence', async () => {

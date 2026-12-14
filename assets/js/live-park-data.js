@@ -175,7 +175,7 @@
         + '<p class="live-wait-meta">' + credit + (feed ? ' · ' + escapeHtml(sourceNote(feed)) : '') + '</p>'
       container.setAttribute('data-live-status', 'unavailable')
     }
-    fetchJson(INGEST + '/queue-times/parks/' + parkId + '/queue_times.json')
+    fetchJson('/api/park-waits?park=' + parkId)
       .then(function (feed) {
         function display() {
           var now = Date.now()
