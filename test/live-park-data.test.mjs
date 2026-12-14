@@ -30,7 +30,7 @@ function client (slug = 'magic-kingdom') {
   }
   new Function('window', 'document', 'fetch', 'URLSearchParams', source)({ console: { log () {} } }, document, fetch, URLSearchParams)
   const wait = requests.find(x => x.url.includes('/queue-times/'))
-  const weather = requests.find(x => x.url.includes('/open-meteo-weather?'))
+  const weather = requests.find(x => x.url.includes('/park-weather/'))
   async function respond (request, data, metadata = {}) {
     assert.ok(request, 'expected source request')
     request.resolve({ ok: true, json: async () => ({ data, fetchedAt: new Date().toISOString(), stale: false, ttlSeconds: 300, ...metadata }) })
@@ -39,9 +39,9 @@ function client (slug = 'magic-kingdom') {
   return { container, requests, wait, weather, respond }
 }
 
-const weatherData = { daily: { time: ['2026-10-20'], weathercode: [0], temperature_2m_max: [0], temperature_2m_min: [-2] }, daily_units: { temperature_2m_max: '°C' } }
+const weatherData = { periods: [{startTime:new Date(Date.now()-3600000).toISOString(), endTime:new Date(Date.now()+3600000).toISOString(), shortForecast:'Clear sky', temperature:0, temperatureUnit:'F'}] }
 const rides = (...entries) => ({ lands: [{ rides: entries }] })
-const ride = (name, wait_time, is_open = true) => ({ name, wait_time, is_open })
+const ride = (name, wait_time, is_open = true) => ({ name, wait_time, is_open, last_updated:new Date().toISOString() })
 
 test('zero-minute waits remain visible and missing, invalid and closed values cannot become zero', async () => {
   const c = client()
@@ -79,16 +79,17 @@ for (const order of ['weather-first', 'wait-first']) {
     if (order === 'weather-first') { await weatherResponse(); await waitResponse() } else { await waitResponse(); await weatherResponse() }
     assert.match(c.container.innerHTML, /Test ride/)
     assert.match(c.container.innerHTML, /Clear sky/)
-    assert.match(c.container.innerHTML, /−?2°|\-2°/)
+    assert.match(c.container.innerHTML, /National Weather Service forecast/)
     assert.match(c.container.innerHTML, /0°/)
     assert.deepEqual(c.container.children.map(el => el.className), ['live-wait-slot', 'live-weather-slot'], 'response order must not reorder the visible sections')
   })
 }
 
-test('EPCOT receives independent Orlando weather without an unsupported queue request or a stuck loader', async () => {
+test('EPCOT receives independent Orlando weather and its verified queue request or a stuck loader', async () => {
   const c = client('epcot')
-  assert.equal(c.wait, undefined)
-  assert.match(c.weather?.url || '', /latitude=28\.39/)
+  assert.match(c.wait.url, /parks\/5\//)
+  await c.respond(c.wait, rides(ride('Spaceship', 0)))
+  assert.match(c.weather?.url || '', /park-weather\/28\.39/)
   await c.respond(c.weather, weatherData)
   assert.match(c.container.innerHTML, /Clear sky/)
   assert.doesNotMatch(c.container.innerHTML, /Loading current wait/)
@@ -124,7 +125,16 @@ test('empty or failed sources show unavailable instead of claiming the park is c
 
 test('missing temperatures remain unavailable while a genuine zero degree reading is preserved', async () => {
   const c = client()
-  await c.respond(c.weather, { daily: { time: ['2026-10-20'], weathercode: [0] } })
+  await c.respond(c.weather, { periods:[{...weatherData.periods[0],temperature:null}] })
   assert.match(c.container.innerHTML, /Temperature unavailable/)
   assert.doesNotMatch(c.container.innerHTML, /0°/)
+})
+
+test('stale, future or unknown row times never appear as current', async () => {
+  for (const age of [610000,-60000,null]) {
+    const c = client()
+    await c.respond(c.wait, rides({...ride('Expired',10),last_updated:age === null ? null : new Date(Date.now()-age).toISOString()}))
+    assert.doesNotMatch(c.container.innerHTML,/Expired|Current Waits/)
+    assert.ok(c.container.innerHTML.includes('<a href="https://queue-times.com/">Powered by Queue-Times.com</a>'))
+  }
 })

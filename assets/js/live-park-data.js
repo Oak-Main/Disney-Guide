@@ -3,18 +3,7 @@
 // Reads pre-warmed data from the TrueAPI ingest worker (ingest.oakandmain.dev)
 // — no visitor page-load ever triggers an upstream API call (Phase 1 invariant).
 //
-// Sources (CORS-open, KV-only, refreshed on the */7 and */17 cron slots):
-//   /data/queue-times/parks/<id>/queue_times.json — wait times, nested in
-//     lands[].rides[] with { name, is_open, wait_time } (flat data.rides is
-//     the fallback shape).
-//   /data/open-meteo-weather?latitude=..&longitude=..&... — park-city weather.
-//     Params MUST match the ingest feed's OM_WEATHER_CITIES query exactly or
-//     the canonical-key read misses (multi-feed API, no fallback).
-//
-// Rendering: progressive enhancement. Pages render fully without this module;
-// [data-live-wait] / [data-live-weather] targets fill in when data arrives.
-// Weather resolves independently of queue coverage and response order.
-
+// Public, cache-only views from TrueAPI. Forecasts and waits fail independently.
 (function () {
   'use strict'
 
@@ -26,6 +15,7 @@
   // Studios Hollywood, not the other way round.
   var PARKS = {
     // Disney operator (ridereadyguide.com)
+    5:  { name: 'EPCOT', weather: { latitude: 28.39, longitude: -81.35 } },
     6:  { name: 'Magic Kingdom', weather: { latitude: 28.39, longitude: -81.35 } },
     7:  { name: "Disney's Hollywood Studios", weather: { latitude: 28.39, longitude: -81.35 } },
     8:  { name: "Disney's Animal Kingdom", weather: { latitude: 28.39, longitude: -81.35 } },
@@ -54,6 +44,7 @@
   // Site park slug → Queue-Times ID. Slugs match data/<operator>/parks/.
   var SLUG_TO_QT_ID = {
     // Disney (ridereadyguide.com)
+    epcot: 5,
     'magic-kingdom': 6,
     'hollywood-studios': 7,
     'animal-kingdom': 8,
@@ -77,18 +68,11 @@
     'seaworld-san-antonio': 22,
   }
 
-  // EPCOT has no warmed queue feed in this client; Orlando weather remains available.
-  var WEATHER_ONLY = {
-    epcot: { name: 'EPCOT', weather: { latitude: 28.39, longitude: -81.35 } },
-  }
-
-  // EXACT query the ingest's open-meteo-weather feed warmed (feeds.mjs
-  // OM_WEATHER_FEEDS). Any deviation is a canonical-key miss → 404.
-  var WEATHER_QUERY = {
-    hourly: 'temperature_2m,precipitation_probability,weathercode',
-    daily: 'weathercode,temperature_2m_max,temperature_2m_min,precipitation_probability_max,uv_index_max,windspeed_10m_max',
-    forecast_days: '3',
-    timezone: 'auto',
+  var credit = '<a href="https://queue-times.com/">Powered by Queue-Times.com</a>'
+  function fresh(feed, limit) {
+    var age = Date.now() - Date.parse(feed.fetchedAt)
+    return feed.stale === false && age >= 0 && Number.isFinite(feed.ttlSeconds)
+      && age < Math.min(limit, feed.ttlSeconds) * 1000
   }
 
   function fetchJson(url) {
@@ -107,7 +91,7 @@
   function sourceNote(feed) {
     var fetched = Date.parse(feed.fetchedAt)
     var expired = Number.isFinite(fetched) && Number.isFinite(feed.ttlSeconds)
-      && feed.ttlSeconds > 0 && Date.now() - fetched > feed.ttlSeconds * 1000
+      && feed.ttlSeconds > 0 && Date.now() - fetched >= feed.ttlSeconds * 1000
     var note = feed.stale === true || expired ? 'Stale cached data' : 'Cached source data'
     if (Number.isFinite(fetched)) note += ' · retrieved ' + new Date(fetched).toISOString().slice(0, 16).replace('T', ' ') + ' UTC'
     if (typeof feed.stale !== 'boolean' || !Number.isFinite(fetched)) note += ' · Freshness unknown'
@@ -160,28 +144,6 @@
     return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
   }
 
-  function weatherDescription(code) {
-    if (code == null) return 'Weather unavailable'
-    if (code === 0) return 'Clear sky'
-    if (code <= 3) return 'Partly cloudy'
-    if (code <= 48) return 'Foggy'
-    if (code <= 67) return 'Rain'
-    if (code <= 77) return 'Snow'
-    if (code <= 82) return 'Rain showers'
-    if (code <= 86) return 'Snow showers'
-    return 'Thunderstorm'
-  }
-
-  function weatherIcon(code) {
-    if (code == null) return '—'
-    if (code === 0) return '☀️'
-    if (code <= 3) return '⛅'
-    if (code <= 48) return '🌫️'
-    if (code <= 67) return '🌧️'
-    if (code <= 77) return '🌨️'
-    return '⛈️'
-  }
-
   function sectionSlot(container, className) {
     var slot = container.querySelector('.' + className)
     if (!slot) {
@@ -204,92 +166,85 @@
 
   function renderWaitTimes(container, parkId) {
     var park = PARKS[parkId]
-    if (!park) return
-
+    var slot = waitSlot(container)
+    var official = parkId === 334 || (parkId >= 64 && parkId <= 66)
+      ? '<a href="' + (parkId === 66 ? 'https://www.universalstudioshollywood.com/' : 'https://www.universalorlando.com/') + '">Check Universal for park updates</a>'
+      : 'Check the official park app before heading to a ride.'
+    function unavailable(feed) {
+      slot.innerHTML = '<p class="live-wait-closed">Wait times unavailable. ' + official + '</p>'
+        + '<p class="live-wait-meta">' + credit + (feed ? ' · ' + escapeHtml(sourceNote(feed)) : '') + '</p>'
+      container.setAttribute('data-live-status', 'unavailable')
+    }
     fetchJson(INGEST + '/queue-times/parks/' + parkId + '/queue_times.json')
       .then(function (feed) {
-        var data = feed.data
-        var rides = allRides(data)
-        var operating = rides.filter(function (r) { return r && r.is_open === true })
-        var open = operating.slice().sort(function (a, b) {
-          var aWait = validNumber(a.wait_time) && a.wait_time >= 0 ? a.wait_time : -1
-          var bWait = validNumber(b.wait_time) && b.wait_time >= 0 ? b.wait_time : -1
-          return bWait - aWait
-        })
-
-        var html = '<div class="live-wait-grid" role="region" aria-label="Current wait times for ' + escapeHtml(park.name) + '">'
-        html += '<h3 class="live-wait-header">' + escapeHtml(park.name) + ' — Current Waits</h3>'
-        html += '<p class="live-wait-meta">Queue-Times · ' + escapeHtml(sourceNote(feed)) + '</p>'
-
-        if (open.length) {
-          html += '<ul class="live-wait-list">'
-          open.slice(0, 10).forEach(function (ride) {
-            html += '<li class="live-wait-item">'
-            html += '<span class="ride-name">' + escapeHtml(ride.name) + '</span>'
-            html += '<span class="wait-time wait-' + waitBand(ride.wait_time) + '">' + formatWait(ride.wait_time) + '</span>'
-            html += '</li>'
+        function display() {
+          var now = Date.now()
+          if (!fresh(feed, 480)) return unavailable(feed)
+          var rides = allRides(feed.data).filter(function (r) {
+            var age = now - Date.parse(r.last_updated)
+            return age >= 0 && age < 600000
           })
-          html += '</ul>'
-          html += '<p class="live-wait-footer">' + operating.length + ' attractions operating</p>'
-        } else {
-          html += '<p class="live-wait-closed">' + (rides.length ? 'No operating attractions reported by this feed.' : 'Wait times unavailable.') + '</p>'
+          var open = rides.filter(function (r) { return r.is_open === true })
+          if (!open.length) {
+            if (!rides.length && !(feed.data && feed.data.reported > 0)) return unavailable(feed)
+            slot.innerHTML = '<p class="live-wait-closed">No operating attractions reported by this feed. ' + official + '</p>'
+              + '<p class="live-wait-meta">' + credit + ' · ' + escapeHtml(sourceNote(feed)) + '</p>'
+            container.setAttribute('data-live-status', 'empty')
+            return
+          }
+          open.sort(function (a, b) {
+            return (validNumber(b.wait_time) ? b.wait_time : -1) - (validNumber(a.wait_time) ? a.wait_time : -1)
+          })
+          var html = '<div class="live-wait-grid" role="region" aria-label="Current wait times for ' + escapeHtml(park.name) + '">'
+          html += '<h3 class="live-wait-header">' + escapeHtml(park.name) + ' — Current Waits</h3>'
+          html += '<p class="live-wait-meta">' + credit + ' · ' + escapeHtml(sourceNote(feed)) + '</p>'
+          html += '<ul class="live-wait-list">'
+          open.slice(0,10).forEach(function (ride) {
+            html += '<li class="live-wait-item"><span class="ride-name">' + escapeHtml(ride.name) + '</span>'
+              + '<span class="wait-time wait-' + waitBand(ride.wait_time) + '">' + formatWait(ride.wait_time) + '</span></li>'
+          })
+          var label = feed.data.operating > open.length ? open.length + ' reported waits shown' : open.length + ' attractions operating'
+          slot.innerHTML = html + '</ul><p class="live-wait-footer">' + label + '</p></div>'
+          container.setAttribute('data-live-status', 'loaded')
         }
-
-        html += '</div>'
-
-        waitSlot(container).innerHTML = html
-        container.setAttribute('data-live-status', 'loaded')
-      })
-      .catch(function (err) {
-        container.setAttribute('data-live-status', 'error')
-        waitSlot(container).innerHTML = '<p class="live-wait-closed">Wait times unavailable.</p>'
-        if (window.console && console.log) console.log('live-wait: ' + err.message)
-      })
+        display()
+        if (window.setTimeout) {
+          var deadline = Date.parse(feed.fetchedAt) + Math.min(480, feed.ttlSeconds) * 1000
+          var timers = new Set([deadline])
+          allRides(feed.data).forEach(function (r) {
+            var t = Date.parse(r.last_updated) + 600000
+            if (t < deadline && t > Date.now()) timers.add(t)
+          })
+          timers.forEach(function (t) { if (t > Date.now()) window.setTimeout(display, t - Date.now() + 10) })
+          document.addEventListener('visibilitychange', display)
+          window.addEventListener('pageshow', display)
+        }
+      }).catch(function () { unavailable() })
   }
 
   function renderWeather(container, park) {
-    if (!park) return
-
-    var params = new URLSearchParams({
-      latitude: park.weather.latitude,
-      longitude: park.weather.longitude,
-      hourly: WEATHER_QUERY.hourly,
-      daily: WEATHER_QUERY.daily,
-      forecast_days: WEATHER_QUERY.forecast_days,
-      timezone: WEATHER_QUERY.timezone,
-    })
-
-    fetchJson(INGEST + '/open-meteo-weather?' + params.toString())
-      .then(function (feed) {
-        var data = feed.data
-        var slot = weatherSlot(container)
-        if (!data || !data.daily || !data.daily.time || !data.daily.time.length) {
-          slot.innerHTML = '<p class="live-wait-closed">Weather unavailable.</p>'
-          container.setAttribute('data-weather-status', 'error')
-          return
-        }
-
-        var code = data.daily.weathercode ? data.daily.weathercode[0] : null
-        var maxValue = data.daily.temperature_2m_max && data.daily.temperature_2m_max[0]
-        var minValue = data.daily.temperature_2m_min && data.daily.temperature_2m_min[0]
-        var units = data.daily_units && data.daily_units.temperature_2m_max
-        var range = validNumber(maxValue) && validNumber(minValue)
-          ? Math.round(minValue) + '°–' + Math.round(maxValue) + (units === '°C' || units === '°F' ? units : '°')
-          : 'Temperature unavailable'
-
-        slot.innerHTML = '<div class="live-weather" role="region" aria-label="Park weather forecast">'
-          + '<span class="weather-icon" aria-hidden="true">' + weatherIcon(code) + '</span>'
-          + '<span class="weather-desc">' + weatherDescription(code) + '</span>'
-          + '<span class="weather-range">' + escapeHtml(range) + '</span>'
-          + '</div>'
-          + '<p class="live-wait-meta">Forecast for ' + escapeHtml(data.daily.time[0]) + ' · ' + escapeHtml(sourceNote(feed)) + '</p>'
+    var slot = weatherSlot(container)
+    var point = park.weather.latitude + ',' + park.weather.longitude
+    var link = '<a href="https://forecast.weather.gov/MapClick.php?lat=' + park.weather.latitude + '&amp;lon=' + park.weather.longitude + '">National Weather Service forecast</a>'
+    function unavailable() {
+      slot.innerHTML = '<p class="live-wait-closed">Weather unavailable. ' + link + '</p>'
+      container.setAttribute('data-weather-status', 'error')
+    }
+    fetchJson(INGEST + '/park-weather/' + point).then(function (feed) {
+      function display() {
+        if (!fresh(feed, 3600) || !Array.isArray(feed.data?.periods)) return unavailable()
+        var period = feed.data.periods.find(function (p) { return Date.parse(p.startTime) <= Date.now() && Date.now() < Date.parse(p.endTime) })
+        if (!period || !period.shortForecast) return unavailable()
+        var temp = validNumber(period.temperature) && /^[FC]$/.test(period.temperatureUnit)
+          ? period.temperature + '°' + period.temperatureUnit : 'Temperature unavailable'
+        slot.innerHTML = '<div class="live-weather" role="region" aria-label="Park weather forecast"><span class="weather-desc">'
+          + escapeHtml(period.shortForecast) + '</span><span class="weather-range">' + temp + '</span></div>'
+          + '<p class="live-wait-meta">' + link + ' · through ' + escapeHtml(period.endTime.slice(11,16)) + ' park time · ' + escapeHtml(sourceNote(feed)) + '</p>'
         container.setAttribute('data-weather-status', 'loaded')
-      })
-      .catch(function (err) {
-        weatherSlot(container).innerHTML = '<p class="live-wait-closed">Weather unavailable.</p>'
-        container.setAttribute('data-weather-status', 'error')
-        if (window.console && console.log) console.log('live-weather: ' + err.message)
-      })
+        if (window.setTimeout) window.setTimeout(display, Math.max(100, Math.min(Date.parse(period.endTime), Date.parse(feed.fetchedAt) + 1000 * Math.min(3600,feed.ttlSeconds)) - Date.now() + 10))
+      }
+      display()
+    }).catch(unavailable)
   }
 
   // Progressive enhancement: scan for data-live-wait / data-live-weather
@@ -315,7 +270,7 @@
       var el2 = weatherTargets[j]
       var raw2 = el2.getAttribute('data-live-weather')
       var parkId2 = parseInt(raw2, 10) || SLUG_TO_QT_ID[raw2] || 0
-      var weatherPark = PARKS[parkId2] || WEATHER_ONLY[raw2]
+      var weatherPark = PARKS[parkId2]
       if (weatherPark) renderWeather(el2, weatherPark)
       else {
         weatherSlot(el2).innerHTML = '<p class="live-wait-closed">Weather unavailable for this park.</p>'
