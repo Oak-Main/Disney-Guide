@@ -10,6 +10,7 @@ export const ASSET_VERSION = '33'
 const v = (path, version = ASSET_VERSION) => `${path}?v=${version}`
 
 export function scriptUrl (site, path) {
+  if (path === '/assets/js/live-park-data.js') return v(path, '34.waits')
   return v(path, site.scriptVersions?.[path] || (path === '/assets/js/app.js' ? '33.search2' : ASSET_VERSION))
 }
 

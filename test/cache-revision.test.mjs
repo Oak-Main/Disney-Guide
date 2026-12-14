@@ -26,7 +26,7 @@ for (const operator of ['disney', 'universal', 'coasterguide']) {
       const worker = await readFile(join(dist, 'sw.js'), 'utf8')
       const precache = JSON.parse(worker.match(/var PRECACHE_URLS = (\[[^\n]+\])/)[1])
       assert.equal(precache.filter(url => url === href).length, 1, 'offline cache keys must include the same stylesheet query version as the page')
-      assert.ok(precache.includes(`/assets/js/live-park-data.js?v=${ASSET_VERSION}`), 'the live-panel enhancement must be available to render unavailable states offline')
+      assert.ok(precache.includes(`/assets/js/live-park-data.js?v=34.waits`), 'the live-panel enhancement must be available to render unavailable states offline')
       const checkerScript = page.html.match(/src="(\/assets\/js\/height-checker\.js\?[^"]+)"/)[1]
       assert.ok(precache.includes(checkerScript), 'installed clients must precache the same height checker used by the page')
       const ladderScript = operator === 'coasterguide' ? '/assets/js/career-ladder.js?v=33.1' : `/assets/js/career-ladder.js?v=${ASSET_VERSION}`
