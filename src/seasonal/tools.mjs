@@ -19,6 +19,7 @@ import * as SC from '../templates/seasonal-components.mjs'
 import * as S from '../lib/schema.mjs'
 import * as SS from '../lib/seasonal-schema.mjs'
 import { urls, MONTHS } from '../lib/seasonal-data.mjs'
+import * as AEO from '../lib/aeo.mjs'
 
 /** Visitor-facing, so low crowds and low cost score high. */
 const LEVEL_SCORE = { low: 5, moderate: 4, high: 2.5, peak: 1 }
@@ -67,8 +68,9 @@ const PRIORITIES = [
   { value: 'events', label: 'Plenty on' },
 ]
 
-export function tripTimingPage (data) {
+export function tripTimingPage (data, evergreenData = null) {
   const { site } = data
+  const evergreen = evergreenData || data.evergreen || { operator: site.operator, site, parks: [], allHeightAttractions: [], allFood: [], allDining: [] }
   const url = urls.tripTiming()
   const trail = [
     { label: 'Home', href: urls.home() },
@@ -84,6 +86,13 @@ export function tripTimingPage (data) {
       eyebrow: 'Tool',
       title: 'When should you actually go?',
       lede: 'Pick a resort and say what matters to you. All twelve months re-rank against your answer, not against a generic average of everyone.',
+    })}
+
+    ${AEO.genericToolAeoBlock({
+      id: `${site.operator}-trip-timing`,
+      name: `${site.brand.shortName} Trip Timing`,
+      summary: 'Re-ranks all twelve months against crowds, cost, weather comfort, and active seasonal events using our live month dataset.',
+      data: evergreen,
     })}
 
     ${C.section({

@@ -9,6 +9,7 @@ import * as f from '../lib/format.mjs'
 import { isCurrentAttraction, isKnownHeight, eligibilityPayload, heightBandMinimum } from '../lib/eligibility.mjs'
 import { isHollywoodEdition } from '../lib/palette.mjs'
 import { rideSpecItems } from '../lib/ride-specs.mjs'
+import * as AEO from '../lib/aeo.mjs'
 
 const crumbs = (park, ...rest) => [...park.breadcrumbTrail, ...rest]
 const coverageMode = (data) => data.operator === 'coasterguide' || data.site.operator === 'coasterguide'
@@ -70,6 +71,8 @@ export function parkHub (park, data) {
         { href: urls.heights(park), label: 'Height requirements' },
       ],
     })}
+
+    ${AEO.parkHubAeoBlock(park, data)}
 
     ${C.section({
       children: html`

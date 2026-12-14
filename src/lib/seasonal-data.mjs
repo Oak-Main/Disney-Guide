@@ -200,6 +200,7 @@ export async function loadSeasonal (operatorSlug = 'disney', evergreenData, asOf
   // Resolved photo slots ride along so seasonal index heroes can carry imagery the same way
   // evergreen pages do; null per slot when a file is absent, same as the evergreen side.
   seasonal.photo = site1Data.photo || {}
+  seasonal.evergreen = site1Data
   return seasonal
 }
 

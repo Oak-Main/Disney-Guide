@@ -1,0 +1,121 @@
+{
+  "version": 2,
+  "master_checks": true,
+  "operator": "disney",
+  "origin": "https://ridereadyguide.com",
+  "dist_dir": "dist/disney",
+  "name": "Ride Ready Guide",
+  "description": "Independent, unofficial planning reference for all 6 US Disney theme parks across Walt Disney World and Disneyland Resort.",
+  "stale_blacklist": [
+    "Lorem ipsum",
+    "official partner of The Walt Disney Company",
+    "guaranteed wait time"
+  ],
+  "pages": [
+    {
+      "id": "index",
+      "path": "/",
+      "file": "index.html",
+      "title": "Ride Ready Guide — 6 US Disney Parks",
+      "description": "All 6 US Disney parks compared: 236 attractions, 45 verified height requirements, 252 tracked snacks, and Lightning Lane tiers."
+    },
+    {
+      "id": "walt-disney-world",
+      "path": "/walt-disney-world/",
+      "file": "walt-disney-world/index.html",
+      "title": "Walt Disney World Planning Guide",
+      "description": "Four-park Florida resort hub covering Magic Kingdom, EPCOT, Hollywood Studios, and Animal Kingdom."
+    },
+    {
+      "id": "disneyland",
+      "path": "/disneyland/",
+      "file": "disneyland/index.html",
+      "title": "Disneyland Resort Planning Guide",
+      "description": "Two-park California resort hub covering Disneyland Park and Disney California Adventure."
+    },
+    {
+      "id": "magic-kingdom",
+      "path": "/walt-disney-world/magic-kingdom/",
+      "file": "walt-disney-world/magic-kingdom/index.html",
+      "title": "Magic Kingdom Park Guide",
+      "description": "44 attractions, 7 height requirements, 41 tracked snacks, and Lightning Lane strategy."
+    },
+    {
+      "id": "epcot",
+      "path": "/walt-disney-world/epcot/",
+      "file": "walt-disney-world/epcot/index.html",
+      "title": "EPCOT Park Guide",
+      "description": "42 attractions, 5 height requirements, 43 tracked snacks, and Lightning Lane tiers."
+    },
+    {
+      "id": "hollywood-studios",
+      "path": "/walt-disney-world/hollywood-studios/",
+      "file": "walt-disney-world/hollywood-studios/index.html",
+      "title": "Hollywood Studios Park Guide",
+      "description": "31 attractions, 7 height requirements, 45 tracked snacks, and Lightning Lane tiers."
+    },
+    {
+      "id": "animal-kingdom",
+      "path": "/walt-disney-world/animal-kingdom/",
+      "file": "walt-disney-world/animal-kingdom/index.html",
+      "title": "Animal Kingdom Park Guide",
+      "description": "31 attractions, 3 height requirements, 38 tracked snacks, and Lightning Lane tiers."
+    },
+    {
+      "id": "disneyland-park",
+      "path": "/disneyland/disneyland-park/",
+      "file": "disneyland/disneyland-park/index.html",
+      "title": "Disneyland Park Guide",
+      "description": "55 attractions, 10 height requirements, 40 tracked snacks, and Lightning Lane tiers."
+    },
+    {
+      "id": "california-adventure",
+      "path": "/disneyland/california-adventure/",
+      "file": "disneyland/california-adventure/index.html",
+      "title": "Disney California Adventure Park Guide",
+      "description": "33 attractions, 13 height requirements, 45 tracked snacks, and Lightning Lane tiers."
+    },
+    {
+      "id": "guides",
+      "path": "/guides/",
+      "file": "guides/index.html",
+      "title": "Disney Park Planning Guides",
+      "description": "12 evergreen guides covering height requirements, Lightning Lane, Rider Switch, DAS, and rope drop."
+    },
+    {
+      "id": "guides-height-requirements",
+      "path": "/guides/height-requirements/",
+      "file": "guides/height-requirements/index.html",
+      "title": "Disney Height Requirements Guide",
+      "description": "All 45 verified height requirements across all 6 US Disney parks."
+    },
+    {
+      "id": "guides-lightning-lane",
+      "path": "/guides/lightning-lane/",
+      "file": "guides/lightning-lane/index.html",
+      "title": "Disney Lightning Lane Guide",
+      "description": "Multi Pass, Single Pass, and Premier Pass mechanics and verified ranges across both US resorts."
+    },
+    {
+      "id": "tools",
+      "path": "/tools/",
+      "file": "tools/index.html",
+      "title": "Disney Offline Planning Tools",
+      "description": "Account-free Height Checker, My Riders passport, Food Tracker, Trip Timing, and printable park maps."
+    },
+    {
+      "id": "tools-height-checker",
+      "path": "/tools/height-checker/",
+      "file": "tools/height-checker/index.html",
+      "title": "Disney Height Checker (WebMCP Tool)",
+      "description": "Interactive height screener for all 6 US Disney parks with WebMCP check_disney_park_ride_heights support."
+    },
+    {
+      "id": "about",
+      "path": "/about/",
+      "file": "about/index.html",
+      "title": "About Ride Ready Guide",
+      "description": "Editorial independence, freshness standards, and our 3-site park-guide network."
+    }
+  ]
+}

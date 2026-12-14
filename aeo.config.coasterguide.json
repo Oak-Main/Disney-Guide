@@ -1,0 +1,121 @@
+{
+  "version": 2,
+  "master_checks": true,
+  "operator": "coasterguide",
+  "origin": "https://coasterready.com",
+  "dist_dir": "dist/coasterguide",
+  "name": "CoasterReady",
+  "description": "Independent, unofficial planning reference for 10 US regional coaster parks across Six Flags, Knott's Berry Farm, LEGOLAND, and SeaWorld.",
+  "stale_blacklist": [
+    "Lorem ipsum",
+    "official partner of Six Flags",
+    "guaranteed wait time"
+  ],
+  "pages": [
+    {
+      "id": "index",
+      "path": "/",
+      "file": "index.html",
+      "title": "CoasterReady — 10 US Regional Coaster Parks",
+      "description": "10 regional coaster parks, 48 recorded height minimums (34 to 54 in), 32 visibly unverified heights, and height ladder."
+    },
+    {
+      "id": "about",
+      "path": "/about/",
+      "file": "about/index.html",
+      "title": "About CoasterReady",
+      "description": "How source-check dates stay strictly separate from firsthand-visit dates, plus editorial independence."
+    },
+    {
+      "id": "guides",
+      "path": "/guides/",
+      "file": "guides/index.html",
+      "title": "CoasterReady Planning Guides",
+      "description": "4 evergreen regional coaster planning guides covering heights, line-skip passes, and first trips."
+    },
+    {
+      "id": "guides-height-requirements",
+      "path": "/guides/height-requirements/",
+      "file": "guides/height-requirements/index.html",
+      "title": "Regional Coaster Height Requirements Guide",
+      "description": "Recorded height minimums from 34 to 54 inches across 10 regional parks with unverified heights preserved."
+    },
+    {
+      "id": "guides-line-skip-passes",
+      "path": "/guides/line-skip-passes/",
+      "file": "guides/line-skip-passes/index.html",
+      "title": "Regional Line-Skip Passes Guide",
+      "description": "Fast Lane, Quick Queue, and Fastrack mechanics across Six Flags, Knott's, SeaWorld, and LEGOLAND."
+    },
+    {
+      "id": "guides-first-coaster-trip",
+      "path": "/guides/first-coaster-trip/",
+      "file": "guides/first-coaster-trip/index.html",
+      "title": "First Regional Coaster Trip Guide",
+      "description": "How to sequence park days, height checks, and regional drives across ten US coaster parks."
+    },
+    {
+      "id": "guides-oscars-rocking-eel",
+      "path": "/guides/oscars-rocking-eel/",
+      "file": "guides/oscars-rocking-eel/index.html",
+      "title": "Oscar's Rocking Eel Planning Guide",
+      "description": "Verified ride guidance and rider requirements for Oscar's Rocking Eel."
+    },
+    {
+      "id": "tools",
+      "path": "/tools/",
+      "file": "tools/index.html",
+      "title": "CoasterReady Planning Tools",
+      "description": "Browser-based Height Checker, Career Ladder, Road-Trip Combiner, Food Tracker, My Riders, and Day Blueprint."
+    },
+    {
+      "id": "tools-height-checker",
+      "path": "/tools/height-checker/",
+      "file": "tools/height-checker/index.html",
+      "title": "CoasterReady Height Checker (WebMCP Tool)",
+      "description": "Interactive height screener across 10 regional parks with WebMCP check_regional_coaster_park_heights support."
+    },
+    {
+      "id": "tools-food-tracker",
+      "path": "/tools/food-tracker/",
+      "file": "tools/food-tracker/index.html",
+      "title": "CoasterReady Food Tracker",
+      "description": "31 listed food items with dated checked prices and visibly unverified entries."
+    },
+    {
+      "id": "tools-my-riders",
+      "path": "/tools/my-riders/",
+      "file": "tools/my-riders/index.html",
+      "title": "CoasterReady My Riders Passport",
+      "description": "Local-only height passport storing rider heights in browser storage with no account."
+    },
+    {
+      "id": "tools-day-blueprint",
+      "path": "/tools/day-blueprint/",
+      "file": "tools/day-blueprint/index.html",
+      "title": "CoasterReady Day Blueprint",
+      "description": "Explainable park-day touring plans across 10 regional coaster parks."
+    },
+    {
+      "id": "tools-road-trip",
+      "path": "/tools/road-trip/",
+      "file": "tools/road-trip/index.html",
+      "title": "CoasterReady Road-Trip Combiner",
+      "description": "Multi-park regional itineraries with honest drive-time ranges and school-calendar crowd notes."
+    },
+    {
+      "id": "tools-career-ladder",
+      "path": "/tools/career-ladder/",
+      "file": "tools/career-ladder/index.html",
+      "title": "CoasterReady Career Ladder",
+      "description": "Verified coaster height milestones from 34 to 54 inches with separate historical credit tracking."
+    },
+    {
+      "id": "tools-trip-timing",
+      "path": "/tools/trip-timing/",
+      "file": "tools/trip-timing/index.html",
+      "title": "CoasterReady Trip Timing",
+      "description": "Re-rank all twelve months by crowds, cost, weather comfort, and seasonal events."
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "version": 2,
+  "master_checks": true,
+  "operator": "universal",
+  "origin": "https://hollywoodrideguide.com",
+  "dist_dir": "dist/universal",
+  "name": "Hollywood Ride Guide",
+  "description": "Independent, unofficial planning reference for all 4 US Universal theme parks (Universal Studios Florida, Islands of Adventure, Universal Epic Universe, and Universal Studios Hollywood).",
+  "stale_blacklist": [
+    "Lorem ipsum",
+    "official partner of NBCUniversal",
+    "guaranteed wait time"
+  ],
+  "pages": [
+    {
+      "id": "index",
+      "path": "/",
+      "file": "index.html",
+      "title": "Hollywood Ride Guide — 4 US Universal Parks",
+      "description": "December 2026 holiday & Grinchmas edition: 4 US Universal parks compared, 99 current attractions, 41 height rules, and 158 priced snacks."
+    },
+    {
+      "id": "universal-orlando",
+      "path": "/universal-orlando/",
+      "file": "universal-orlando/index.html",
+      "title": "Universal Orlando Resort Planning Guide",
+      "description": "Three-park Universal Orlando overview covering Universal Studios Florida, Islands of Adventure, and Epic Universe."
+    },
+    {
+      "id": "universal-hollywood",
+      "path": "/universal-hollywood/",
+      "file": "universal-hollywood/index.html",
+      "title": "Universal Studios Hollywood Planning Guide",
+      "description": "One-day Universal Studios Hollywood planning guide covering Upper and Lower Lot rides, Studio Tour, and heights."
+    },
+    {
+      "id": "universal-studios-florida",
+      "path": "/universal-orlando/universal-studios-florida/",
+      "file": "universal-orlando/universal-studios-florida/index.html",
+      "title": "Universal Studios Florida Park Guide",
+      "description": "Attractions, 8 verified height requirements, locker rules, dining, and snacks at Universal Studios Florida."
+    },
+    {
+      "id": "islands-of-adventure",
+      "path": "/universal-orlando/islands-of-adventure/",
+      "file": "universal-orlando/islands-of-adventure/index.html",
+      "title": "Islands of Adventure Park Guide",
+      "description": "Attractions, 14 verified height requirements, metal-detector locker policies, dining, and snacks at Islands of Adventure."
+    },
+    {
+      "id": "epic-universe",
+      "path": "/universal-orlando/epic-universe/",
+      "file": "universal-orlando/epic-universe/index.html",
+      "title": "Universal Epic Universe Park Guide",
+      "description": "Attractions, 9 verified height requirements, dining, and planning advice for Universal Epic Universe."
+    },
+    {
+      "id": "universal-studios-hollywood",
+      "path": "/universal-hollywood/universal-studios-hollywood/",
+      "file": "universal-hollywood/universal-studios-hollywood/index.html",
+      "title": "Universal Studios Hollywood Park Guide",
+      "description": "Attractions, 10 verified height requirements, Hollywood Drift locker rules, dining, and snacks."
+    },
+    {
+      "id": "guides",
+      "path": "/guides/",
+      "file": "guides/index.html",
+      "title": "Universal Park Planning Guides",
+      "description": "14 evergreen guides covering height requirements, Express Pass math, Child Swap, and motion sickness."
+    },
+    {
+      "id": "guides-height-requirements",
+      "path": "/guides/height-requirements/",
+      "file": "guides/height-requirements/index.html",
+      "title": "Universal Height Requirements Guide",
+      "description": "All 41 verified height requirements across all 4 US Universal parks."
+    },
+    {
+      "id": "guides-express-pass",
+      "path": "/guides/express-pass/",
+      "file": "guides/express-pass/index.html",
+      "title": "Universal Express Pass Guide",
+      "description": "How Universal Express Pass and hotel inclusion work, with verified ranges rather than fake daily quotes."
+    },
+    {
+      "id": "tools",
+      "path": "/tools/",
+      "file": "tools/index.html",
+      "title": "Universal Offline Planning Tools",
+      "description": "Account-free Height Checker, My Riders passport, Food Tracker, Express Pass ROI, and printable park maps."
+    },
+    {
+      "id": "tools-height-checker",
+      "path": "/tools/height-checker/",
+      "file": "tools/height-checker/index.html",
+      "title": "Universal Height Checker (WebMCP Tool)",
+      "description": "Interactive height screener for all 4 US Universal parks with WebMCP check_universal_park_ride_heights support."
+    },
+    {
+      "id": "about",
+      "path": "/about/",
+      "file": "about/index.html",
+      "title": "About Hollywood Ride Guide",
+      "description": "Editorial independence, verification standards, and our 3-site park-guide network."
+    }
+  ]
+}

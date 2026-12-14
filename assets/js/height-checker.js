@@ -49,8 +49,10 @@
     var results = document.querySelector('[data-height-results]')
     var announce = document.querySelector('[data-height-announce]')
     var unitToggle = document.querySelector('[data-height-unit]')
+    var form = document.querySelector('[data-height-form]')
     var useMetric = false
     var announceTimer = null
+    var lastStructuredResult = null
 
     /* Dragging the slider fires `input` on every pixel. Announcing each one would talk over the
        previous sentence and never finish one; this waits for the value to settle instead. */
@@ -102,6 +104,7 @@
       var totalCant = 0
       var totalUnknown = 0
       var unlocked = null
+      var structuredParks = []
 
       var html = parks.map(function (park) {
         var can = []
@@ -132,6 +135,17 @@
            decides whether a family waits a season or books now. */
         var nearMiss = cant.filter(function (r) { return r._heightStatus === 'near' })
           .sort(function (a, b) { return a.h - b.h })
+        structuredParks.push({
+          park: park.name,
+          url: park.url,
+          heightConditionsMet: can.length,
+          outsideHeightLimits: cant.length,
+          needsRuleChecking: unknown.length,
+          eligibleRides: can.map(function (r) { return r.n }),
+          nearMissRides: nearMiss.map(function (r) { return { name: r.n, requiredInches: r.h, shortfallInches: Number((r.h - inches).toFixed(2)) } }),
+          blockedRides: cant.map(function (r) { return { name: r.n, requiredInches: r.h, maxInches: knownHeight(r.max) ? r.max : null } }),
+          needsCheckingRides: unknown.map(function (r) { return { name: r.n, status: r._heightStatus } }),
+        })
         return '<section class="hchecker__park">' +
           '<h3><a href="' + esc(park.url) + '">' + esc(park.name) + '</a> ' +
           '<small>' + can.length + ' height conditions met' +
@@ -170,6 +184,18 @@
       if (canEl) canEl.textContent = String(totalCan)
       if (cantEl) cantEl.textContent = String(totalCant)
       if (unknownEl) unknownEl.textContent = String(totalUnknown)
+
+      lastStructuredResult = {
+        riderHeightInches: inches,
+        riderHeightCm: cm,
+        summary: {
+          heightConditionsMet: totalCan,
+          outsideHeightLimits: totalCant,
+          needsRuleChecking: totalUnknown,
+        },
+        parks: structuredParks,
+        disclaimer: 'Height screens only recorded rules; attraction staff make the final eligibility determination.',
+      }
 
       announceResult(
         (useMetric ? cm + ' centimetres' : inches + ' inches') + ': ' +
@@ -215,6 +241,20 @@
         var unitLabel = document.querySelector('[data-height-unit-label]')
         if (unitLabel) unitLabel.textContent = useMetric ? 'cm' : 'inches'
         render(Number(slider.value))
+      })
+    }
+
+    if (form) {
+      form.addEventListener('submit', function (event) {
+        event.preventDefault()
+        var inches = Number(slider.value)
+        if (!knownHeight(inches)) return
+        persist(inches)
+        render(inches)
+        slider.setAttribute('data-prev', String(inches))
+        if (event.agentInvoked && typeof event.respondWith === 'function') {
+          event.respondWith(Promise.resolve(lastStructuredResult))
+        }
       })
     }
 
