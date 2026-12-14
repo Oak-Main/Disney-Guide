@@ -21,6 +21,7 @@ import { urls } from '../lib/data.mjs'
 import { ga4Ids } from '../lib/ga4.mjs'
 import { rideReadyPrivacy, RIDE_READY_PRIVACY_DATE } from './ride-ready-privacy.mjs'
 import { isHollywoodEdition } from '../lib/palette.mjs'
+import * as AEO from '../lib/aeo.mjs'
 
 /**
  * Hard-coded rather than derived from the build month.
@@ -40,6 +41,7 @@ function docPage (data, { url, title, titleTail, h1, description, lede, sections
   const body = html`
     ${C.breadcrumbs(trail)}
     ${C.hero({ eyebrow: site.brand.name, title: h1, lede, tone: 'compact' })}
+    ${url === urls.about() ? AEO.aboutAeoBlock(data) : ''}
     ${C.section({
       children: html`
         <div class="shell--narrow legal-page">
@@ -59,6 +61,7 @@ function docPage (data, { url, title, titleTail, h1, description, lede, sections
       children: html`
         <nav class="hrg-network" aria-label="${network.heading}">
           <ul>${network.links.map((link) => html`<li><a href="${link.href}">${link.label}</a></li>`)}</ul>
+          <p class="small muted">Independent editorial park-guide network: each site covers its own operator vertical with separate datasets, primary-source verification, and zero park sponsorship.</p>
         </nav>
       `,
     }) : ''}

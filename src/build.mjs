@@ -31,6 +31,7 @@ import { renderParkMap } from './lib/map.mjs'
 import { ASSET_VERSION, scriptUrl } from './templates/layout.mjs'
 import { buildPodcastFeed, resolveEpisodes } from './lib/podcast.mjs'
 import { ga4Bootstrap } from './lib/ga4.mjs'
+import { emitAeoMirrors } from './lib/aeo-mirrors.mjs'
 import * as core from './pages/core.mjs'
 import * as parkPages from './pages/park.mjs'
 import * as diningPages from './pages/dining.mjs'
@@ -341,7 +342,9 @@ function buildLlmsTxt (site, data, seasonal) {
   lines.push('')
   lines.push(data.operator === 'coasterguide'
     ? `> ${site.brand.tagline} Covers selected attractions at ${data.parks.length} regional parks: recorded height requirements, ride-by-ride scare and motion assessments, accessibility detail, dining, and illustrative coverage diagrams. Catalog counts describe CoasterReady's coverage, not complete official inventories or availability today.`
-    : `> ${site.brand.tagline} Covers all six US Disney theme parks: attraction inventories, height requirements, ride-by-ride scare and motion assessments, accessibility detail, dining, curated food items with dated prices, and printable maps.`)
+    : data.operator === 'universal'
+      ? `> ${site.brand.tagline} Covers all four US Universal theme parks (Universal Studios Florida, Islands of Adventure, Universal Epic Universe, and Universal Studios Hollywood): attraction inventories, height requirements, ride-by-ride scare and motion assessments, accessibility detail, dining, curated food items with dated prices, and printable maps.`
+      : `> ${site.brand.tagline} Covers all six US Disney theme parks: attraction inventories, height requirements, ride-by-ride scare and motion assessments, accessibility detail, dining, curated food items with dated prices, and printable maps.`)
   lines.push('')
   lines.push(`${site.legal.shortDisclaimer} Every data page carries its own "last verified" month. Prices and operating status change without notice — treat an older verification date as a guide rather than a guarantee.`)
   lines.push('')
@@ -546,6 +549,9 @@ export function buildHeaders () {
   const blocks = CACHE_RULES.map((r) => `${r.path}\n  Cache-Control: ${r.value}\n${security}\n`)
   blocks.push(`/pagefind/*\n  Cache-Control: public, max-age=0, must-revalidate\n${security}\n`)
   blocks.push(`/search-index.json.gz\n  Cache-Control: public, max-age=0, must-revalidate\n  Content-Type: application/gzip\n${security}\n`)
+  blocks.push(`/llms.txt\n  Content-Type: text/markdown; charset=utf-8\n  X-Robots-Tag: noindex\n${security}\n`)
+  blocks.push(`/aeo/*.md\n  Content-Type: text/markdown; charset=utf-8\n  X-Robots-Tag: noindex\n${security}\n`)
+  blocks.push(`/*.md\n  Content-Type: text/markdown; charset=utf-8\n  X-Robots-Tag: noindex\n${security}\n`)
   blocks.push(`/*\n${security}\n`)
   // Pages joins headers from all matching rules. Detach AFTER the catch-all, then replace:
   // only Pagefind's same-origin worker can compile WASM; documents retain the original CSP.
@@ -836,6 +842,7 @@ async function buildOperator (operator) {
   await writeFile(join(dist, 'search-index.json'), JSON.stringify(searchIndex), 'utf8')
 
   const precacheCount = await buildServiceWorker(dist, data, pages)
+  const aeoSummary = await emitAeoMirrors(ROOT, dist, operator.slug)
 
   // Report
   let bytes = 0

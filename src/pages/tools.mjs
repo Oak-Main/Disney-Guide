@@ -6,6 +6,7 @@ import { urls, foodTrackerOrder } from '../lib/data.mjs'
 import * as f from '../lib/format.mjs'
 import { isHollywoodEdition } from '../lib/palette.mjs'
 import { eligibilityPayload, isCurrentAttraction } from '../lib/eligibility.mjs'
+import * as AEO from '../lib/aeo.mjs'
 
 /* ------------------------------------------------------------------ *
  * Food Tracker
@@ -33,6 +34,13 @@ export function foodTrackerPage (data) {
         ? `${total} listed food items across ${data.parks.length} parks, with dated prices where checked and unverified prices clearly marked. Source-based descriptions do not imply firsthand tasting. Mark, share or print your list. Load the page online first and confirm it opens offline on this device before relying on it in the park.`
         : `Every snack worth knowing about across all ${data.parks.length} parks — ${total} of them, with checked prices and honest verdicts. Mark what you want, tick off what you have tried, share the list, print it, take it into the park with no signal.`,
       tone: 'compact',
+    })}
+
+    ${AEO.genericToolAeoBlock({
+      id: `${data.operator}-food-tracker`,
+      name: `${site.brand.shortName} Food Tracker`,
+      summary: `Tracks ${total} listed food items across ${data.parks.length} parks with URL share links, printable checklists, and local-only browser storage.`,
+      data,
     })}
 
     <div class="tracker-bar" data-print-hide>
@@ -210,27 +218,18 @@ export function heightCheckerPage (data) {
   const companionScreen = coasterReady && payload.parks.some(park => park.rides.some(ride => ride.companionMinimum))
   const extendedRange = coasterReady && payload.parks.some(park => park.rides.some(ride => ride.max >= 56))
   const allHeights = data.allHeightAttractions
+  const webMcp = AEO.heightCheckerWebMcp(data)
 
-  const body = html`
-    ${C.breadcrumbs(trail)}
-    ${C.hero({
-      eyebrow: `Tool · all ${data.parks.length} parks`,
-      title: 'What can my child ride?',
-      lede: 'Set one slider to your child’s height and see verified ride minimums, near misses, and rides whose height rules still need checking with the park. Height screens only the recorded rules; attraction staff make the final eligibility determination.',
-      tone: 'compact',
-    })}
-
-    ${C.section({
-      children: html`
+  const interactiveChecker = html`
         <div class="hchecker">
-          <div class="hchecker__control">
+          <form class="hchecker__control hchecker__form" data-height-form toolname="${webMcp.toolname}" tooldescription="${webMcp.tooldescription}">
             <div class="hchecker__readout">
               <span class="hchecker__value" data-height-value>40</span>
               <span class="hchecker__unit" data-height-unit-label>inches</span>
               <span class="hchecker__cm" data-height-cm>102 cm</span>
             </div>
             <label class="visually-hidden" for="height-slider">Child height in inches</label>
-            <input id="height-slider" type="range" min="28" max="${extendedRange ? 84 : 56}" step="any" value="40" data-height-slider>
+            <input id="height-slider" type="range" min="28" max="${extendedRange ? 84 : 56}" step="any" value="40" name="riderHeightInches" data-height-slider toolparamdescription="Rider standing height in inches measured with shoes on (numeric value between 28 and ${extendedRange ? 84 : 56} inches).">
             <div class="hchecker__scale" aria-hidden="true">
               ${(extendedRange ? [28, 42, 56, 70, 84] : [28, 34, 40, 46, 52, 56]).map(value => html`<span>${value}"</span>`)}
             </div>${adultScreen ? html`
@@ -239,9 +238,9 @@ export function heightCheckerPage (data) {
               <legend>Supervising companion (optional)</legend>
               <p id="height-companion-help">Enter both values if the companion will ride with the child.</p>
               <label for="height-companion-age">Age in years</label>
-              <input id="height-companion-age" type="number" min="0" step="1" data-height-companion-age>
+              <input id="height-companion-age" name="companionAgeYears" type="number" min="0" step="1" data-height-companion-age toolparamdescription="Optional supervising companion age in whole years (e.g., 14 or older).">
               <label for="height-companion-inches">Height in inches</label>
-              <input id="height-companion-inches" type="number" min="0" step="any" data-height-companion-inches>
+              <input id="height-companion-inches" name="companionHeightInches" type="number" min="0" step="any" data-height-companion-inches toolparamdescription="Optional supervising companion standing height in inches (e.g., 42 or 48 inches).">
             </fieldset>` : ''}
             <div class="hchecker__save-rider" data-save-rider-hook></div>
             <div class="hchecker__summary">
@@ -250,9 +249,10 @@ export function heightCheckerPage (data) {
               <div class="hchecker__stat"><b data-height-unknown>—</b><span>needs rule checking</span></div>
             </div>
             <p class="center mt-4" data-print-hide>
+              <button class="chip" type="submit" data-height-submit>Check height</button>
               <button class="chip" type="button" data-height-unit aria-pressed="false">Show centimetres</button>
             </p>
-          </div>
+          </form>
 
           <!-- The slider's result is a list of a hundred-odd rides. Announcing that on every tick
                is unusable, and announcing nothing — which is what shipped — leaves the tool's whole
@@ -266,8 +266,18 @@ export function heightCheckerPage (data) {
             <p class="muted">The slider needs JavaScript. The full height table below works without it.</p>
           </noscript>
         </div>
-      `,
+  `
+
+  const body = html`
+    ${C.breadcrumbs(trail)}
+    ${C.hero({
+      eyebrow: `Tool · all ${data.parks.length} parks`,
+      title: 'What can my child ride?',
+      lede: 'Set one slider to your child’s height and see verified ride minimums, near misses, and rides whose height rules still need checking with the park. Height screens only the recorded rules; attraction staff make the final eligibility determination.',
+      tone: 'compact',
     })}
+
+    ${AEO.heightCheckerAeoArticle(data, interactiveChecker)}
 
     ${C.section({
       tone: 'tint',
@@ -358,6 +368,10 @@ export function heightCheckerPage (data) {
           name: `${site.brand.shortName} height checker`,
           description: `Set one slider to your child's height and screen recorded height conditions and rules to check at all ${data.parks.length} parks.`,
         }),
+        S.faqPage(site, {
+          url: urls.heightChecker(),
+          faqs: AEO.heightCheckerFaqs(data),
+        }),
       ],
     }),
   }
@@ -411,6 +425,12 @@ export function dayBlueprintPage (data) {
         { label: 'Account', value: 'None' },
         { label: 'Offline access', value: 'Load and test on your device first' },
       ],
+    })}
+    ${AEO.genericToolAeoBlock({
+      id: `${data.operator}-day-blueprint`,
+      name: `${site.brand.shortName} Day Blueprint`,
+      summary: `Generates an explainable morning-to-evening park touring plan across ${payload.parks.length} parks from our authored first-timer plans.`,
+      data,
     })}
     ${C.section({
       children: html`
@@ -483,6 +503,12 @@ export function roadTripPage (data) {
         { label: 'Pairwise drives', value: `${Object.keys(payload.legs).length}` },
         { label: 'Account', value: 'None' },
       ],
+    })}
+    ${AEO.genericToolAeoBlock({
+      id: `${data.operator}-road-trip`,
+      name: `${site.brand.shortName} Road-Trip Combiner`,
+      summary: `Combines two to five covered regional coaster parks into ordered itineraries with drive-time ranges and school-calendar crowd notes.`,
+      data,
     })}
     ${C.section({
       children: html`
@@ -568,6 +594,12 @@ export function careerLadderPage (data) {
         { label: 'Account', value: 'None' },
       ],
     })}
+    ${AEO.genericToolAeoBlock({
+      id: `${data.operator}-career-ladder`,
+      name: `${site.brand.shortName} Career Ladder`,
+      summary: `Maps current verified coaster minimums from 34 to 54 inches while preserving unverified heights and historical ride credits separately.`,
+      data,
+    })}
     ${C.section({
       children: html`
         <div class="tool-sheet" data-career-ladder>
@@ -642,6 +674,12 @@ export function expressRoiPage (data) {
         { label: 'Framing', value: site.expressRoi.asOf.split('—')[0].trim() },
         { label: 'Account', value: 'None' },
       ],
+    })}
+    ${AEO.genericToolAeoBlock({
+      id: `${data.operator}-express-roi`,
+      name: `${site.brand.shortName} Express Pass ROI`,
+      summary: 'Calculates transparent cost-per-hour-saved verdicts using banded Express Pass ranges rather than fabricated live daily prices.',
+      data,
     })}
     ${C.section({
       children: html`
@@ -730,6 +768,12 @@ export function hauntPlannerPage (data, seasonal) {
         { label: 'Account', value: 'None' },
       ],
     })}
+    ${AEO.genericToolAeoBlock({
+      id: `${data.operator}-haunt-planner`,
+      name: `${site.brand.shortName} Haunt Planner`,
+      summary: 'Shortlists confirmed 2026 Halloween Horror Nights houses and compares visitor-entered official ticket quotes offline.',
+      data,
+    })}
     ${C.section({
       children: html`
         <div class="tool-sheet" data-haunt-planner>
@@ -799,6 +843,13 @@ export function myRidersPage (data) {
         { label: 'Account needed', value: 'None' },
       ],
       actions: [{ href: urls.heightChecker(), label: 'Open the height checker' }],
+    })}
+
+    ${AEO.genericToolAeoBlock({
+      id: `${data.operator}-my-riders`,
+      name: `${site.brand.shortName} My Riders`,
+      summary: `Saves rider heights strictly in local browser storage to label ${payload.attractions.length} posted height rules and project growth milestones.`,
+      data,
     })}
 
     ${C.section({
@@ -880,6 +931,8 @@ export function toolsIndex (data) {
       tone: 'compact',
     })}
 
+    ${AEO.toolsIndexAeoBlock(data)}
+
     ${C.section({
       children: C.cardGrid([
         C.card({
@@ -960,6 +1013,13 @@ export function toolsIndex (data) {
         modified: '2026-07-01',
       },
       body,
+      schema: [
+        S.webApplication(site, {
+          url: urls.heightChecker(),
+          name: `${site.brand.shortName} height checker`,
+          description: `Set one slider to your child's height and screen recorded height conditions and rules to check at all ${data.parks.length} parks.`,
+        }),
+      ],
     }),
   }
 }

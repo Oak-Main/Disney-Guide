@@ -162,6 +162,7 @@ function siteFooter (site) {
               <ul>
                 ${column.links.map((link) => html`<li><a href="${link.href}">${link.label}</a></li>`)}
               </ul>
+              ${column.heading === 'Our park-guide network' ? html`<p class="site-footer__network-note">Independent editorial sites with separate datasets and zero park sponsorship.</p>` : ''}
             </nav>
           `)}
         </div>

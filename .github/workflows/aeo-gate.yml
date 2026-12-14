@@ -1,0 +1,66 @@
+name: AEO Master Gate (3-Park Network)
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  aeo-gate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Node dependencies
+        run: npm ci
+
+      - name: Install Python AEO dependencies
+        run: python -m pip install --upgrade pip beautifulsoup4 httpx
+
+      - name: Build all 3 park-guide sites
+        run: npm run build
+
+      - name: Compile CITABLE Markdown mirrors and run Master AEO linter (all 3 sites)
+        run: |
+          for site in universal disney coasterguide; do
+            echo "=== Compiling and linting ${site} ==="
+            python scripts/compile_md_mirrors.py --config "aeo.config.${site}.json" --dist-dir "dist/${site}"
+            python scripts/aeo_build_linter.py --mode master --config "aeo.config.${site}.json" --dist-dir "dist/${site}"
+            python scripts/aeo_cosine_gate.py --config "aeo.config.${site}.json" --dist-dir "dist/${site}"
+            bytes=$(wc -c < "dist/${site}/llms.txt")
+            echo "${site} llms.txt size: ${bytes} bytes"
+            test "${bytes}" -lt 4096
+            ! grep -iE '[?&]utm_[a-z0-9_]+=' "dist/${site}/llms.txt"
+          done
+
+      - name: Upload Universal AEO KV bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: aeo-kv-universal
+          path: dist/universal/_aeo_kv/kv_upload.json
+          retention-days: 14
+
+      - name: Upload Disney AEO KV bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: aeo-kv-disney
+          path: dist/disney/_aeo_kv/kv_upload.json
+          retention-days: 14
+
+      - name: Upload CoasterReady AEO KV bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: aeo-kv-coasterguide
+          path: dist/coasterguide/_aeo_kv/kv_upload.json
+          retention-days: 14

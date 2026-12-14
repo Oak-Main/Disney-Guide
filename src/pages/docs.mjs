@@ -6,6 +6,7 @@ import * as S from '../lib/schema.mjs'
 import { urls } from '../lib/data.mjs'
 import * as f from '../lib/format.mjs'
 import { heightBandMinimum } from '../lib/eligibility.mjs'
+import * as AEO from '../lib/aeo.mjs'
 
 const CATEGORY_LABEL = {
   planning: 'Planning',
@@ -177,6 +178,8 @@ export function guidePage (guide, data) {
       ].filter(Boolean),
     })}
 
+    ${AEO.guidePageAeoBlock(guide, data)}
+
     ${C.section({
       children: html`
         <div class="doc-layout">
@@ -253,6 +256,8 @@ export function guidesIndex (data) {
       tone: 'compact',
       image: data.photo['scene-castle'],
     })}
+
+    ${AEO.guidesIndexAeoBlock(data)}
 
     ${categories.map((category) => C.section({
       id: category,

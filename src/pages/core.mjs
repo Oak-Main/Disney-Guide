@@ -13,6 +13,7 @@ import { latestParkTimeZone } from '../lib/park-time-zone.mjs'
 import { isCurrentAttraction } from '../lib/eligibility.mjs'
 import { homeCopy } from '../lib/home-copy.mjs'
 import { isHollywoodEdition } from '../lib/palette.mjs'
+import * as AEO from '../lib/aeo.mjs'
 
 const coverageMode = (data) => data.operator === 'coasterguide' || data.site.operator === 'coasterguide'
 
@@ -333,6 +334,8 @@ export function homePage (data, seasonal, buildMonth = buildMonthForPage(data.op
         icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/><path d="m3 3 18 18"/></svg>' },
     ])}
 
+    ${AEO.homeAeoBlock(data)}
+
     <div class="rider-watch rider-watch--home" data-rider-watch hidden></div>
 
     ${hollywood ? html`${parkSection}${toolSection}` : parkSection}
@@ -448,11 +451,19 @@ export function homePage (data, seasonal, buildMonth = buildMonthForPage(data.op
       },
       body,
       scripts: ['/assets/js/rider-profiles.js'],
-      schema: [S.itemList(site, {
-        url: '/',
-        name: `${site.brand.shortName} theme parks`,
-        items: parks.map((p) => ({ name: p.name, url: p.url })),
-      })],
+      schema: [
+        S.itemList(site, {
+          url: '/',
+          name: `${site.brand.shortName} theme parks`,
+          items: parks.map((p) => ({ name: p.name, url: p.url })),
+        }),
+        S.webApplication(site, {
+          url: urls.heightChecker(),
+          name: `${site.brand.shortName} height checker`,
+          description: `Set one slider to your child's height and screen recorded height conditions and rules to check at all ${data.parks.length} parks.`,
+        }),
+        S.faqPage(site, { url: '/', faqs: AEO.homeFaqs(data) }),
+      ],
     }),
   }
 }
@@ -695,6 +706,8 @@ export function resortPages (data) {
           { href: data.link.resortVsResort, label: 'Which resort should we pick?' },
         ],
       })}
+
+      ${AEO.resortAeoBlock(resort, data)}
 
       ${C.section({
         children: html`
