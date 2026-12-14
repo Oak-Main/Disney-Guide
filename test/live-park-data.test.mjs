@@ -133,8 +133,8 @@ test('missing temperatures remain unavailable while a genuine zero degree readin
 test('stale, future or unknown row times never appear as current', async () => {
   for (const age of [610000,-60000,null]) {
     const c = client()
-    await c.respond(c.wait, rides({...ride('Expired',10),last_updated:age === null ? null : new Date(Date.now()-age).toISOString()}))
-    assert.doesNotMatch(c.container.innerHTML,/Expired|Current Waits/)
+    await c.respond(c.wait, {reported:1, operating:1, ...rides({...ride('Expired',10),last_updated:age === null ? null : new Date(Date.now()-age).toISOString()})})
+    assert.doesNotMatch(c.container.innerHTML,/Expired|Current Waits|No operating attractions/)
     assert.ok(c.container.innerHTML.includes('<a href="https://queue-times.com/">Powered by Queue-Times.com</a>'))
   }
 })

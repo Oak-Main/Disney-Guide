@@ -186,7 +186,7 @@
           })
           var open = rides.filter(function (r) { return r.is_open === true })
           if (!open.length) {
-            if (!rides.length && !(feed.data && feed.data.reported > 0)) return unavailable(feed)
+            if (!rides.length || !rides.every(function (r) { return r.is_open === false })) return unavailable(feed)
             slot.innerHTML = '<p class="live-wait-closed">No operating attractions reported by this feed. ' + official + '</p>'
               + '<p class="live-wait-meta">' + credit + ' · ' + escapeHtml(sourceNote(feed)) + '</p>'
             container.setAttribute('data-live-status', 'empty')
