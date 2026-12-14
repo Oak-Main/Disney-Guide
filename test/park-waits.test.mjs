@@ -13,7 +13,7 @@ test('the same-site view strips extra fields, limits rows, and fails closed on e
   const now = new Date().toISOString()
   const ride = {is_open:true,name:'A',last_updated:now,wait_time:0,extra:'private'}
   const feed = {api:'queue-times',fetchedAt:now,ttlSeconds:480,stale:false,data:{
-    raw:'private',rides:[{...ride,last_updated:'bad'},...Array(15).fill(ride)]}}
+    raw:'private',rides:[{...ride,last_updated:'bad'},...Array(15).fill(ride),{...ride,name:'Last',wait_time:120}]}}
   t.mock.method(globalThis, 'fetch', async url => {
     assert.match(url,/^https:\/\/ingest\.oakandmain\.dev\/data\/queue-times\/parks\/(5|334|32)\/queue_times\.json$/)
     return Response.json(feed)
@@ -23,7 +23,8 @@ test('the same-site view strips extra fields, limits rows, and fails closed on e
     const body = await res.json()
     assert.equal(res.status,200)
     assert.equal(body.data.rides.length,10)
-    assert.equal(body.data.rides[0].wait_time,0)
+    assert.equal(body.data.rides[0].wait_time,120)
+    assert.equal(body.data.rides[1].wait_time,0)
     assert.ok(!JSON.stringify(body).includes('private'))
   }
   feed.fetchedAt = new Date(Date.now()-480000).toISOString()

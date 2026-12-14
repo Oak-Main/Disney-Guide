@@ -31,10 +31,10 @@ export async function onRequestGet ({ request }) {
           typeof row.name !== 'string' || !row.name.trim() || row.is_open !== true) continue
       rides.push({name:row.name, is_open:true, last_updated:row.last_updated,
         wait_time:Number.isFinite(row.wait_time) && row.wait_time >= 0 ? row.wait_time : null})
-      if (rides.length === 10) break
     }
+    rides.sort((a,b) => (b.wait_time ?? -1) - (a.wait_time ?? -1))
     return response({fetchedAt,ttlSeconds,stale:!valid,data:{
-      rides,operating:valid && Number.isSafeInteger(data.operating) ? data.operating : rides.length,
+      rides:rides.slice(0,10),operating:valid && Number.isSafeInteger(data.operating) ? data.operating : rides.length,
       credit:'Powered by Queue-Times.com',href:'https://queue-times.com/'
     }})
   } catch { return unavailable() }
