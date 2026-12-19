@@ -14,7 +14,7 @@
  */
 
 import { scopeOf } from '../lib/data.mjs'
-import { html, paragraphs } from '../lib/html.mjs'
+import { html, paragraphs, truncate } from '../lib/html.mjs'
 import { renderPage, networkLinksColumn } from '../templates/layout.mjs'
 import * as C from '../templates/components.mjs'
 import { urls } from '../lib/data.mjs'
@@ -768,7 +768,10 @@ export function legalPages (data, seasonal = null) {
     ]) {
       pages.push(docPage(data, {
         url, title, h1: title, updated: '2026-10-09',
-        description: explanation, lede: explanation,
+        // These two keep ride- and land-shaped URLs, so they carry the same 155-character meta
+        // description ceiling as the page types they sit beside. The full correction text stays
+        // on the page as the lede.
+        description: truncate(explanation, 155), lede: explanation,
         sections: [{
           heading: 'Corrected reference', id: 'correction',
           body: [

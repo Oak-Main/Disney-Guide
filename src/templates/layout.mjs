@@ -28,12 +28,12 @@ const TITLE_MAX = 66
  * subtitle goes first, which is usually the right edit anyway — Expedition Everest is the name,
  * "Legend of the Forbidden Mountain" is decoration — and only then does the name get trimmed.
  */
-export function fitTitle (title) {
-  if (title.length <= TITLE_MAX) return title
+export function fitTitle (title, max = TITLE_MAX) {
+  if (title.length <= max) return title
 
   const qualifier = (title.match(/ \([^()]*\)$/) || [''])[0]
   const name = qualifier ? title.slice(0, -qualifier.length) : title
-  const budget = TITLE_MAX - qualifier.length
+  const budget = max - qualifier.length
 
   const subtitle = name.search(/(: | [-–—~] )/)
   if (subtitle > 0 && subtitle <= budget) return name.slice(0, subtitle) + qualifier
@@ -51,12 +51,17 @@ export function fitTitle (title) {
  * template either wastes the pixel budget or blows past it. `page.title` is the part that must
  * always survive; `page.titleTail` is the keyword descriptor and the brand suffix is the least
  * important — each is appended only while it still fits inside roughly what Google renders.
+ *
+ * `page.titleMax` lets a page type state its own ceiling. Park, land, ride and restaurant pages
+ * pass 60; every other page type keeps the default, so their titles are composed exactly as before.
  */
 function composeTitle (site, page) {
-  let out = fitTitle(page.title || site.brand.name)
-  if (page.titleTail && (out + page.titleTail).length <= 60) out += page.titleTail
+  const max = page.titleMax || TITLE_MAX
+  let out = fitTitle(page.title || site.brand.name, max)
+  const tailMax = Math.min(60, max)
+  if (page.titleTail && (out + page.titleTail).length <= tailMax) out += page.titleTail
   const suffix = ` | ${site.meta.defaultTitleSuffix}`
-  if ((out + suffix).length <= TITLE_MAX) out += suffix
+  if ((out + suffix).length <= max) out += suffix
   return out
 }
 

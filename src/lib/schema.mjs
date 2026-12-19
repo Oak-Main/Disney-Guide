@@ -136,9 +136,6 @@ export function place (site, park) {
 
 export function touristAttraction (site, attraction) {
   const park = attraction.park
-  const audience = attraction.heightIn
-    ? { '@type': 'PeopleAudience', requiredMinAge: undefined, suggestedMinAge: undefined }
-    : undefined
   return {
     '@type': 'TouristAttraction',
     '@id': abs(site, attraction.url) + '#attraction',
@@ -151,7 +148,8 @@ export function touristAttraction (site, attraction) {
       : undefined,
     isAccessibleForFree: false,
     publicAccess: true,
-    audience,
+    // No `audience` node. A PeopleAudience carrying only its @type asserts nothing, and the
+    // height rule it was meant to carry is already stated as a typed additionalProperty below.
     additionalProperty: clean([
       attraction.heightIn != null && {
         '@type': 'PropertyValue',
@@ -173,8 +171,24 @@ export function touristAttraction (site, attraction) {
 
 const PRICE_RANGE = { $: '$', $$: '$$', $$$: '$$$', $$$$: '$$$$' }
 
+/**
+ * `acceptsReservations` expects a Boolean, a URL, or (for backwards compatibility) the strings
+ * "Yes"/"No" — schema.org/acceptsReservations. The old mapping emitted the strings "True"/"False",
+ * which are not an accepted value type, so Search Console reads the node as an invalid value.
+ *
+ * The emitted value now follows what the page itself says, and nothing more:
+ *   not-accepted            → "No reservations"          → false
+ *   essential / recommended → "Reservations essential"   → true
+ *   walk-up-ok              → "Walk-ups usually fine"    → omitted
+ *
+ * `walk-up-ok` is deliberately omitted: that label says walking up is usually fine, which is not a
+ * claim that reservations are accepted or refused, so there is no Boolean behind it to publish.
+ */
+const RESERVATIONS_ACCEPTED = { essential: true, recommended: true, 'not-accepted': false }
+
 export function restaurant (site, place_) {
   const park = place_.park
+  const acceptsReservations = RESERVATIONS_ACCEPTED[place_.reservations]
   return {
     '@type': 'Restaurant',
     '@id': abs(site, place_.url) + '#restaurant',
@@ -183,7 +197,7 @@ export function restaurant (site, place_) {
     description: truncate(place_.summary, 300),
     servesCuisine: place_.cuisine,
     priceRange: PRICE_RANGE[place_.priceTier] || place_.priceTier,
-    acceptsReservations: place_.reservations === 'not-accepted' ? 'False' : 'True',
+    acceptsReservations,
     containedInPlace: { '@type': 'AmusementPark', name: park.name, url: abs(site, park.url) },
     address: { '@type': 'PostalAddress', addressLocality: park.location },
     geo: park.coordinates

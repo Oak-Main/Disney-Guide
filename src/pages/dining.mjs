@@ -3,6 +3,7 @@ import { renderPage } from '../templates/layout.mjs'
 import * as C from '../templates/components.mjs'
 import * as S from '../lib/schema.mjs'
 import { urls } from '../lib/data.mjs'
+import { areaLinks } from '../lib/area-links.mjs'
 import * as f from '../lib/format.mjs'
 import { isHollywoodEdition } from '../lib/palette.mjs'
 
@@ -157,6 +158,8 @@ export function restaurantPage (restaurant, data) {
     ...(restaurant.dietary || []).map(f.diet),
   ].filter(Boolean) : []
   const priceBlock = edition ? html`<div class="hrg-dining-price"><p class="hrg-dining-price__figure">${priceText}</p>${restaurant.priceNote ? html`<p class="hrg-dining-price__note">${restaurant.priceNote}</p>` : ''}${chips.length ? html`<ul class="hrg-dining-tags">${chips.map((c) => html`<li>${c}</li>`)}</ul>` : ''}</div>` : undefined
+  const area = areaLinks({ park, land: restaurant.landInfo, self: restaurant })
+
   const verdictBox = restaurant.verdict ? html`
               <div class="verdict-box${edition ? ' hrg-dining-verdict' : ''}">
                 <h2>${sourceBased ? 'Planning note' : 'Our verdict'}</h2>
@@ -245,6 +248,8 @@ export function restaurantPage (restaurant, data) {
       { href: data.link.dining, label: 'Reservations & mobile order', summary: 'How to get a table' },
       { href: data.link.bestForFood, label: 'Best park for food', summary: 'The verdict' },
     ])}
+
+    ${C.relatedLinks(area.links, { title: area.title })}
   ${edition ? raw('</div>') : ''}`
 
   return {
@@ -255,6 +260,7 @@ export function restaurantPage (restaurant, data) {
         url: restaurant.url,
         title: `${restaurant.name} (${park.shortLabel})`,
         titleTail: restaurant.metaTitleTail ?? ': is it worth it?',
+        titleMax: 60,
         description: C.truncate(`${restaurant.summary} ${restaurant.verdict || ''}`, 155),
         trail,
         modified: `${restaurant.lastVerified || '2026-07'}-01`,
