@@ -256,12 +256,14 @@ function priorityFor (url, staleUrls, resortSlugs, companySlugs = []) {
 
 const NOINDEX = /<meta\s+name="robots"\s+content="[^"]*noindex/i
 
-// lastmod is only emitted where the data model actually knows a verification
-// month (seasonal entities' freshness.verified). A constant invented date on
-// every URL — the old `2026-07-01` stamp — teaches crawlers the field is noise,
-// which is exactly the signal a freshness-recovery site cannot afford to burn.
-// Absent lastmod is honest; Google falls back to its own crawl history.
-const MONTH_RE = /^\d{4}-(0[1-9]|1[0-2])$/
+// The sitemap schema's date union requires a complete calendar date or timestamp.
+// Seasonal freshness often tracks only a month. Omit that optional field until
+// an actual day is known instead of inventing a date for it.
+function isFullLastmodDate (value) {
+  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false
+  const date = new Date(`${value}T00:00:00Z`)
+  return !Number.isNaN(date.getTime()) && date.toISOString().slice(0, 10) === value
+}
 
 export function buildSitemap (site, pages, staleUrls, lastmodByUrl = new Map()) {
   const resortSlugs = (site.resorts || []).map((r) => r.slug)
@@ -279,7 +281,7 @@ export function buildSitemap (site, pages, staleUrls, lastmodByUrl = new Map()) 
     .map((p) => {
       const lastmod = lastmodByUrl.get(p.url)
       return `  <url>
-    <loc>${site.brand.origin}${p.url}</loc>${lastmod && MONTH_RE.test(lastmod) ? `\n    <lastmod>${lastmod}</lastmod>` : ''}
+    <loc>${site.brand.origin}${p.url}</loc>${isFullLastmodDate(lastmod) ? `\n    <lastmod>${lastmod}</lastmod>` : ''}
     <changefreq>${p.url === '/' ? 'weekly' : 'monthly'}</changefreq>
     <priority>${priorityFor(p.url, staleUrls, resortSlugs, companySlugs)}</priority>
   </url>`
@@ -782,7 +784,7 @@ async function buildOperator (operator) {
   for (const entity of [...seasonal.events, ...seasonal.months, ...seasonal.holidays, ...seasonal.prices, ...seasonal.closures]) {
     if (entity.staleness.state === 'stale') staleUrls.add(entity.url)
     const verified = entity.freshness && entity.freshness.verified
-    if (verified && MONTH_RE.test(verified)) lastmodByUrl.set(entity.url, verified)
+    if (isFullLastmodDate(verified)) lastmodByUrl.set(entity.url, verified)
   }
 
   const seen = new Set()
