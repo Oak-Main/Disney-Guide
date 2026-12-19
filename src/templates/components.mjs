@@ -11,9 +11,12 @@ export function shell (content, className = '') {
   return html`<div class="shell ${className}">${content}</div>`
 }
 
-export function visitNotes (notes = []) {
-  return notes.map(({ name, note, until, timeZone }) => html`
-              <p${attrs(until ? { 'data-season-until': until, 'data-season-time-zone': timeZone } : {})}><strong>${name}.</strong> ${inline(note)}</p>`)
+export function visitNotes (notes = [], { boxed = false } = {}) {
+  return notes.map(({ name, note, until, timeZone }) => {
+    const expiry = attrs(until ? { 'data-season-until': until, 'data-season-time-zone': timeZone } : {})
+    if (boxed) return html`<div${expiry}>${callout({ title: name, body: note })}</div>`
+    return html`<p${expiry}><strong>${name}.</strong> ${inline(note)}</p>`
+  })
 }
 
 export function breadcrumbs (trail) {

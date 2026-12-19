@@ -4212,8 +4212,8 @@
       "land": "tomorrowland",
       "type": "transportation",
       "opened": 1959,
-      "status": "closed",
-      "closedNote": "Closed for refurbishment since March 30, 2026. Disney has not announced a reopening date. Walk between Tomorrowland and Downtown Disney in the meantime; the walk from the Tomorrowland station area to the Downtown Disney station is roughly 10 to 15 minutes.",
+      "status": "open",
+      "closedNote": null,
       "heightIn": null,
       "heightNote": null,
       "durationMinutes": 13,
@@ -4250,24 +4250,22 @@
       },
       "tier": "major",
       "standalonePage": false,
-      "summary": "The 1959 monorail between Tomorrowland and Downtown Disney, closed for refurbishment since March 30, 2026.",
+      "summary": "The Disneyland Monorail connects Downtown Disney and Tomorrowland when service is available.",
       "description": [
-        "The Disneyland Monorail opened in 1959 as the first daily-operating monorail in the Western Hemisphere and runs a loop from a station in Tomorrowland out over the Disneyland Hotel area to a station in Downtown Disney, and back. A full round trip takes roughly thirteen minutes, and it is one of the few attractions that doubles as genuine transport — you can exit at Downtown Disney and re-enter the park later with a valid ticket.",
-        "It has been closed for refurbishment since March 30, 2026, and Disney has not announced a reopening date. Plan on walking between Tomorrowland and Downtown Disney; the walk takes roughly ten to fifteen minutes and passes the park's main entrance.",
-        "It is listed here because it is a frequently searched attraction and because the Downtown Disney station is a genuinely useful exit route on a busy evening when the main gate is congested. When it returns, that exit is worth remembering."
+        "When the Monorail is running, you can board in Downtown Disney for Tomorrowland with valid Disneyland Park admission and any required reservation. Check [Disney’s Monorail schedule](https://disneyland.disney.go.com/attractions/disneyland/disneyland-monorail/) before you set out. If service stops, walk to the main entrance via the Esplanade.",
+        "The Monorail also makes the return trip from Tomorrowland to Downtown Disney. Check the station hours before you plan your exit."
       ],
       "tips": [
-        "It is not operating. Budget a 10 to 15 minute walk between Tomorrowland and Downtown Disney instead.",
-        "When it does operate, the Downtown Disney station is a far calmer way to leave the park at closing time than the main gate.",
-        "The front cabin behind the driver has the best view and cast members allocate it on request at the station — worth asking for when it returns.",
-        "Do not build a day plan around it reopening. No date has been announced."
+        "Fireworks can interrupt service. Check the Disneyland app again before your return trip.",
+        "Allow about 10 to 15 minutes to walk to the main gates from the Downtown Disney station.",
+        "Keep your admission handy at the Downtown Disney station."
       ],
-      "bestTime": "Not operating.",
-      "typicalWait": "Not operating.",
+      "bestTime": "Check the operating schedule for your date.",
+      "typicalWait": "Check at the station.",
       "faqs": [],
       "relatedSlugs": [],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     }
   ]
 }

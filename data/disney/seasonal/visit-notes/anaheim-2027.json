@@ -15,5 +15,29 @@
     "source": "https://disneyland.disney.go.com/events-tours/anaheim-ducks-day/",
     "checked": "2026-12-11",
     "until": "2027-02-22"
+  },
+  {
+    "parkSlug": "disneyland-park",
+    "name": "Your first trip through the gates",
+    "note": "At both Anaheim parks, have valid admission and a reservation for the same park and day ready for each guest age 3 or older. Children under 3 need neither. You can link a photo to an unused ticket or Magic Key in the Disneyland app before your first visit. At the Esplanade, scan your admission and follow the photo prompt. A cast member can help. Standard wheelchairs, ECVs and strollers fit through the gates. Security screening on Harbor Boulevard is a separate step.",
+    "source": "https://disneyparksblog.com/dlr/disneyland-turnstiles-upgraded-to-new-entry-gates/",
+    "checked": "2026-12-19",
+    "showInFirstTimer": true
+  },
+  {
+    "parkSlug": "california-adventure",
+    "name": "Your first trip through the gates",
+    "note": "At both Anaheim parks, have valid admission and a reservation for the same park and day ready for each guest age 3 or older. Children under 3 need neither. You can link a photo to an unused ticket or Magic Key in the Disneyland app before your first visit. At the Esplanade, scan your admission and follow the photo prompt. A cast member can help. Standard wheelchairs, ECVs and strollers fit through the gates. Security screening on Harbor Boulevard is a separate step.",
+    "source": "https://disneyparksblog.com/dlr/disneyland-turnstiles-upgraded-to-new-entry-gates/",
+    "checked": "2026-12-19",
+    "showInFirstTimer": true
+  },
+  {
+    "parkSlug": "disneyland-park",
+    "name": "Before you use a Magic Key",
+    "note": "Check the [blockout calendar](https://disneyland.disney.go.com/passes/blockout-dates/) for your pass. You need a valid pass and a matching park reservation for the date and park you plan to visit. Reservation space is limited even on eligible dates. Disney’s terms are dated December 15, 2026.",
+    "source": "https://disneyland.disney.go.com/magic-key-terms-conditions/",
+    "checked": "2026-12-19",
+    "priceSlug": "annual-passes"
   }
 ]

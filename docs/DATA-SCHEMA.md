@@ -452,7 +452,6 @@ public operating and eligibility totals must still be derived from current recor
 - **Muppet\*Vision 3D** and Muppets Courtyard (Hollywood Studios) — closed 2025 for Monstropolis.
 - **Monsters, Inc. Mike & Sulley to the Rescue!** (California Adventure) — closing early 2026 for the
   Avatar project.
-- **Disneyland Monorail** — closed for refurbishment since March 30 2026.
 
 **Under construction (mention in park intro / land pages; `status: "under-construction"` only if it
 is a named future attraction worth listing):**

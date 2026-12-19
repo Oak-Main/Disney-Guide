@@ -301,7 +301,7 @@ export function ridesPage (park, data) {
             // when a retirement source was on file, so the rest resolved to the page with no target.
             a.hasPage ? html`<a href="${a.url}">${a.name}</a>` : html`<span id="${a.slug}">${a.name}</span>`,
             a.landInfo ? a.landInfo.name : 'Historical location unverified',
-            a.retirementSource ? html`${a.closedNote} <a href="${a.retirementSource}">${retirementSourceLabel}</a>` : a.closedNote || 'Not listed as current in this catalog; check the park for details.',
+            a.retirementSource ? html`${a.closedNote} <a href="${a.retirementSource}">${retirementSourceLabel}</a>` : inline(a.closedNote || 'Not listed as current in this catalog; check the park for details.'),
           ]),
         })}
       `,
@@ -944,10 +944,12 @@ export function firstTimerPage (park, data) {
       children: html`
         <div class="doc-layout">
           <div>
-            <div class="prose prose--lede">${paragraphs(ft.intro)}${C.visitNotes(park.visitNotes?.filter(note => note.showInFirstTimer))}</div>
+            <div class="prose prose--lede">${C.visitNotes(park.visitNotes?.filter(note => note.showInFirstTimer), { boxed: true })}
+              ${ft.planHeading ? html`<h2>${ft.planHeading}</h2>` : ''}
+              ${paragraphs(ft.intro)}</div>
 
             ${ft.ifYouOnlyHaveOneDay && ft.ifYouOnlyHaveOneDay.length ? html`
-              ${C.keyPoints(ft.ifYouOnlyHaveOneDay, 'If you only have one day, do exactly this')}
+              ${C.keyPoints(ft.ifYouOnlyHaveOneDay, ft.planHeading ? 'One day during the regular season' : 'If you only have one day, do exactly this')}
             ` : ''}
 
             ${ft.beforeYouGo && ft.beforeYouGo.length ? html`
