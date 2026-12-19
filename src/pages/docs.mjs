@@ -4,6 +4,7 @@ import { isHollywoodEdition } from '../lib/palette.mjs'
 import * as C from '../templates/components.mjs'
 import * as S from '../lib/schema.mjs'
 import { urls } from '../lib/data.mjs'
+import { areaLinks, guidePark } from '../lib/area-links.mjs'
 import * as f from '../lib/format.mjs'
 import { heightBandMinimum } from '../lib/eligibility.mjs'
 import * as AEO from '../lib/aeo.mjs'
@@ -164,6 +165,9 @@ export function guidePage (guide, data) {
     { label: guide.h1 || guide.title, href: urls.guide(guide.slug) },
   ]
   const related = (guide.related || []).map((slug) => data.guideBySlug.get(slug)).filter(Boolean)
+  // A guide named for one park links to that park and its lands. A guide that covers the whole
+  // operator has no park to link, so it gets no block rather than a guessed one.
+  const guideArea = guidePark(guide, data) ? areaLinks({ park: guidePark(guide, data) }) : null
 
   const body = html`
     ${C.breadcrumbs(trail)}
@@ -204,6 +208,8 @@ export function guidePage (guide, data) {
     ${related.length ? C.relatedLinks(related.map((g) => ({
       href: urls.guide(g.slug), label: g.h1 || g.title, summary: g.summary,
     }))) : ''}
+
+    ${guideArea ? C.relatedLinks(guideArea.links, { title: guideArea.title }) : ''}
     </div>
   `
 

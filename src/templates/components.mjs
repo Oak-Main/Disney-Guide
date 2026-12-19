@@ -51,6 +51,12 @@ export function breadcrumbs (trail) {
  */
 export function hero ({ eyebrow, title, lede, meta, actions, tone = 'default', aside, image, video, afterTitle }) {
   const hasMedia = Boolean(video || image)
+  /*
+   * An action whose cross-link does not resolve on this operator is dropped rather than rendered.
+   * `linkGrid` has always done this; the hero did not, so a link with no href shipped as a button
+   * pointing at the current page — an empty href a crawler follows to the page it is already on.
+   */
+  const renderableActions = (actions || []).filter((a) => a && a.href)
   return html`
     <section class="hero hero--${tone}${hasMedia ? ' hero--photo' : ''}${video ? ' hero--video' : ''}">
       ${video ? html`
@@ -76,9 +82,9 @@ export function hero ({ eyebrow, title, lede, meta, actions, tone = 'default', a
                 <li><span class="hero__meta-label">${m.label}</span><span class="hero__meta-value">${m.value}</span></li>
               `)}
             </ul>` : ''}
-          ${actions && actions.length ? html`
+          ${renderableActions.length ? html`
             <div class="hero__actions" data-pagefind-ignore>
-              ${actions.filter(Boolean).map((a) => html`
+              ${renderableActions.map((a) => html`
                 <a class="btn ${a.primary ? 'btn--primary' : 'btn--ghost'}" href="${a.href}">${a.label}</a>
               `)}
             </div>` : ''}

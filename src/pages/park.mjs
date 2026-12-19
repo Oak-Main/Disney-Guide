@@ -3,6 +3,7 @@ import { renderPage } from '../templates/layout.mjs'
 import * as C from '../templates/components.mjs'
 import * as S from '../lib/schema.mjs'
 import { urls, attractionCoverage } from '../lib/data.mjs'
+import { areaLinks } from '../lib/area-links.mjs'
 import { renderParkMap } from '../lib/map.mjs'
 import { riderDataPayload } from './tools.mjs'
 import * as f from '../lib/format.mjs'
@@ -189,6 +190,7 @@ export function parkHub (park, data) {
         url: park.url,
         title: `${park.name} guide`,
         titleTail: ': rides, heights & food',
+        titleMax: 60,
         description: C.truncate(park.summary, 155),
         trail: park.breadcrumbTrail,
         modified: `${park.lastVerified || '2026-07'}-01`,
@@ -294,7 +296,10 @@ export function ridesPage (park, data) {
           className: 'data-table--stack',
           columns: ['Attraction', 'Land', 'What happened'],
           rows: park.closedAttractions.map((a) => [
-            a.hasPage ? html`<a href="${a.url}">${a.name}</a>` : a.retirementSource ? html`<span id="${a.slug}">${a.name}</span>` : a.name,
+            // Every closed record without its own page is anchored by its slug. Links to these
+            // attractions are built as `<rides index>#<slug>`, and the anchor used to exist only
+            // when a retirement source was on file, so the rest resolved to the page with no target.
+            a.hasPage ? html`<a href="${a.url}">${a.name}</a>` : html`<span id="${a.slug}">${a.name}</span>`,
             a.landInfo ? a.landInfo.name : 'Historical location unverified',
             a.retirementSource ? html`${a.closedNote} <a href="${a.retirementSource}">${retirementSourceLabel}</a>` : a.closedNote || 'Not listed as current in this catalog; check the park for details.',
           ]),
@@ -317,7 +322,10 @@ export function ridesPage (park, data) {
       })
     })}
 
-    ${open.filter(a => !a.landInfo && !a.hasPage && a.landLabel).map(a => C.section({
+    ${open.filter(a => !a.landInfo && !a.hasPage).map(a => C.section({
+      // Every page-less attraction needs its anchored block here: the table above links to
+      // `#<slug>`, and a landless record with no landLabel used to render no block at all, so its
+      // own row pointed at an anchor the page never created.
       children: C.attractionInline(a),
     }))}${C.relatedLinks([
       park.bestRides
@@ -369,6 +377,7 @@ export function attractionPage (attraction, data) {
     .map((slug) => park.attractionBySlug.get(slug))
     .filter((ride) => ride && isCurrentAttraction(ride))
   const attractionSchema = S.touristAttraction(site, attraction)
+  const area = areaLinks({ park, land: attraction.landInfo, self: attraction })
   if (!current) {
     attractionSchema.publicAccess = false
     attractionSchema.description = C.truncate(`Not currently operating. ${attraction.summary}`, 300)
@@ -490,6 +499,8 @@ export function attractionPage (attraction, data) {
     ${related.length ? C.relatedLinks(related.map((r) => ({
       href: r.url, label: r.name, summary: r.summary,
     })), { title: `More in ${park.name}` }) : ''}
+
+    ${C.relatedLinks(area.links, { title: area.title })}
   `
 
   // Question-intent queries ("does X go upside down", "how long is X") land on
@@ -513,6 +524,7 @@ export function attractionPage (attraction, data) {
         // others exist at both resorts, and undifferentiated titles cannibalise each other.
         title: `${attraction.name} (${park.shortLabel})`,
         titleTail: current ? attraction.titleTail ?? (attraction.heightIn ? ': height & scares' : ': is it scary?') : ': not currently operating',
+        titleMax: 60,
         description: C.truncate(`${!current ? 'Not currently operating; preserved for reference. ' : answerLead}${attraction.summary} ${current ? isKnownHeight(attraction.heightIn) ? `Minimum height ${attraction.heightIn} inches at ${park.name}.` : `Height requirement unverified at ${park.name}.` : ''}`, 155),
         trail,
         modified: `${attraction.lastVerified || '2026-07'}-01`,
@@ -603,7 +615,13 @@ export function landPage (land, data) {
       site,
       page: {
         url: land.url,
-        title: `${land.name} at ${park.shortLabel}`,
+        // "at <park>" reads better, but fitTitle trims at the first separator when a title runs
+        // long, and on a long land name that cut the park off the end. The parenthetical form is
+        // the part fitTitle preserves, so over-length land titles fall back to it and keep the park.
+        title: `${land.name} at ${park.shortLabel}`.length <= 60
+          ? `${land.name} at ${park.shortLabel}`
+          : `${land.name} (${park.shortLabel})`,
+        titleMax: 60,
         description: C.truncate(`${land.summary} ${open.length} attractions${coverageMode(data) ? ' covered by this guide' : ''} and ${land.dining.length} ${coverageMode(data) ? 'dining records covered' : 'places to eat'}.`, 155),
         trail,
         modified: `${park.lastVerified || '2026-07'}-01`,

@@ -51,17 +51,27 @@ export function event (site, ev, edition, { stale = false } = {}) {
   const daily = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].every((day) => days.includes(day))
   if (edition.startDate !== edition.endDate && (!daily || /select|weekend|saturdays|sundays/i.test(edition.dates || ''))) return null
 
+  /*
+   * Google's Event documentation requires `location.name` and `location.address`. A resort-wide
+   * event carries no park, so `locality` is null and the address it used to emit was an empty
+   * PostalAddress — a required field Search Console reads as missing. We will not invent a venue
+   * address, so an event we cannot place is published as an article about the event instead, which
+   * is what the caller already does with a null return.
+   */
+  const venueName = ev.parkName || ev.resortName
+  if (!venueName || !ev.locality) return null
+
   const location = ev.parkName
     ? {
         '@type': 'AmusementPark',
         name: ev.parkName,
         url: ev.parkUrl ? abs(site, ev.parkUrl) : undefined,
-        address: { '@type': 'PostalAddress', addressLocality: ev.locality || undefined },
+        address: { '@type': 'PostalAddress', addressLocality: ev.locality },
       }
     : {
         '@type': 'Place',
-        name: ev.resortName || 'Disney Parks',
-        address: { '@type': 'PostalAddress', addressLocality: ev.locality || undefined },
+        name: ev.resortName,
+        address: { '@type': 'PostalAddress', addressLocality: ev.locality },
       }
 
   return {
