@@ -2,10 +2,10 @@
   {
     "parkSlug": "epic-universe",
     "name": "Epic Universe access for existing Orlando passholders",
-    "note": "Universal’s revised upgrade and renewal schedule for eligible existing passholders lists December 1 for Platinum (formerly Premier), December 9 for Gold (Preferred), December 19 for Silver (Power), and December 21 for Bronze (Seasonal). Epic Universe visits with an eligible pass start January 4, 2027, and require a separate park reservation. Passholders may hold two active Epic reservations at a time. Capacity and [blockout dates](https://www.universalorlando.com/web/en/us/tickets-packages/annual-passes/blockout-dates/) apply.",
-    "source": "https://blog.discoveruniversal.com/news/a-new-chapter-of-uoap-annual-passes-with-universal-epic-universe-coming-soon/",
+    "note": "Universal opened callback scheduling for eligible existing passholders in stages in 2026. The start dates were December 1 for Platinum (formerly Premier), December 9 for Gold (Preferred), December 17 for Silver (Power) and December 19 for Bronze (Seasonal). These dates do not guarantee a callback slot. Members who paid in full and are within their renewal window can upgrade online. Visits with an Epic-inclusive pass start January 4, 2027, and require a separate park reservation in advance. Passholders can hold up to two active Epic reservations at a time. Capacity and [blockout dates](https://www.universalorlando.com/web/en/us/tickets-packages/annual-passes/blockout-dates/) apply.",
+    "source": "https://www.universalorlando.com/web/en/us/tickets-packages/annual-passes/epic",
     "priceSlug": "annual-passes",
-    "checked": "2026-12-11"
+    "checked": "2026-12-19"
   },
   {
     "parkSlug": "epic-universe",
@@ -19,27 +19,45 @@
     "parkSlug": "islands-of-adventure",
     "name": "Jurassic Park River Adventure refurbishment",
     "note": "Universal lists River Adventure as temporarily closed, with January 27, 2027 as its planned reopening date. Check the park app for operating status before putting it in your itinerary.",
-    "source": "https://www.universalorlando.com/web/en/gb/plan-your-visit/hours-information/park-hours",
+    "source": "https://www.universalorlando.com/web/en/us/plan-your-visit/hours-information/park-hours",
     "showInFirstTimer": true,
-    "checked": "2026-12-11",
+    "checked": "2026-12-19",
     "until": "2027-01-27"
   },
   {
     "parkSlug": "islands-of-adventure",
-    "name": "January Toon Lagoon refurbishments",
-    "note": "Universal lists Dudley Do-Right’s Ripsaw Falls closed January 4–8 and Popeye & Bluto’s Bilge-Rat Barges closed January 9–February 2, 2027. Check your visit date before planning the two rides back to back.",
-    "source": "https://www.universalorlando.com/web/en/gb/plan-your-visit/hours-information/park-hours",
+    "name": "Popeye & Bluto’s Bilge-Rat Barges refurbishment",
+    "note": "Universal plans to close Popeye & Bluto’s Bilge-Rat Barges January 15-February 15, 2027. Check the park calendar for schedule changes before your trip.",
+    "source": "https://www.universalorlando.com/web/en/us/plan-your-visit/hours-information/park-hours",
+    "checked": "2026-12-19",
     "showInFirstTimer": true,
-    "checked": "2026-12-11",
-    "until": "2027-02-02"
+    "until": "2027-02-15"
+  },
+  {
+    "parkSlug": "islands-of-adventure",
+    "name": "Dudley Do-Right’s Ripsaw Falls refurbishment",
+    "note": "Universal plans to close Dudley Do-Right’s Ripsaw Falls February 17-21, 2027. Check the park calendar for schedule changes before your trip.",
+    "source": "https://www.universalorlando.com/web/en/us/plan-your-visit/hours-information/park-hours",
+    "checked": "2026-12-19",
+    "showInFirstTimer": true,
+    "until": "2027-02-21"
+  },
+  {
+    "parkSlug": "islands-of-adventure",
+    "name": "Harry Potter and the Forbidden Journey refurbishment",
+    "note": "Universal plans to close Harry Potter and the Forbidden Journey February 22-March 11, 2027. Check the park calendar for schedule changes before your trip.",
+    "source": "https://www.universalorlando.com/web/en/us/plan-your-visit/hours-information/park-hours",
+    "checked": "2026-12-19",
+    "showInFirstTimer": true,
+    "until": "2027-03-11"
   },
   {
     "parkSlug": "epic-universe",
     "name": "Fyre Drill refurbishment",
     "note": "Universal lists Fyre Drill closed January 25–February 4, 2027. Check the park app for same-day operating status when planning time in Isle of Berk.",
-    "source": "https://www.universalorlando.com/web/en/gb/plan-your-visit/hours-information/park-hours",
+    "source": "https://www.universalorlando.com/web/en/us/plan-your-visit/hours-information/park-hours",
     "showInFirstTimer": true,
-    "checked": "2026-12-11",
+    "checked": "2026-12-19",
     "until": "2027-02-04"
   },
   {

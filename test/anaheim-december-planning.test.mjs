@@ -3,7 +3,7 @@ import test from 'node:test'
 import { loadData } from '../src/lib/data.mjs'
 import { loadSeasonal } from '../src/lib/seasonal-data.mjs'
 import { resortPages } from '../src/pages/core.mjs'
-import { parkHub } from '../src/pages/park.mjs'
+import { firstTimerPage, parkHub, ridesPage } from '../src/pages/park.mjs'
 import { eventPage } from '../src/seasonal/events.mjs'
 import { pricePage } from '../src/seasonal/reference.mjs'
 
@@ -45,4 +45,22 @@ test('the Lunar New Year guide publishes the verified 2027 festival edition', as
   assert.equal(edition.startDate, '2027-01-22')
   assert.equal(edition.endDate, '2027-02-21')
   assert.match(eventPage(event, data).html, /January 22 through February 21, 2027/)
+})
+
+test('Anaheim gates and the Monorail route survive rendering without a false closure', async () => {
+  const data = await loadData('disney')
+  const seasonal = await loadSeasonal('disney', data, new Date('2026-12-19T20:00:00Z'))
+  for (const slug of ['disneyland-park', 'california-adventure']) {
+    const page = firstTimerPage(data.parkBySlug.get(slug), data).html
+    assert.match(page, /Children under 3 need neither/)
+    assert.match(page, /unused ticket or Magic Key/)
+    assert.match(page, /disneyland-turnstiles-upgraded-to-new-entry-gates/)
+  }
+  const park = data.parkBySlug.get('disneyland-park')
+  const rides = ridesPage(park, data).html
+  assert.match(rides, /href="#disneyland-monorail"/)
+  assert.match(rides, /disneyland-monorail\/[\s\S]*?walk to the main entrance via the Esplanade/)
+  assert.match(rides, /id="splash-mountain"/)
+  assert.doesNotMatch(rides, /since March 30, 2026|Not operating\..*Monorail/)
+  assert.ok(!seasonal.closuresByResort.get('disneyland').items.some(item => item.attractionSlug === 'disneyland-monorail'))
 })

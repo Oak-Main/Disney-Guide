@@ -1,20 +1,20 @@
 [
   {
     "parkSlug": "knotts-berry-farm",
-    "name": "Merry Farm on Saturday, December 12",
-    "note": "Plan for a 5:30 p.m. PT overlap between Snoopy’s Merry Christmas Follies at the Walter Knott Theater and the first Snow and Glow in Ghost Town. To see both, pick an earlier or later ice show on [Saturday’s park calendar](https://www.sixflags.com/knotts/park-hours?date=2026-12-12) and confirm the times in the Knott’s app before you leave.",
+    "name": "Merry Farm through January 3, 2027",
+    "note": "Knott’s is open Christmas Eve and [closed December 25](https://www.sixflags.com/knotts/knotts-hotel/packages). Check the [park calendar](https://www.sixflags.com/knotts/park-hours) before leaving. Under the [chaperone policy](https://www.sixflags.com/knotts/code-of-conduct), guests age 15 or younger need a chaperone age 21 or older all day Saturday, by 1 p.m. Friday and Sunday, and by 4 p.m. Monday through Thursday. Enforcement can start earlier. Each chaperone must present government-issued photo ID with a birth date, enter with up to ten covered guests, stay in the park and be reachable by phone. [December 31 festivities](https://www.sixflags.com/knotts/shows/new-years-eve-fireworks) include planned midnight fireworks to welcome 2027. Mrs. Murphy’s buffet costs extra and takes walk-ups from 4 to 10 p.m. while space lasts.",
     "source": "https://www.sixflags.com/knotts/events/merry-farm",
     "showInFirstTimer": true,
-    "checked": "2026-12-11",
-    "until": "2026-12-12"
+    "checked": "2026-12-19",
+    "until": "2027-01-03"
   },
   {
     "parkSlug": "great-adventure",
-    "name": "Holiday in the Park",
-    "note": "El Toro will not operate during Holiday in the Park. The holiday lineup also excludes Jersey Devil Coaster, Runaway Train, Tango and Bugs Bunny National Park. Use the [seasonal ride list](https://www.sixflags.com/greatadventure/holiday-in-the-park-ride-availability) to plan a holiday visit. Weather and temperature affect availability. The event runs on select dates through January 3, 2027. Six Flags added December 18, 21, 22 and 24 and changed the hours for December 23. Confirm your date on the [park calendar](https://www.sixflags.com/greatadventure/park-hours).",
-    "source": "https://www.sixflags.com/blog/holiday-in-the-park-returns-bigger-brighter-and-more-immersive-than-ever-at-six-flags-great-adventure",
+    "name": "Holiday in the Park through January 3, 2027",
+    "note": "Skip the regular-season route below on holiday dates. [El Toro and Medusa are done for 2026](https://www.sixflags.com/blog/final-weekend-of-fright-fest-kids-boo-fest-oktoberfest-and-final-rides-on-el-toro-and-medusa). The [scheduled closure list](https://www.sixflags.com/greatadventure/scheduled-ride-closures) also names Nitro without a season-end date. Look for Batman The Ride on the [holiday ride list](https://www.sixflags.com/greatadventure/holiday-in-the-park-ride-availability) and confirm availability in the Six Flags app before heading over. Weather can change the lineup. Check the [park calendar](https://www.sixflags.com/greatadventure/park-hours) for select dates, including [added dates December 18, 21, 22 and 24](https://www.sixflags.com/blog/more-days-more-holiday-magic-at-six-flags-great-adventure).",
+    "source": "https://www.sixflags.com/greatadventure/events/holiday-in-the-park",
     "showInFirstTimer": true,
-    "checked": "2026-12-11",
+    "checked": "2026-12-19",
     "until": "2027-01-03"
   },
   {
@@ -28,30 +28,47 @@
   },
   {
     "parkSlug": "legoland-california",
-    "name": "Christmas Bricktacular, December 12–13",
-    "note": "The theme park is scheduled for 10 a.m.–7 p.m. PT on Saturday and 10 a.m.–6 p.m. PT on Sunday. Fireworks are scheduled for Saturday only this weekend. Some attractions close early for fireworks. Check the [official ride closures and early closing times](https://www.legoland.com/california/plan-your-visit/know-before-you-go/temporary-closures/) before heading out.",
-    "source": "https://www.legoland.com/california/plan-your-visit/planning-tools/opening-hours/",
+    "name": "Christmas Bricktacular, December 19-31",
+    "note": "The event schedule lists 10 a.m. to 7 p.m. PT with fireworks, subject to change. Check the [daily calendar](https://www.legoland.com/california/plan-your-visit/planning-tools/opening-hours/) and your pass before leaving. Preferred, Premium, Platinum and Elite include these event dates. Gold and Standard dates ended December 13. Silver has no event access. Some rides and restaurants close early. The [fireworks notice](https://www.legoland.com/california/plan-your-visit/know-before-you-go/temporary-closures/) lists Galacticoaster closing at 6:15 p.m. December 19-25 and 31. Its December 26-30 listing conflicts with the event’s park closing time. Check the app before counting on an evening ride.",
+    "source": "https://california-support.legoland.com/hc/en-us/articles/33928632409373-What-is-Christmas-Bricktacular-at-LEGOLAND-California-and-what-s-included",
     "showInFirstTimer": true,
     "showInMonth": 12,
-    "checked": "2026-12-11",
-    "until": "2026-12-13"
+    "checked": "2026-12-19",
+    "until": "2026-12-31"
   },
   {
     "parkSlug": "six-flags-over-texas",
     "name": "Holiday in the Park",
-    "note": "The Arlington event runs on select days through January 5, 2027. Before following the regular ride plan below, check the [park calendar](https://www.sixflags.com/overtexas/park-hours) and use the Six Flags app for same-day ride availability.",
+    "note": "The Arlington event runs on select days through January 5, 2027. Stage shows run on select dates only through December 30. Before following the regular ride plan below, check the [park calendar](https://www.sixflags.com/overtexas/park-hours) and use the Six Flags app for same-day ride availability.",
     "source": "https://www.sixflags.com/overtexas/events/holiday-in-the-park",
     "showInFirstTimer": true,
-    "checked": "2026-12-11",
+    "checked": "2026-12-19",
     "until": "2027-01-05"
+  },
+  {
+    "parkSlug": "knotts-berry-farm",
+    "name": "Knott’s Fast Lane",
+    "note": "Check the current product and participating attractions before using the historical prices below. Park admission is separate.",
+    "source": "https://www.sixflags.com/knotts/fast-lane",
+    "checked": "2026-12-19",
+    "priceSlug": "line-skip"
   },
   {
     "parkSlug": "knotts-berry-farm",
     "name": "Knott’s December Gold and Prestige renewal offer",
     "note": "Knott’s advertises one Daily Fast Lane for eligible 2027 Gold and Prestige renewals made December 1–31, 2026. It is usable February 1 through Labor Day 2027. The renewal bonus is separate from the Prestige Single Use Fast Lane benefit and the All Season Fast Lane add-on. Check the final cart, your visit date and participating rides before buying.",
-    "source": "https://www.sixflags.com/knotts/season-passes",
+    "source": "https://www.sixflags.com/knotts/special-offers",
     "priceSlug": "line-skip",
-    "checked": "2026-12-11",
+    "checked": "2026-12-19",
     "until": "2026-12-31"
+  },
+  {
+    "parkSlug": "legoland-florida",
+    "name": "Christmas Day and the Premium pass",
+    "note": "Christmas Bricktacular is scheduled for December 25 with valid park admission. Florida’s [Premium Annual Pass One Shot benefit](https://florida-support.legoland.com/hc/en-us/articles/38787864672029-How-Does-the-Fastrack-One-Shot-Benefit-Work-for-Premium-Passholders) covers one use at one participating ride per eligible visit, subject to availability. It excludes Galacticoaster, Technic Coaster and Coastersaurus. The December 25-January 2 blockout applies to this benefit. Check purchased Fastrack products separately.",
+    "source": "https://www.legoland.com/florida/blog/legoland-florida-christmas-day/",
+    "checked": "2026-12-19",
+    "showInFirstTimer": true,
+    "until": "2027-01-02"
   }
 ]

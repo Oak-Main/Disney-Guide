@@ -3,7 +3,7 @@ import test from 'node:test'
 import { loadData } from '../src/lib/data.mjs'
 import { loadSeasonal } from '../src/lib/seasonal-data.mjs'
 import { homePage } from '../src/pages/core.mjs'
-import { firstTimerPage } from '../src/pages/park.mjs'
+import { attractionPage, firstTimerPage, landPage, ridesPage } from '../src/pages/park.mjs'
 import { eventPage } from '../src/seasonal/events.mjs'
 import { pricePage } from '../src/seasonal/reference.mjs'
 
@@ -29,7 +29,7 @@ test('Orlando rollout and launch figures appear above the historical annual-pass
   const price = seasonal.prices.find(price => price.slug === 'annual-passes')
   const page = pricePage(price, seasonal).html
 
-  assert.match(page, /December 1 for Platinum.*December 9 for Gold.*December 19 for Silver.*December 21 for Bronze/)
+  assert.match(page, /December 1 for Platinum.*December 9 for Gold.*December 17 for Silver.*December 19 for Bronze/)
   assert.match(page, /January 4, 2027, and require a separate park reservation/)
   assert.match(page, /two active Epic reservations at a time/)
   assert.match(page, /\$449\.99 Bronze, \$579\.99 Silver, \$799\.99 Gold and \$1,199\.99 Platinum/)
@@ -42,4 +42,22 @@ test('the Epic itinerary displays the published Fyre Drill window without a Mons
   assert.match(itinerary, /Fyre Drill closed January 25–February 4, 2027/)
   assert.doesNotMatch(itinerary, /Monsters Unchained.*closed December 11–15/)
   assert.ok(park.attractionBySlug.get('monsters-unchained-the-frankenstein-experiment').isOpen)
+})
+
+test('the archived production stays closed and links to its successor', () => {
+  const park = data.parkBySlug.get('universal-studios-florida')
+  const original = park.attractionBySlug.get('universal-orlandos-horror-make-up-show')
+  assert.equal(original.isOpen, false)
+  for (const page of [attractionPage(original, data), ridesPage(park, data), landPage(original.landInfo, data)]) {
+    assert.match(page.html, /opened December 11, 2026/)
+    assert.ok(page.html.includes('href="https://www.universalorlando.com/web/en/us/things-to-do/shows/universal-orlandos-horror-make-up-show"'))
+  }
+})
+
+test('Islands of Adventure uses the revised US maintenance windows', () => {
+  const page = firstTimerPage(data.parkBySlug.get('islands-of-adventure'), data).html
+  assert.match(page, /Barges January 15-February 15, 2027/)
+  assert.match(page, /Ripsaw Falls February 17-21, 2027/)
+  assert.match(page, /Forbidden Journey February 22-March 11, 2027/)
+  assert.doesNotMatch(page, /January 4-8|January 9-February 2/)
 })

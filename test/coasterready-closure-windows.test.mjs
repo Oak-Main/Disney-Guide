@@ -61,9 +61,10 @@ test('the Florida seasonal window expires without declaring the water park open'
 
 test('December visitor notes expire after the final park-local day', async () => {
   const cases = [
-    ['knotts-berry-farm', '2026-12-13T08:00:00Z', /5:30 p\.m\. PT overlap/],
-    ['legoland-california', '2026-12-14T08:00:00Z', /Christmas Bricktacular, December 12–13/],
-    ['great-adventure', '2027-01-04T05:00:00Z', /El Toro will not operate during Holiday in the Park/],
+    ['knotts-berry-farm', '2027-01-04T08:00:00Z', /Merry Farm through January 3, 2027/],
+    ['legoland-california', '2027-01-01T08:00:00Z', /Christmas Bricktacular, December 19-31/],
+    ['great-adventure', '2027-01-04T05:00:00Z', /El Toro and Medusa are done for 2026/],
+    ['legoland-florida', '2027-01-03T05:00:00Z', /Christmas Day and the Premium pass/],
     ['six-flags-over-texas', '2027-01-06T06:00:00Z', /Arlington event runs on select days through January 5, 2027/],
   ]
   for (const [slug, expires, notice] of cases) {
@@ -74,16 +75,18 @@ test('December visitor notes expire after the final park-local day', async () =>
     assert.match(before.itinerary, notice)
     assert.doesNotMatch(after.itinerary, notice)
     if (slug === 'great-adventure') {
-      assert.match(before.itinerary, /Wild Safari Adventure.*closed for the season/)
-      assert.doesNotMatch(after.itinerary, /Wild Safari Adventure.*closed for the season/)
+      assert.match(before.itinerary, /Nitro without a season-end date/)
+      assert.ok(before.itinerary.indexOf('El Toro and Medusa') < before.itinerary.indexOf('Regular-season plan'))
+      assert.match(before.itinerary, /Wild Safari Adventure[\s\S]*?closed for the season/)
+      assert.doesNotMatch(after.itinerary, /Wild Safari Adventure[\s\S]*?closed for the season/)
       assert.match(after.itinerary, /El Toro at rope drop, twice\./)
     }
   }
 })
 
-test('the Carlsbad weekend notice and Knott’s renewal offer expire on their own pages', async () => {
+test('the Carlsbad holiday notice and Knott’s renewal offer expire on their own pages', async () => {
   for (const [end, render, notice, time] of [
-    ['2026-12-13', data => monthPage(data.monthByNumber.get(12), data), /Christmas Bricktacular, December 12–13/, '2026-12-14T08:00:00Z'],
+    ['2026-12-31', data => monthPage(data.monthByNumber.get(12), data), /Christmas Bricktacular, December 19-31/, '2027-01-01T08:00:00Z'],
     ['2026-12-31', data => pricePage(data.prices.find(price => price.slug === 'line-skip'), data), /Gold and Prestige renewal offer/, '2027-01-01T08:00:00Z'],
   ]) {
     const before = await loadSeasonal('coasterguide', undefined, new Date(Date.parse(time) - 1))

@@ -5,19 +5,9 @@
   "titleTail": ": What Is Actually Gone, July 2026",
   "h1": "Disneyland Resort closures and construction: what is gone and what is being built",
   "description": "A short, checked list of what is closed or under construction at Disneyland Park and Disney California Adventure as of July 2026, with no invented dates.",
-  "summary": "Six attractions across the two Anaheim parks are closed or under construction as of July 2026, and the one that will actually change your day is the Disneyland Monorail, which our sister site carries as closed with no return date we can verify.",
+  "summary": "This list covers closures and construction at Disneyland Park and Disney California Adventure. Check Disney’s daily schedule for shorter interruptions.",
   "scope": "This tracker lists attractions that closed from 2023 onward plus anything currently under construction. Older permanent closures and rethemes — Tarzan's Treehouse, the original Tower of Terror — are carried on Ride Ready Guide's park pages with a closed status and are not repeated here.",
   "items": [
-    {
-      "name": "Disneyland Monorail",
-      "parkSlug": "disneyland-park",
-      "attractionSlug": "disneyland-monorail",
-      "status": "indefinite",
-      "since": "2025",
-      "reopening": "not announced",
-      "reopeningConfidence": "unannounced",
-      "note": "Ride Ready Guide's dataset carries the monorail as closed. We have not seen a return date from Disney and we are not going to estimate one. The practical effect is on transport rather than on rides: plan the walk between Downtown Disney and Tomorrowland, and do not build a Disneyland Hotel day around a monorail hop."
-    },
     {
       "name": "Splash Mountain",
       "parkSlug": "disneyland-park",
@@ -73,7 +63,7 @@
     {
       "heading": "What this changes about planning an Anaheim trip",
       "body": [
-        "The monorail is the closure that costs you time rather than an attraction. It functions as transport between the Downtown Disney end of the resort and Tomorrowland, and without it a Disneyland Hotel guest walks. Budget an extra 15 to 20 minutes each way and stop treating a mid-day hotel break as a five-minute proposition.",
+        "When the Monorail is running, you can board in Downtown Disney for Tomorrowland with valid Disneyland Park admission and any required reservation. Check [Disney’s Monorail schedule](https://disneyland.disney.go.com/attractions/disneyland/disneyland-monorail/) before you set out. If service stops, walk to the main entrance via the Esplanade.",
         "Disney California Adventure is the park under real construction, and Hollywood Land is where it is happening. Walls, reduced walkways and a closed dark ride are the current state. The park's headline attractions in Cars Land, Pixar Pier and the existing Avengers Campus are unaffected.",
         "For families with children under five, the Monsters, Inc. closure matters more than the construction does. Disney California Adventure's list of gentle indoor rides was short before it closed, and the practical consequence is that a toddler day at the Disneyland Resort now leans harder on Disneyland Park than it used to."
       ]
@@ -81,7 +71,7 @@
     {
       "heading": "Why this list is short",
       "body": [
-        "Every item here is cross-checked against Ride Ready Guide's attraction dataset, which carries the status field this page reports. Nothing appears on this tracker that our sister site does not carry as closed or under construction, and we would rather publish six items we can support than twenty we cannot.",
+        "The tracker covers longer closures and construction recorded in the attraction guides. A ride missing from this list may still be unavailable on your visit date.",
         "Attractions that closed before 2023 are excluded by the same rule we apply in Florida. Tarzan's Treehouse became the Adventureland Treehouse and the original Tower of Terror became Guardians of the Galaxy — Mission: BREAKOUT, and both successors are carried as open on our sister site. Those are answered questions rather than planning risks.",
         "Routine refurbishments are not tracked. Anaheim's major attractions go down for maintenance for two to six weeks at a time, usually in January and February, and those closures are announced weeks rather than months ahead. Check the operator's own refurbishment calendar in the month before you travel."
       ]
@@ -123,5 +113,6 @@
     "sourceNote": "Every item on this tracker is cross-checked against Ride Ready Guide's attraction dataset, which carries the status field reported here, and nothing appears that our sister site does not carry as closed or under construction. No reopening date is published for any Anaheim item because we could not verify one for any of them, including the Avengers Campus expansion, which Disney has discussed publicly. Routine short-term refurbishments are not tracked.",
     "reviewBy": "2026-10",
     "cycle": "rolling"
-  }
+  },
+  "note": "When the Monorail is running, you can board in Downtown Disney for Tomorrowland with valid Disneyland Park admission and any required reservation. Check [Disney’s Monorail schedule](https://disneyland.disney.go.com/attractions/disneyland/disneyland-monorail/) before you set out. If service stops, walk to the main entrance via the Esplanade."
 }
