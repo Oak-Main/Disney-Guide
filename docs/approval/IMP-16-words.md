@@ -23,8 +23,9 @@ Template (`src/pages/park.mjs`, `src/templates/layout.mjs`):
 
 Before this change the ceiling was 66, so the brand suffix was appended to titles that were already
 past 60. The template and the words inside it are unchanged; only the length budget moved to 60, so
-the brand suffix now drops off a title that would otherwise exceed it. 98 of the 472 templated pages
-changed; the rest keep the title they already had.
+the brand suffix now drops off a title that would otherwise exceed it. 99 of the 472 templated pages
+changed: 98 of them were over 60 characters, and one more was already exactly 60 but was trimmed
+further because its underlying name was long. The rest keep the title they already had.
 
 | file | where it shows | old words | new words | the fact and source it rests on |
 |---|---|---|---|---|
