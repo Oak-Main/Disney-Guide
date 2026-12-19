@@ -1,0 +1,136 @@
+import assert from 'node:assert/strict'
+import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises'
+import { tmpdir } from 'node:os'
+import { dirname, join } from 'node:path'
+import test from 'node:test'
+import { loadData } from '../src/lib/data.mjs'
+import { COASTERGUIDE_PARK_FACT_SOURCES } from '../src/lib/aeo.mjs'
+import { emitAeoMirrors } from '../src/lib/aeo-mirrors.mjs'
+import { heightCheckerPage } from '../src/pages/tools.mjs'
+import { parkHub } from '../src/pages/park.mjs'
+
+const data = await loadData('coasterguide')
+const origin = data.site.brand.origin.replace(/\/+$/, '')
+
+/** Key-fact list items of a park hub as { label, text, links: [{ href, label }] }. */
+function keyFacts (html) {
+  const aside = html.match(/<aside class="aeo-key-facts"[\s\S]*?<\/aside>/)
+  assert.ok(aside, 'park hub renders a key-facts panel')
+  return [...aside[0].matchAll(/<li><strong>([^<]+):<\/strong>([\s\S]*?)<\/li>/g)].map(([, label, body]) => ({
+    label,
+    text: body,
+    links: [...body.matchAll(/<a href="([^"]+)" rel="noopener">([^<]+)<\/a>/g)].map(([, href, text]) => ({ href, label: text })),
+  }))
+}
+
+const factFor = (facts, label) => {
+  const fact = facts.find(f => f.label === label)
+  assert.ok(fact, `missing key fact ${label}`)
+  return fact
+}
+
+function assertCoverageAndGuidance (park, facts) {
+  const base = `${origin}/${park.resort}/${park.slug}`
+  assert.deepEqual(factFor(facts, 'Tracked attractions').links, [{ href: `${base}/rides/`, label: 'CoasterReady catalog coverage' }])
+  assert.deepEqual(factFor(facts, 'Dining &amp; snacks').links, [{ href: `${base}/dining/`, label: 'CoasterReady catalog coverage' }])
+  assert.deepEqual(factFor(facts, 'Typical visit length').links, [{ href: `${base}/first-timer-guide/`, label: 'CoasterReady guidance' }])
+}
+
+test('SeaWorld San Diego hub cites its own FAQ and ride page for ride rules, never SeaWorld Orlando', () => {
+  const park = data.parkBySlug.get('seaworld-san-diego')
+  const html = parkHub(park, data).html
+  const facts = keyFacts(html)
+  assert.deepEqual(factFor(facts, 'Height requirements').links.map(l => l.href), [
+    'https://seaworld.com/san-diego/faq/',
+    'https://seaworld.com/san-diego/rides/emperor/',
+  ])
+  assertCoverageAndGuidance(park, facts)
+  for (const fact of facts) {
+    for (const { href } of fact.links) {
+      assert.doesNotMatch(href, /seaworld\.com\/(orlando|san-antonio)|sixflags\.com|legoland\.com/, `${fact.label} cites another park: ${href}`)
+    }
+  }
+})
+
+test('Knott’s hub cites a ride-specific official page for every recorded minimum', () => {
+  const park = data.parkBySlug.get('knotts-berry-farm')
+  const facts = keyFacts(parkHub(park, data).html)
+  const heights = factFor(facts, 'Height requirements').links
+  const rides = COASTERGUIDE_PARK_FACT_SOURCES['knotts-berry-farm'].rides
+  assert.equal(heights.length, park.heightAttractions.length)
+  for (const ride of park.heightAttractions) {
+    assert.ok(Object.hasOwn(rides, ride.slug), `${ride.name} needs a ride-specific source`)
+    assert.ok(heights.some(l => l.href === rides[ride.slug].url), `${ride.name} source is cited`)
+  }
+  for (const { href } of heights) assert.match(href, /^https:\/\/www\.sixflags\.com\/knotts\/attractions\/[a-z-]+$/)
+  assertCoverageAndGuidance(park, facts)
+  assert.equal(facts.flatMap(f => f.links).some(l => /magicmountain/.test(l.href)), false)
+})
+
+test('every CoasterReady park hub cites only its own park’s official pages or CoasterReady itself', () => {
+  for (const park of data.parks) {
+    const facts = keyFacts(parkHub(park, data).html)
+    assertCoverageAndGuidance(park, facts)
+    const entry = COASTERGUIDE_PARK_FACT_SOURCES[park.slug] || {}
+    const allowed = new Set([...(entry.heights || []), ...Object.values(entry.rides || {})].map(s => s.url))
+    for (const { href } of factFor(facts, 'Height requirements').links) {
+      if (href.startsWith(origin)) {
+        assert.equal(href, `${origin}/${park.resort}/${park.slug}/height-requirements/`)
+        assert.equal(allowed.size, 0, `${park.slug} has official sources but cites its own records`)
+      } else {
+        assert.ok(allowed.has(href), `${park.slug} cites ${href}, which is not mapped to this park`)
+      }
+    }
+  }
+})
+
+test('citation fix leaves the two parks’ individual rider rules unchanged', () => {
+  const payload = JSON.parse(heightCheckerPage(data).html.match(/id="height-data">([\s\S]+?)<\/script>/)[1])
+  const rules = slug => {
+    const park = data.parkBySlug.get(slug)
+    const rides = payload.parks.find(p => p.url === park.url).rides
+    const unverified = rides.filter(r => r.h == null).map(r => r.n).sort()
+    return { recorded: rides.filter(r => r.h != null).map(r => [r.n, r.h, r.max ?? null]).sort(), unverified }
+  }
+  assert.deepEqual(rules('seaworld-san-diego'), {
+    recorded: [['Arctic Rescue', 48, null], ['Electric Eel', 54, null], ['Emperor', 54, null], ['Journey to Atlantis', 42, null], ['Manta', 48, null]].sort(),
+    unverified: ['Tidal Twister'],
+  })
+  assert.deepEqual(rules('knotts-berry-farm'), {
+    recorded: [['GhostRider', 48, null], ['HangTime', 48, 77], ['Jaguar!', 48, null], ['MonteZOOMa: The Forbidden Fortress', 48, 79], ['Xcelerator The Ride', 52, null]].sort(),
+    unverified: ['Calico Mine Ride', 'Calico River Rapids', 'Pony Express', 'Sierra Sidewinder', 'Silver Bullet', 'Sol Spin'],
+  })
+})
+
+test('the shared Markdown mirror compiler keeps the corrected park-hub labels and sources', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'hub-md-'))
+  try {
+    const dist = join(root, 'dist')
+    const pages = []
+    for (const slug of ['seaworld-san-diego', 'knotts-berry-farm']) {
+      const park = data.parkBySlug.get(slug)
+      const file = `${park.resort}/${park.slug}/index.html`
+      await mkdir(dirname(join(dist, file)), { recursive: true })
+      await writeFile(join(dist, file), parkHub(park, data).html, 'utf8')
+      pages.push({ id: slug, path: park.url, file, title: park.name })
+    }
+    await writeFile(join(root, 'aeo.config.coasterguide.json'), JSON.stringify({ origin, name: 'CoasterReady', pages }), 'utf8')
+    await emitAeoMirrors(root, dist, 'coasterguide')
+
+    const sd = await readFile(join(dist, 'southern-california/seaworld-san-diego.md'), 'utf8')
+    assert.match(sd, /- Tracked attractions: .*CoasterReady catalog coverage.*\(https:\/\/coasterready\.com\/southern-california\/seaworld-san-diego\/rides\/\)/)
+    assert.match(sd, /- Height requirements: .*SeaWorld San Diego FAQ: ride height requirements\s*;\s*SeaWorld San Diego Emperor ride page.*\(https:\/\/seaworld\.com\/san-diego\/faq\/\)/)
+    assert.match(sd, /- Typical visit length: .*CoasterReady guidance/)
+    assert.doesNotMatch(sd, /seaworld\.com\/orlando|magicmountain/)
+
+    const kn = await readFile(join(dist, 'southern-california/knotts-berry-farm.md'), 'utf8')
+    assert.match(kn, /- Height requirements: .*Knott’s GhostRider ride page\s*;\s*Knott’s HangTime ride page\s*;\s*Knott’s Jaguar! ride page\s*;\s*Knott’s MonteZOOMa: The Forbidden Fortress ride page\s*;\s*Knott’s Xcelerator ride page.*\(https:\/\/www\.sixflags\.com\/knotts\/attractions\/ghostrider\)/)
+    assert.match(kn, /- Dining & snacks: .*CoasterReady catalog coverage.*\(https:\/\/coasterready\.com\/southern-california\/knotts-berry-farm\/dining\/\)/)
+    assert.doesNotMatch(kn, /magicmountain/)
+
+    const kv = JSON.parse(await readFile(join(dist, '_aeo_kv/kv_upload.json'), 'utf8'))
+    assert.ok(kv.some(e => e.key === 'coasterready.com/southern-california/seaworld-san-diego.md' && e.value === sd))
+  } finally {
+    await rm(root, { recursive: true, force: true })
+  }
+})

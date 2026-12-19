@@ -76,6 +76,69 @@ const OFFICIAL_SOURCES = {
   },
 }
 
+/**
+ * Official ride-rule sources keyed by exact park slug, then by fact. A park hub cites only the
+ * entry for its own park: there is no brand, operator or name-substring fallback, so one park's
+ * page can never stand in for another's. `heights` lists park-level pages that state the park's
+ * height rules; `rides` maps an attraction slug to that ride's own official page and is cited
+ * for each recorded minimum it covers. A park with neither cites its CoasterReady height records.
+ */
+export const COASTERGUIDE_PARK_FACT_SOURCES = {
+  'seaworld-san-diego': {
+    heights: [
+      { label: 'SeaWorld San Diego FAQ: ride height requirements', url: 'https://seaworld.com/san-diego/faq/' },
+    ],
+    rides: {
+      // The FAQ height list does not include Emperor, so its own ride page is cited too.
+      emperor: { label: 'SeaWorld San Diego Emperor ride page', url: 'https://seaworld.com/san-diego/rides/emperor/' },
+    },
+  },
+  'knotts-berry-farm': {
+    rides: {
+      ghostrider: { label: 'Knott’s GhostRider ride page', url: 'https://www.sixflags.com/knotts/attractions/ghostrider' },
+      hangtime: { label: 'Knott’s HangTime ride page', url: 'https://www.sixflags.com/knotts/attractions/hangtime' },
+      xcelerator: { label: 'Knott’s Xcelerator ride page', url: 'https://www.sixflags.com/knotts/attractions/xcelerator-the-ride-' },
+      jaguar: { label: 'Knott’s Jaguar! ride page', url: 'https://www.sixflags.com/knotts/attractions/jaguar' },
+      'montezoomas-revenge': { label: 'Knott’s MonteZOOMa: The Forbidden Fortress ride page', url: 'https://www.sixflags.com/knotts/attractions/montezooma-the-forbidden-fortress' },
+    },
+  },
+  'seaworld-orlando': {
+    heights: [OFFICIAL_SOURCES.coasterguide.seaworldOrlandoRides],
+  },
+  'legoland-california': {
+    heights: [OFFICIAL_SOURCES.coasterguide.legolandCaRides],
+  },
+}
+
+const absoluteUrl = (data, path) => `${String(data.site.brand.origin || '').replace(/\/+$/, '')}${path}`
+
+/**
+ * Citations for each CoasterReady park-hub key fact, chosen by exact park and fact.
+ * Attraction and dining counts are CoasterReady's own catalog coverage and visit length is
+ * CoasterReady guidance, so those facts cite the guide's own pages rather than an operator page.
+ */
+export function coasterParkHubSources (park, data) {
+  const entry = Object.hasOwn(COASTERGUIDE_PARK_FACT_SOURCES, park.slug) ? COASTERGUIDE_PARK_FACT_SOURCES[park.slug] : {}
+  const brand = data.site.brand.name
+  const heightSources = [...(entry.heights || [])]
+  for (const ride of park.heightAttractions || []) {
+    const source = entry.rides && Object.hasOwn(entry.rides, ride.slug) ? entry.rides[ride.slug] : null
+    if (source && !heightSources.some((s) => s.url === source.url)) heightSources.push(source)
+  }
+  return {
+    attractions: [{ label: `${brand} catalog coverage`, url: absoluteUrl(data, urls.rides(park)) }],
+    heights: heightSources.length
+      ? heightSources
+      : [{ label: `${brand} catalog coverage`, url: absoluteUrl(data, urls.heights(park)) }],
+    dining: [{ label: `${brand} catalog coverage`, url: absoluteUrl(data, urls.dining(park)) }],
+    visitLength: [{ label: `${brand} guidance`, url: absoluteUrl(data, urls.firstTimer(park)) }],
+  }
+}
+
+const factSources = (fact) => (fact.sources && fact.sources.length
+  ? fact.sources
+  : [{ label: fact.sourceLabel, url: fact.sourceUrl }])
+
 /** Shared CITABLE <article> wrapper placed inside <main> as the primary machine-readable brief. */
 export function citableArticle ({ id, kicker, heading, changelog, bluf, keyFacts, sections = [], pagefindIgnore = true }) {
   return html`
@@ -93,7 +156,7 @@ export function citableArticle ({ id, kicker, heading, changelog, bluf, keyFacts
               <div class="aeo-key-facts__title">Key facts</div>
               <ul>
                 ${keyFacts.map((fact) => html`
-                  <li><strong>${fact.label}:</strong> ${inline(fact.text)} (<a href="${fact.sourceUrl}" rel="noopener">${fact.sourceLabel}</a>)</li>
+                  <li><strong>${fact.label}:</strong> ${inline(fact.text)} (${factSources(fact).map((s, i) => html`${i ? '; ' : ''}<a href="${s.url}" rel="noopener">${s.label}</a>`)})</li>
                 `)}
               </ul>
             </aside>` : ''}
@@ -711,13 +774,17 @@ export function parkHubAeoBlock (park, data) {
   const range = heights.length ? `${heights[0]}" to ${heights[heights.length - 1]}"` : 'unverified'
   const isUniversal = data.operator === 'universal'
   const isDisney = data.operator === 'disney'
-  const src = isUniversal ? OFFICIAL_SOURCES.universal : (isDisney ? OFFICIAL_SOURCES.disney : OFFICIAL_SOURCES.coasterguide)
-  const primarySrc = isUniversal
-    ? (park.slug === 'universal-studios-hollywood' ? src.hollywoodSafety : (park.slug === 'epic-universe' ? src.epicUniverse : src.orlandoSafety))
-    : isDisney
-      ? (park.resort === 'disneyland' ? src.dlHeights : src.wdwHeights)
-      : (park.slug.includes('legoland') ? src.legolandCaRides : (park.slug.includes('seaworld') ? src.seaworldOrlandoRides : (park.slug === 'knotts-berry-farm' ? src.knottsHangTime : src.magicMountainAccess)))
-  const secondarySrc = isUniversal ? src.hollywoodCalendar : (isDisney ? (park.resort === 'disneyland' ? src.dlLightningLane : src.wdwLightningLane) : src.magicMountainFaq)
+  let sources
+  if (isUniversal || isDisney) {
+    const src = isUniversal ? OFFICIAL_SOURCES.universal : OFFICIAL_SOURCES.disney
+    const primarySrc = isUniversal
+      ? (park.slug === 'universal-studios-hollywood' ? src.hollywoodSafety : (park.slug === 'epic-universe' ? src.epicUniverse : src.orlandoSafety))
+      : (park.resort === 'disneyland' ? src.dlHeights : src.wdwHeights)
+    const secondarySrc = isUniversal ? src.hollywoodCalendar : (park.resort === 'disneyland' ? src.dlLightningLane : src.wdwLightningLane)
+    sources = { attractions: [primarySrc], heights: [primarySrc], dining: [secondarySrc], visitLength: [secondarySrc] }
+  } else {
+    sources = coasterParkHubSources(park, data)
+  }
 
   const heightPhrase = data.operator === 'coasterguide'
     ? `${park.heightAttractions.length} recorded numerical height minimums (${range}) and ${park.noHeightAttractions.length} attractions visibly marked unverified`
@@ -730,10 +797,10 @@ export function parkHubAeoBlock (park, data) {
     changelog: `Park data verified ${park.lastVerified || '2026-07'}; live catalog counts`,
     bluf: `${park.name} in ${park.location} covers ${cov.currentCount} current attractions across ${park.lands.length} areas, with ${heightPhrase}, ${park.dining.length} dining venues, and ${park.food.length} tracked snacks. Plan for ${park.stats?.typicalFullDayHours || 'a full day'} and confirm live operating hours with the park before arrival.`,
     keyFacts: [
-      { label: 'Tracked attractions', text: `${cov.currentCount} current attractions across ${park.lands.length} lands/areas`, sourceLabel: primarySrc.label, sourceUrl: primarySrc.url },
-      { label: 'Height requirements', text: heightPhrase, sourceLabel: primarySrc.label, sourceUrl: primarySrc.url },
-      { label: 'Dining & snacks', text: `${park.dining.length} dining venues and ${park.food.length} tracked snack entries`, sourceLabel: secondarySrc.label, sourceUrl: secondarySrc.url },
-      { label: 'Typical visit length', text: `${park.stats?.typicalFullDayHours || '1 full day'} (${park.stats?.minimumDaysRecommended || 1} day minimum recommended)`, sourceLabel: secondarySrc.label, sourceUrl: secondarySrc.url },
+      { label: 'Tracked attractions', text: `${cov.currentCount} current attractions across ${park.lands.length} lands/areas`, sources: sources.attractions },
+      { label: 'Height requirements', text: heightPhrase, sources: sources.heights },
+      { label: 'Dining & snacks', text: `${park.dining.length} dining venues and ${park.food.length} tracked snack entries`, sources: sources.dining },
+      { label: 'Typical visit length', text: `${park.stats?.typicalFullDayHours || '1 full day'} (${park.stats?.minimumDaysRecommended || 1} day minimum recommended)`, sources: sources.visitLength },
     ],
     sections: [
       citableSection({
