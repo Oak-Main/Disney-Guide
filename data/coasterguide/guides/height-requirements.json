@@ -45,7 +45,7 @@
       "body": [
         "These are the minimums this site records, not a complete inventory or a guarantee of current availability. Check current posted attraction rules and the official app for daily conditions. An explicit retirement announcement takes precedence over a surviving legacy ride page; separately reported park confirmation is identified as such.",
         "Galacticoaster requires an adult for riders from 36 inches to under 48 inches. Riders 48 inches or taller meet the unaccompanied height threshold. Check the [park’s ride requirements](https://www.legoland.com/florida/things-to-do/theme-park/rides-attractions/galacticoaster/) and follow staff instructions.",
-        "At SeaWorld San Diego, the [official Ride Accessibility Guide](https://seaworld.com/san-diego/-/media/migrated-media/seaworld-san-diego/files/pdf/access-guide-2024-new.pdf#page=13) specifies a 52-inch minimum and 78-inch maximum for Emperor. Other rider restrictions still apply.",
+        "At SeaWorld San Diego, the [official Ride Accessibility Guide](https://seaworld.com/san-diego/-/media/migrated-media/seaworld-san-diego/files/pdf/access-guide-2024-new.pdf#page=13) specifies a 52-inch minimum and 78-inch maximum for Emperor. The [park FAQ](https://seaworld.com/san-diego/faq/) confirms the other listed minimums and Journey to Atlantis companion requirement. Other rider restrictions still apply.",
         "At Knott’s Berry Farm, [Jaguar!](https://www.sixflags.com/knotts/attractions/jaguar) has a 48-inch minimum, [Xcelerator](https://www.sixflags.com/knotts/attractions/xcelerator-the-ride-) has a 52-inch minimum, and [HangTime](https://www.sixflags.com/knotts/attractions/hangtime) has a 48–77-inch height range.",
         "The Magic Mountain row excludes retired X2 and permanently closed Superman: Escape from Krypton. Gold Rusher requires 48 inches in METROPOLIS; West Coast Racers requires 54 inches in The Underground. These targeted corrections follow the official ride sources supplied with the October 9, 2026 review: https://www.sixflags.com/magicmountain/attractions/gold-rusher and https://www.sixflags.com/magicmountain/attractions/west-coast-racers."
       ],
@@ -60,7 +60,7 @@
           ["Knott's Berry Farm", "—", "GhostRider, Jaguar!, HangTime (77-inch maximum), MonteZOOMa (79-inch maximum)", "Xcelerator", "—"],
           ["Legoland California", "See the Carlsbad height chart", "—", "—", "—"],
           ["Legoland Florida", "—", "Galacticoaster unaccompanied (36-inch minimum with an adult)", "—", "—"],
-          ["SeaWorld San Diego", "—", "—", "Emperor (52-inch minimum, 78-inch maximum)", "Electric Eel"],
+          ["SeaWorld San Diego", "Journey to Atlantis (supervising companion below 48 inches)", "Arctic Rescue, Manta", "Emperor (52-inch minimum, 78-inch maximum)", "Electric Eel"],
           ["SeaWorld San Antonio", "—", "Steel Eel", "—", "The Great White"],
           ["SeaWorld Orlando", "—", "Ice Breaker", "—", "Mako, Kraken, Manta, Pipeline"]
         ]

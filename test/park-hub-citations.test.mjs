@@ -144,7 +144,9 @@ test('the shared Markdown mirror compiler keeps the corrected park-hub labels an
       await writeFile(join(dist, entry.file), html, 'utf8')
       pages.push(entry)
     }
-    assert.deepEqual(data.guideBySlug.get('height-requirements').sections.find(s=>s.id==='by-park').table.columns,['Park','42','48','52','54'])
+    const heightTable=data.guideBySlug.get('height-requirements').sections.find(s=>s.id==='by-park').table
+    assert.deepEqual(heightTable.columns,['Park','42','48','52','54'])
+    assert.deepEqual(heightTable.rows.find(row=>row[0]==='SeaWorld San Diego'),['SeaWorld San Diego','Journey to Atlantis (supervising companion below 48 inches)','Arctic Rescue, Manta','Emperor (52-inch minimum, 78-inch maximum)','Electric Eel'])
     await writeFile(join(root, 'aeo.config.coasterguide.json'), JSON.stringify({ origin, name: 'CoasterReady', pages }), 'utf8')
     await emitAeoMirrors(root, dist, 'coasterguide')
 
