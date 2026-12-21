@@ -51,18 +51,18 @@
       ],
       "table": {
         "title": "Asserted heights (inches)",
-        "columns": ["Park", "42", "48-52", "54"],
+        "columns": ["Park", "42", "48", "52", "54"],
         "rows": [
-          ["Magic Mountain", "Ninja", "Gold Rusher, Goliath, Twisted Colossus", "West Coast Racers, Tatsu, Full Throttle, Viper, Batman, Riddler’s Revenge"],
-          ["Six Flags Over Texas", "Shock Wave", "New Texas Giant, Titan", "Mr. Freeze"],
-          ["Great Adventure", "—", "El Toro, Kingda Ka (closed), Dark Knight, Jersey Devil", "Nitro, Batman, Superman"],
-          ["Great America", "Whizzer", "Goliath, American Eagle", "Raging Bull, Batman, Superman"],
-          ["Knott's Berry Farm", "—", "GhostRider, Jaguar!, HangTime (77-inch maximum), MonteZOOMa (79-inch maximum), Xcelerator (52-inch minimum)", "—"],
-          ["Legoland California", "See the Carlsbad height chart", "—", "—"],
-          ["Legoland Florida", "—", "Galacticoaster unaccompanied (36-inch minimum with an adult)", "—"],
-          ["SeaWorld San Diego", "—", "Emperor (52-inch minimum, 78-inch maximum)", "Electric Eel"],
-          ["SeaWorld San Antonio", "—", "Steel Eel", "The Great White"],
-          ["SeaWorld Orlando", "—", "Ice Breaker", "Mako, Kraken, Manta, Pipeline"]
+          ["Magic Mountain", "Ninja", "Gold Rusher, Goliath, Twisted Colossus", "—", "West Coast Racers, Tatsu, Full Throttle, Viper, Batman, Riddler’s Revenge"],
+          ["Six Flags Over Texas", "Shock Wave", "New Texas Giant, Titan", "—", "Mr. Freeze"],
+          ["Great Adventure", "—", "El Toro, Kingda Ka (closed), Dark Knight, Jersey Devil", "—", "Nitro, Batman, Superman"],
+          ["Great America", "Whizzer", "Goliath, American Eagle", "—", "Raging Bull, Batman, Superman"],
+          ["Knott's Berry Farm", "—", "GhostRider, Jaguar!, HangTime (77-inch maximum), MonteZOOMa (79-inch maximum)", "Xcelerator", "—"],
+          ["Legoland California", "See the Carlsbad height chart", "—", "—", "—"],
+          ["Legoland Florida", "—", "Galacticoaster unaccompanied (36-inch minimum with an adult)", "—", "—"],
+          ["SeaWorld San Diego", "—", "—", "Emperor (52-inch minimum, 78-inch maximum)", "Electric Eel"],
+          ["SeaWorld San Antonio", "—", "Steel Eel", "—", "The Great White"],
+          ["SeaWorld Orlando", "—", "Ice Breaker", "—", "Mako, Kraken, Manta, Pipeline"]
         ]
       }
     },
@@ -112,5 +112,13 @@
     { "q": "Does meeting the listed height mean a rider is cleared?", "a": "No. Unknown heights must be checked, retired rides are unavailable, and minimum height is only one requirement. Any maximum, accompaniment, restraint-fit and other restrictions still apply. Attraction staff have the final decision." }
   ],
   "related": ["line-skip-passes", "first-coaster-trip"],
+  "correction": {
+    "date": "2026-12-21",
+    "note": "Targeted Emperor height correction only; other guide verification dates unchanged",
+    "label": "Emperor rider limits",
+    "text": "SeaWorld San Diego Emperor requires a 52-inch minimum and 78-inch maximum; other restrictions and restraint fit apply.",
+    "sourceLabel": "SeaWorld San Diego official Ride Accessibility Guide",
+    "sourceUrl": "https://seaworld.com/san-diego/-/media/migrated-media/seaworld-san-diego/files/pdf/access-guide-2024-new.pdf#page=13"
+  },
   "lastVerified": "2026-12"
 }

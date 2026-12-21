@@ -82,5 +82,13 @@
     "height-requirements",
     "first-coaster-trip"
   ],
+  "correction": {
+    "date": "2026-12-21",
+    "note": "Targeted Emperor height correction only; other guide verification dates unchanged",
+    "label": "Emperor rider limits",
+    "text": "SeaWorld San Diego Emperor requires a 52-inch minimum and 78-inch maximum; other restrictions and restraint fit apply.",
+    "sourceLabel": "SeaWorld San Diego official Ride Accessibility Guide",
+    "sourceUrl": "https://seaworld.com/san-diego/-/media/migrated-media/seaworld-san-diego/files/pdf/access-guide-2024-new.pdf#page=13"
+  },
   "lastVerified": "2026-10"
 }

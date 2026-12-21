@@ -9,6 +9,7 @@ import { emitAeoMirrors } from '../src/lib/aeo-mirrors.mjs'
 import { heightStatus } from '../src/lib/eligibility.mjs'
 import { heightCheckerPage } from '../src/pages/tools.mjs'
 import { parkHub } from '../src/pages/park.mjs'
+import { guidePage } from '../src/pages/docs.mjs'
 
 const data = await loadData('coasterguide')
 const origin = data.site.brand.origin.replace(/\/+$/, '')
@@ -127,9 +128,32 @@ test('the shared Markdown mirror compiler keeps the corrected park-hub labels an
       await writeFile(join(dist, file), parkHub(park, data).html, 'utf8')
       pages.push({ id: slug, path: park.url, file, title: park.name })
     }
+    const config = JSON.parse(await readFile(new URL('../aeo.config.coasterguide.json', import.meta.url), 'utf8'))
+    for (const slug of ['height-requirements', 'oscars-rocking-eel']) {
+      const guide = data.guideBySlug.get(slug)
+      const entry = config.pages.find(p => p.path === '/guides/' + slug + '/')
+      assert.ok(entry)
+      const html = guidePage(guide, data).html
+      const facts = keyFacts(html)
+      const correction = factFor(facts, 'Emperor rider limits')
+      assert.match(correction.text, /52-inch minimum and 78-inch maximum/)
+      assert.equal(correction.links[0].href, COASTERGUIDE_PARK_FACT_SOURCES['seaworld-san-diego'].rides.emperor.url)
+      assert.match(html, /Last updated: 2026-12-21/)
+      assert.match(html, /"dateModified":"2026-12-21"/)
+      await mkdir(dirname(join(dist, entry.file)), { recursive: true })
+      await writeFile(join(dist, entry.file), html, 'utf8')
+      pages.push(entry)
+    }
+    assert.deepEqual(data.guideBySlug.get('height-requirements').sections.find(s=>s.id==='by-park').table.columns,['Park','42','48','52','54'])
     await writeFile(join(root, 'aeo.config.coasterguide.json'), JSON.stringify({ origin, name: 'CoasterReady', pages }), 'utf8')
     await emitAeoMirrors(root, dist, 'coasterguide')
 
+    for(const slug of ['height-requirements','oscars-rocking-eel']){
+      const mirror=await readFile(join(dist,'guides/'+slug+'.md'),'utf8')
+      assert.match(mirror,/52-inch minimum and 78-inch maximum/)
+      assert.ok(mirror.includes(COASTERGUIDE_PARK_FACT_SOURCES['seaworld-san-diego'].rides.emperor.url))
+      assert.match(mirror,/Last updated: 2026-12-21/)
+    }
     const sd = await readFile(join(dist, 'southern-california/seaworld-san-diego.md'), 'utf8')
     assert.match(sd, /- Tracked attractions: .*CoasterReady catalog coverage.*\(https:\/\/coasterready\.com\/southern-california\/seaworld-san-diego\/rides\/\)/)
     assert.match(sd, /- Height requirements: .*SeaWorld San Diego FAQ: ride height requirements\s*;\s*SeaWorld San Diego Emperor Ride Accessibility Guide.*\(https:\/\/seaworld\.com\/san-diego\/faq\/\)/)
