@@ -89,8 +89,8 @@ export const COASTERGUIDE_PARK_FACT_SOURCES = {
       { label: 'SeaWorld San Diego FAQ: ride height requirements', url: 'https://seaworld.com/san-diego/faq/' },
     ],
     rides: {
-      // The FAQ height list does not include Emperor, so its own ride page is cited too.
-      emperor: { label: 'SeaWorld San Diego Emperor ride page', url: 'https://seaworld.com/san-diego/rides/emperor/' },
+      // Emperor minimum and maximum are both explicit in the official Ride Accessibility Guide.
+      emperor: { label: 'SeaWorld San Diego Emperor Ride Accessibility Guide', url: 'https://seaworld.com/san-diego/-/media/migrated-media/seaworld-san-diego/files/pdf/access-guide-2024-new.pdf#page=13' },
     },
   },
   'knotts-berry-farm': {
@@ -140,14 +140,14 @@ const factSources = (fact) => (fact.sources && fact.sources.length
   : [{ label: fact.sourceLabel, url: fact.sourceUrl }])
 
 /** Shared CITABLE <article> wrapper placed inside <main> as the primary machine-readable brief. */
-export function citableArticle ({ id, kicker, heading, changelog, bluf, keyFacts, sections = [], pagefindIgnore = true }) {
+export function citableArticle ({ id, kicker, heading, changelog, bluf, keyFacts, sections = [], pagefindIgnore = true, lastUpdated = AEO_LAST_UPDATED }) {
   return html`
     <article id="${id}" class="band band--tint aeo-brief"${pagefindIgnore ? raw(' data-pagefind-ignore') : raw('')}>
       <div class="shell">
         <header class="aeo-brief__header">
           <p class="aeo-brief__meta">
             ${kicker ? html`<span class="aeo-brief__kicker">${kicker}</span> · ` : ''}
-            <time datetime="${AEO_LAST_UPDATED}">Last updated: ${AEO_LAST_UPDATED}</time>${changelog ? html` · ${changelog}` : ''}
+            <time datetime="${lastUpdated}">Last updated: ${lastUpdated}</time>${changelog ? html` · ${changelog}` : ''}
           </p>
           ${heading ? html`<h2 class="aeo-brief__title">${heading}</h2>` : ''}
           <p class="aeo-bluf">${inline(bluf)}</p>
@@ -865,6 +865,8 @@ export function guidePageAeoBlock (guide, data) {
         { label: 'Independence', text: data.site.legal.shortDisclaimer, sourceLabel: s2.label, sourceUrl: s2.url },
       ]
 
+  if (guide.correction) keyFacts[0] = { label: guide.correction.label, text: guide.correction.text, sourceLabel: guide.correction.sourceLabel, sourceUrl: guide.correction.sourceUrl }
+
   const leadBase = (guide.intro && guide.intro[0]) ? guide.intro[0] : guide.summary
   const leadWords = leadBase.trim().split(/\s+/).length
   const lead = leadWords >= 40 && leadWords <= 145
@@ -938,7 +940,8 @@ export function guidePageAeoBlock (guide, data) {
     id: `guide-${guide.slug}`,
     kicker: `Guide summary · Verified ${guide.lastVerified || '2026-07'}`,
     heading: `${guide.h1 || guide.title} — quick brief`,
-    changelog: `Guide primary-source check: ${guide.lastVerified || '2026-07'}`,
+    changelog: guide.correction ? guide.correction.note : `Guide primary-source check: ${guide.lastVerified || '2026-07'}`,
+    lastUpdated: guide.correction?.date || AEO_LAST_UPDATED,
     bluf: `${guide.summary} Published independently by ${data.site.brand.name} for ${t.parkCount} US parks with primary-source verification (${guide.lastVerified || '2026-07'}) and zero pay-to-rank sponsorship.`,
     keyFacts,
     sections: extraSections,

@@ -6,8 +6,10 @@ import test from 'node:test'
 import { loadData } from '../src/lib/data.mjs'
 import { COASTERGUIDE_PARK_FACT_SOURCES } from '../src/lib/aeo.mjs'
 import { emitAeoMirrors } from '../src/lib/aeo-mirrors.mjs'
+import { heightStatus } from '../src/lib/eligibility.mjs'
 import { heightCheckerPage } from '../src/pages/tools.mjs'
 import { parkHub } from '../src/pages/park.mjs'
+import { guidePage } from '../src/pages/docs.mjs'
 
 const data = await loadData('coasterguide')
 const origin = data.site.brand.origin.replace(/\/+$/, '')
@@ -36,13 +38,13 @@ function assertCoverageAndGuidance (park, facts) {
   assert.deepEqual(factFor(facts, 'Typical visit length').links, [{ href: `${base}/first-timer-guide/`, label: 'CoasterReady guidance' }])
 }
 
-test('SeaWorld San Diego hub cites its own FAQ and ride page for ride rules, never SeaWorld Orlando', () => {
+test('SeaWorld San Diego hub cites its own FAQ and accessibility guide for ride rules, never SeaWorld Orlando', () => {
   const park = data.parkBySlug.get('seaworld-san-diego')
   const html = parkHub(park, data).html
   const facts = keyFacts(html)
   assert.deepEqual(factFor(facts, 'Height requirements').links.map(l => l.href), [
     'https://seaworld.com/san-diego/faq/',
-    'https://seaworld.com/san-diego/rides/emperor/',
+    'https://seaworld.com/san-diego/-/media/migrated-media/seaworld-san-diego/files/pdf/access-guide-2024-new.pdf#page=13',
   ])
   assertCoverageAndGuidance(park, facts)
   for (const fact of facts) {
@@ -84,7 +86,7 @@ test('every CoasterReady park hub cites only its own park’s official pages or 
   }
 })
 
-test('citation fix leaves the two parks’ individual rider rules unchanged', () => {
+test('SeaWorld Emperor uses operator-verified limits and other park rider rules remain unchanged', () => {
   const payload = JSON.parse(heightCheckerPage(data).html.match(/id="height-data">([\s\S]+?)<\/script>/)[1])
   const rules = slug => {
     const park = data.parkBySlug.get(slug)
@@ -93,13 +95,25 @@ test('citation fix leaves the two parks’ individual rider rules unchanged', ()
     return { recorded: rides.filter(r => r.h != null).map(r => [r.n, r.h, r.max ?? null]).sort(), unverified }
   }
   assert.deepEqual(rules('seaworld-san-diego'), {
-    recorded: [['Arctic Rescue', 48, null], ['Electric Eel', 54, null], ['Emperor', 54, null], ['Journey to Atlantis', 42, null], ['Manta', 48, null]].sort(),
+    recorded: [['Arctic Rescue', 48, null], ['Electric Eel', 54, null], ['Emperor', 52, 78], ['Journey to Atlantis', 42, null], ['Manta', 48, null]].sort(),
     unverified: ['Tidal Twister'],
   })
   assert.deepEqual(rules('knotts-berry-farm'), {
     recorded: [['GhostRider', 48, null], ['HangTime', 48, 77], ['Jaguar!', 48, null], ['MonteZOOMa: The Forbidden Fortress', 48, 79], ['Xcelerator The Ride', 52, null]].sort(),
     unverified: ['Calico Mine Ride', 'Calico River Rapids', 'Pony Express', 'Sierra Sidewinder', 'Silver Bullet', 'Sol Spin'],
   })
+})
+
+test('Emperor height checker rejects below 52 and above 78; height match is not clearance', () => {
+  const payload = JSON.parse(heightCheckerPage(data).html.match(/id="height-data">([\s\S]+?)<\/script>/)[1])
+  const park = data.parkBySlug.get('seaworld-san-diego')
+  const ride = payload.parks.find(p => p.url === park.url).rides.find(r => r.n === 'Emperor')
+  assert.equal(ride.h, 52)
+  assert.equal(ride.max, 78)
+  assert.equal(heightStatus(51.99, ride), 'near')
+  assert.equal(heightStatus(52, ride), 'review')
+  assert.equal(heightStatus(78, ride), 'review')
+  assert.equal(heightStatus(78.01, ride), 'over')
 })
 
 test('the shared Markdown mirror compiler keeps the corrected park-hub labels and sources', async () => {
@@ -114,12 +128,37 @@ test('the shared Markdown mirror compiler keeps the corrected park-hub labels an
       await writeFile(join(dist, file), parkHub(park, data).html, 'utf8')
       pages.push({ id: slug, path: park.url, file, title: park.name })
     }
+    const config = JSON.parse(await readFile(new URL('../aeo.config.coasterguide.json', import.meta.url), 'utf8'))
+    for (const slug of ['height-requirements', 'oscars-rocking-eel']) {
+      const guide = data.guideBySlug.get(slug)
+      const entry = config.pages.find(p => p.path === '/guides/' + slug + '/')
+      assert.ok(entry)
+      const html = guidePage(guide, data).html
+      const facts = keyFacts(html)
+      const correction = factFor(facts, 'Emperor rider limits')
+      assert.match(correction.text, /52-inch minimum and 78-inch maximum/)
+      assert.equal(correction.links[0].href, COASTERGUIDE_PARK_FACT_SOURCES['seaworld-san-diego'].rides.emperor.url)
+      assert.match(html, /Last updated: 2026-12-21/)
+      assert.match(html, /"dateModified":"2026-12-21"/)
+      await mkdir(dirname(join(dist, entry.file)), { recursive: true })
+      await writeFile(join(dist, entry.file), html, 'utf8')
+      pages.push(entry)
+    }
+    const heightTable=data.guideBySlug.get('height-requirements').sections.find(s=>s.id==='by-park').table
+    assert.deepEqual(heightTable.columns,['Park','42','48','52','54'])
+    assert.deepEqual(heightTable.rows.find(row=>row[0]==='SeaWorld San Diego'),['SeaWorld San Diego','Journey to Atlantis (supervising companion below 48 inches)','Arctic Rescue, Manta','Emperor (52-inch minimum, 78-inch maximum)','Electric Eel'])
     await writeFile(join(root, 'aeo.config.coasterguide.json'), JSON.stringify({ origin, name: 'CoasterReady', pages }), 'utf8')
     await emitAeoMirrors(root, dist, 'coasterguide')
 
+    for(const slug of ['height-requirements','oscars-rocking-eel']){
+      const mirror=await readFile(join(dist,'guides/'+slug+'.md'),'utf8')
+      assert.match(mirror,/52-inch minimum and 78-inch maximum/)
+      assert.ok(mirror.includes(COASTERGUIDE_PARK_FACT_SOURCES['seaworld-san-diego'].rides.emperor.url))
+      assert.match(mirror,/Last updated: 2026-12-21/)
+    }
     const sd = await readFile(join(dist, 'southern-california/seaworld-san-diego.md'), 'utf8')
     assert.match(sd, /- Tracked attractions: .*CoasterReady catalog coverage.*\(https:\/\/coasterready\.com\/southern-california\/seaworld-san-diego\/rides\/\)/)
-    assert.match(sd, /- Height requirements: .*SeaWorld San Diego FAQ: ride height requirements\s*;\s*SeaWorld San Diego Emperor ride page.*\(https:\/\/seaworld\.com\/san-diego\/faq\/\)/)
+    assert.match(sd, /- Height requirements: .*SeaWorld San Diego FAQ: ride height requirements\s*;\s*SeaWorld San Diego Emperor Ride Accessibility Guide.*\(https:\/\/seaworld\.com\/san-diego\/faq\/\)/)
     assert.match(sd, /- Typical visit length: .*CoasterReady guidance/)
     assert.doesNotMatch(sd, /seaworld\.com\/orlando|magicmountain/)
 

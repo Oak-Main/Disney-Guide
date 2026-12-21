@@ -16,7 +16,7 @@
     "54 inches is the top tier at nearly every park here — the B&M giants, the big inverts, the flyers.",
     "42 inches covers the family tier: Ninja at Magic Mountain, Shock Wave at Over Texas, and Whizzer at Great America.",
     "Florida’s Galacticoaster has a 36-inch minimum with an adult and a 48-inch threshold for riding unaccompanied.",
-    "SeaWorld's split is sharp: 48 for Ice Breaker and Steel Eel, 54 for the big B&Ms.",
+    "SeaWorld examples: 48 for Ice Breaker and Steel Eel, 52 to 78 for Emperor, and 54 for Electric Eel.",
     "A height marked not stated or unverified is unknown, not Any height; check the park’s current restrictions."
   ],
   "sections": [
@@ -25,7 +25,7 @@
       "heading": "The ladder, explained",
       "body": [
         "Coaster parks run a taller ladder than the Disney parks, and the difference concentrates at the top: 51, 52 and 54-inch minimums barely exist at Disney properties and are standard equipment here. A family whose tallest child is 47 inches has a genuinely different park day than one with a 49-inch child, and knowing which side of 48 you stand on is the single most useful number in this guide.",
-        "The 54-inch tier is where the biggest forces live: the B&M hypercoasters (Nitro, Raging Bull, Mako), the big inverts (Batman at three parks, Silver Bullet's tier, the Great White), the flying coasters (Tatsu, Manta, Superman) and the most violent launches (Mr. Freeze, Electric Eel), plus Full Throttle and West Coast Racers at Magic Mountain. The 48-inch tier holds the hybrids and the hypers built with more forgiving restraint systems (El Toro, Twisted Colossus, Goliath at two parks, the New Texas Giant, HangTime, GhostRider, Jaguar!). Xcelerator has a 52-inch minimum.",
+        "The 54-inch tier is where the biggest forces live: the B&M hypercoasters (Nitro, Raging Bull, Mako), the big inverts (Batman at three parks, Silver Bullet's tier, the Great White), the flying coasters (Tatsu, Manta, Superman) and the most violent launches (Mr. Freeze, Electric Eel), plus Full Throttle and West Coast Racers at Magic Mountain. The 48-inch tier holds the hybrids and the hypers built with more forgiving restraint systems (El Toro, Twisted Colossus, Goliath at two parks, the New Texas Giant, HangTime, GhostRider, Jaguar!). Xcelerator and Emperor have 52-inch minimums; Emperor also has a 78-inch maximum.",
         "The counterintuitive result worth memorizing: intensity and height minimum are different instruments. Goliath at Magic Mountain drops 255 feet at a 48-inch bar; Batman's compact invert at the same park demands 54. Judge your rider's tolerance separately from the stick."
       ],
       "table": {
@@ -34,6 +34,7 @@
         "rows": [
           ["42 in", "Family coasters, classic loopers", "Ninja, Shock Wave, Whizzer"],
           ["48 in", "Hybrids, hypers, most launch coasters", "El Toro, Twisted Colossus, Gold Rusher, HangTime, Ice Breaker"],
+          ["52 in", "Some large coasters", "Xcelerator, Emperor (78-inch maximum)"],
           ["54 in", "B&M giants, inverts, flyers, big launches", "Nitro, Raging Bull, Mako, Tatsu, Full Throttle, West Coast Racers, Batman, Mr. Freeze, Electric Eel"]
         ]
       }
@@ -44,23 +45,24 @@
       "body": [
         "These are the minimums this site records, not a complete inventory or a guarantee of current availability. Check current posted attraction rules and the official app for daily conditions. An explicit retirement announcement takes precedence over a surviving legacy ride page; separately reported park confirmation is identified as such.",
         "Galacticoaster requires an adult for riders from 36 inches to under 48 inches. Riders 48 inches or taller meet the unaccompanied height threshold. Check the [park’s ride requirements](https://www.legoland.com/florida/things-to-do/theme-park/rides-attractions/galacticoaster/) and follow staff instructions.",
+        "At SeaWorld San Diego, the [official Ride Accessibility Guide](https://seaworld.com/san-diego/-/media/migrated-media/seaworld-san-diego/files/pdf/access-guide-2024-new.pdf#page=13) specifies a 52-inch minimum and 78-inch maximum for Emperor. The [park FAQ](https://seaworld.com/san-diego/faq/) confirms the other listed minimums and Journey to Atlantis companion requirement. Other rider restrictions still apply.",
         "At Knott’s Berry Farm, [Jaguar!](https://www.sixflags.com/knotts/attractions/jaguar) has a 48-inch minimum, [Xcelerator](https://www.sixflags.com/knotts/attractions/xcelerator-the-ride-) has a 52-inch minimum, and [HangTime](https://www.sixflags.com/knotts/attractions/hangtime) has a 48–77-inch height range.",
         "The Magic Mountain row excludes retired X2 and permanently closed Superman: Escape from Krypton. Gold Rusher requires 48 inches in METROPOLIS; West Coast Racers requires 54 inches in The Underground. These targeted corrections follow the official ride sources supplied with the October 9, 2026 review: https://www.sixflags.com/magicmountain/attractions/gold-rusher and https://www.sixflags.com/magicmountain/attractions/west-coast-racers."
       ],
       "table": {
         "title": "Asserted heights (inches)",
-        "columns": ["Park", "42", "48", "54"],
+        "columns": ["Park", "42", "48", "52", "54"],
         "rows": [
-          ["Magic Mountain", "Ninja", "Gold Rusher, Goliath, Twisted Colossus", "West Coast Racers, Tatsu, Full Throttle, Viper, Batman, Riddler’s Revenge"],
-          ["Six Flags Over Texas", "Shock Wave", "New Texas Giant, Titan", "Mr. Freeze"],
-          ["Great Adventure", "—", "El Toro, Kingda Ka (closed), Dark Knight, Jersey Devil", "Nitro, Batman, Superman"],
-          ["Great America", "Whizzer", "Goliath, American Eagle", "Raging Bull, Batman, Superman"],
-          ["Knott's Berry Farm", "—", "GhostRider, Jaguar!, HangTime (77-inch maximum), MonteZOOMa (79-inch maximum)", "—"],
-          ["Legoland California", "See the Carlsbad height chart", "—", "—"],
-          ["Legoland Florida", "—", "Galacticoaster unaccompanied (36-inch minimum with an adult)", "—"],
-          ["SeaWorld San Diego", "—", "—", "Emperor, Electric Eel"],
-          ["SeaWorld San Antonio", "—", "Steel Eel", "The Great White"],
-          ["SeaWorld Orlando", "—", "Ice Breaker", "Mako, Kraken, Manta, Pipeline"]
+          ["Magic Mountain", "Ninja", "Gold Rusher, Goliath, Twisted Colossus", "—", "West Coast Racers, Tatsu, Full Throttle, Viper, Batman, Riddler’s Revenge"],
+          ["Six Flags Over Texas", "Shock Wave", "New Texas Giant, Titan", "—", "Mr. Freeze"],
+          ["Great Adventure", "—", "El Toro, Kingda Ka (closed), Dark Knight, Jersey Devil", "—", "Nitro, Batman, Superman"],
+          ["Great America", "Whizzer", "Goliath, American Eagle", "—", "Raging Bull, Batman, Superman"],
+          ["Knott's Berry Farm", "—", "GhostRider, Jaguar!, HangTime (77-inch maximum), MonteZOOMa (79-inch maximum)", "Xcelerator", "—"],
+          ["Legoland California", "See the Carlsbad height chart", "—", "—", "—"],
+          ["Legoland Florida", "—", "Galacticoaster unaccompanied (36-inch minimum with an adult)", "—", "—"],
+          ["SeaWorld San Diego", "Journey to Atlantis (supervising companion below 48 inches)", "Arctic Rescue, Manta", "Emperor (52-inch minimum, 78-inch maximum)", "Electric Eel"],
+          ["SeaWorld San Antonio", "—", "Steel Eel", "—", "The Great White"],
+          ["SeaWorld Orlando", "—", "Ice Breaker", "—", "Mako, Kraken, Manta, Pipeline"]
         ]
       }
     },
@@ -110,5 +112,13 @@
     { "q": "Does meeting the listed height mean a rider is cleared?", "a": "No. Unknown heights must be checked, retired rides are unavailable, and minimum height is only one requirement. Any maximum, accompaniment, restraint-fit and other restrictions still apply. Attraction staff have the final decision." }
   ],
   "related": ["line-skip-passes", "first-coaster-trip"],
+  "correction": {
+    "date": "2026-12-21",
+    "note": "Targeted Emperor height correction only; other guide verification dates unchanged",
+    "label": "Emperor rider limits",
+    "text": "SeaWorld San Diego Emperor requires a 52-inch minimum and 78-inch maximum; other restrictions and restraint fit apply.",
+    "sourceLabel": "SeaWorld San Diego official Ride Accessibility Guide",
+    "sourceUrl": "https://seaworld.com/san-diego/-/media/migrated-media/seaworld-san-diego/files/pdf/access-guide-2024-new.pdf#page=13"
+  },
   "lastVerified": "2026-12"
 }

@@ -85,7 +85,13 @@ test('Height Checker SubmitEvent.agentInvoked returns deterministic JSON matchin
       '[data-height-unknown]': unknownEl,
       '[data-height-results]': results,
     }
-    const stubNode = () => ({ style: {}, setAttribute () {}, append () {} })
+    const renderedChips = []
+    const stubNode = (tag) => ({
+      style: {}, attrs: {},
+      setAttribute (name, value) { this.attrs[name] = value ?? '' },
+      append () {},
+      set textContent (value) { this.text = value; if (tag === 'li' && /^Emperor(?:$| )/.test(value)) renderedChips.push(this) },
+    })
     const document = {
       readyState: 'complete',
       getElementById (id) { return id === 'height-data' ? { textContent: JSON.stringify(payload) } : null },
@@ -117,6 +123,21 @@ test('Height Checker SubmitEvent.agentInvoked returns deterministic JSON matchin
     assert.equal(String(json.summary.needsRuleChecking), unknownEl.textContent)
     if (operator === 'coasterguide') {
       assert.ok(json.summary.needsRuleChecking >= 32, 'CoasterReady must preserve all 32 unverified ride heights')
+      for(const [height,blocked] of [[51.99,true],[52,false],[78,false],[78.01,true]]){
+        renderedChips.length = 0
+        slider.value = String(height)
+        formListeners.submit({agentInvoked:true,preventDefault(){},respondWith(p){responded=p}})
+        const boundary=await responded
+        const sd=boundary.parks.find(p=>p.park==='SeaWorld San Diego')
+        assert.equal(boundary.riderHeightInches,height)
+        assert.equal(String(boundary.summary.outsideHeightLimits),cantEl.textContent)
+        assert.equal(String(boundary.summary.needsRuleChecking),unknownEl.textContent)
+        const chip=renderedChips.find(chip=>Object.hasOwn(chip.attrs,blocked?'data-blocked':'data-unverified'))
+        assert.ok(chip,'visible Emperor classification at '+height)
+        assert.equal(sd.blockedRides.some(r=>r.name==='Emperor'),blocked)
+        assert.equal(sd.needsCheckingRides.some(r=>r.name==='Emperor'),!blocked)
+        if(height>78)assert.match(chip.text,/exceeds 78 in maximum/)
+      }
     }
   }
 })
