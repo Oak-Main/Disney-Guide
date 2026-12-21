@@ -90,9 +90,10 @@ export const HEIGHTS = {
   'legoland-california': {},
   'legoland-florida': { galacticoaster: 36 },
 
-  /* San Diego, California. */
+  /* San Diego, California. Emperor corrected 2026-12-21 from the official Ride Accessibility Guide:
+     https://seaworld.com/san-diego/-/media/migrated-media/seaworld-san-diego/files/pdf/access-guide-2024-new.pdf#page=13 */
   'seaworld-san-diego': {
-    emperor: 54,
+    emperor: 52,
     'electric eel': 54,
   },
 

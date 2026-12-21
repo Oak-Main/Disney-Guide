@@ -89,8 +89,8 @@ export const COASTERGUIDE_PARK_FACT_SOURCES = {
       { label: 'SeaWorld San Diego FAQ: ride height requirements', url: 'https://seaworld.com/san-diego/faq/' },
     ],
     rides: {
-      // The FAQ height list does not include Emperor, so its own ride page is cited too.
-      emperor: { label: 'SeaWorld San Diego Emperor ride page', url: 'https://seaworld.com/san-diego/rides/emperor/' },
+      // Emperor minimum and maximum are both explicit in the official Ride Accessibility Guide.
+      emperor: { label: 'SeaWorld San Diego Emperor Ride Accessibility Guide', url: 'https://seaworld.com/san-diego/-/media/migrated-media/seaworld-san-diego/files/pdf/access-guide-2024-new.pdf#page=13' },
     },
   },
   'knotts-berry-farm': {
