@@ -6,6 +6,7 @@ import { loadSeasonal } from '../src/lib/seasonal-data.mjs'
 import { touristAttraction } from '../src/lib/schema.mjs'
 import { presentClosureItem } from '../src/lib/closure-window.mjs'
 import { attractionPage, heightsPage } from '../src/pages/park.mjs'
+import { closuresPage } from '../src/seasonal/reference.mjs'
 import { statusParkPage } from '../src/seasonal/status.mjs'
 import { reasonsToBump, withBuildDate } from '../scripts/bump-build-date.mjs'
 
@@ -75,6 +76,13 @@ test('Haunted Mansion moves through its January closure on the status board', as
   assert.match(await on('2027-01-10'), />Scheduled January 11–21, 2027</)
   assert.match(await on('2027-01-21'), />Closed January 11–21, 2027</)
   assert.match(await on('2027-01-22'), />No closure listed</)
+})
+
+test('the closures pages print their planning sections', async () => {
+  const seasonal = await loadSeasonal('disney', await loadData('disney'))
+  for (const [resort, text] of [['disneyland', 'Monsters, Inc. is still open'], ['walt-disney-world', 'Transport and water parks']]) {
+    assert.ok(closuresPage(seasonal.closuresByResort.get(resort), seasonal).html.includes(text), resort)
+  }
 })
 
 test('the build date moves only on days that change a page', () => {
