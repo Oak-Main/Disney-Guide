@@ -36,6 +36,7 @@ let SEASONAL_REFERENCES = {}
 let PARK_SLUGS = []
 let PLAUSIBLE_HEIGHTS = []
 let DUAL_HEIGHTS = {}
+let NO_MINIMUM = {}
 let QUEUE_ASSIGNMENT = {}
 let VIRTUAL_QUEUE_ALLOWED = []
 let QUEUE_CLAIMS = {}
@@ -66,6 +67,7 @@ async function loadReference (operatorSlug) {
   SEASONAL_REFERENCES = ref.SEASONAL_REFERENCES || {}
   PLAUSIBLE_HEIGHTS = ref.PLAUSIBLE_HEIGHTS || []
   DUAL_HEIGHTS = ref.DUAL_HEIGHTS || {}
+  NO_MINIMUM = ref.NO_MINIMUM || {}
   QUEUE_ASSIGNMENT = ref.QUEUE_ASSIGNMENT || {}
   VIRTUAL_QUEUE_ALLOWED = ref.VIRTUAL_QUEUE_ALLOWED || []
   QUEUE_CLAIMS = ref.QUEUE_CLAIMS || {}
@@ -97,7 +99,7 @@ function conflictFor (park, name, field, reference, dataset) {
 }
 
 /* ------------------------------------------------------------------ *
- * The reference tables. Verified July 2026. Edit deliberately.
+ * The reference tables. Each one states when it was verified. Edit deliberately.
  * ------------------------------------------------------------------ */
 
 
@@ -195,7 +197,8 @@ async function checkPark (slug) {
    * to 51, 52 and 54. A shared list would either miss real typos here or cry wolf there.
    */
   for (const a of attractions) {
-    if (a.heightIn == null || !PLAUSIBLE_HEIGHTS.length) continue
+    // Zero is a verified "any height", so the typo detector has nothing to say about it.
+    if (a.heightIn == null || a.heightIn === 0 || !PLAUSIBLE_HEIGHTS.length) continue
     const known = Object.keys(HEIGHTS[slug] || {}).some((needle) => matches(a.name, needle))
     if (!known && !PLAUSIBLE_HEIGHTS.includes(a.heightIn)) {
       note(slug, `"${a.name}" has an unusual height of ${a.heightIn}in — verify it`)
@@ -203,6 +206,14 @@ async function checkPark (slug) {
   }
 
   /* Closures and reopenings */
+  for (const needle of NO_MINIMUM[slug] || []) {
+    const hits = attractions.filter((a) => matches(a.name, needle))
+    if (!hits.length) fail(slug, `no attraction matching "${needle}", which should be recorded with no minimum height`)
+    for (const a of hits) {
+      if (a.heightIn !== 0) fail(slug, `"${a.name}" is ${a.heightIn == null ? 'missing a height' : `recorded at ${a.heightIn}in`} but the park lists it as any height (heightIn: 0)`)
+    }
+  }
+
   for (const needle of MUST_BE_CLOSED[slug] || []) {
     const found = attractions.filter((a) => matches(a.name, needle))
     if (!found.length) { note(slug, `no entry matching "${needle}" — it closed in 2025/26 and is worth listing`); continue }
@@ -484,4 +495,4 @@ if (problems.length) {
   process.exit(1)
 }
 
-console.log(`\n  Facts check out against the July 2026 reference tables for ${targets.length} operator${targets.length === 1 ? '' : 's'}${notes.length ? ` (${notes.length} note${notes.length === 1 ? '' : 's'})` : ''}.\n`)
+console.log(`\n  Facts check out against the reference tables for ${targets.length} operator${targets.length === 1 ? '' : 's'}${notes.length ? ` (${notes.length} note${notes.length === 1 ? '' : 's'})` : ''}.\n`)

@@ -461,6 +461,8 @@ export function closureTable (items, { caption } = {}) {
   }
   return dataTable({
     caption,
+    // Stacked on phones: side by side, the status and its dates fall outside the screen.
+    className: 'data-table--stack',
     columns: [{ label: 'Attraction' }, { label: 'Park' }, { label: 'Status' }, { label: 'Expected back' }, { label: 'Notes' }],
     rowAttrs: arr.map(i => i.until ? { 'data-season-until': i.until, 'data-season-time-zone': i.timeZone } : {}),
     rows: arr.map((i) => [

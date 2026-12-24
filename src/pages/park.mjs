@@ -249,8 +249,9 @@ export function ridesPage (park, data) {
         ] : []),
         { label: 'Height unverified', value: String(park.noHeightAttractions.length) },
         { label: 'Verified minimums', value: String(park.heightAttractions.length) },
+        park.anyHeightAttractions.length ? { label: 'Any height', value: String(park.anyHeightAttractions.length) } : null,
         { label: coverageMode(data) ? 'Areas covered' : 'Lands', value: String(counts.areasCovered) },
-      ],
+      ].filter(Boolean),
     })}
 
     ${C.section({
@@ -483,7 +484,7 @@ export function attractionPage (attraction, data) {
               attraction.typicalWait ? { label: 'Typical wait', value: attraction.typicalWait } : null,
               { label: data.queue.name, value: attraction.queueLabel },
             ].filter(Boolean), { title: 'Timing', columns: 1 }) : ''}
-            ${current && isKnownHeight(attraction.heightIn) ? C.callout({
+            ${current && attraction.heightIn > 0 ? C.callout({
               type: 'tip',
               title: `Check the ${attraction.heightIn}-inch minimum and other rules`,
               body: `Our [height checker](${urls.heightChecker()}) screens recorded minimums and other verified conditions. Meeting a minimum does not grant permission to ride: maximum height, accompaniment, restraint fit and other restrictions apply separately. Attraction staff make the final eligibility determination.`,
@@ -525,7 +526,7 @@ export function attractionPage (attraction, data) {
         title: `${attraction.name} (${park.shortLabel})`,
         titleTail: current ? attraction.titleTail ?? (attraction.heightIn ? ': height & scares' : ': is it scary?') : ': not currently operating',
         titleMax: 60,
-        description: C.truncate(`${!current ? 'Not currently operating; preserved for reference. ' : answerLead}${attraction.summary} ${current ? isKnownHeight(attraction.heightIn) ? `Minimum height ${attraction.heightIn} inches at ${park.name}.` : `Height requirement unverified at ${park.name}.` : ''}`, 155),
+        description: C.truncate(`${!current ? 'Not currently operating; preserved for reference. ' : answerLead}${attraction.summary} ${current ? attraction.heightIn === 0 ? `No minimum height at ${park.name}.` : isKnownHeight(attraction.heightIn) ? `Minimum height ${attraction.heightIn} inches at ${park.name}.` : `Height requirement unverified at ${park.name}.` : ''}`, 155),
         trail,
         modified: `${attraction.lastVerified || '2026-07'}-01`,
         ogType: 'article',
@@ -642,19 +643,23 @@ export function heightsPage (park, data) {
   const trail = crumbs(park, { label: 'Height requirements', href: urls.heights(park) })
   const thresholds = [...new Set(park.heightAttractions.map(heightBandMinimum))].sort((a, b) => a - b)
 
+  const anyHeight = park.anyHeightAttractions
+  const anyHeightLede = anyHeight.length ? `${anyHeight.length} are listed by the park as open to any height. ` : ''
+
   const hasMeasuredCompanion = park.heightAttractions.some((a) => a.companionMinimum)
   const body = html`
     ${C.breadcrumbs(trail)}
     ${C.hero({
       eyebrow: park.name,
       title: `${park.name} height requirements`,
-      lede: `${park.heightAttractions.length} attractions have a verified numerical minimum here. ${park.noHeightAttractions.length} have no verified figure recorded; check those with the park before promising a rider.`,
+      lede: `${park.heightAttractions.length} attractions have a verified numerical minimum here. ${anyHeightLede}${park.noHeightAttractions.length} have no verified figure recorded; check those with the park before promising a rider.`,
       tone: 'compact',
       meta: [
         { label: 'Shortest requirement', value: thresholds.length ? f.height(thresholds[0]) : '—' },
         { label: 'Tallest requirement', value: thresholds.length ? f.height(thresholds[thresholds.length - 1]) : '—' },
+        anyHeight.length ? { label: 'Any height', value: `${anyHeight.length} attractions` } : null,
         { label: 'Height unverified', value: `${park.noHeightAttractions.length} attractions` },
-      ],
+      ].filter(Boolean),
       actions: [{ href: urls.heightChecker(), label: 'Open the height checker', primary: true }],
     })}
 
@@ -701,7 +706,7 @@ export function heightsPage (park, data) {
           return html`
             <div class="doc-section" id="height-${threshold}">
               <h2>At ${threshold} inches (${Math.round(threshold * 2.54)}cm)</h2>
-              <p>A child who measures ${threshold} inches meets <strong>${unlocked.length}</strong> of the ${park.heightAttractions.length} verified numerical minimums at ${park.name}. Another ${park.noHeightAttractions.length} attractions have no verified height figure here; check them with the park.</p>
+              <p>A child who measures ${threshold} inches meets <strong>${unlocked.length}</strong> of the ${park.heightAttractions.length} verified numerical minimums at ${park.name}.${anyHeight.length ? ` The ${anyHeight.length} any-height attractions listed below are open at this height too.` : ''} Another ${park.noHeightAttractions.length} attractions have no verified height figure here; check them with the park.</p>
               <p><strong>Minimum first met at this height:</strong> ${f.list(justUnlocked.map((a) => a.name))}.</p>
               ${blocked.length
                 ? html`<p><strong>Still too short for:</strong> ${f.list(blocked.map((a) => `${a.name} (${heightBandMinimum(a)}")`))}.</p>`
@@ -711,6 +716,23 @@ export function heightsPage (park, data) {
         })}
       `,
     })}
+
+    ${anyHeight.length ? C.section({
+      title: 'Attractions open to any height',
+      kicker: `${anyHeight.length} of them`,
+      intro: 'The park’s own pages list these as any height. Age, accompaniment, transfer and restraint rules can still apply; attraction staff decide.',
+      children: C.dataTable({
+        sortable: true,
+        className: 'data-table--stack',
+        columns: ['Attraction', 'Land', 'Type', { label: 'Scare factor', align: 'center', sort: 'number' }],
+        rows: anyHeight.map((a) => [
+          a.hasPage ? html`<a href="${a.url}">${a.name}</a>` : a.name,
+          a.landInfo ? a.landInfo.name : '—',
+          f.attractionType(a.type),
+          html`<span data-value="${a.scary && a.scary.score ? a.scary.score : 0}">${a.scary && a.scary.score ? `${a.scary.score}/5` : '—'}</span>`,
+        ]),
+      }),
+    }) : ''}
 
     ${C.section({
       title: `Attractions with no verified height figure`,

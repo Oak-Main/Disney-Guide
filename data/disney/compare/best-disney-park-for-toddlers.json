@@ -33,10 +33,10 @@
       "winner": "disneyland-park",
       "cells": {
         "disneyland-park": "About 24 — the deepest roster in America, including a dozen classic dark rides.",
-        "magic-kingdom": "About 18, plus five air-conditioned sit-down shows.",
+        "magic-kingdom": "About 18, plus four air-conditioned sit-down shows.",
         "epcot": "About seven rides, plus aquariums, Turtle Talk, and the Kidcot stations.",
-        "animal-kingdom": "Four rides, but the animal trails and The Boneyard playground do a lot of work.",
-        "california-adventure": "Five rides, plus Mater's Junkyard Jamboree and Luigi's Rollickin' Roadsters at 32 inches.",
+        "animal-kingdom": "Three rides, but the animal trails and Bluey's Wild World do a lot of work.",
+        "california-adventure": "Eight rides, plus Mater's Junkyard Jamboree and Luigi's Rollickin' Roadsters at 32 inches.",
         "hollywood-studios": "Two: Toy Story Midway Mania and Mickey & Minnie's Runaway Railway. Alien Swirling Saucers at 32 inches makes three."
       },
       "note": "The gap between the top two and everything else is enormous. Under 40 inches, park choice is mostly this row."
@@ -98,7 +98,7 @@
       "winner": "magic-kingdom",
       "cells": {
         "disneyland-park": "Moderate. Great Moments with Mr. Lincoln and the Royal Theatre are the reliable ones, and both are short.",
-        "magic-kingdom": "Five seated shows with no real wait — PhilharMagic, Carousel of Progress, the Hall of Presidents, Monsters, Inc. Laugh Floor, and the Country Bear Musical Jamboree — plus the PeopleMover.",
+        "magic-kingdom": "Four seated shows with no real wait — PhilharMagic, the Hall of Presidents, Monsters, Inc. Laugh Floor, and the Country Bear Musical Jamboree — plus the PeopleMover.",
         "epcot": "The most indoor square footage of the six. The Seas pavilion alone will absorb ninety cool, quiet minutes.",
         "animal-kingdom": "Limited indoors, but Festival of the Lion King and Finding Nemo: The Big Blue are both long, seated, and cold.",
         "california-adventure": "Animation Academy and Mickey's PhilharMagic are the two, and Animation Academy is almost always empty.",
@@ -137,7 +137,7 @@
       "headline": "Fewer rides than Disneyland, but more room, more shows, more characters, and two parades.",
       "body": [
         "Magic Kingdom is the park most people picture when they think \"Disney with a toddler,\" and the picture is largely accurate. Eighteen or so attractions with no height requirement, Storybook Circus built around Dumbo and The Barnstormer at 35 inches, Casey Jr. Splash 'N' Soak Station for cooling off, and an enormous Fantasyland that gives the age group room to exist.",
-        "Its real advantages are structural. The walkways are wide enough that a double stroller works at 2 PM. There are five sit-down air-conditioned shows — Mickey's PhilharMagic, Walt Disney's Carousel of Progress, The Hall of Presidents, Monsters, Inc. Laugh Floor, and the Country Bear Musical Jamboree — where you can hide for 20 minutes without queueing. The Baby Care Center behind Casey's Corner has changing tables, a nursing room, a microwave, and a quiet lounge, and it is the best facility of its kind at either resort.",
+        "Its real advantages are structural. The walkways are wide enough that a double stroller works at 2 PM. There are four sit-down air-conditioned shows — Mickey's PhilharMagic, The Hall of Presidents, Monsters, Inc. Laugh Floor, and the Country Bear Musical Jamboree — where you can hide for 20 minutes without queueing. The Baby Care Center behind Casey's Corner has changing tables, a nursing room, a microwave, and a quiet lounge, and it is the best facility of its kind at either resort.",
         "The Dumbo queue deserves a specific mention: it is indoors, air conditioned, and contains a full play structure. You take a pager, let your kid run, and get called when it is your turn. Repeat visitors still queue outside out of habit."
       ],
       "pros": [
@@ -182,23 +182,23 @@
       "key": "animal-kingdom",
       "headline": "The shadiest park of the six, and animals hold a three-year-old's attention better than any dark ride.",
       "body": [
-        "The ride list is short — Na'vi River Journey, Kilimanjaro Safaris, TriceraTop Spin, and the Wildlife Express Train are the only things with no height requirement — but ride count is the wrong measure here. A two-year-old who is bored by Peter Pan's Flight will stand and watch gorillas for twenty minutes.",
-        "The Gorilla Falls Exploration Trail and the Maharajah Jungle Trek are stroller-friendly, heavily shaded, free of queues, and completely self-paced, which is the rarest combination in a theme park. The Boneyard is a full-size playground with a dig pit and slides, and it is the best free hour at Walt Disney World for a kid who needs to run. Wilderness Explorers gives older preschoolers a badge-collecting activity that covers the whole park.",
+        "The ride list is short — Na'vi River Journey, Kilimanjaro Safaris, and the Wildlife Express Train are the only rides with no height requirement — but ride count is the wrong measure here. A two-year-old who is bored by Peter Pan's Flight will stand and watch gorillas for twenty minutes.",
+        "The Gorilla Falls Exploration Trail and the Maharajah Jungle Trek are stroller-friendly, heavily shaded, free of queues, and completely self-paced, which is the rarest combination in a theme park. Bluey's Wild World opened at Conservation Station in May 2026, with music, games and appearances by Bluey and Bingo. The Boneyard playground, which many guides still recommend, closed in September 2025. Wilderness Explorers gives older preschoolers a badge-collecting activity that covers the whole park.",
         "The heat is the problem, and it is a serious one. The park is the shadiest of the six but Florida is Florida, the walk to Pandora is long and exposed, and the park's hours run shorter than the rest of the resort, which means less flexibility to wait out the middle of the day."
       ],
       "pros": [
         "By far the best shade coverage of the six parks.",
         "Animal trails are self-paced, queue-free, and stroller-friendly.",
-        "The Boneyard is the best playground at Walt Disney World.",
+        "Bluey's Wild World, opened in May 2026, is made for this age.",
         "Kilimanjaro Safaris and Na'vi River Journey both work for any height.",
         "Festival of the Lion King is 30 minutes of seated, air-conditioned spectacle that lands with any age."
       ],
       "cons": [
-        "Only four rides with no height requirement.",
+        "Only three rides with no height requirement, and no playground since September 2025.",
         "Long distances with grade changes, especially out to Pandora.",
         "The most isolated park at the resort — the worst nap logistics of the six.",
         "Shorter operating hours mean less room to wait out the afternoon heat.",
-        "DINOSAUR and the surrounding DinoLand attractions closed in February 2026, thinning the middle of the park until Tropical Americas opens."
+        "DINOSAUR closed in February 2026, after TriceraTop Spin and The Boneyard in 2025, thinning the middle of the park until Tropical Americas opens."
       ]
     },
     {
@@ -206,7 +206,7 @@
       "key": "california-adventure",
       "headline": "A short ride list, rescued by a small footprint and a hotel ten minutes away.",
       "body": [
-        "The honest number is five attractions with no height requirement — The Little Mermaid ~ Ariel's Undersea Adventure, Toy Story Midway Mania, Pixar Pal-A-Round, Jessie's Critter Carousel, and WEB SLINGERS — plus Mater's Junkyard Jamboree and Luigi's Rollickin' Roadsters at 32 inches. That is a half-day for a toddler, not a full one.",
+        "The honest number is eight rides with no height requirement — Monsters, Inc. Mike & Sulley to the Rescue!, The Little Mermaid ~ Ariel's Undersea Adventure, Toy Story Midway Mania, Pixar Pal-A-Round, Jessie's Critter Carousel, Golden Zephyr, Inside Out Emotional Whirlwind, and WEB SLINGERS — plus Mater's Junkyard Jamboree and Luigi's Rollickin' Roadsters at 32 inches. That is a half-day for a toddler, not a full one.",
         "What saves it is geography. The park is 72 acres, the smallest of the six, so total walking is low. The Grand Californian has a direct entrance into the park, and every other hotel in the resort is a fifteen-minute walk. Redwood Creek Challenge Trail has climbing structures and shaded paths that younger kids can use even though the zip line carries a 42-inch minimum.",
         "Treat California Adventure as a half-day park with a toddler and hop across the esplanade to Disneyland Park for the rest, which is exactly what the hopper is for at this resort."
       ],
@@ -218,10 +218,10 @@
         "Redwood Creek's shaded play structures cost nothing and are almost always empty."
       ],
       "cons": [
-        "Only five attractions with no height requirement at all.",
+        "Only eight rides with no height requirement at all.",
         "Most of the park sits behind a 40-inch stick.",
         "Cars Land and Pixar Pier have almost no shade.",
-        "Monsters, Inc. Mike & Sulley to the Rescue!, one of the few gentle dark rides, closed permanently in early 2026."
+        "Monsters, Inc. Mike & Sulley to the Rescue!, one of the few gentle dark rides, is due to close permanently in 2027."
       ]
     },
     {
@@ -231,11 +231,11 @@
       "body": [
         "This is the clearest verdict on the page. For a child under 38 inches, Disney's Hollywood Studios offers Toy Story Midway Mania, Mickey & Minnie's Runaway Railway, and Alien Swirling Saucers at 32 inches. Everything else in the park — Slinky Dog Dash, Millennium Falcon: Smugglers Run, Star Tours, Rise of the Resistance, Tower of Terror, Rock 'n' Roller Coaster — is 38 inches or taller.",
         "The park also has the worst shade of the six and the longest standby waits at Walt Disney World, which is a poor combination for anyone traveling with a child who cannot ride most of what they are queuing beside.",
-        "There is a version of this day that works: go for a half day, use Rider Switch aggressively so both adults get on the big rides, use the theaters as your air conditioning, and see the Disney Junior Play and Dance show. But if you have a toddler and a limited number of park days, spend them somewhere else."
+        "There is a version of this day that works: go for a half day, use Rider Switch aggressively so both adults get on the big rides, use the theaters as your air conditioning, and see Disney Jr. Mickey Mouse Clubhouse Live! and the indoor playground at The Magic of Disney Animation. But if you have a toddler and a limited number of park days, spend them somewhere else."
       ],
       "pros": [
         "Toy Story Land is compact and the three rides there are close together.",
-        "The theater shows — Beauty and the Beast, the Frozen Sing-Along, Disney Junior — give reliable seated air conditioning.",
+        "The theater shows — Beauty and the Beast, the Frozen Sing-Along, Disney Jr. — give reliable seated air conditioning.",
         "Rider Switch works well here because the headliner queues are long enough for both adults to ride.",
         "Alien Swirling Saucers at 32 inches is a genuine first thrill ride for a small kid."
       ],
@@ -263,7 +263,7 @@
           ["Any height", "Most Fantasyland dark rides, boat rides, carousels, trains, shows, and both castle parks' headline classics"],
           ["32 inches", "Tomorrowland Speedway, Autopia, Alien Swirling Saucers, Mater's Junkyard Jamboree, Luigi's Rollickin' Roadsters"],
           ["35 inches", "The Barnstormer (Magic Kingdom), Gadget's Go Coaster (Disneyland Park)"],
-          ["38 inches", "Seven Dwarfs Mine Train, Big Thunder at Magic Kingdom, Slinky Dog Dash, Millennium Falcon at Hollywood Studios, Kali River Rapids"],
+          ["38 inches", "Seven Dwarfs Mine Train, Big Thunder at Magic Kingdom, Slinky Dog Dash, Millennium Falcon: Smugglers Run at both resorts, Kali River Rapids"],
           ["40 inches", "The big unlock: Soarin', Test Track, Radiator Springs Racers, Tower of Terror, Rise of the Resistance, Mission: BREAKOUT!, Tiana's Bayou Adventure, Big Thunder at Disneyland, Space Mountain at Disneyland"],
           ["42-44 inches", "Matterhorn Bobsleds, Grizzly River Run, Cosmic Rewind, Space Mountain at Magic Kingdom, Expedition Everest, Avatar Flight of Passage"]
         ]
@@ -344,7 +344,7 @@
       "Your toddler is more interested in animals than in rides.",
       "Shade is the thing that ends your park days.",
       "You want unstructured, queue-free walking trails you can do at their pace.",
-      "The Boneyard playground sounds like a good use of an hour, because it is."
+      "You have a Bluey fan and do not mind a train ride to reach Bluey's Wild World."
     ],
     "california-adventure": [
       "You are already at Disneyland Resort and have a hopper.",
@@ -370,7 +370,7 @@
     },
     {
       "q": "Is Animal Kingdom good for toddlers?",
-      "a": "Better than its four-ride list suggests. Animals hold a small child's attention longer than most dark rides, the walking trails are shaded, self-paced, and queue-free, and The Boneyard is the best playground at Walt Disney World. The problems are the heat, the long distances out to Pandora, and the fact that it is the hardest park to leave for a midday nap."
+      "a": "Better than its three-ride list suggests. Animals hold a small child's attention longer than most dark rides, the walking trails are shaded, self-paced, and queue-free, and Bluey's Wild World is made for this age. The Boneyard playground closed in 2025. The problems are the heat, the long distances out to Pandora, and the fact that it is the hardest park to leave for a midday nap."
     },
     {
       "q": "Should I skip Hollywood Studios with a toddler?",

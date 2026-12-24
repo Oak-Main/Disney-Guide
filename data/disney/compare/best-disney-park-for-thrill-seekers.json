@@ -17,7 +17,7 @@
     "short": "Hollywood Studios for the highest intensity per ride. California Adventure for the deepest thrill roster. Nobody should book a Disney trip primarily for forces.",
     "body": [
       "Hollywood Studios takes the top spot on the strength of two attractions. Rock 'n' Roller Coaster Starring The Muppets is a launched indoor coaster with multiple inversions and a 48-inch requirement — the most aggressive ride profile Disney operates in America. The Twilight Zone Tower of Terror runs a randomized drop sequence in a thirteen-story shaft and remains the best drop ride Disney has built. Add Slinky Dog Dash at 38 inches as the family coaster and you have a park where seven attractions carry a height stick.",
-      "California Adventure wins on depth and would take the top spot on a longer trip. Incredicoaster is a launched coaster with an inversion at 48 inches, Guardians of the Galaxy – Mission: BREAKOUT! is a genuinely violent drop tower that many riders prefer to Tower of Terror, Grizzly River Run soaks you at 42 inches, Goofy's Sky School is a wild mouse at 42, and Radiator Springs Racers hits speed on the outdoor loop. Thirteen attractions carry height requirements — the most of any of the six.",
+      "California Adventure wins on depth and would take the top spot on a longer trip. Incredicoaster is a launched coaster with an inversion at 48 inches, Guardians of the Galaxy – Mission: BREAKOUT! is a genuinely violent drop tower that many riders prefer to Tower of Terror, Grizzly River Run soaks you at 42 inches, Goofy's Sky School is a wild mouse at 42, and Radiator Springs Racers hits speed on the outdoor loop. Eleven attractions carry height requirements — the most of any of the six.",
       "EPCOT is the sleeper at number three and outclasses both castle parks. Guardians of the Galaxy: Cosmic Rewind is the best coaster at Walt Disney World, a reverse launch with rotating vehicles. Test Track, in its third version since July 2025, is the fastest ride on property. And Mission: SPACE Orange at 44 inches is the most physically punishing thing Disney operates anywhere — a genuine centrifuge that produces sustained G-forces no coaster here matches.",
       "The uncomfortable truth underneath the ranking: Disney's intensity ceiling is moderate. There is no ride at either resort that will impress somebody who spends weekends at Cedar Point, Six Flags Magic Mountain, or Kings Island. What Disney does better than anyone is ride systems, theming, and the sensation of being somewhere — not airtime, not height, not sustained force. Come for that and you will have a great time. Come for the forces and you will be disappointed by day two."
     ]
@@ -33,7 +33,7 @@
       "winner": "california-adventure",
       "cells": {
         "hollywood-studios": "Seven, from 32 to 48 inches — the densest concentration of them at Walt Disney World.",
-        "california-adventure": "Thirteen, from 32 to 48 inches. The most of any of the six by a wide margin.",
+        "california-adventure": "Eleven, from 32 to 48 inches. The most of any of the six, one ahead of Disneyland Park.",
         "epcot": "Five, from 40 to 44 inches, but all five are genuinely intense.",
         "magic-kingdom": "Seven, from 32 to 48 inches, though most sit at the family end of the scale.",
         "disneyland-park": "Ten, from 32 to 46 inches, and nothing above 46.",
@@ -136,19 +136,19 @@
       "key": "california-adventure",
       "headline": "The deepest thrill roster of the six, and the only one that fills a whole day without repeats.",
       "body": [
-        "Thirteen attractions with height requirements, and unlike Magic Kingdom's seven, most of them earn it. Incredicoaster launches from a standstill along Pixar Pier with a single inversion and genuine airtime over the humps. Guardians of the Galaxy – Mission: BREAKOUT! runs a shorter, sharper drop cycle than Tower of Terror, and plenty of riders find it the more violent of the two.",
+        "Eleven attractions with height requirements, and unlike Magic Kingdom's seven, most of them earn it. Incredicoaster launches from a standstill along Pixar Pier with a single inversion and genuine airtime over the humps. Guardians of the Galaxy – Mission: BREAKOUT! runs a shorter, sharper drop cycle than Tower of Terror, and plenty of riders find it the more violent of the two.",
         "Then the depth: Grizzly River Run at 42 inches is a proper soaking raft ride with a drop, Goofy's Sky School at 42 is a wild mouse with the hairpins wild mice are known for, Silly Symphony Swings and Jumpin' Jellyfish are real flat rides at 40 inches, and Radiator Springs Racers hits speed on its outdoor stretch. Pixar Pal-A-Round even offers swinging gondolas, which are more unsettling than they look.",
         "The tactical advantage here is single rider. Radiator Springs Racers, Incredicoaster, Grizzly River Run, Goofy's Sky School, and Soarin' all run single rider lines, which is the best such setup at any Disney park. A group willing to be split up can ride Racers in under 20 minutes when standby is at 75."
       ],
       "pros": [
-        "Thirteen attractions with height requirements — the most of the six.",
+        "Eleven attractions with height requirements — the most of the six.",
         "The only park of the six with a coaster, a drop tower, a rapids ride, and a wild mouse.",
         "Five single rider lines, the best at any Disney park.",
         "Cars Land at night is the best-looking place at either resort, at no cost and no wait."
       ],
       "cons": [
         "Incredicoaster's launch is less forceful than Rock 'n' Roller Coaster's.",
-        "Monsters, Inc. Mike & Sulley to the Rescue! closed in early 2026, thinning the middle of the roster.",
+        "Monsters, Inc. Mike & Sulley to the Rescue! is due to close permanently in 2027, thinning the middle of the roster.",
         "Very little shade in Cars Land and Pixar Pier, where most of the thrill content lives.",
         "The Avengers Campus expansion that would add two more attractions is projected for 2027 or 2028 — an estimate, not a date."
       ]
@@ -347,7 +347,7 @@
   "faqs": [
     {
       "q": "Which Disney park has the most thrill rides?",
-      "a": "Disney California Adventure, with thirteen attractions carrying height requirements — a launched coaster, a drop tower, a rapids ride, a wild mouse, and several flat rides. Hollywood Studios has fewer but more intense ones, led by Rock 'n' Roller Coaster Starring The Muppets and The Twilight Zone Tower of Terror."
+      "a": "Disney California Adventure, with eleven attractions carrying height requirements — a launched coaster, a drop tower, a rapids ride, a wild mouse, and several flat rides. Hollywood Studios has fewer but more intense ones, led by Rock 'n' Roller Coaster Starring The Muppets and The Twilight Zone Tower of Terror."
     },
     {
       "q": "What is the most intense ride at Disney?",

@@ -104,8 +104,8 @@ function scheduledFor (seasonal, park) {
 
 function scheduledLabel (item) {
   if (item.status === 'scheduled-window') return { label: scheduledClosureLabel(item), tone: 'warn', note: item.note }
-  if (item.status === 'scheduled') return { label: 'Scheduled', tone: 'warn', note: item.note }
-  if (item.status === 'active-window') return { label: 'Closed for these dates', tone: 'warn', note: item.note }
+  if (item.status === 'scheduled') return { label: scheduledClosureLabel(item) || 'Scheduled', tone: 'warn', note: item.note }
+  if (item.status === 'active-window') return { label: scheduledClosureLabel(item) || 'Closed for these dates', tone: 'warn', note: item.note }
   if (item.status === 'permanently-closed') return { label: 'Closed — permanently', tone: 'danger', note: item.note }
   if (item.status === 'under-construction') return { label: 'Not yet open — under construction', tone: 'muted', note: item.note }
   if (item.status === 'indefinite') return { label: 'Closed — no reopening announced', tone: 'warn', note: item.note }

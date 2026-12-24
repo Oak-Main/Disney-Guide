@@ -24,10 +24,12 @@ export const BUILD_MONTH = '2026-12'
  *
  * Same rule as BUILD_MONTH: a build must not read the wall clock, or two builds of one commit
  * would disagree and a page could change in production with no diff. Noon UTC on this day is the
- * instant the closure tracker and ride-status pages receive. Bump it, then rebuild, when a window
- * should move from scheduled to closed or drop after its last day.
+ * instant the closure tracker and ride-status pages receive.
+ *
+ * scripts/bump-build-date.mjs moves both constants, in a commit, on the days when that changes a
+ * page. .github/workflows/build-date.yml runs it every morning.
  */
-export const BUILD_DATE = '2026-12-22'
+export const BUILD_DATE = '2026-12-24'
 
 // These pages have verified updates ahead of the shared review month.
 const PAGE_BUILD_MONTHS = new Map([

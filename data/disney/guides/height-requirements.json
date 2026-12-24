@@ -7,14 +7,14 @@
   "category": "families",
   "readingTimeMinutes": 12,
   "intro": [
-    "There are 44 height-restricted ride entries across the six US Disney parks (45 published minimums — two rides post split requirements by side), and the difference between a good family trip and a miserable one often comes down to knowing which side of a threshold your child sits on before you book flights. Every requirement at both resorts is listed below, taken from the current posted signage as of July 2026.",
-    "Two numbers matter more than the rest. Forty inches is the biggest single jump in the chart — clearing it unlocks 19 attractions in one step, more than any other threshold, and it is the line between riding family attractions and riding headliners. Thirty-eight inches is the second, because it opens Seven Dwarfs Mine Train, Slinky Dog Dash, and, since May 2026, Big Thunder Mountain Railroad at Magic Kingdom.",
+    "There are 42 height-restricted ride entries across the six US Disney parks (two of them post split requirements by side), and the difference between a good family trip and a miserable one often comes down to knowing which side of a threshold your child sits on before you book flights. Every requirement at both resorts is listed below, checked against Disney's own attraction pages in December 2026.",
+    "Two numbers matter more than the rest. Forty inches is the biggest single jump in the chart — clearing it unlocks 17 attractions in one step, more than any other threshold, and it is the line between riding family attractions and riding headliners. Thirty-eight inches is the second, because it opens Seven Dwarfs Mine Train, Slinky Dog Dash, Smugglers Run at both resorts, and, since May 2026, Big Thunder Mountain Railroad at Magic Kingdom.",
     "Two things to know before you read the tables. Both resorts measure with shoes on and hats off, against a fixed stick, at the attraction entrance — so a chunky sole is legitimate and a spiky hairstyle is not. And a child measured at 8 AM is measurably taller than the same child at 8 PM, because spines compress over a long day on your feet. If your kid is within a quarter inch of a threshold, ride that attraction in the morning.",
     "Requirements do change. Big Thunder Mountain Railroad at Magic Kingdom dropped from 40 inches to 38 inches when it reopened on 3 May 2026, which is a rare and welcome direction of travel. Anything you read that predates that is wrong about the most family-relevant coaster in Florida."
   ],
   "keyPoints": [
-    "40in is the single biggest threshold at either resort: clearing it unlocks 19 attractions at once.",
-    "The lowest requirement anywhere is 32in — Tomorrowland Speedway and Alien Swirling Saucers in Florida, Autopia in California.",
+    "40in is the single biggest threshold at either resort: clearing it unlocks 17 attractions at once.",
+    "The lowest requirement anywhere is 32in — Tomorrowland Speedway and Alien Swirling Saucers in Florida, Autopia, Mater's Junkyard Jamboree and Luigi's Rollickin' Roadsters in California.",
     "The tallest requirement is 48in: TRON Lightcycle / Run, Rock 'n' Roller Coaster Starring The Muppets, and Incredicoaster.",
     "Big Thunder Mountain Railroad at Magic Kingdom is now 38in, reduced from 40in when it reopened on 3 May 2026. The Disneyland version is still 40in.",
     "Space Mountain is 44in in Florida but only 40in in California — the same name, a four-inch difference, and the most common family planning mistake between the two resorts.",
@@ -27,11 +27,11 @@
       "heading": "Every height requirement at Walt Disney World",
       "body": [
         "Twenty-one attractions across the four Florida parks carry a height requirement. Everything else — and that is well over a hundred attractions, shows, and experiences — has no minimum at all.",
-        "Hollywood Studios is the toughest park for short riders: seven of its attractions are restricted and four of them sit at 40 inches or above, which means a family with a preschooler will spend a lot of that day using Rider Switch. Magic Kingdom is the friendliest, with three attractions available below 38 inches."
+        "Hollywood Studios is the toughest park for short riders: seven of its attractions are restricted and four of them sit at 40 inches or above, which means a family with a preschooler will spend a lot of that day using Rider Switch. Magic Kingdom is the friendliest, with four attractions available at 38 inches or less."
       ],
       "list": null,
       "table": {
-        "caption": "Walt Disney World height requirements, verified July 2026",
+        "caption": "Walt Disney World height requirements, verified December 2026",
         "columns": [
           "Park",
           "Attraction",
@@ -151,12 +151,12 @@
       "id": "disneyland-table",
       "heading": "Every height requirement at Disneyland Resort",
       "body": [
-        "Nineteen attractions across the two California parks carry a height requirement, and the split between the parks is stark. Disneyland Park restricts nine attractions out of a very large roster, which is why it is the best park in the country for families with small children. California Adventure restricts ten out of a much smaller roster, and seven of those sit at 40 inches or above.",
+        "Twenty-one attractions across the two California parks carry a height requirement, and the split between the parks is stark. Disneyland Park restricts ten attractions out of a very large roster, which is why it is the best park in the country for families with small children. California Adventure restricts eleven out of a much smaller roster, and nine of those sit at 40 inches or above.",
         "California Adventure also holds the only attraction at either resort with a maximum height: the zip line on Redwood Creek Challenge Trail requires guests to be between 42 and 63 inches and under 13 years old. It is the one place where being tall works against you."
       ],
       "list": null,
       "table": {
-        "caption": "Disneyland Resort height requirements, verified July 2026",
+        "caption": "Disneyland Resort height requirements, verified December 2026",
         "columns": [
           "Park",
           "Attraction",
@@ -196,7 +196,7 @@
           [
             "Disneyland Park",
             "Millennium Falcon: Smugglers Run",
-            "40in"
+            "38in"
           ],
           [
             "Disneyland Park",
@@ -231,12 +231,7 @@
           [
             "California Adventure",
             "Silly Symphony Swings",
-            "40in (48in for the solo and tandem variation)"
-          ],
-          [
-            "California Adventure",
-            "Inside Out Emotional Whirlwind",
-            "40in"
+            "40in (tandem swing) / 48in (single swing)"
           ],
           [
             "California Adventure",
@@ -265,11 +260,6 @@
           ],
           [
             "California Adventure",
-            "Golden Zephyr",
-            "42in"
-          ],
-          [
-            "California Adventure",
             "Redwood Creek Challenge Trail (zip line)",
             "42-63in, and under 13 years old"
           ],
@@ -283,14 +273,14 @@
       "callout": {
         "type": "warning",
         "title": "Same ride, different rules",
-        "body": "Three attractions share a name across the two resorts and do not share a height requirement. Space Mountain is 44in in Florida and 40in in California. Big Thunder Mountain Railroad is 38in in Florida and 40in in California. Millennium Falcon: Smugglers Run is 38in in Florida and 40in in California. A family who did one resort last year will get at least one of these wrong."
+        "body": "Two attractions share a name across the two resorts and do not share a height requirement. Space Mountain is 44in in Florida and 40in in California. Big Thunder Mountain Railroad is 38in in Florida and 40in in California. Millennium Falcon: Smugglers Run is 38in at both. A family who did one resort last year will get at least one of these wrong."
       }
     },
     {
       "id": "milestones",
       "heading": "What a child can ride at each height",
       "body": [
-        "This is the table most parents actually want. Each row shows what newly opens up at that height, and the running total counts every height-restricted attraction across all six parks that a child of that height can board. Totals count each park's version once at its lowest requirement — the taller sides of the two split-requirement attractions add options, not new rides, so the final total is 44 park-attraction pairs from 45 published minimums.",
+        "This is the table most parents actually want. Each row shows what newly opens up at that height, and the running total counts every height-restricted attraction across all six parks that a child of that height can board. Totals count each park's version once at its lowest requirement — the taller sides of the two split-requirement attractions add options, not new rides, so the final total is 42 park-attraction pairs.",
         "Keep the denominator in mind. Even a child too short for every one of these can ride the great majority of attractions at both resorts: every dark ride at Fantasyland, every boat, every train, every show, Pirates, Haunted Mansion, Jungle Cruise, the carousels, the spinners, the safari, and the entire World Showcase. The height chart describes the exceptions, not the parks."
       ],
       "list": null,
@@ -305,54 +295,54 @@
           [
             "Under 32in",
             "Nothing on the height chart — but well over a hundred unrestricted attractions across the six parks",
-            "0 of 44"
+            "0 of 42"
           ],
           [
             "32in",
             "Tomorrowland Speedway (MK), Alien Swirling Saucers (DHS), Autopia (DL), Mater's Junkyard Jamboree (DCA), Luigi's Rollickin' Roadsters (DCA)",
-            "5 of 44"
+            "5 of 42"
           ],
           [
             "35in",
             "The Barnstormer (MK), Gadget's Go Coaster (DL)",
-            "7 of 44"
+            "7 of 42"
           ],
           [
             "38in",
-            "Seven Dwarfs Mine Train (MK), Big Thunder Mountain Railroad (MK), Slinky Dog Dash (DHS), Millennium Falcon: Smugglers Run (DHS), Kali River Rapids (DAK)",
-            "12 of 44"
+            "Seven Dwarfs Mine Train (MK), Big Thunder Mountain Railroad (MK), Slinky Dog Dash (DHS), Millennium Falcon: Smugglers Run (DHS and DL), Kali River Rapids (DAK)",
+            "13 of 42"
           ],
           [
             "40in",
-            "Tiana's Bayou Adventure (MK and DL), Soarin' Around the World, Test Track, Mission: SPACE Green (EPCOT), Star Tours, Rise of the Resistance (DHS and DL), Tower of Terror (DHS), Big Thunder Mountain Railroad (DL), Space Mountain (DL), Millennium Falcon: Smugglers Run (DL), Jumpin' Jellyfish, Silly Symphony Swings, Inside Out Emotional Whirlwind, Mission: BREAKOUT!, Radiator Springs Racers (DCA)",
-            "31 of 44"
+            "Tiana's Bayou Adventure (MK and DL), Soarin' (EPCOT and DCA), Test Track, Mission: SPACE Green (EPCOT), Star Tours and Rise of the Resistance (DHS and DL), Tower of Terror (DHS), Big Thunder Mountain Railroad (DL), Space Mountain (DL), Jumpin' Jellyfish, Silly Symphony Swings, Mission: BREAKOUT!, Radiator Springs Racers (DCA)",
+            "30 of 42"
           ],
           [
             "42in",
-            "Guardians of the Galaxy: Cosmic Rewind (EPCOT), Matterhorn Bobsleds (DL), Goofy's Sky School, Grizzly River Run, Golden Zephyr, Redwood Creek zip line (DCA)",
-            "37 of 44"
+            "Guardians of the Galaxy: Cosmic Rewind (EPCOT), Matterhorn Bobsleds (DL), Goofy's Sky School, Grizzly River Run, Redwood Creek zip line (DCA)",
+            "35 of 42"
           ],
           [
             "44in",
             "Space Mountain (MK), Mission: SPACE Orange (EPCOT), Avatar Flight of Passage, Expedition Everest (DAK)",
-            "40 of 44"
+            "38 of 42"
           ],
           [
             "46in",
             "Indiana Jones Adventure (DL)",
-            "41 of 44"
+            "39 of 42"
           ],
           [
             "48in",
-            "TRON Lightcycle / Run (MK), Rock 'n' Roller Coaster Starring The Muppets (DHS), Incredicoaster (DCA), the solo and tandem variation of Silly Symphony Swings (DCA)",
-            "44 of 44"
+            "TRON Lightcycle / Run (MK), Rock 'n' Roller Coaster Starring The Muppets (DHS), Incredicoaster (DCA), a single swing on Silly Symphony Swings (DCA)",
+            "42 of 42"
           ]
         ]
       },
       "callout": {
         "type": "tip",
         "title": "The 40-inch cliff",
-        "body": "Going from 39 to 40 inches is worth more than any other inch in the chart — it takes a child from 10 available attractions to 27. If your child is close and your trip is flexible, delaying by six months can genuinely change which parks are worth visiting. If the trip is fixed, plan the Florida days around Magic Kingdom and Animal Kingdom rather than Hollywood Studios."
+        "body": "Going from 39 to 40 inches is worth more than any other inch in the chart — it takes a child from 13 available attractions to 30. If your child is close and your trip is flexible, delaying by six months can genuinely change which parks are worth visiting. If the trip is fixed, plan the Florida days around Magic Kingdom and Animal Kingdom rather than Hollywood Studios."
       }
     },
     {
@@ -420,7 +410,7 @@
       "heading": "The exceptions and oddities",
       "body": [
         "Six attractions do not follow the simple one-number pattern, and every one of them catches families out.",
-        "Tomorrowland Speedway and Autopia both have two numbers: 32 inches to ride as a passenger with an adult, and 54 inches to drive the car alone. That second number is the tallest threshold at either resort and it surprises parents of nine-year-olds every day of the week. Mission: SPACE at EPCOT runs two versions of the same ride from one queue at two different requirements — the milder Green side at 40 inches and the spinning Orange side at 44. Silly Symphony Swings has a standard requirement of 40 inches and a higher 48-inch bar for its solo and tandem seating variation.",
+        "Tomorrowland Speedway and Autopia both have two numbers: 32 inches to ride as a passenger with an adult, and 54 inches to drive the car alone. That second number is the tallest threshold at either resort and it surprises parents of nine-year-olds every day of the week. Mission: SPACE at EPCOT runs two versions of the same ride from one queue at two different requirements — the milder Green side at 40 inches and the spinning Orange side at 44. Silly Symphony Swings requires 40 inches for a tandem swing and 48 inches to ride a single swing alone.",
         "The Redwood Creek Challenge Trail zip line at California Adventure is the strangest one at either resort: guests must be between 42 and 63 inches tall and under 13 years old. It is an attraction adults are explicitly too tall and too old for, which makes it one of the few genuinely kid-only experiences at a Disney park and a good reason to send a seven-year-old off with one parent while the other rides Incredicoaster."
       ],
       "list": null,
@@ -450,7 +440,7 @@
           [
             "Silly Symphony Swings",
             "California Adventure",
-            "40in standard, 48in for the solo and tandem variation"
+            "40in for a tandem swing, 48in for a single swing"
           ],
           [
             "Redwood Creek Challenge Trail zip line",
@@ -497,11 +487,11 @@
   "faqs": [
     {
       "q": "What is the lowest height requirement at a Disney park?",
-      "a": "Thirty-two inches. Tomorrowland Speedway at Magic Kingdom, Alien Swirling Saucers at Hollywood Studios, and Autopia at Disneyland Park all sit at 32in. Below that height there is no attraction with a posted requirement that a child can ride, though the overwhelming majority of attractions at both resorts have no requirement at all."
+      "a": "Thirty-two inches. Tomorrowland Speedway at Magic Kingdom, Alien Swirling Saucers at Hollywood Studios, Autopia at Disneyland Park, and Mater's Junkyard Jamboree and Luigi's Rollickin' Roadsters at California Adventure all sit at 32in. Below that height there is no attraction with a posted requirement that a child can ride, though the overwhelming majority of attractions at both resorts have no requirement at all."
     },
     {
       "q": "What is the tallest height requirement?",
-      "a": "For riding, 48 inches: TRON Lightcycle / Run at Magic Kingdom, Rock 'n' Roller Coaster Starring The Muppets at Hollywood Studios, Incredicoaster at California Adventure, and the solo and tandem variation of Silly Symphony Swings. The single tallest number posted anywhere is 54 inches, which is what you need to drive a car alone on Tomorrowland Speedway or Autopia."
+      "a": "For riding, 48 inches: TRON Lightcycle / Run at Magic Kingdom, Rock 'n' Roller Coaster Starring The Muppets at Hollywood Studios, Incredicoaster at California Adventure, and a single swing on Silly Symphony Swings. The single tallest number posted anywhere is 54 inches, which is what you need to drive a car alone on Tomorrowland Speedway or Autopia."
     },
     {
       "q": "Do they really measure with shoes on?",

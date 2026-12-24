@@ -18,7 +18,7 @@
     "At 580 acres it is the largest theme park in the world by a wide margin, though a great deal of that is savanna habitat and backstage animal facilities rather than places you can walk. The layout is a hub and spoke: you enter through the Oasis, cross to Discovery Island and the Tree of Life at the center, and radiate out to Pandora, Africa, Asia and DinoLand U.S.A. There is no loop. You will cross the middle repeatedly, and the middle is where the shade is.",
     "The headliners are real. Avatar Flight of Passage is the best ride at Walt Disney World and has been since 2017. Expedition Everest is the most completely realized roller coaster Disney has built. Kilimanjaro Safaris crosses 110 acres of open savanna holding elephants, lions, rhinos and giraffes in habitats bigger than most zoos possess outright. Festival of the Lion King is the best stage show on property. That is a strong four for a park people still describe as a half-day.",
     "It is also the hottest park and the shortest day. There is no nighttime spectacular, closing times frequently land in the late afternoon or early evening, and the walkways in Pandora and Asia offer almost no shade between 11 AM and 4 PM. A first-time visitor who plans an Animal Kingdom day like a Magic Kingdom day will be miserable by 2 PM. A visitor who front-loads the animals in the cool morning hours, hides indoors at midday and comes back for Pandora after dark will have the best day of their trip.",
-    "One structural change is worth knowing before you arrive: DinoLand U.S.A. is going away. DINOSAUR and Restaurantosaurus both closed permanently on February 2, 2026, and the area is being rebuilt as Tropical Americas, which Disney says will open in 2027 with an Encanto ride-through, an Indiana Jones adventure and a village called Pueblo Esperanza. Until then, that quarter of the park is a construction wall with a theater and a playground behind it."
+    "One structural change is worth knowing before you arrive: DinoLand U.S.A. is going away. DINOSAUR and Restaurantosaurus both closed permanently on February 2, 2026, and the area is being rebuilt as Tropical Americas, which Disney says will open in 2027 with an Encanto ride-through, an Indiana Jones adventure and a village called Pueblo Esperanza. Until then, that quarter of the park is a construction wall with a theater behind it."
   ],
   "bestFor": [
     "Anyone who genuinely likes animals",
@@ -34,7 +34,7 @@
     "People expecting a nighttime fireworks show"
   ],
   "stats": {
-    "attractionCount": 39,
+    "attractionCount": 41,
     "ridesWithHeightRequirements": 3,
     "tallestRequirement": 44,
     "typicalFullDayHours": "7-9 hours",
@@ -141,21 +141,20 @@
       "name": "Rafiki's Planet Watch",
       "order": 4,
       "opened": 1998,
-      "summary": "A train ride out to the park's working animal-care complex, with a window into the veterinary treatment room and no crowds at all.",
+      "summary": "A train ride out to the park's working animal-care complex, now home to Bluey's Wild World and a kangaroo and wallaby habitat.",
       "description": [
-        "Rafiki's Planet Watch is the part of Animal Kingdom that most guests never see, and it is the part that most clearly explains what the park is. It is reachable only by the Wildlife Express Train from Harambe - no walking path, no bus - and the train route runs deliberately behind the scenes, past the barns and holding yards where elephants, rhinos and savanna animals are housed and cared for overnight.",
-        "At the far end, Conservation Station is the on-site animal health complex with a glass wall looking into the veterinary treatment room. When a procedure is scheduled you watch it happen with a cast member narrating. When one is not, you watch an empty room. There is no schedule, because medicine does not run on showtimes, and that gamble is the honest proposition. Alongside it are animal cams pointed at habitats across the park, a nutrition kitchen window, cast members circulating with animal ambassadors, and The Animation Experience, a free 25-minute drawing class taught by a Disney artist.",
-        "Outside, Affection Section is a genuine petting yard with goats and sheep and brushes children can actually use - the only hands-on animal contact in the park. Habitat Habit!, the short connector path, holds critically endangered cotton-top tamarins that almost everyone walks under without seeing.",
+        "Rafiki's Planet Watch is the part of Animal Kingdom that most clearly explains what the park is. It is reachable only by the Wildlife Express Train from Harambe - no walking path, no bus - and the train route runs deliberately behind the scenes, past the barns and holding yards where elephants, rhinos and savanna animals are housed and cared for overnight.",
+        "At the far end, Conservation Station is the on-site animal health complex with a glass wall looking into the veterinary treatment room. When a procedure is scheduled you watch it happen with a cast member narrating. When one is not, you watch an empty room. There is no schedule, because medicine does not run on showtimes, and that gamble is the honest proposition. Alongside it are animal cams pointed at habitats across the park, a nutrition kitchen window, and windows onto the reptile and amphibian rooms.",
+        "The area changed in 2026. Affection Section, Habitat Habit! and The Animation Experience closed on February 23, and the land reopened on May 26 with Bluey's Wild World, an interactive space with Bluey and Bingo, plus Jumping Junction, a kangaroo and wallaby habitat you look into rather than enter. There is no longer a petting yard.",
         "The operational catch matters: the train stops running well before the park closes, sometimes by an hour or more. Go at midday and treat the whole loop as your heat break, or do not go at all."
       ],
-      "vibe": "Air conditioning, animal cams and a veterinary window, ninety minutes away from every queue in the park.",
+      "vibe": "Animal cams, a veterinary window and a room full of excited Bluey fans, all at the end of a train line.",
       "anchorAttraction": "conservation-station",
       "highlights": [
         "The veterinary treatment room viewing window",
-        "The Animation Experience, a free drawing class",
-        "Affection Section, the park's only petting yard",
-        "The backstage animal barns visible from the train",
-        "Cotton-top tamarins on Habitat Habit!"
+        "Bluey's Wild World, with Bluey and Bingo",
+        "Jumping Junction, with kangaroos and wallabies",
+        "The backstage animal barns visible from the train"
       ],
       "eatHere": [],
       "tips": [
@@ -201,26 +200,24 @@
       "name": "DinoLand U.S.A.",
       "order": 6,
       "opened": 1998,
-      "summary": "A shrinking corner of the park being rebuilt as Tropical Americas, with a puppet show, a playground and a spinner left standing.",
+      "summary": "A shrinking corner of the park being rebuilt as Tropical Americas, with one puppet show left standing.",
       "description": [
-        "DinoLand U.S.A. is on its way out. DINOSAUR, the park's dark ride since opening day, took its last riders on February 2, 2026, and Restaurantosaurus closed the same day. Primeval Whirl had already gone in 2020. What remains open is Theater in the Wild, where Finding Nemo: The Big Blue... and Beyond! plays; The Boneyard, still the best playground at Walt Disney World; and TriceraTop Spin, a hub spinner with a shorter line than its Magic Kingdom equivalent.",
+        "DinoLand U.S.A. is on its way out. DINOSAUR, the park's dark ride since opening day, took its last riders on February 2, 2026, and Restaurantosaurus closed the same day. Primeval Whirl had already gone in 2020, TriceraTop Spin closed in January 2025, and The Boneyard playground closed after September 1, 2025. What remains open is Theater in the Wild, where Finding Nemo: The Big Blue... and Beyond! plays.",
         "Replacing it is Tropical Americas, which Disney has said will open in 2027 - the only future date anywhere on this park's construction slate with official backing behind it. The announced components are an Encanto ride-through built around the Madrigal casita, an Indiana Jones adventure using the same enhanced motion vehicle system as Disneyland's Indiana Jones Adventure, a carousel, and a village setting called Pueblo Esperanza tying it together.",
         "In the meantime this quarter is the least rewarding walk in the park. Construction walls, no dining at all now that Restaurantosaurus is gone, and a route to the Nemo theater that used to be interesting and currently is not. Plan food before you come over, not after.",
         "The original DinoLand was a deliberate joke - a roadside tourist trap built by fictional graduate students next to a serious paleontology institute, with carnival games and a spinning coaster that were supposed to look cheap. Plenty of guests never got the joke, which is part of why it is being replaced."
       ],
-      "vibe": "A construction wall with a great playground and a great puppet show hiding behind it.",
+      "vibe": "A construction wall with a great puppet show hiding behind it.",
       "anchorAttraction": "finding-nemo-the-big-blue-and-beyond",
       "highlights": [
         "Finding Nemo: The Big Blue... and Beyond! and its Michael Curry puppets",
-        "The Boneyard playground and its mammoth dig pit",
-        "TriceraTop Spin, a Dumbo-style spinner with no wait",
         "Tropical Americas taking shape behind the walls for 2027"
       ],
       "eatHere": [],
       "tips": [
         "There is no dining left in DinoLand. Eat before you walk over, or plan a ten-minute walk back to Discovery Island.",
         "Theater in the Wild almost never fills. Arriving ten minutes before the Nemo show is plenty - do not treat it like Festival of the Lion King.",
-        "The Boneyard is shaded through most of the afternoon, which makes it the best place to park young children while the rest of your group rides Expedition Everest."
+        "The Boneyard and TriceraTop Spin are both gone, so nothing here holds small children between Nemo shows. Time your walk to a showtime."
       ]
     }
   ],
@@ -228,7 +225,7 @@
     "intro": [
       "Animal Kingdom rewards a different plan than the other three Walt Disney World parks, and the reason is temperature. This is the hottest park on property, the one with the least shade on its main walkways, and the one with the shortest operating day. Everything worth doing outdoors - the safari, the animal trails, the walk through Pandora - is dramatically better before 11 AM and after 4 PM. Everything in the middle of the day should happen indoors if you can arrange it.",
       "The second thing to understand is that the animal attractions have no queues. Gorilla Falls Exploration Trail, Maharajah Jungle Trek, the Discovery Island Trails and Conservation Station all have zero wait at any hour, which means guests who plan by wait time skip them entirely and then complain that this is a half-day park. It is a half-day park if you only ride the rides. It is a full and genuinely different day if you do not.",
-      "Third: this park has exactly three height requirements and two of them are 44 inches. If your child is under 44 inches, Avatar Flight of Passage and Expedition Everest are both out, and your day should be built around Kilimanjaro Safaris, Na'vi River Journey, the animal trails, the shows and The Boneyard - all of which are excellent and none of which measure anybody."
+      "Third: this park has exactly three height requirements and two of them are 44 inches. If your child is under 44 inches, Avatar Flight of Passage and Expedition Everest are both out, and your day should be built around Kilimanjaro Safaris, Na'vi River Journey, the animal trails and the shows - all of which are excellent and none of which measure anybody."
     ],
     "beforeYouGo": [
       {
@@ -305,7 +302,7 @@
       },
       {
         "time": "3:00 PM",
-        "body": "Take the Wildlife Express Train to Rafiki's Planet Watch. It is the quietest, coolest block of the park, the veterinary window is a genuine gamble worth taking, and The Animation Experience is a free drawing class in air conditioning. Confirm the last train time before you go."
+        "body": "Take the Wildlife Express Train to Rafiki's Planet Watch. It is an air-conditioned block, the veterinary window is a genuine gamble worth taking, and Bluey's Wild World is there for younger children. Expect company: Bluey has made the train busier. Confirm the last train time before you go."
       },
       {
         "time": "4:30 PM",
@@ -407,7 +404,7 @@
       {
         "name": "Conservation Station",
         "where": "Rafiki's Planet Watch, via the Wildlife Express Train",
-        "note": "The calmest indoor space in the park - air-conditioned, wide, uncrowded, and staffed by people who are not in a hurry. Getting there takes a train ride, which is itself a low-stimulation twenty minutes."
+        "note": "Air-conditioned, wide and step-free. The animal-care windows are the calm side; Bluey's Wild World, in the same building since May 2026, is loud and busy. Getting there takes a train ride, which is itself a low-stimulation twenty minutes."
       },
       {
         "name": "Nomad Lounge veranda",
@@ -486,7 +483,7 @@
     },
     {
       "title": "DinoLand has no food at all now",
-      "body": "Restaurantosaurus closed permanently on February 2, 2026, alongside DINOSAUR. There is no dining location left in DinoLand U.S.A. If you are heading to the Nemo show or The Boneyard, eat before you cross, or plan a ten-minute walk back to Discovery Island."
+      "body": "Restaurantosaurus closed permanently on February 2, 2026, alongside DINOSAUR. There is no dining location left in DinoLand U.S.A. If you are heading to the Nemo show, eat before you cross, or plan a ten-minute walk back to Discovery Island."
     },
     {
       "title": "Rope drop Flight of Passage or buy the Single Pass, but pick one",
@@ -508,7 +505,7 @@
     },
     {
       "q": "Is Animal Kingdom good for toddlers?",
-      "a": "Better than its reputation, with a caveat. There is only one ride a toddler can do without a height conversation - TriceraTop Spin - but Kilimanjaro Safaris, Na'vi River Journey, every animal trail, The Boneyard playground and all the shows have no height requirement at all. The real obstacle is heat, not eligibility."
+      "a": "Better than its reputation, with a caveat. The rides a toddler can do are Kilimanjaro Safaris, Na'vi River Journey and the Wildlife Express Train, plus every animal trail, the shows and Bluey's Wild World. TriceraTop Spin and The Boneyard playground both closed in 2025, so there is no spinner and no playground. The real obstacle is heat, not eligibility."
     },
     {
       "q": "Are the animals real?",
@@ -520,7 +517,7 @@
     },
     {
       "q": "What closed at Animal Kingdom in 2026?",
-      "a": "DINOSAUR and Restaurantosaurus both closed permanently on February 2, 2026, to clear ground for Tropical Americas. That leaves DinoLand U.S.A. with the Finding Nemo show, The Boneyard playground and TriceraTop Spin, and no dining at all."
+      "a": "DINOSAUR and Restaurantosaurus both closed permanently on February 2, 2026, to clear ground for Tropical Americas. TriceraTop Spin had closed in January 2025 and The Boneyard after September 1, 2025. That leaves DinoLand U.S.A. with the Finding Nemo show and no dining at all."
     },
     {
       "q": "What is Tropical Americas and when does it open?",

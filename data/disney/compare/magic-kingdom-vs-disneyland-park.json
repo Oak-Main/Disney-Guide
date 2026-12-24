@@ -14,7 +14,7 @@
     "body": [
       "Disneyland Park operates about 55 attractions on 85 acres. Magic Kingdom operates about 44 on 107. That gap is the story: Disneyland gives you more to ride, closer together, and it includes an entire Star Wars land plus Indiana Jones Adventure and Matterhorn Bobsleds, none of which Magic Kingdom has in any form.",
       "It also wins the two comparisons people care most about. Disneyland's Pirates of the Caribbean runs roughly twice as long as the Florida version, with two drops instead of one and a restaurant built into the first scene. Disneyland's Space Mountain is a smoother, better-designed coaster with synchronized onboard audio, and its 40-inch requirement lets in shorter kids than Magic Kingdom's 44.",
-      "Magic Kingdom's case is real, though, and it is not just size. Its Haunted Mansion has the best queue Disney has ever built. Its Fantasyland is larger and better organized, with Seven Dwarfs Mine Train, Under the Sea: Journey of The Little Mermaid, and Enchanted Tales with Belle. It has the Tomorrowland Transit Authority PeopleMover and Walt Disney's Carousel of Progress, two of the most pleasant ways to sit down in any Disney park. And it has TRON Lightcycle / Run, the fastest coaster either resort operates.",
+      "Magic Kingdom's case is real, though, and it is not just size. Its Haunted Mansion has the best queue Disney has ever built. Its Fantasyland is larger and better organized, with Seven Dwarfs Mine Train, Under the Sea: Journey of The Little Mermaid, and Enchanted Tales with Belle. It has the Tomorrowland Transit Authority PeopleMover, one of the most pleasant ways to sit down in any Disney park. And it has TRON Lightcycle / Run, the fastest coaster either resort operates.",
       "The tiebreaker is what your day feels like. At Magic Kingdom you walk a lot and ride a moderate amount. At Disneyland you walk a little and ride constantly. If you are counting rides, Disneyland. If you are managing a stroller, a nap schedule, and a two-parade day, Magic Kingdom."
     ]
   },
@@ -92,7 +92,7 @@
       "winner": "disneyland-park",
       "cells": {
         "magic-kingdom": "None. There is no Star Wars presence in Magic Kingdom in any form — it lives at Hollywood Studios, a separate park and a separate ticket.",
-        "disneyland-park": "A full Star Wars: Galaxy's Edge with Rise of the Resistance (40 inches) and Millennium Falcon: Smugglers Run (40 inches), plus Star Tours in Tomorrowland."
+        "disneyland-park": "A full Star Wars: Galaxy's Edge with Rise of the Resistance (40 inches) and Millennium Falcon: Smugglers Run (38 inches), plus Star Tours in Tomorrowland."
       },
       "note": "If Star Wars matters to anyone in your group, this row alone can decide the trip."
     },
@@ -118,7 +118,7 @@
       "name": "Tomorrowland",
       "winner": "magic-kingdom",
       "cells": {
-        "magic-kingdom": "TRON Lightcycle / Run (48 inches, the fastest coaster at either resort), the Tomorrowland Transit Authority PeopleMover, Walt Disney's Carousel of Progress, Monsters, Inc. Laugh Floor, Buzz Lightyear's Space Ranger Spin, and Tomorrowland Speedway.",
+        "magic-kingdom": "TRON Lightcycle / Run (48 inches, the fastest coaster at either resort), the Tomorrowland Transit Authority PeopleMover, Walt Disney's Carousel of Progress (closed until 2027), Monsters, Inc. Laugh Floor, Buzz Lightyear's Space Ranger Spin, and Tomorrowland Speedway.",
         "disneyland-park": "Space Mountain, Star Tours, Buzz Lightyear Astro Blasters, Finding Nemo Submarine Voyage, Autopia, and Astro Orbitor. The Submarine Voyage is genuinely charming; the land as a whole is the weakest in the park."
       },
       "note": "The PeopleMover alone nearly settles this row. It is a free, ten-minute, air-conditioned tour with no wait and it is the best place in Magic Kingdom to rest."
@@ -148,8 +148,8 @@
           ["TRON Lightcycle / Run (48in)", "Indiana Jones Adventure (46in)"],
           ["Seven Dwarfs Mine Train (38in)", "Matterhorn Bobsleds (42in)"],
           ["Under the Sea: Journey of The Little Mermaid", "Star Wars: Rise of the Resistance (40in)"],
-          ["Tomorrowland Transit Authority PeopleMover", "Millennium Falcon: Smugglers Run (40in)"],
-          ["Walt Disney's Carousel of Progress", "Mickey & Minnie's Runaway Railway"],
+          ["Tomorrowland Transit Authority PeopleMover", "Millennium Falcon: Smugglers Run (38in)"],
+          ["Walt Disney's Carousel of Progress (closed until 2027)", "Mickey & Minnie's Runaway Railway"],
           ["The Hall of Presidents", "Mr. Toad's Wild Ride, Alice in Wonderland, Pinocchio's Daring Journey"],
           ["Monsters, Inc. Laugh Floor", "Snow White's Enchanted Wish, Storybook Land Canal Boats, Casey Jr. Circus Train"],
           ["Mickey's PhilharMagic, Enchanted Tales with Belle", "Finding Nemo Submarine Voyage, Roger Rabbit's Car Toon Spin"],
@@ -191,7 +191,7 @@
       "heading": "How a day actually runs at each",
       "body": [
         "The parks reward opposite strategies, and running a Disneyland plan at Magic Kingdom is a good way to waste a morning.",
-        "At Magic Kingdom, the day is about covering distance efficiently. Rope drop Seven Dwarfs Mine Train or TRON — whichever your group's heights allow — then sweep counterclockwise so you are in Adventureland and Frontierland before 11 AM. Take the middle of the day indoors: the PeopleMover, Carousel of Progress, the Hall of Presidents, and Mickey's PhilharMagic will burn two hours in air conditioning without a real wait. Come back for the evening, when the walkways cool off and the fireworks reset the park.",
+        "At Magic Kingdom, the day is about covering distance efficiently. Rope drop Seven Dwarfs Mine Train or TRON — whichever your group's heights allow — then sweep counterclockwise so you are in Adventureland and Frontierland before 11 AM. Take the middle of the day indoors: the PeopleMover, Country Bear Musical Jamboree, the Hall of Presidents, and Mickey's PhilharMagic will burn well over an hour in air conditioning without a real wait. Come back for the evening, when the walkways cool off and the fireworks reset the park.",
         "At Disneyland Park, the day is about volume. Rope drop Rise of the Resistance or Indiana Jones Adventure, then simply keep moving — the walk between any two attractions is short enough that you can pick up a 15-minute dark ride between headliners without planning it. Fantasyland is the exception and should be done either in the first 45 minutes or after 8 PM, never in the afternoon.",
         "One planning difference worth knowing: Magic Kingdom is the only Walt Disney World park where you can hold two Lightning Lane Single Passes at once, which matters if you want both TRON and Seven Dwarfs Mine Train without a long standby. Disneyland Resort's Multi Pass, starting around $34 per person per day as of July 2026, covers a smaller attraction list but a larger share of what you actually want to ride."
       ],
@@ -199,7 +199,7 @@
         "style": "number",
         "items": [
           "Magic Kingdom, first 90 minutes: Seven Dwarfs Mine Train or TRON, then Peter Pan's Flight, then Big Thunder Mountain Railroad.",
-          "Magic Kingdom, midday: PeopleMover, Carousel of Progress, Hall of Presidents, Country Bear Musical Jamboree, all with minimal waits and full air conditioning.",
+          "Magic Kingdom, midday: PeopleMover, Mickey's PhilharMagic, Hall of Presidents, Country Bear Musical Jamboree, all with minimal waits and full air conditioning.",
           "Magic Kingdom, evening: Haunted Mansion after dark, Pirates, then stake out fireworks 40 minutes ahead on the hub lawns rather than mid-Main Street.",
           "Disneyland Park, first 90 minutes: Rise of the Resistance, Indiana Jones Adventure, then Matterhorn Bobsleds before the Fantasyland crush.",
           "Disneyland Park, midday: Pirates, Haunted Mansion, the Railroad's full loop, and Tom Sawyer Island if you have kids who need to run.",
@@ -211,7 +211,7 @@
       "id": "honest-losses",
       "heading": "What each park is worse at than its fans admit",
       "body": [
-        "Magic Kingdom's Frontierland is currently the weakest land in either park. With Rivers of America, the Liberty Belle, and Tom Sawyer Island gone, it is Big Thunder Mountain Railroad, Tiana's Bayou Adventure, the Country Bear Musical Jamboree, and a shooting arcade. Piston Peak and Villains Land are meant to fill that hole later this decade, but no opening dates have been announced and any timeline you read is an estimate.",
+        "Magic Kingdom's Frontierland is currently the weakest land in either park. With Rivers of America, the Liberty Belle, and Tom Sawyer Island gone, it is Big Thunder Mountain Railroad, Tiana's Bayou Adventure and the Country Bear Musical Jamboree. Piston Peak and Villains Land are meant to fill that hole later this decade, but no opening dates have been announced and any timeline you read is an estimate.",
         "Magic Kingdom is also the weakest of the six US Disney parks for food. Seven table-service restaurants, most of them expensive and unremarkable, and a quick-service tier that is largely chicken tenders. Jungle Navigation Co. Ltd. Skipper Canteen is the honorable exception and is chronically underbooked.",
         "Disneyland Park's problems are physical. Tomorrowland has been visually incoherent for two decades. The park has almost no shade in Frontierland or Tomorrowland at midday. Restrooms are older and there are fewer of them per guest. And the density that makes the ride count possible also means there is nowhere to go when it gets crowded — no equivalent to Magic Kingdom's hub lawns or the wide-open stretch behind the castle.",
         "Both parks share one honest flaw: the headline attraction waits are worse than the ride lengths justify. Seven Dwarfs Mine Train runs about two minutes. Peter Pan's Flight runs about three. Neither is worth 70 minutes of standby at either park, and telling you otherwise would not be doing you a favor."
@@ -223,7 +223,7 @@
       "You are traveling with a child under six and want the widest walkways, the most shows, and two parades a day.",
       "You want TRON Lightcycle / Run or Seven Dwarfs Mine Train, which have no California equivalent.",
       "You want the better nighttime fireworks show and somewhere comfortable to actually watch it from.",
-      "Your group needs frequent air-conditioned breaks — the PeopleMover, Carousel of Progress, and Hall of Presidents have no real waits.",
+      "Your group needs frequent air-conditioned breaks — the PeopleMover, Mickey's PhilharMagic, and Hall of Presidents have no real waits.",
       "Big Thunder Mountain Railroad's 38-inch requirement means a kid in your party can ride here and could not in Anaheim."
     ],
     "disneyland-park": [

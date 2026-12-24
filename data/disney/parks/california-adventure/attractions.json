@@ -201,9 +201,9 @@
       "land": "hollywood-land",
       "type": "dark-ride",
       "opened": 2006,
-      "status": "closed",
-      "closedNote": "Closed in early 2026 so the show building and surrounding Hollywood Land footprint can be turned over to Disney's Avatar project. There is no reopening — the ride is gone permanently. The Avatar experience itself remains in early development with no official opening date announced.",
-      "heightIn": null,
+      "status": "open",
+      "closedNote": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 5,
       "lightningLane": "none",
@@ -218,7 +218,7 @@
         "speed": 1,
         "loudness": 2,
         "startles": 2,
-        "notes": "While it operated, the only genuinely tense beat was the Randall sequence in the darkened corridor, which startled a small number of preschoolers. Otherwise it was one of the gentlest dark rides at the resort."
+        "notes": "The only genuinely tense beat is the Randall sequence in the darkened corridor, which startles a small number of preschoolers. Otherwise it is one of the gentlest dark rides at the resort."
       },
       "motionSickness": "none",
       "getsWet": "none",
@@ -235,32 +235,31 @@
         "assistiveListening": false,
         "signLanguage": false,
         "serviceAnimals": false,
-        "notes": "The ride offered a wheelchair-accessible vehicle loaded from a separate platform. This information is retained for reference only; the attraction no longer operates."
+        "notes": "Older records list a wheelchair-accessible vehicle loaded from a separate platform. Ask a cast member at the entrance to confirm how boarding works today."
       },
       "tier": "major",
       "standalonePage": false,
-      "summary": "The Hollywood Land taxi-cab dark ride through Monstropolis, permanently closed in early 2026 for the Avatar project.",
+      "summary": "A gentle taxi-cab dark ride through Monstropolis with no height requirement, still open and due to close for good in 2027.",
       "description": [
-        "Mike & Sulley to the Rescue! opened in January 2006 in the show building that had housed Superstar Limo, and it retold the last act of the 2001 Pixar film from the seat of a Monstropolis taxi. The ride was a straightforward trackless-free omnimover-style dark ride: continuous loading, slow speed, a lot of animated figures and painted flats, and a closing gag where a monster guessed something about your group.",
-        "It was never a headliner and it was never meant to be. What it was, reliably, was a five-minute air-conditioned sit-down in the middle of a hot afternoon that a three-year-old and a grandparent could both do. Losing it takes a real chunk out of the park's thin roster of gentle indoor rides, and there is currently nothing in Hollywood Land that replaces that function.",
-        "Disney closed the attraction in early 2026 to clear the site for an Avatar-themed development. That project is in early development and Disney has not announced an opening date or a specific attraction lineup, so treat anything you read about what replaces this building as speculation."
+        "Mike & Sulley to the Rescue! opened in January 2006 in the show building that had housed Superstar Limo, and it retells the last act of the 2001 Pixar film from the seat of a Monstropolis taxi. It is a slow, continuously loading dark ride with a lot of animated figures and painted flats, and a closing gag where a monster comments on your group.",
+        "It was never a headliner and it was never meant to be. What it is, reliably, is an air-conditioned sit-down in the middle of a hot afternoon that a three-year-old and a grandparent can both do. In a park this short on gentle indoor rides, that matters.",
+        "It has a closing date of sorts. Disney planned to shut it in early 2026 for an Avatar land, then moved the permanent closure to 2027 without naming a day. If your children love the film, treat your next trip as possibly the last chance."
       ],
       "experience": [
-        "You boarded a taxi two or three across, rolled past the Monsters, Inc. factory floor, and worked through the film's chase sequence at walking pace. The scenes were bright and busy, with strong practical lighting and a lot of small sight gags on the walls that rewarded a second ride.",
-        "The final beat was the ride's best trick: a monster in a booth made a personalized comment about the riders in the vehicle, generated live by a cast member watching a monitor. It was the sort of low-tech touch that made an otherwise ordinary ride worth doing once per trip."
+        "You board a taxi two or three across, roll past the Monsters, Inc. factory floor, and work through the film's chase sequence at walking pace. The scenes are bright and busy, with a lot of small sight gags on the walls that reward a second ride.",
+        "The final beat is the ride's best trick: a monster in a booth makes a personalized comment about the riders in the vehicle. It is the sort of low-tech touch that makes an otherwise ordinary ride worth doing once per trip."
       ],
       "tips": [
-        "Do not plan around this ride. If you are working from an older guidebook, a printed map, or a blog post that has not been updated, it is gone.",
-        "The nearest surviving equivalent for a gentle indoor ride with no height requirement is The Little Mermaid ~ Ariel's Undersea Adventure in Paradise Gardens Park.",
-        "Hollywood Land now has no ride at all. Budget your time in that land for the Animation building and the theaters rather than assuming there is a ride queue to burn.",
-        "Follow posted directions where construction affects the route from Hollywood Land to Avengers Campus."
+        "Many guides say this ride closed in early 2026. It did not. Disney pushed the closure to 2027, so check the app for your dates and ride it if it is running.",
+        "There is no height requirement, so it is the easy choice for anyone too short for Mission: BREAKOUT! next door.",
+        "It is the only ride in Hollywood Land. Everything else in that land is a theater, a drawing class or a character greeting."
       ],
-      "bestTime": "Not applicable — permanently closed.",
-      "typicalWait": "Not applicable — permanently closed.",
+      "bestTime": "Any time. Use it in the afternoon heat, or while part of the group is on Mission: BREAKOUT!",
+      "typicalWait": "Usually short; check the app.",
       "faqs": [],
       "relatedSlugs": ["the-little-mermaid-ariels-undersea-adventure", "animation-academy", "guardians-of-the-galaxy-mission-breakout"],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "animation-academy",
@@ -270,7 +269,7 @@
       "opened": 2001,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 25,
       "lightningLane": "none",
@@ -326,73 +325,11 @@
       "bestTime": "Mid-afternoon, when the heat peaks and you want an air-conditioned sit-down that is not a ride.",
       "typicalWait": "Sessions rarely fill; arrive 10 minutes before a posted start for a center seat.",
       "faqs": [],
-      "relatedSlugs": ["the-magic-of-disney-animation", "character-close-up", "mickeys-philharmagic"],
-      "image": null,
-      "lastVerified": "2026-07"
-    },
-    {
-      "slug": "the-magic-of-disney-animation",
-      "name": "The Magic of Disney Animation",
-      "land": "hollywood-land",
-      "type": "show",
-      "status": "under-construction",
-      "closedNote": "Disney has announced that The Magic of Disney Animation returns to the Disney Animation building in September 2026. That month is Disney-stated rather than independently verified, and opening dates for returning experiences move; treat it as an announcement, not a guarantee, until it is actually operating.",
-      "heightIn": null,
-      "heightNote": null,
-      "durationMinutes": 15,
-      "lightningLane": "none",
-      "singleRider": false,
-      "riderSwitch": false,
-      "virtualQueue": false,
-      "intensity": 1,
-      "scary": {
-        "score": 1,
-        "darkness": 2,
-        "drops": 1,
-        "speed": 1,
-        "loudness": 2,
-        "startles": 1,
-        "notes": "A theatrical presentation in a dimmed room. Nothing frightening is expected based on how the experience has historically been staged."
-      },
-      "motionSickness": "none",
-      "getsWet": "none",
-      "indoorOutdoor": "indoor",
-      "airConditioned": true,
-      "goesUpsideDown": false,
-      "goesBackwards": false,
-      "hasSeasonalOverlay": false,
-      "photoPass": false,
-      "accessibility": {
-        "transfer": "wheelchair-accessible",
-        "audioDescription": false,
-        "handheldCaptioning": false,
-        "assistiveListening": true,
-        "signLanguage": false,
-        "serviceAnimals": true,
-        "notes": "Housed in the Disney Animation building, which is step-free throughout with wide doorways and level theater entrances. Specific captioning provisions for the returning version have not been detailed."
-      },
-      "tier": "major",
-      "standalonePage": false,
-      "summary": "A presentation on how Disney animation is made, announced by Disney to return to the Animation building in September 2026.",
-      "description": [
-        "The Disney Animation building at California Adventure has always been the park's quiet strength: a set of rooms devoted to how animated films actually get made rather than to the characters in them. The Magic of Disney Animation is the anchor presentation for that idea, and Disney has said it comes back to the building in September 2026.",
-        "Because it is not operating as of July 2026, treat every detail about the returning version as provisional. What Disney has said is the name and the month. Anything about run time, seating, or content specifics circulating before it opens is inference. The 15-minute duration listed here reflects how the experience has historically been staged and should be checked against the app once it is live.",
-        "What is worth planning around is the building itself, which remains open. Animation Academy and the character greeting rooms run on their normal schedules regardless, so a stop here is already worth making."
+      "relatedSlugs": [
+        "monsters-inc-mike-and-sulley-to-the-rescue",
+        "character-close-up",
+        "mickeys-philharmagic"
       ],
-      "experience": [
-        "Presentations of this kind at the Animation building are seated theater experiences in the round or in a fixed house, combining film footage with an explanation of the animation pipeline — story, layout, voice, character design, final render.",
-        "Once it opens, expect it to slot into the same rhythm as Animation Academy: posted showtimes on the board at the building entrance, a short queue in the main animation hall, and a house that clears completely between shows."
-      ],
-      "tips": [
-        "Check the Disneyland app on the morning of your visit rather than relying on any pre-trip article. A September 2026 target means the first months of operation will have unstable showtimes.",
-        "If it is running, pair it with an Animation Academy session in the same visit to the building — one is a lecture, one is a workshop, and they complement each other.",
-        "The main animation hall is worth sitting in for a full projection cycle whether or not any theater is running. It is the coolest and quietest room in Hollywood Land.",
-        "Do not schedule this against your nighttime show slot. Indoor theater capacity at this building is generous and it will not be the thing you miss."
-      ],
-      "bestTime": "Once open, mid-afternoon alongside an Animation Academy class.",
-      "typicalWait": "Unknown until it opens; historically these presentations seated everyone in the posted queue.",
-      "faqs": [],
-      "relatedSlugs": ["animation-academy", "character-close-up", "mickeys-philharmagic"],
       "image": null,
       "lastVerified": "2026-07"
     },
@@ -457,21 +394,25 @@
       "bestTime": "Late morning before lunch, or the last half hour of the operating day.",
       "typicalWait": "10 to 35 minutes depending on which characters are out.",
       "faqs": [],
-      "relatedSlugs": ["animation-academy", "buena-vista-street-character-greetings", "the-magic-of-disney-animation"],
+      "relatedSlugs": [
+        "animation-academy",
+        "buena-vista-street-character-greetings",
+        "monsters-inc-mike-and-sulley-to-the-rescue"
+      ],
       "image": null,
       "lastVerified": "2026-07"
     },
     {
       "slug": "disney-junior-dream-factory",
-      "name": "Disney Junior Dream Factory",
+      "name": "Disney Jr. Mickey Mouse Clubhouse Live!",
       "land": "hollywood-land",
       "type": "stage-show",
-      "opened": 2023,
+      "opened": 2025,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
-      "durationMinutes": 20,
+      "durationMinutes": null,
       "lightningLane": "none",
       "singleRider": false,
       "riderSwitch": false,
@@ -505,11 +446,11 @@
       },
       "tier": "minor",
       "standalonePage": false,
-      "summary": "A 20-minute sing-and-dance show for preschoolers, staged indoors with puppet characters from the Disney Junior lineup.",
+      "summary": "A sing-and-dance show for preschoolers with Mickey, Minnie and friends, in the Disney Theater in Hollywood Land.",
       "description": [
-        "The Disney Theater in Hollywood Land has held some version of a Disney Junior show since the park's early years, and the current production is Disney Junior Dream Factory. The framing is a workshop where a host and a rotating cast of Disney Junior characters build things — songs, dances, a party — with the audience doing the work alongside them.",
-        "Characters appear as large puppets operated in full view, in the style Disney has used for these shows for two decades. Recent lineups have drawn from Mickey Mouse Funhouse, Spidey and his Amazing Friends, Alice's Wonderland Bakery and similar current Disney Junior properties; the specific roster shifts as the network's slate does.",
-        "Be clear-eyed about the audience. If your youngest is six, they will be bored. If your youngest is three, this is likely the single best twenty minutes of their day, and it is one of only a handful of indoor sit-downs at this park."
+        "The Disney Theater in Hollywood Land has held some version of a Disney Junior show since the park's early years. The current one, Disney Jr. Mickey Mouse Clubhouse Live!, opened on May 16, 2025 for the start of the resort's 70th anniversary and replaced Disney Jr. Dance Party!",
+        "Mickey and Minnie are hosting a party, but Goofy, Daisy and Pluto have not arrived, so the audience helps to find them. There is a lot of singing, clapping and dancing on the way.",
+        "Be clear-eyed about the audience. If your youngest is six, they may be bored. If your youngest is three, this could be the best part of their day, and it is one of only a handful of indoor sit-downs at this park."
       ],
       "experience": [
         "You wait in a covered outdoor queue, then file into a carpeted room with no fixed chairs. Kids sit on the floor at the front, adults take the benches at the back or sit on the carpet with them. The show starts within a few minutes of the posted time.",
@@ -519,14 +460,14 @@
         "Arrive fifteen minutes before showtime for the first performance of the day and you will walk straight in; later shows can fill and turn people away.",
         "The back bench is the parent's seat. You can see over every head, your bag is off the floor, and you are two steps from the exit if it goes badly.",
         "There is no stroller parking inside — leave it in the marked area outside and take valuables with you.",
-        "Repeat visitors should note that the character roster is refreshed periodically to track the current Disney Junior slate, so a show you saw two years ago is unlikely to be the same one now."
+        "Repeat visitors should note that Disney replaces the show in this theater every few years, so the one you saw before May 2025 is not the one playing now."
       ],
       "bestTime": "The first or second show of the day, before nap schedules collapse.",
       "typicalWait": "Arrive 15 to 20 minutes before a posted showtime; the house clears fully between performances.",
       "faqs": [],
       "relatedSlugs": ["animation-academy", "mickeys-philharmagic", "character-close-up"],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "mickeys-philharmagic",
@@ -536,7 +477,7 @@
       "opened": 2013,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 12,
       "lightningLane": "none",
@@ -767,7 +708,7 @@
       "opened": 2021,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 4.5,
       "lightningLane": "multi-pass",
@@ -1520,7 +1461,7 @@
       "opened": 2011,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 6,
       "lightningLane": "none",
@@ -1693,7 +1634,8 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 40,
-      "heightNote": "40in for the standard tandem swings with an adult; 48in to ride the single-rider swings alone.",
+      "heightNote": "40in for the tandem swings with an adult; 48in to ride a single swing alone.",
+      "accompaniedBelowIn": 48,
       "durationMinutes": 1.5,
       "lightningLane": "none",
       "singleRider": false,
@@ -1778,7 +1720,7 @@
       "opened": 2001,
       "status": "open",
       "closedNote": null,
-      "heightIn": 42,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 1.5,
       "lightningLane": "none",
@@ -1826,7 +1768,7 @@
       ],
       "tips": [
         "Ride it when you see it running. Wind closures are frequent and unannounced, and there is no way to predict them from the app.",
-        "This is the gentlest height-restricted ride in the park at 42 inches — which is oddly high for how tame it is, and it disappoints a lot of five-year-olds who could easily handle it.",
+        "There is no height requirement, so this is one of the few rides on the bay that a toddler and a grandparent can do together.",
         "Face outward toward the bay at load if you want the view; the inward-facing bench looks at the tower.",
         "Waits are almost always under ten minutes even at peak. It is one of the few genuinely low-friction things to do in the middle of the afternoon."
       ],
@@ -1835,7 +1777,7 @@
       "faqs": [],
       "relatedSlugs": ["silly-symphony-swings", "jumpin-jellyfish", "pixar-pal-a-round"],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "jumpin-jellyfish",
@@ -2186,7 +2128,7 @@
       "opened": 2008,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 6,
       "lightningLane": "multi-pass",
@@ -2276,7 +2218,7 @@
       "opened": 2018,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 9,
       "lightningLane": "none",
@@ -2366,7 +2308,7 @@
       "opened": 2019,
       "status": "open",
       "closedNote": null,
-      "heightIn": 40,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 2,
       "lightningLane": "none",
@@ -2402,11 +2344,11 @@
       },
       "tier": "major",
       "standalonePage": true,
-      "summary": "A spinning gondola ride themed to a memory-train tour of Riley's mind, with the highest height requirement of any ride this mild.",
+      "summary": "A spinning gondola ride themed to a memory-train tour of Riley's mind, open to guests of any height.",
       "description": [
         "Inside Out Emotional Whirlwind opened in 2019 as the replacement for Flik's Flyers, which had been moved from a bug's land. It is a standard amusement-park scrambler variant: gondolas on arms extending from a rotating central hub, which lift and swing outward as the ride spins up.",
         "The theme is a tour through Riley's memories, with the gondolas presented as memory-train cars and the emotion characters from the 2015 film represented in the surrounding structure. It is one of the better-decorated flat rides at the resort, and the queue area on Pixar Pier gives it a genuinely nice setting on the water.",
-        "The problem is the 40-inch requirement on a ride this gentle. It is the same bar as Radiator Springs Racers for a two-minute spin, and it excludes exactly the audience the theme is aimed at. Plan accordingly rather than walking a four-year-old over expecting to ride."
+        "There is no height requirement, which makes it one of the few rides on Pixar Pier a preschooler can board. The spinning is the thing to judge, not the measuring stick: two minutes of rotation is a lot for a small child who gets dizzy."
       ],
       "experience": [
         "You sit two or three across in an open gondola with a lap bar. The hub spins up, the arms lift, and the gondolas swing outward and slightly upward for about two minutes before winding back down.",
@@ -2414,7 +2356,7 @@
         "Riding after dark gives you the pier lighting sweeping past on every rotation, which is a much better experience than the flat daytime version and adds nothing to the wait."
       ],
       "tips": [
-        "The 40-inch requirement is the thing to check before you walk over. It is unusually tall for how mild the ride is and it turns away a lot of preschoolers.",
+        "Children of any height can ride, so keep this in your back pocket for whoever is too short for Incredicoaster next door.",
         "Ride it at night. The rotating view of the lit pier is the only thing that elevates this above a county-fair ride.",
         "If anyone in your group is prone to dizziness, this is a harder ride than it looks — two minutes of continuous rotation is more than most spinners give you.",
         "The wait is nearly always under twenty minutes and drops to nothing during the nighttime show, which makes it a good filler while the crowd is at the bay.",
@@ -2425,7 +2367,7 @@
       "faqs": [
         {
           "q": "What is the height requirement for Inside Out Emotional Whirlwind?",
-          "a": "40 inches — the same as Radiator Springs Racers and Guardians of the Galaxy – Mission: BREAKOUT!, despite being a far gentler ride. It is the most common disappointment on Pixar Pier for families with preschoolers."
+          "a": "There is none. Disney lists it as open to any height, which makes it one of the easier wins on Pixar Pier for families with preschoolers."
         },
         {
           "q": "Is it scary?",
@@ -2442,7 +2384,7 @@
       ],
       "relatedSlugs": ["jessies-critter-carousel", "pixar-pal-a-round", "silly-symphony-swings", "toy-story-midway-mania"],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "jessies-critter-carousel",
@@ -2452,7 +2394,7 @@
       "opened": 2019,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 2,
       "lightningLane": "none",
@@ -2518,7 +2460,7 @@
       "opened": 2018,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 3,
       "lightningLane": "none",
@@ -3253,7 +3195,7 @@
       "type": "dark-ride",
       "opened": 2001,
       "status": "closed",
-      "closedNote": "Closed permanently on January 11 2002, less than a year after the park opened. The building was rebuilt as Monsters, Inc. Mike & Sulley to the Rescue!, which itself closed in early 2026 for the Avatar project.",
+      "closedNote": "Closed permanently on January 11 2002, less than a year after the park opened. The building was rebuilt as Monsters, Inc. Mike & Sulley to the Rescue!, which is still open and due to close in 2027.",
       "heightIn": null,
       "heightNote": null,
       "durationMinutes": 5,
@@ -3294,7 +3236,7 @@
       "description": [
         "Superstar Limo opened with the park on February 8 2001 and closed on January 11 2002. Guests rode a limousine through a caricatured Los Angeles on the way to a premiere, passing crude figures of celebrities of the moment. It was originally conceived with a paparazzi-chase framing, which was rewritten late in development, and what shipped was a ride with no jeopardy and no punchline.",
         "It is a genuinely instructive failure and worth knowing about if you care how this park got built. California Adventure's opening lineup leaned on ideas that sounded fine in a pitch meeting and had no emotional content, and this ride was the purest example. Almost every change made to the park since 2007 has been a correction of that original approach.",
-        "The show building became Monsters, Inc. Mike & Sulley to the Rescue! in 2006. That ride has now closed too, in early 2026, and the site is being turned over to Disney's Avatar project."
+        "The show building became Monsters, Inc. Mike & Sulley to the Rescue! in 2006. That ride is due to close in 2027 so the site can be turned over to Disney's Avatar project."
       ],
       "experience": [
         "Riders sat in a limousine vehicle and rolled past static and lightly animated figures representing celebrities, with a phone in the vehicle delivering narration. The tone was intended as satire and read as a corporate video.",

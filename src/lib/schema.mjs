@@ -154,8 +154,10 @@ export function touristAttraction (site, attraction) {
       attraction.heightIn != null && {
         '@type': 'PropertyValue',
         name: 'Minimum height requirement',
-        value: `${attraction.heightIn} inches`,
-        unitCode: 'INH',
+        // A verified zero is Disney's "any height", not a measurement of nought inches.
+        ...(attraction.heightIn > 0
+          ? { value: `${attraction.heightIn} inches`, unitCode: 'INH' }
+          : { value: 'No minimum height' }),
       },
       attraction.durationMinutes != null && {
         '@type': 'PropertyValue',

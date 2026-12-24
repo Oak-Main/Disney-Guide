@@ -9,7 +9,7 @@
       "opened": 1998,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 20,
       "lightningLane": "none",
@@ -83,7 +83,7 @@
       "opened": 1998,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 10,
       "lightningLane": "multi-pass",
@@ -157,7 +157,7 @@
       "opened": 1998,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 15,
       "lightningLane": "none",
@@ -543,7 +543,7 @@
       "type": "film",
       "opened": 1998,
       "status": "closed",
-      "closedNote": "Closed permanently in 2024 after twenty-six years in the Tree of Life Theater. The space reopened in November 2025 with Zootopia: Better Zoogether!, using the same 4D effect hardware.",
+      "closedNote": "Closed permanently on March 17, 2025, after almost twenty-seven years in the Tree of Life Theater. The space reopened in November 2025 with Zootopia: Better Zoogether!, using the same 4D effect hardware.",
       "heightIn": null,
       "heightNote": null,
       "durationMinutes": 9,
@@ -580,7 +580,7 @@
       },
       "tier": "minor",
       "standalonePage": false,
-      "summary": "The A Bug's Life 3D show that ran in the Tree of Life Theater from opening day until 2024, and traumatized a generation of preschoolers.",
+      "summary": "The A Bug's Life 3D show that ran in the Tree of Life Theater from opening day until March 2025, and traumatized a generation of preschoolers.",
       "description": [
         "It's Tough to Be a Bug! opened with the park in April 1998 and ran until 2024, making it one of the longest-lived attractions Animal Kingdom has had. Hosted by Flik with an appearance from Hopper, it made the case for insects as the planet's essential workers, then undercut the lecture with a sustained assault of physical effects: air blasts, water spray, scent, seat-mounted spikes standing in for hornet stingers, and a finale where devices beneath the seat imitated bugs swarming under you.",
         "It was funny, it was smart, and it was far too intense for the age group its Pixar branding attracted. Parents brought four-year-olds expecting a cartoon and left carrying them. That reputation is the reason it is still searched for years after closing.",
@@ -683,7 +683,7 @@
       "opened": 2017,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 4.5,
       "lightningLane": "multi-pass",
@@ -884,7 +884,7 @@
       "opened": 1998,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 20,
       "lightningLane": "multi-pass",
@@ -959,7 +959,7 @@
       "opened": 1998,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 25,
       "lightningLane": "none",
@@ -1108,7 +1108,7 @@
       "opened": 1998,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 7,
       "lightningLane": "none",
@@ -1146,7 +1146,7 @@
       "standalonePage": true,
       "summary": "The only way to reach Rafiki's Planet Watch, and a seven-minute look at the backstage barns where the park's animals actually live.",
       "description": [
-        "The Wildlife Express is a narrow-gauge train running between Harambe station in Africa and Rafiki's Planet Watch. There is no walking path and no bus; if you want Conservation Station, the Affection Section petting yard or the Animation Experience, this train is the only route in and out.",
+        "The Wildlife Express is a narrow-gauge train running between Harambe station in Africa and Rafiki's Planet Watch. There is no walking path and no bus; if you want Conservation Station, Bluey's Wild World or Jumping Junction, this train is the only route in and out.",
         "The seven-minute trip is more interesting than it sounds because it deliberately runs behind the scenes. You pass the actual night houses - the barns and holding yards where elephants, rhinos and other savanna animals are housed overnight and given veterinary care. Depending on timing you will see keepers working, animals in the yards, and the hay and feed operation that supports 110 acres of savanna. It is the only place in a Disney park where the backstage is the show on purpose.",
         "The critical operational fact: this train stops running well before the park closes, sometimes an hour or more before. Rafiki's Planet Watch keeps its own hours. Guests who wander over at 5 PM regularly find the whole area shut."
       ],
@@ -1170,7 +1170,11 @@
         { "q": "When does the Wildlife Express stop running?", "a": "Earlier than the park closes, frequently by an hour or more, and it varies with the season. Check the day's Rafiki's Planet Watch hours in the app before you commit to the round trip." },
         { "q": "Can I take a stroller on the train?", "a": "No. Strollers are parked at the station platform and collected on your return, so carry whatever you need for the ninety minutes you will be over there." }
       ],
-      "relatedSlugs": ["conservation-station", "affection-section", "kilimanjaro-safaris"],
+      "relatedSlugs": [
+        "conservation-station",
+        "jumping-junction",
+        "kilimanjaro-safaris"
+      ],
       "image": null,
       "lastVerified": "2026-07"
     },
@@ -1432,7 +1436,7 @@
       "opened": 1998,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 30,
       "lightningLane": "none",
@@ -1468,35 +1472,171 @@
       },
       "tier": "major",
       "standalonePage": true,
-      "summary": "The park's working animal-care building, with a window into the veterinary treatment room and the quietest air conditioning at Animal Kingdom.",
+      "summary": "The park's working animal-care building, with a window into the veterinary treatment room and Bluey's Wild World under the same roof.",
       "description": [
         "Conservation Station is the reason Animal Kingdom can call itself a zoological institution rather than a theme park with animals in it. It is the on-site animal health complex, and one wall of the guest area is glass looking directly into the veterinary treatment room. When there is a procedure scheduled - an examination, a dental, an imaging session, occasionally a surgery - you watch it happen, with a cast member narrating over a speaker.",
         "There is no schedule for this, because medicine does not run on showtimes. Some visits you arrive to an empty room with a monitor playing recorded footage. Other visits you walk in to a keeper holding a python for an ultrasound. That gamble is the whole proposition.",
-        "The rest of the building holds live animal cams pointed at habitats across the park, a nutrition kitchen window where diets for hundreds of species are prepared, small habitats for reptiles and invertebrates, and cast members who circulate with animal ambassadors - a snake, a hedgehog, a bird - and will let you get close. Outside are the Affection Section petting yard and a short trail with cotton-top tamarins."
+        "The rest of the building holds live animal cams pointed at habitats across the park, a nutrition kitchen window where diets for hundreds of species are prepared, and windows onto the reptile and amphibian rooms. Since May 26, 2026 the building also hosts Bluey's Wild World, with games, music and appearances by Bluey and Bingo, and the kangaroo and wallaby habitat called Jumping Junction is on the way in."
       ],
       "experience": [
         "You arrive by train and walk a covered path lined with animal sound recordings into the main building. The layout is open, so scan for a crowd - a crowd at the glass means something is happening in the treatment room.",
         "Work the room clockwise: veterinary window first, then the nutrition kitchen where you can see how much produce a park this size goes through in a day, then the animal cam wall, which is genuinely useful for spotting whether the gorillas or tigers are currently visible before you head back and walk their trails.",
-        "The Animation Experience runs in a classroom off the main hall at posted times through the day. It is a free drawing class taught by a Disney artist, about twenty-five minutes, and you keep the drawing. Sitting in air conditioning being taught to draw an animal character is a far better midday hour than standing in a 50-minute line for a spinner."
+        "Bluey's Wild World shares the building. Families come for the games and the chance to see Bluey and Bingo, so this is no longer the empty corner of the park it used to be, and the train platform can back up in the morning. The animal-care windows are still the quieter half."
       ],
       "tips": [
-        "Come between noon and 3 PM. This is the best heat-avoidance block in the park and the least crowded building in it.",
+        "Come between noon and 3 PM. It is still the best heat-avoidance block in the park, though Bluey has made it a busier one.",
         "Check the animal cam wall before you leave. If the gorillas are visible on the cams, walk Gorilla Falls when you get back; if they are not, go do something else and come back later.",
         "Ask a cast member whether anything is scheduled in the treatment room. They usually know what is coming in the next hour, and it is worth timing your visit around.",
         "Repeat-visitor note: the cast members carrying animal ambassadors here are the most accessible animal staff in the resort. Nobody is in a hurry, there is no queue, and they will answer questions for ten minutes if you engage.",
         "The Wildlife Express stops running before park close. Confirm the last train time before you settle in, because there is no other way back."
       ],
       "bestTime": "Midday, roughly noon to 3 PM, when the rest of the park is hottest and busiest.",
-      "typicalWait": "No queue. The only wait is for the train over and back.",
+      "typicalWait": "No queue for the animal-care windows. Expect a wait for the train, and one for Bluey's Wild World when it is busy.",
       "faqs": [
-        { "q": "Is Conservation Station worth the trip?", "a": "If you care about animals, yes - it is the most substantive animal-education space in any Disney park and it is nearly empty most days. If you are on a one-day sprint chasing headliners, it is the first thing to cut." },
+        { "q": "Is Conservation Station worth the trip?", "a": "If you care about animals, yes - it is the most substantive animal-education space in any Disney park and since May 2026 it also has Bluey's Wild World for younger children. If you are on a one-day sprint chasing headliners, it is the first thing to cut." },
         { "q": "Will I see a real veterinary procedure?", "a": "Maybe. There is no schedule and no guarantee. Some visits show a live examination through the glass with narration; others show an empty room and a video monitor. Ask a cast member on arrival whether anything is expected." },
         { "q": "How do I get to Conservation Station?", "a": "Only by the Wildlife Express Train from Harambe in Africa. There is no walking path. The train stops running before the park closes, so go earlier in the day than you think you need to." },
-        { "q": "How long does the whole Rafiki's Planet Watch trip take?", "a": "Budget ninety minutes door to door: seven minutes each way on the train, plus thirty to sixty minutes in the building, Affection Section and the tamarin trail. Add the Animation Experience and it is closer to two hours." }
+        { "q": "How long does the whole Rafiki's Planet Watch trip take?", "a": "Budget ninety minutes door to door: seven minutes each way on the train, plus thirty to sixty minutes in the building and at Jumping Junction. Add Bluey's Wild World and any wait for the train, and it is closer to two hours." }
       ],
-      "relatedSlugs": ["wildlife-express-train", "affection-section", "the-animation-experience"],
+      "relatedSlugs": [
+        "wildlife-express-train",
+        "jumping-junction",
+        "blueys-wild-world"
+      ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "blueys-wild-world",
+      "name": "Bluey's Wild World",
+      "land": "rafikis-planet-watch",
+      "type": "show",
+      "opened": 2026,
+      "status": "open",
+      "closedNote": null,
+      "heightIn": null,
+      "heightNote": null,
+      "durationMinutes": null,
+      "lightningLane": "none",
+      "singleRider": false,
+      "riderSwitch": false,
+      "virtualQueue": false,
+      "intensity": 1,
+      "scary": {
+        "score": 1,
+        "darkness": 1,
+        "drops": 1,
+        "speed": 1,
+        "loudness": 3,
+        "startles": 1,
+        "notes": "Music, bubbles and an excited room of small children. Nothing is meant to frighten anyone."
+      },
+      "motionSickness": "none",
+      "getsWet": "none",
+      "indoorOutdoor": "indoor",
+      "airConditioned": true,
+      "goesUpsideDown": false,
+      "goesBackwards": false,
+      "hasSeasonalOverlay": false,
+      "photoPass": false,
+      "accessibility": {
+        "transfer": "wheelchair-accessible",
+        "audioDescription": false,
+        "handheldCaptioning": false,
+        "assistiveListening": false,
+        "signLanguage": false,
+        "serviceAnimals": true,
+        "notes": "Inside Conservation Station, which is step-free with wide aisles. Reaching it requires the Wildlife Express Train, which boards level."
+      },
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "Bluey and Bingo at Conservation Station, with music, bubbles and games from the show, reached only by the Wildlife Express Train.",
+      "description": [
+        "Bluey's Wild World opened at Conservation Station on May 26, 2026. It is an interactive space for young fans of the show, with music and dancing, bubbles, and games such as Keepy Uppy and Magic Asparagus. Bluey and Bingo make appearances.",
+        "It launched with a virtual queue. Disney dropped that on June 2, 2026, and it now uses an ordinary standby line. The only way there is the Wildlife Express Train from Harambe, so a wait can start at the train platform as well as at the door."
+      ],
+      "experience": [],
+      "tips": [
+        "Take the train out early. Bluey keeps shorter hours than the park, so check the day's times in the My Disney Experience app before you go.",
+        "See Jumping Junction on the same trip. The kangaroo and wallaby habitat is in the same area.",
+        "If nobody in your group is under about seven, go to Conservation Station for the animal-care windows and skip the Bluey line."
+      ],
+      "bestTime": "Soon after the train starts running, before the platform backs up.",
+      "typicalWait": "Varies; standby only since June 2, 2026. Check the app.",
+      "faqs": [],
+      "relatedSlugs": [
+        "conservation-station",
+        "jumping-junction",
+        "wildlife-express-train"
+      ],
+      "image": null,
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "jumping-junction",
+      "name": "Jumping Junction",
+      "land": "rafikis-planet-watch",
+      "type": "animal-experience",
+      "opened": 2026,
+      "status": "open",
+      "closedNote": null,
+      "heightIn": 0,
+      "heightNote": null,
+      "durationMinutes": 10,
+      "lightningLane": "none",
+      "singleRider": false,
+      "riderSwitch": false,
+      "virtualQueue": false,
+      "intensity": 1,
+      "scary": {
+        "score": 1,
+        "darkness": 1,
+        "drops": 1,
+        "speed": 1,
+        "loudness": 1,
+        "startles": 1,
+        "notes": "A calm outdoor animal habitat."
+      },
+      "motionSickness": "none",
+      "getsWet": "none",
+      "indoorOutdoor": "outdoor",
+      "airConditioned": false,
+      "goesUpsideDown": false,
+      "goesBackwards": false,
+      "hasSeasonalOverlay": false,
+      "photoPass": false,
+      "accessibility": {
+        "transfer": "wheelchair-accessible",
+        "audioDescription": false,
+        "handheldCaptioning": false,
+        "assistiveListening": false,
+        "signLanguage": false,
+        "serviceAnimals": true,
+        "notes": "Outdoors at Rafiki's Planet Watch, beside step-free Conservation Station. Reaching it requires the Wildlife Express Train, which boards level."
+      },
+      "tier": "minor",
+      "standalonePage": false,
+      "summary": "A kangaroo and wallaby habitat at Rafiki's Planet Watch, opened in 2026 where the petting yard used to be.",
+      "description": [
+        "Jumping Junction is a shared habitat for kangaroos and wallabies, inspired by Bluey's Australian setting. It replaced Affection Section, the old petting yard, in 2026.",
+        "You watch the animals here; you do not go in and pet them. It is a short stop that pairs with Conservation Station and Bluey's Wild World."
+      ],
+      "experience": [],
+      "tips": [
+        "Tell children in advance that this is for looking. Families who remember the petting yard still arrive expecting brushes.",
+        "It is only reachable by the Wildlife Express Train, so do it on the same trip as Conservation Station.",
+        "If you have already walked the Gorilla Falls and Maharajah Jungle Trek trails, this is an extra rather than a reason to make the trip."
+      ],
+      "bestTime": "On the way to or from Conservation Station.",
+      "typicalWait": "No queue of its own.",
+      "faqs": [],
+      "relatedSlugs": [
+        "blueys-wild-world",
+        "conservation-station",
+        "wildlife-express-train"
+      ],
+      "image": null,
+      "lastVerified": "2026-12"
     },
     {
       "slug": "affection-section",
@@ -1504,8 +1644,8 @@
       "land": "rafikis-planet-watch",
       "type": "animal-experience",
       "opened": 1998,
-      "status": "open",
-      "closedNote": null,
+      "status": "closed",
+      "closedNote": "Closed February 23, 2026. The space is now Jumping Junction, a habitat for kangaroos and wallabies that guests view but do not enter to pet.",
       "heightIn": null,
       "heightNote": null,
       "durationMinutes": 15,
@@ -1542,23 +1682,26 @@
       },
       "tier": "minor",
       "standalonePage": false,
-      "summary": "A genuine petting yard behind Conservation Station with goats, sheep and other domesticated breeds, and brushes you can actually use.",
+      "summary": "The petting yard behind Conservation Station, closed in February 2026 and replaced by the Jumping Junction kangaroo and wallaby habitat.",
       "description": [
-        "Affection Section is a proper contact yard, not a photo op. Domesticated breeds - goats, sheep, and rotating others - roam a shaded pen that guests walk into, with grooming brushes available so children can actually do something rather than pat an animal once and leave. Keepers stand inside the yard to supervise and answer questions.",
-        "It is the only hands-on animal contact at Animal Kingdom, and it is over the train in an area most guests never reach, which means it is usually calm. Families with young children who came expecting to touch an animal somewhere in this park will find that this is the only place it happens."
+        "Affection Section was a contact yard where goats, sheep and other domesticated breeds roamed a shaded pen and guests could go in and brush them. It was the only hands-on animal contact at Animal Kingdom.",
+        "It closed on February 23, 2026, during the work that brought Bluey's Wild World to Conservation Station. Jumping Junction, a kangaroo and wallaby habitat, took its place. That is for looking, not petting."
       ],
       "tips": [
-        "Grab a brush from the rack as you enter. Kids who have a job stay engaged three times longer than kids who are told to pat a goat.",
-        "Go early in your Rafiki's visit rather than last. The animals rotate off exhibit through the day and the yard thins out in the afternoon.",
-        "Use the hand-wash stations on the way out, not the sanitizer in your bag - the stations are there for a reason and staff will remind you.",
-        "Repeat-visitor note: ask which animals are new. The yard's roster changes over time and keepers will introduce individuals by name and temperament, including which ones will follow you around."
+        "There is no petting yard at Animal Kingdom now. Do not promise a child one.",
+        "Jumping Junction is in the same spot and is worth a stop on the way to Conservation Station.",
+        "For rides a small child can do here, start with Na'vi River Journey and Kilimanjaro Safaris."
       ],
-      "bestTime": "Late morning to early afternoon, before animals rotate off exhibit.",
-      "typicalWait": "No queue; occasional short holds at the gate when the yard is at capacity.",
+      "bestTime": "Not applicable; closed.",
+      "typicalWait": "Not applicable; closed.",
       "faqs": [],
-      "relatedSlugs": ["conservation-station", "habitat-habit", "wildlife-express-train"],
+      "relatedSlugs": [
+        "conservation-station",
+        "jumping-junction",
+        "wildlife-express-train"
+      ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "habitat-habit",
@@ -1566,8 +1709,8 @@
       "land": "rafikis-planet-watch",
       "type": "animal-experience",
       "opened": 1998,
-      "status": "open",
-      "closedNote": null,
+      "status": "closed",
+      "closedNote": "Closed February 23, 2026, during the changes at Rafiki's Planet Watch.",
       "heightIn": null,
       "heightNote": null,
       "durationMinutes": 8,
@@ -1604,23 +1747,25 @@
       },
       "tier": "minor",
       "standalonePage": false,
-      "summary": "The short connector path at Rafiki's Planet Watch holding cotton-top tamarins and a lesson in backyard conservation nobody reads.",
+      "summary": "The connector path at Rafiki's Planet Watch that held cotton-top tamarins, closed in February 2026.",
       "description": [
-        "Habitat Habit! is the walk between the Wildlife Express station and Conservation Station, and it holds a habitat for cotton-top tamarins - tiny, critically endangered South American monkeys with a distinctive white crest. They are among the most threatened primates on earth and there are usually only a handful visible, high in the branches.",
-        "The path is lined with signage about creating wildlife-friendly space at home, which is earnest and almost universally ignored. The tamarins are the reason to slow down. Look up rather than ahead; they sit above eye level and most guests walk the whole path without seeing one."
+        "Habitat Habit! was the walk between the Wildlife Express station and Conservation Station, with a habitat for cotton-top tamarins, tiny and critically endangered South American monkeys.",
+        "It closed on February 23, 2026, along with Affection Section and The Animation Experience, ahead of the area's reopening with Bluey's Wild World."
       ],
       "tips": [
-        "Look up and stop moving for thirty seconds. The tamarins are small, high and still, and walking guests almost never spot them.",
-        "Morning is better - they are most active early and often bedded down in the afternoon.",
-        "Take this path in both directions rather than cutting across. It is only a few minutes and the return angle shows a different part of the habitat.",
-        "Repeat-visitor note: the conservation signage here is tied to a real Disney-funded field program for this species. Ask a Conservation Station cast member about it and you will get a much better version of what the signs are trying to say."
+        "The tamarin habitat is no longer something to plan for at Rafiki's Planet Watch.",
+        "Jumping Junction and Conservation Station are what you go out there for now.",
+        "For close animal viewing on foot, walk the Gorilla Falls and Maharajah Jungle Trek trails instead."
       ],
-      "bestTime": "Morning, when the tamarins are moving.",
-      "typicalWait": "No queue.",
+      "bestTime": "Not applicable; closed.",
+      "typicalWait": "Not applicable; closed.",
       "faqs": [],
-      "relatedSlugs": ["conservation-station", "affection-section"],
+      "relatedSlugs": [
+        "conservation-station",
+        "jumping-junction"
+      ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "the-animation-experience",
@@ -1628,8 +1773,8 @@
       "land": "rafikis-planet-watch",
       "type": "show",
       "opened": 2019,
-      "status": "open",
-      "closedNote": null,
+      "status": "closed",
+      "closedNote": "Closed permanently on February 23, 2026. The nearest equivalent is Olaf Draws! at The Magic of Disney Animation in Hollywood Studios.",
       "heightIn": null,
       "heightNote": null,
       "durationMinutes": 25,
@@ -1666,23 +1811,22 @@
       },
       "tier": "minor",
       "standalonePage": false,
-      "summary": "A free 25-minute drawing class inside Conservation Station where a Disney artist teaches you to draw an animal character, and you keep the page.",
+      "summary": "The free drawing class at Conservation Station, closed permanently in February 2026.",
       "description": [
-        "The Animation Experience is a classroom at Conservation Station with drawing desks, paper, pencils and a Disney artist at the front. Sessions run several times a day, last about twenty-five minutes, cost nothing beyond park admission, and end with you walking out holding a drawing of an animal character taught step by step from a blank page.",
-        "The instructors are genuinely good teachers who pace the room to the slowest hand and make a point of telling adults their drawings are fine. It replaced a similar animation class at the former Disney's Hollywood Studios animation building and works better here, because the character selection leans into the park's animal focus."
+        "The Animation Experience was a 25-minute drawing class at Conservation Station where a Disney artist taught the room to draw an animal character and you kept the page.",
+        "It closed permanently on February 23, 2026, before Conservation Station reopened with Bluey's Wild World. Olaf Draws! at Disney's Hollywood Studios, which opened in September 2026, is the current drawing class at Walt Disney World."
       ],
       "tips": [
-        "Session times are posted in the app under Rafiki's Planet Watch and at the classroom door. There is no reservation - show up ten minutes early and you will get in.",
-        "Sit toward the front if you actually want to learn something. The instructor's hand on the screen is easier to follow up close and the room is small.",
-        "Take the drawing home flat, not folded. Ask at the front desk of Conservation Station for something to carry it in; they usually have an option.",
-        "Repeat-visitor note: the character taught rotates. If you have done it once and drawn a lemur, come back another trip and you will very likely be taught something else entirely."
+        "Do not take the train out here for a drawing class. It is gone.",
+        "For a drawing class, go to The Magic of Disney Animation at Disney's Hollywood Studios instead.",
+        "Conservation Station itself is open. Go for the animal-care windows and Bluey's Wild World."
       ],
-      "bestTime": "Any midday session, paired with the rest of Conservation Station as a heat break.",
-      "typicalWait": "Arrive 10 minutes before a posted session. It rarely fills.",
+      "bestTime": "Not applicable; closed.",
+      "typicalWait": "Not applicable; closed.",
       "faqs": [],
       "relatedSlugs": ["conservation-station", "wildlife-express-train"],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "expedition-everest",
@@ -1843,7 +1987,7 @@
       "opened": 1999,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 25,
       "lightningLane": "none",
@@ -2252,7 +2396,11 @@
         { "q": "Is this show scary for toddlers?", "a": "Barely. The theater goes dark for the deep-ocean section and there is an anglerfish moment with a sudden bright light and loud sound. Everything else is bright, musical and gentle." },
         { "q": "Do I need a Lightning Lane for it?", "a": "No. Theater in the Wild seats well over a thousand people and rarely fills. Arriving ten minutes before showtime is enough on almost any day of the year." }
       ],
-      "relatedSlugs": ["festival-of-the-lion-king", "tree-of-life-theater", "the-boneyard"],
+      "relatedSlugs": [
+        "festival-of-the-lion-king",
+        "tree-of-life-theater",
+        "blueys-wild-world"
+      ],
       "image": null,
       "lastVerified": "2026-07"
     },
@@ -2262,12 +2410,12 @@
       "land": "dinoland",
       "type": "spinner",
       "opened": 2001,
-      "status": "open",
-      "closedNote": null,
+      "status": "closed",
+      "closedNote": "Closed permanently on January 13, 2025, for the Tropical Americas construction, and since demolished.",
       "heightIn": null,
       "heightNote": null,
       "durationMinutes": 1.5,
-      "lightningLane": "multi-pass",
+      "lightningLane": "none",
       "singleRider": false,
       "riderSwitch": false,
       "virtualQueue": false,
@@ -2300,23 +2448,25 @@
       },
       "tier": "minor",
       "standalonePage": false,
-      "summary": "A dinosaur-themed hub spinner in DinoLand - mechanically identical to Dumbo, with a fraction of the wait.",
+      "summary": "The dinosaur-themed hub spinner that ran in DinoLand from 2001 until January 2025, when it closed for good.",
       "description": [
-        "TriceraTop Spin is a classic hub-and-spoke spinner: sixteen dinosaur vehicles on arms around a central tin-toy structure, with a lever inside each car that raises and lowers you. The ride lasts about ninety seconds. If your child has ridden Dumbo the Flying Elephant at Magic Kingdom, this is that ride wearing a different costume.",
-        "Its virtue is scarcity of demand. The same experience that commands a forty-minute wait at Magic Kingdom is usually a ten-minute wait here, and there is no height requirement, so it is one of the few rides in this park a two-year-old can do."
+        "TriceraTop Spin was a classic hub-and-spoke spinner: sixteen dinosaur vehicles on arms around a central tin-toy structure, with a lever inside each car that raised and lowered you. It was Dumbo the Flying Elephant in a different costume, with a shorter line.",
+        "It closed on January 13, 2025, in the first round of DinoLand closures, and the site has been cleared for Tropical Americas. It is not coming back."
       ],
       "tips": [
-        "Front seat controls the height lever. If two children are riding together, decide who gets it before you board rather than during.",
-        "Skip it entirely if you have done Dumbo. It is the same ride with a different shell and there is nothing here you have not experienced.",
-        "There is no shade in the queue. On a hot afternoon a ten-minute wait here is worse than a thirty-minute wait somewhere covered.",
-        "Repeat-visitor note: this is the only remaining ride in DinoLand U.S.A. now that DINOSAUR has closed, and it sits inside an area being redeveloped as Tropical Americas. Do not build a plan around DinoLand as a land - there is very little left there."
+        "It is gone. If a list of toddler rides at Animal Kingdom includes it, that list is out of date.",
+        "For a gentle ride here with no height requirement, use Na'vi River Journey, Kilimanjaro Safaris or the Wildlife Express Train.",
+        "For the same kind of spinner, ride Dumbo or The Magic Carpets of Aladdin at Magic Kingdom."
       ],
-      "bestTime": "Any time. It rarely exceeds a fifteen-minute wait.",
-      "typicalWait": "5-20 minutes, higher only when a nearby show lets out.",
+      "bestTime": "Not applicable; closed.",
+      "typicalWait": "Not applicable; closed.",
       "faqs": [],
-      "relatedSlugs": ["the-boneyard", "finding-nemo-the-big-blue-and-beyond"],
+      "relatedSlugs": [
+        "blueys-wild-world",
+        "finding-nemo-the-big-blue-and-beyond"
+      ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "the-boneyard",
@@ -2324,8 +2474,8 @@
       "land": "dinoland",
       "type": "play-area",
       "opened": 1998,
-      "status": "open",
-      "closedNote": null,
+      "status": "closed",
+      "closedNote": "Closed permanently after September 1, 2025, for the Tropical Americas construction. Animal Kingdom has no replacement playground.",
       "heightIn": null,
       "heightNote": null,
       "durationMinutes": 30,
@@ -2362,25 +2512,26 @@
       },
       "tier": "major",
       "standalonePage": false,
-      "summary": "A multi-level dig-site playground with slides, nets and a sand pit where kids brush off a buried mammoth skeleton - the best playground at Walt Disney World.",
+      "summary": "The dig-site playground that ran from 1998 until September 1, 2025; Animal Kingdom has had no playground since.",
       "description": [
-        "The Boneyard is a fossil dig site rebuilt as a climbing structure: ramps, rope nets, tunnels, a caving slide, an excavation-themed maze of scaffolding, and at the back a large sand pit with a partially buried woolly mammoth skeleton and brushes so children can uncover it themselves. It has been here since 1998 and it is still the most substantial play area in any Walt Disney World park.",
-        "It is also mostly shaded, which is not a small thing in a park where shade determines whether a family survives the afternoon. There are benches and misting spots around the perimeter for adults, and one entrance and exit point so children cannot wander out of the area unnoticed - though within the structure they are absolutely going to disappear from view for minutes at a time.",
-        "For families with a wide age spread, this is where you park while older kids and one adult ride Expedition Everest. Nobody is bored here and nothing costs anything."
+        "The Boneyard was a fossil dig site rebuilt as a climbing structure: ramps, rope nets, tunnels, slides and a sand pit where children uncovered a buried mammoth skeleton. It opened with the park in 1998 and for years was the best playground at Walt Disney World.",
+        "Its last day was September 1, 2025. The ground is now part of the Tropical Americas construction site, and nothing in the park replaces it as a place for children to climb and run."
       ],
       "tips": [
-        "Establish a meeting point at the sand pit before your kids go in. The upper structure has enclosed tunnels and you will lose visual contact - that is normal, not a failure.",
-        "The sand pit is the sleeper attraction, not the slides. Kids who are too old for the climbing structure will spend twenty minutes brushing sand off a mammoth.",
-        "Bring a change of socks or plan a shoe-shake. The sand gets everywhere and stays there for the rest of the day.",
-        "Repeat-visitor note: the structure is shaded through most of the afternoon, unlike almost everything else in this half of the park. If you are cycling a hot day with young children, this beats a queue for a spinner every time.",
-        "There is only one way in and out, which is the single best design decision in the place. Position an adult near it if you have a runner."
+        "Do not plan a playground stop here. If your children need to run, build in a hotel pool break instead.",
+        "Bluey's Wild World at Conservation Station is the current stop for under-sixes, with games and music rather than climbing.",
+        "Wilderness Explorers gives restless children something to do on the trails, and it is free."
       ],
-      "bestTime": "Midday and early afternoon, when the shade is doing the most work and older kids in your group are riding elsewhere.",
-      "typicalWait": "No queue. Capacity holds occur only on the busiest days.",
+      "bestTime": "Not applicable; closed.",
+      "typicalWait": "Not applicable; closed.",
       "faqs": [],
-      "relatedSlugs": ["triceratop-spin", "finding-nemo-the-big-blue-and-beyond", "dinosaur"],
+      "relatedSlugs": [
+        "navi-river-journey",
+        "finding-nemo-the-big-blue-and-beyond",
+        "dinosaur"
+      ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "primeval-whirl",
@@ -2440,7 +2591,11 @@
       "bestTime": "No longer operating.",
       "typicalWait": "No longer operating.",
       "faqs": [],
-      "relatedSlugs": ["dinosaur", "triceratop-spin", "expedition-everest"],
+      "relatedSlugs": [
+        "dinosaur",
+        "navi-river-journey",
+        "expedition-everest"
+      ],
       "image": null,
       "lastVerified": "2026-07"
     },
@@ -2622,13 +2777,17 @@
       "tips": [
         "Nothing here is open yet, and the only official timing is Disney's stated 2027 window for the land.",
         "This is likely to be the toddler-friendly ride in a land whose other two attractions are a family dark ride and an intense motion-base adventure.",
-        "Animal Kingdom currently has exactly one ride a toddler can do without a height requirement conversation - TriceraTop Spin - so a second one changes how families plan this park.",
+        "Animal Kingdom has no spinner or carousel at all since TriceraTop Spin closed in January 2025, so this one changes how families with small children plan the park.",
         "Repeat-visitor note: Pueblo Esperanza is described as a village setting rather than a themed shopping strip, which follows the pattern set by Harambe in Africa. If it works as well as Harambe does, the village will be worth walking for its own sake."
       ],
       "bestTime": "Not yet open.",
       "typicalWait": "Not yet open.",
       "faqs": [],
-      "relatedSlugs": ["encanto-attraction", "indiana-jones-tropical-americas", "triceratop-spin"],
+      "relatedSlugs": [
+        "encanto-attraction",
+        "indiana-jones-tropical-americas",
+        "navi-river-journey"
+      ],
       "image": null,
       "lastVerified": "2026-07"
     }

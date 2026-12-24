@@ -182,7 +182,7 @@ function buildSearchIndex (data, seasonal) {
     for (const attraction of park.attractions) {
       push(attraction.name, attraction.url,
         `${attraction.isOpen ? '' : 'Not currently operating · '}${attraction.landInfo ? attraction.landInfo.name + ' · ' : ''}${park.shortName || park.name}`,
-        `${(attraction.aliases || []).join(' ')} ${attraction.type} ${attraction.isOpen ? (attraction.heightIn != null ? attraction.heightIn + ' inch minimum' : 'height unverified') : 'not currently operating'} ${plain(attraction.summary)}`)
+        `${(attraction.aliases || []).join(' ')} ${attraction.type} ${attraction.isOpen ? (attraction.heightIn === 0 ? 'no minimum height' : attraction.heightIn != null ? attraction.heightIn + ' inch minimum' : 'height unverified') : 'not currently operating'} ${plain(attraction.summary)}`)
     }
     for (const restaurant of park.dining) {
       push(restaurant.name, restaurant.url, `${restaurant.cuisine} · ${park.shortName || park.name}`,

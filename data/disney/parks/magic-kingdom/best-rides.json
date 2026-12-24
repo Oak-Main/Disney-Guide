@@ -2,7 +2,7 @@
   "park": "magic-kingdom",
   "criteria": "Ranked on the ride itself: what happens between loading and unloading, how it holds up on a fifth lap rather than a first, and how much of it is still actively doing something rather than coasting on reputation. Wait times, Lightning Lane pricing, and how good the queue looks were deliberately kept out of the ordering.",
   "intro": [
-    "Magic Kingdom has more rides than any other park at Walt Disney World and fewer genuine headliners than its reputation suggests. A large share of the ride count is spinners, a shooting gallery, three transportation systems and a set of Fantasyland dark rides that run under three minutes each. That is not a complaint, but it does mean the gap between the top of this list and the middle is unusually wide.",
+    "Magic Kingdom has more rides than any other park at Walt Disney World and fewer genuine headliners than its reputation suggests. A large share of the ride count is spinners, three transportation systems and a set of Fantasyland dark rides that run under three minutes each. That is not a complaint, but it does mean the gap between the top of this list and the middle is unusually wide.",
     "The park's real strength is the eight-to-eleven-minute ride: Haunted Mansion, Pirates, Jungle Cruise, it's a small world, the PeopleMover. Nowhere else on property is that format still built at this scale, and those rides are why people who have been forty times keep going back. The modern additions here are faster and better lit and considerably shorter.",
     "The ordering below reflects that. Two of the park's most-hyped attractions sit outside the top eight, and a free ten-minute tram with no height requirement sits at number seven. Both of those placements are argued rather than asserted, and the overrated section names names."
   ],
@@ -129,13 +129,13 @@
     },
     {
       "rank": 13,
-      "slug": "walt-disneys-carousel-of-progress",
-      "headline": "A 1964 World's Fair machine still running on schedule, and the strangest thing in the park.",
+      "slug": "country-bear-musical-jamboree",
+      "headline": "A reworked bear revue, properly sung, in the coolest seat in Frontierland.",
       "why": [
-        "The theatre rotates around a fixed set of stages and shows the same family across four points in the twentieth century. It is slow, the animatronics are stiff by any modern standard, and the final scene's vision of the future was written decades ago and has been overtaken in every direction. All of that is why it is worth twenty-one minutes. There is nothing else operating anywhere at Disney that lets you sit inside an actual artefact of 1960s exposition design while it does the job it was built for.",
-        "It is also functionally a rest stop. Air conditioning, a seat, roughly twenty minutes, and it almost never has a wait. Rank it thirteenth on the experience and use it as the best hiding place in Tomorrowland when the afternoon gets bad."
+        "The 2024 version has the bears covering songs across several country styles, and the arrangements are far better produced than the show they replaced. It is short, it moves quickly, and the old animatronics suit it.",
+        "It is also a rest stop in the exact part of the park where you most need one: seated, air conditioned, and rarely more than a short wait. Walt Disney's Carousel of Progress held this place on the list until it closed in July 2026 for work that runs into 2027."
       ],
-      "skipIf": "Skip it if twenty-one seated minutes with no way out mid-show is a problem for anyone in your group."
+      "skipIf": "Skip it if singing animatronic bears are a hard no for your group."
     },
     {
       "rank": 14,
@@ -207,10 +207,6 @@
     }
   ],
   "underrated": [
-    {
-      "slug": "walt-disneys-carousel-of-progress",
-      "why": "Guests walk past it all day on the way to Space Mountain. It is a working piece of 1964 World's Fair machinery with a rotating theatre, it runs twenty-one minutes, it has air conditioning and a seat, and it almost never has a wait. Even people who find the show dated tend to come out glad they sat down."
-    },
     {
       "slug": "country-bear-musical-jamboree",
       "why": "The 2024 reworking turned it into a genuine music revue, with the bears covering songs across several country styles, and the arrangements are far better produced than the show it replaced. It is a fifteen-minute air-conditioned sit-down in the middle of Frontierland, which is the exact place in the park where you most need one."

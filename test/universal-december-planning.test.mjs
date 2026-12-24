@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
+import { BUILD_MONTH } from '../src/lib/staleness.mjs'
 import { loadData } from '../src/lib/data.mjs'
 import { loadSeasonal } from '../src/lib/seasonal-data.mjs'
 import { homePage } from '../src/pages/core.mjs'
@@ -21,6 +22,8 @@ test('Grinchmas shows the confirmed edition in the guide and on the homepage', (
   assert.match(page, /November 21, 2026 through January 3, 2027/)
   assert.match(page, /href="https:\/\/www\.universalstudioshollywood\.com\/web\/en\/us\/calendar-and-hours\//)
   assert.doesNotMatch(page, /not yet announced/)
+  // The homepage features the events of the build month, so this card belongs to December's builds.
+  if (BUILD_MONTH !== '2026-12') return
   const home = homePage(data, seasonal).html
   assert.match(home, /data-season-until="2027-01-03"[^>]*>[\s\S]*?Grinchmas runs November 21, 2026–January 3, 2027/)
 })

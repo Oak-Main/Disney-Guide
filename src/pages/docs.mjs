@@ -91,7 +91,7 @@ function scaryAppendix (data) {
       html`<span data-value="${a.scary.drops || 0}">${a.scary.drops ?? '—'}</span>`,
       html`<span data-value="${a.scary.loudness || 0}">${a.scary.loudness ?? '—'}</span>`,
       html`<span data-value="${a.scary.startles || 0}">${a.scary.startles ?? '—'}</span>`,
-      a.heightIn != null ? `${a.heightIn}"` : 'Unverified',
+      a.heightIn === 0 ? 'Any' : a.heightIn != null ? `${a.heightIn}"` : 'Unverified',
     ])
   if (!rows.length) return raw('')
 

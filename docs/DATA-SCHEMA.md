@@ -406,19 +406,20 @@ These facts were verified as of **July 2026**. If your knowledge conflicts, thes
 | Disneyland Park | Space Mountain | 40in |
 | Disneyland Park | Tiana's Bayou Adventure | 40in |
 | Disneyland Park | Star Wars: Rise of the Resistance | 40in |
-| Disneyland Park | Millennium Falcon: Smugglers Run | 40in |
+| Disneyland Park | Millennium Falcon: Smugglers Run | 38in |
 | Disneyland Park | Matterhorn Bobsleds | 42in |
 | Disneyland Park | Indiana Jones Adventure | 46in |
 | California Adventure | Jumpin' Jellyfish | 40in |
-| California Adventure | Silly Symphony Swings | 40in (48in for solo/tandem variation) |
-| California Adventure | Inside Out Emotional Whirlwind | 40in |
+| California Adventure | Silly Symphony Swings | 40in for a tandem swing with an adult (48in for a single swing) |
 | California Adventure | Guardians of the Galaxy – Mission: BREAKOUT! | 40in |
 | California Adventure | Radiator Springs Racers | 40in |
 | California Adventure | Goofy's Sky School | 42in |
 | California Adventure | Grizzly River Run | 42in |
-| California Adventure | Golden Zephyr | 42in |
 | California Adventure | Redwood Creek Challenge Trail (zip line) | 42–63in, under 13 |
 | California Adventure | Incredicoaster | 48in |
+
+Inside Out Emotional Whirlwind and Golden Zephyr have **no minimum height** (Disney lists both as "any
+height"). Record a verified "any height" as `heightIn: 0`. Leave `null` for a height nobody has checked.
 
 Ask the park's Guest Relations about its current measurement and wristband procedures. A wristband
 does not guarantee that attraction staff will waive later measurement. Staff at each attraction make
@@ -444,14 +445,32 @@ public operating and eligibility totals must still be derived from current recor
 - **Rock 'n' Roller Coaster Starring The Muppets** (Hollywood Studios) — rethemed from Aerosmith,
   opened to all guests May 26 2026, 48in, no virtual queue.
 - **Buzz Lightyear's Space Ranger Spin** (Magic Kingdom) — reopened 2026 with updates.
+- **Bluey's Wild World** and **Jumping Junction** (Animal Kingdom, Rafiki's Planet Watch) — opened 2026;
+  Bluey opened May 26 and has used a standby line since June 2.
+- **Disney Jr. Mickey Mouse Clubhouse Live!** (Hollywood Studios) — opened May 26 2026.
+- **The Magic of Disney Animation** (Hollywood Studios, former Launch Bay building) — opened
+  September 14 2026. It is not at California Adventure.
+- **Disney Villains: Unfairly Ever After** and **The Little Mermaid – A Musical Adventure**
+  (Hollywood Studios) — both opened May 27 2025.
+- **Monsters, Inc. Mike & Sulley to the Rescue!** (California Adventure) — **open.** Disney moved its
+  permanent closure from early 2026 to 2027 and has not given a day.
+
+**Temporarily closed:**
+- **Walt Disney's Carousel of Progress** (Magic Kingdom) — since July 6 2026, reopening in 2027.
 
 **Permanently closed (list with `status: "closed"` and a factual note):**
 - **DINOSAUR** and **Restaurantosaurus** (Animal Kingdom) — closed February 2 2026 for Tropical Americas.
 - **Rivers of America / Tom Sawyer Island / Liberty Belle Riverboat** (Magic Kingdom) — closed 2025
   for Piston Peak and Villains Land.
 - **Muppet\*Vision 3D** and Muppets Courtyard (Hollywood Studios) — closed 2025 for Monstropolis.
-- **Monsters, Inc. Mike & Sulley to the Rescue!** (California Adventure) — closing early 2026 for the
-  Avatar project.
+- **TriceraTop Spin** (January 13 2025) and **The Boneyard** (after September 1 2025) — Animal Kingdom,
+  for Tropical Americas.
+- **It's Tough to Be a Bug!** (Animal Kingdom) — March 17 2025.
+- **Affection Section**, **Habitat Habit!** and **The Animation Experience** (Animal Kingdom) —
+  February 23 2026.
+- **Lightning McQueen's Racing Academy** (October 2024), **Disney Junior Play and Dance!** (May 2025) and
+  **Star Wars Launch Bay** (September 24 2025) — Hollywood Studios.
+- **Frontierland Shootin' Arcade** (Magic Kingdom) — June 2024.
 
 **Under construction (mention in park intro / land pages; `status: "under-construction"` only if it
 is a named future attraction worth listing):**

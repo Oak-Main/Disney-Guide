@@ -4,7 +4,7 @@
   "intro": [
     "Disney California Adventure has an unusual shape for a Disney park. It has two attractions that would headline anywhere in the world, a very deep second tier of mid-size rides that most visitors underrate, and a long tail of flat rides that exist because the park needed capacity in a hurry twenty years ago. That distribution is why day plans here go wrong: people chase the same four rides everyone else is chasing and never notice that the eighth-best ride in the park is a walk-on.",
     "This list ranks the operating attractions on experience alone. A few placements will annoy people. Soarin' sits below a water ride. Incredicoaster, the park's only real coaster, does not crack the top two. WEB SLINGERS is ranked as a good attraction and also called out as the single most over-prioritised queue in the park, which is not a contradiction — a ride can be worth doing and still not worth ninety minutes.",
-    "Height minimums are noted where they matter, because DCA is a park where a 40-inch cutoff decides most of a family's day. Nine of the rides here require 40 inches or more, and one requires 48."
+    "Height minimums are noted where they matter, because DCA is a park where a 40-inch cutoff decides most of a family's day. Eight of the rides here require 40 inches or more, and one of those requires 48."
   ],
   "ranking": [
     {
@@ -163,7 +163,7 @@
       "headline": "A good-looking spinner over the water that would rank ten places higher if it lasted another minute.",
       "why": [
         "The arms swing wide and the ride is sited so that you are thrown out over the edge of the bay, which gives it far more presence than a standard swing-arm spinner. The colour palette and lighting package are the best of any flat ride on the pier, and after dark it photographs better than anything else here.",
-        "The ride cycle is short, the motion is mild, and it exists to absorb crowd rather than to be a destination. Sixteenth is fair. Ride it while someone else in your party is doing Incredicoaster. Minimum height is 40 inches."
+        "The ride cycle is short, the motion is mild, and it exists to absorb crowd rather than to be a destination. Sixteenth is fair. Ride it while someone else in your party is doing Incredicoaster. There is no minimum height."
       ],
       "skipIf": "Skip if spinning motion bothers you at all — the outward swing is wider than it looks from the queue."
     },
@@ -235,7 +235,7 @@
     },
     {
       "q": "Which rides have height requirements?",
-      "a": "Incredicoaster is the tallest at 48 inches. Grizzly River Run, Goofy's Sky School and Golden Zephyr require 42 inches. Radiator Springs Racers, Mission: BREAKOUT!, Soarin' Around the World, Silly Symphony Swings, Jumpin' Jellyfish and Inside Out Emotional Whirlwind require 40 inches, and Mater's Junkyard Jamboree and Luigi's Rollickin' Roadsters require 32 inches. Toy Story Midway Mania, Mickey's PhilharMagic and The Little Mermaid have no minimum at all."
+      "a": "Incredicoaster is the tallest at 48 inches. Grizzly River Run and Goofy's Sky School require 42 inches. Radiator Springs Racers, Mission: BREAKOUT!, Soarin' Around the World, Silly Symphony Swings and Jumpin' Jellyfish require 40 inches, and Mater's Junkyard Jamboree and Luigi's Rollickin' Roadsters require 32 inches. Golden Zephyr, Inside Out Emotional Whirlwind, Monsters, Inc., Toy Story Midway Mania, WEB SLINGERS and The Little Mermaid have no minimum at all."
     },
     {
       "q": "Is Cars Land better during the day or at night?",

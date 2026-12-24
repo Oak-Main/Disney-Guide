@@ -2,12 +2,45 @@
   "resort": "walt-disney-world",
   "slug": "walt-disney-world",
   "title": "Walt Disney World Closures and Construction",
-  "titleTail": ": What Is Actually Gone, July 2026",
-  "h1": "Walt Disney World closures and construction: what is gone and what is being built",
-  "description": "A short, checked list of what is closed or under construction at Walt Disney World as of July 2026, with no invented reopening dates.",
-  "summary": "Nine attractions across three Walt Disney World parks are either permanently closed or under construction as of July 2026, all of them in Frontierland, Grand Avenue and the former DinoLand, and none of them has a reopening date we are prepared to print.",
-  "scope": "This tracker lists attractions that closed from 2023 onward plus anything currently under construction. Older permanent closures are carried on Ride Ready Guide's park pages with a closed status and are not repeated here — this list exists for trips being planned now.",
+  "titleTail": ": January 2027 Refurbishments",
+  "h1": "Walt Disney World closures: January 2027 refurbishments, plus what is gone and being built",
+  "description": "Rides scheduled to close at Walt Disney World in January 2027, long refurbishments under way, permanent closures since 2023 and construction.",
+  "summary": "Pirates of the Caribbean is due to close on January 11, 2027 for most of the year, and Carousel of Progress is already closed until 2027. The rest of this list is what has gone for good since 2023 and what is being built.",
+  "scope": "This tracker lists scheduled refurbishments we could date, attractions that closed from 2023 onward, and anything under construction. Older permanent closures are on the park pages with a closed status and are not repeated here.",
   "items": [
+    {
+      "name": "Astro Orbiter",
+      "parkSlug": "magic-kingdom",
+      "attractionSlug": "astro-orbiter",
+      "status": "scheduled",
+      "reopening": "the second week of January 2027",
+      "reopeningConfidence": "expected",
+      "note": "Reported closed January 5 to 7, 2027.",
+      "closedFrom": "2027-01-05",
+      "closedThrough": "2027-01-07",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Pirates of the Caribbean",
+      "parkSlug": "magic-kingdom",
+      "attractionSlug": "pirates-of-the-caribbean",
+      "status": "scheduled",
+      "reopening": "about the end of 2027",
+      "reopeningConfidence": "expected",
+      "note": "Reported closed from January 11, 2027 until about the end of the year. No reopening day has been given. It has no height requirement and a long indoor queue, so its loss is felt most by families with small children and on wet afternoons.",
+      "closedFrom": "2027-01-11",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Walt Disney's Carousel of Progress",
+      "parkSlug": "magic-kingdom",
+      "attractionSlug": "walt-disneys-carousel-of-progress",
+      "status": "refurbishment",
+      "since": "July 2026",
+      "reopening": "2027",
+      "reopeningConfidence": "expected",
+      "note": "Closed since July 6, 2026. Disney has said 2027 without giving a day."
+    },
     {
       "name": "Rivers of America",
       "parkSlug": "magic-kingdom",
@@ -39,6 +72,16 @@
       "note": "Closed with the Rivers of America that reached it. Magic Kingdom now has no free-roaming outdoor play area, which is worth knowing if you were counting on it as the afternoon release valve for a five-year-old."
     },
     {
+      "name": "Frontierland Shootin' Arcade",
+      "parkSlug": "magic-kingdom",
+      "attractionSlug": "frontierland-shootin-arcade",
+      "status": "permanently-closed",
+      "since": "2024",
+      "reopening": null,
+      "reopeningConfidence": "not-applicable",
+      "note": "Closed in June 2024. Disneyland Park in California still has its own shooting gallery."
+    },
+    {
       "name": "Muppet*Vision 3D",
       "parkSlug": "hollywood-studios",
       "attractionSlug": "muppet-vision-3d",
@@ -46,27 +89,107 @@
       "since": "2025",
       "reopening": null,
       "reopeningConfidence": "not-applicable",
-      "note": "Closed permanently to clear the Grand Avenue area for redevelopment. Hollywood Studios has lost an air-conditioned seated show in a park that is short of them, which matters most between June and September."
+      "note": "Closed permanently to clear the Grand Avenue area for redevelopment. For an indoor seated show at this park now, use The Little Mermaid – A Musical Adventure or Disney Villains: Unfairly Ever After."
+    },
+    {
+      "name": "Star Wars Launch Bay",
+      "parkSlug": "hollywood-studios",
+      "attractionSlug": "star-wars-launch-bay",
+      "status": "permanently-closed",
+      "since": "2025",
+      "reopening": null,
+      "reopeningConfidence": "not-applicable",
+      "note": "Closed September 24, 2025. The building reopened on September 14, 2026 as The Magic of Disney Animation."
+    },
+    {
+      "name": "Disney Junior Play and Dance",
+      "parkSlug": "hollywood-studios",
+      "attractionSlug": "disney-junior-play-and-dance",
+      "status": "permanently-closed",
+      "since": "2025",
+      "reopening": null,
+      "reopeningConfidence": "not-applicable",
+      "note": "Final performances were May 24, 2025. Disney Jr. Mickey Mouse Clubhouse Live opened in Animation Courtyard on May 26, 2026."
+    },
+    {
+      "name": "Lightning McQueen's Racing Academy",
+      "parkSlug": "hollywood-studios",
+      "attractionSlug": "lightning-mcqueens-racing-academy",
+      "status": "permanently-closed",
+      "since": "2024",
+      "reopening": null,
+      "reopeningConfidence": "not-applicable",
+      "note": "Its last day was October 7, 2024. Disney Villains: Unfairly Ever After now plays in the same theater."
     },
     {
       "name": "DINOSAUR",
       "parkSlug": "animal-kingdom",
       "attractionSlug": "dinosaur",
       "status": "permanently-closed",
+      "since": "2026",
+      "reopening": null,
+      "reopeningConfidence": "not-applicable",
+      "note": "Its first closed day was February 2, 2026. The Indiana Jones attraction listed below is being built in the same building."
+    },
+    {
+      "name": "TriceraTop Spin",
+      "parkSlug": "animal-kingdom",
+      "attractionSlug": "triceratop-spin",
+      "status": "permanently-closed",
       "since": "2025",
       "reopening": null,
       "reopeningConfidence": "not-applicable",
-      "note": "Closed permanently for the Tropical Americas redevelopment of the former DinoLand. Its replacement is the Indiana Jones attraction listed below, in the same building footprint."
+      "note": "Its first closed day was January 13, 2025. Animal Kingdom has no spinner until Tropical Americas opens."
+    },
+    {
+      "name": "The Boneyard",
+      "parkSlug": "animal-kingdom",
+      "attractionSlug": "the-boneyard",
+      "status": "permanently-closed",
+      "since": "2025",
+      "reopening": null,
+      "reopeningConfidence": "not-applicable",
+      "note": "Its last day was September 1, 2025. Animal Kingdom now has no outdoor playground."
     },
     {
       "name": "It's Tough to Be a Bug",
       "parkSlug": "animal-kingdom",
       "attractionSlug": "its-tough-to-be-a-bug",
       "status": "permanently-closed",
-      "since": "2024",
+      "since": "2025",
       "reopening": null,
       "reopeningConfidence": "not-applicable",
-      "note": "The show is gone; the theater beneath the Tree of Life is not. Ride Ready Guide carries the Tree of Life Theater as open with different programming, so treat this as a change of show rather than a lost venue."
+      "note": "Closed March 17, 2025. The theater beneath the Tree of Life is open with a different show, so treat this as a change of show rather than a lost venue."
+    },
+    {
+      "name": "Affection Section",
+      "parkSlug": "animal-kingdom",
+      "attractionSlug": "affection-section",
+      "status": "permanently-closed",
+      "since": "2026",
+      "reopening": null,
+      "reopeningConfidence": "not-applicable",
+      "note": "Closed February 23, 2026. Jumping Junction, a kangaroo and wallaby habitat, took its place. Guests look but do not pet."
+    },
+    {
+      "name": "Habitat Habit",
+      "parkSlug": "animal-kingdom",
+      "attractionSlug": "habitat-habit",
+      "status": "permanently-closed",
+      "since": "2026",
+      "reopening": null,
+      "reopeningConfidence": "not-applicable",
+      "note": "Closed February 23, 2026 with the rest of the old Rafiki's Planet Watch line-up."
+    },
+    {
+      "name": "The Animation Experience",
+      "parkSlug": "animal-kingdom",
+      "attractionSlug": "the-animation-experience",
+      "status": "permanently-closed",
+      "since": "2026",
+      "reopening": null,
+      "reopeningConfidence": "not-applicable",
+      "note": "Closed February 23, 2026. The drawing class at Walt Disney World is now at The Magic of Disney Animation in Hollywood Studios."
     },
     {
       "name": "Indiana Jones Adventure (Tropical Americas)",
@@ -76,7 +199,7 @@
       "since": "2025",
       "reopening": "2027",
       "reopeningConfidence": "expected",
-      "note": "The headline attraction of the Tropical Americas land replacing DinoLand. Disney has spoken about a 2027 opening publicly; we have not verified a date and are not going to print one. Treat 2027 as the earliest a trip could be planned around it, not as a commitment."
+      "note": "The headline attraction of Tropical Americas, the land replacing DinoLand. Disney has said 2027 without giving a day. Treat 2027 as the earliest a trip could be planned around it, not as a commitment."
     },
     {
       "name": "Pueblo Esperanza Carousel (Tropical Americas)",
@@ -96,32 +219,31 @@
       "since": "2025",
       "reopening": "after the Indiana Jones attraction, no year given",
       "reopeningConfidence": "unannounced",
-      "note": "Announced as part of Tropical Americas but sequenced behind the Indiana Jones attraction. No opening year has been given that we can verify, so this is the one item on the tracker we would not plan any trip around."
+      "note": "Announced as part of Tropical Americas. We could not verify an opening date for it on its own, so do not plan a trip around it."
     }
   ],
   "sections": [
     {
       "heading": "What this changes about planning a Florida trip",
       "body": [
-        "Magic Kingdom's Frontierland and Liberty Square are the areas to re-plan. Three attractions closed together in 2025 and all three were the slow, seated, shaded kind — the riverboat, the island and the water they shared. A Magic Kingdom day now has fewer places to stop moving, which matters most in July and August and matters most to parties with small children or limited stamina.",
-        "Animal Kingdom is the park most affected by construction and the least affected in practice. The former DinoLand is walled off and its two rides are gone, but the park's best attractions are elsewhere and its trails and shows are untouched. A first-time visitor would not notice; a returning family with a nine-year-old who liked DINOSAUR will.",
-        "Hollywood Studios lost an indoor seated show in a park that was already short of them. That is a real scheduling problem in the summer, when the practical shape of a Hollywood Studios day depends on having somewhere air-conditioned to spend the middle of the afternoon."
+        "Magic Kingdom loses the most. Pirates of the Caribbean and Carousel of Progress are both long, seated and air conditioned, and in early 2027 neither is available. The riverboat and Tom Sawyer Island went in 2025. Use The Hall of Presidents, Mickey's PhilharMagic and the PeopleMover for the breaks those used to give you.",
+        "Animal Kingdom lost its spinner and its playground in 2025 and its petting yard in 2026. Bluey's Wild World and Jumping Junction opened at Rafiki's Planet Watch in 2026 and are now the main stop for small children. DINOSAUR is gone, so the park has fewer rides for a nine-year-old until Tropical Americas opens.",
+        "Hollywood Studios has recovered. Muppet*Vision 3D is gone, but the park has added The Little Mermaid – A Musical Adventure, Disney Villains: Unfairly Ever After, Disney Jr. Mickey Mouse Clubhouse Live and The Magic of Disney Animation. All four are indoors."
       ]
     },
     {
-      "heading": "Why this list is short",
+      "heading": "Transport and water parks",
       "body": [
-        "Everything here is cross-checked against Ride Ready Guide's attraction dataset, which carries the status field this page reports. If an attraction is not listed on this page it is because our sister site carries it as open, and we would rather publish nine items we can support than thirty we cannot.",
-        "EPCOT has no entries on this tracker. Its permanent closures all predate 2023 and are carried on the park's own pages, and we have no verified 2026 or 2027 refurbishment information for the park. An empty section is the honest answer rather than a gap.",
-        "Routine refurbishments are deliberately absent. Every major attraction at both resorts goes down for maintenance at some point in a year, usually for two to six weeks, and those closures are announced weeks rather than months ahead. A tracker that tried to predict them would be wrong more often than right; check the operator's own refurbishment calendar in the month before you travel."
+        "The Disney Skyliner is reported closed January 24 to 30, 2027. If your hotel depends on it, plan on buses that week. The Walt Disney World Railroad has been reported running a shortened route between Main Street and Fantasyland, so check it before you use it to cross the park.",
+        "Typhoon Lagoon has been closed since September 9, 2026, with a return expected in spring 2027. Tiana's Bayou Adventure at Magic Kingdom closed for refurbishment on November 2, 2026 and was expected back in December. Check the app if your trip is soon."
       ]
     },
     {
-      "heading": "What we will not print",
+      "heading": "What is not on this list",
       "body": [
-        "No reopening date on this page is stated as a fixed day. Where a year appears — 2027 for the Indiana Jones attraction — it is labelled as expected rather than confirmed, because Disney has discussed the timing publicly without our having verified an announced date against the operator's own materials.",
-        "Where nothing has been announced, this page says so. The Encanto attraction has no opening year we can verify and is marked accordingly. That is more useful to a family choosing between 2027 and 2028 than a confident guess would be.",
-        "Construction walls, scrim and crane positions change monthly and are not tracked here. If the concern is photographs rather than attractions, check recent visitor reports closer to your dates than any published tracker can be."
+        "Dates here come from published refurbishment calendars unless the note says Disney announced them. Disney can move them. Check the My Disney Experience app before you book and again on the morning of your visit.",
+        "We found no dated ride closures for EPCOT when we checked in December 2026. That is not a promise that every ride there will be running. Same-day breakdowns, shops and restaurants are left out for every park.",
+        "Where nobody has given a reopening date, this page says so rather than estimating one."
       ]
     }
   ],
@@ -148,10 +270,10 @@
     }
   ],
   "freshness": {
-    "verified": "2026-07",
+    "verified": "2026-12",
     "confidence": "expected",
-    "sourceNote": "Every item on this tracker is cross-checked against Ride Ready Guide's attraction dataset, which carries the status field reported here, and nothing appears on this page that our sister site does not carry as closed or under construction. Reopening timings are our reading of what Disney has said publicly; none is presented as an announced date, and the one item with no verifiable year is labelled as unannounced rather than estimated. Routine short-term refurbishments are not tracked.",
-    "reviewBy": "2026-10",
+    "sourceNote": "Scheduled dates were checked on December 24, 2026 against the refurbishment calendars at WDWinfo and DVC Shop. They are reported dates, not Disney announcements. Permanent closures match the closed status on our park pages. The 2027 timing for Carousel of Progress and Tropical Americas is Disney's own, given without a day.",
+    "reviewBy": "2027-01",
     "cycle": "rolling"
   }
 }
