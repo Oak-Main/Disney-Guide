@@ -20,7 +20,7 @@
   "notIdealFor": ["Families with children under 42 inches", "Visitors planning an unconfirmed winter date", "Midweek shoulder-season visitors expecting full operation"],
   "stats": {
     "attractionCount": 8,
-    "ridesWithHeightRequirements": 6,
+    "ridesWithHeightRequirements": 8,
     "tallestRequirement": 54,
     "typicalFullDayHours": "9–11 hours",
     "minimumDaysRecommended": 1
@@ -165,7 +165,7 @@
   "faqs": [
     { "q": "What is the best coaster at Great America?", "a": "Raging Bull for the general crowd — a 200-foot hyper with the floating airtime B&M built its name on. Goliath for the enthusiast — the 2014 hybrid that inverts a woodie twice and pulls real force. Batman for the history. A complete day rides all three." },
     { "q": "Can you do Great America in one day?", "a": "Yes on any weekday in season: the loop covers the park with re-rides. Summer Saturdays and haunt-season weekends are the exceptions where the line-skip product changes the day's math." },
-    { "q": "What are the height requirements at Great America?", "a": "The headliner tier: Goliath, American Eagle and Maxx Force at 48 inches; Raging Bull, Batman and Superman at 54. Whizzer at 42 inches is the family entry — a 1976 steel coaster at a genuinely low bar." },
+    { "q": "What are the height requirements at Great America?", "a": "Goliath, American Eagle and Maxx Force require 48 inches; Raging Bull, Batman and Superman require 54. The Joker takes riders from 48 to 77 inches. Whizzer, the 1976 family coaster, is 42 inches to ride alone or 36 with a supervising companion. Six Flags' own ride pages listed these figures on December 24, 2026." },
     { "q": "Is Great America open in winter?", "a": "Winter operation varies by year. Check Great America's official operating calendar before planning a winter visit; do not assume December dates are available." },
     { "q": "How do I get there from Chicago without a car?", "a": "Metra's Union Pacific North line to Waukegan, or the Milwaukee District line to Grayslake, plus a 15-minute rideshare. It is the rare big regional park with a workable transit path." },
     { "q": "When does the fall haunt run?", "a": "Weekends from mid-September through Halloween most years. Dates shift annually — this site's Halloween section carries the current expectation with a confidence label, and the park's calendar is the record." }
