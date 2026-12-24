@@ -15,8 +15,9 @@ import { raw } from '../src/lib/html.mjs'
 
 const site = JSON.parse(await readFile(new URL('../data/universal/site.json', import.meta.url), 'utf8'))
 
-// Hollywood has no partner account, so its money copy departs from the shared default.
-const HOLLYWOOD_COPY = ['trust[2].body', 'funding.body[0]', 'funding.body[1]']
+// Hollywood has no partner account, so its money copy departs from the shared default. Its opening
+// sentence is shorter so the height tool button fits on a phone's first screen.
+const HOLLYWOOD_COPY = ['hero.lede', 'trust[2].body', 'funding.body[0]', 'funding.body[1]']
 
 test('every approved homepage slot is editable and defaults to the pre-facelift text', () => {
   assert.deepEqual(Object.keys(site.home).sort(), Object.keys(HOME_COPY_SLOTS).sort())
@@ -75,11 +76,15 @@ const data = await loadData('universal')
 const seasonal = await loadSeasonal('universal', data)
 const withoutEdition = { ...data, site: { ...data.site, brand: { ...data.site.brand, hollywoodEdition: false } } }
 
-test('Universal opens with the destination choice, parks, then tools and uses only its own photos', () => {
+test('Universal opens with the height tool, parks, then tools, keeps the reference brief last and uses only its own photos', () => {
   const html = homePage(data, seasonal).html
-  const positions = ['hrg-destinations', site.home['parks.title'], site.home['tools.title']].map((s) => html.indexOf(s))
-  assert.ok(positions[0] >= 0 && positions[0] < positions[1] && positions[1] < positions[2])
-  assert.ok(positions[0] < html.indexOf(site.home['hero.lede']), 'destination choice precedes the long lede, including on mobile')
+  const order = ['<h1', site.home['hero.lede'], site.home['hero.actions.height'], site.home['parks.title'],
+    'hrg-destinations', site.home['tools.title'], site.home['trust[0].body'], site.home['guides.title'],
+    site.home['funding.title'], 'US Universal parks reference brief']
+  const positions = order.map((s) => html.indexOf(s))
+  assert.ok(positions[0] >= 0)
+  positions.slice(1).forEach((at, i) => assert.ok(at > positions[i], `${order[i + 1]} follows ${order[i]}`))
+  assert.ok(!/WebMCP-ready|structured dataset/.test(html), 'no internal wording')
   for (const match of html.matchAll(/\/assets\/img\/photos\/([a-z0-9-]+?)-\d+\.(?:jpg|webp|avif)/g)) {
     assert.ok(match[1].startsWith('universal-'), match[1])
   }

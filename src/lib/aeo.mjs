@@ -448,7 +448,7 @@ export function homeAeoBlock (data) {
         citableFaqSection({
           id: 'universal-planning-faq',
           heading: 'Hollywood Ride Guide quick answers',
-          lead: 'Independent Universal park planning raises three recurring questions about catalog counts, dynamic Express Pass pricing, and editorial independence from NBCUniversal. Each answer below reflects the live structured dataset powering every park, height chart, and tool page on this site.',
+          lead: 'Independent Universal park planning raises three recurring questions about catalog counts, dynamic Express Pass pricing, and editorial independence from NBCUniversal. Each answer below uses the same records as the park pages, height charts, and tools on this site.',
           faqs,
         }),
       ],
@@ -748,7 +748,9 @@ export function heightCheckerAeoArticle (data, interactiveHtml) {
     id,
     kicker: `Interactive height screening tool · ${t.parkCount} parks`,
     heading: `${data.site.brand.shortName} Height Checker overview`,
-    changelog: 'WebMCP-ready calculator with deterministic client-side height screening',
+    changelog: data.operator === 'universal'
+      ? 'Checks heights in your browser, with no account'
+      : 'WebMCP-ready calculator with deterministic client-side height screening',
     bluf,
     keyFacts,
     pagefindIgnore: false,

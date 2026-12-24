@@ -352,24 +352,42 @@ h1, h2, h3, .hero__title, .brandmark__name { font-weight: 400; letter-spacing: .
 .btn { border-radius: 0; }
 ::selection { background: var(--accent); color: var(--paper); }
 
-/* Opening call sheet: destination choice first, not the sisters' photographic hero. */
+/* Opening call sheet: headline and height tool first, with a night park photo beside them on desktop. */
 .hero--hrg-home { background: linear-gradient(120deg, var(--surface-2), var(--paper)); border-bottom: 1px solid var(--line-strong); }
-.hero--hrg-home .hero__inner { grid-template-columns: 1fr; }
-.hero--hrg-home .hero__title { max-width: 24ch; font-size: clamp(3.2rem, 6vw, 5.6rem); }
+.hero--hrg-home .hero__title { max-width: 24ch; font-size: clamp(3.2rem, 6vw, 4.8rem); }
+.hero--hrg-home .hero__lede { max-width: 44ch; }
+.hero--hrg-home .hero__aside { display: none; }
+@media (min-width: 960px) {
+  .hero--hrg-home .hero__inner { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: stretch; }
+  .hero--hrg-home .hero__body { align-self: center; }
+  .hero--hrg-home .hero__aside { display: block; position: relative; min-height: 22rem; }
+  .hrg-home-photo { position: absolute; inset: 0; aspect-ratio: auto; border-block: 4px solid var(--accent); }
+}
+@media (max-width: 860px) {
+  .hero--hrg-home .hero__title { max-width: 19ch; }
+}
+@media (max-width: 640px) {
+  .hero--hrg-home { padding-block: 1.75rem; }
+  .hero--hrg-home .hero__lede { font-size: 1.15rem; }
+  .hero--hrg-home .hero__actions { display: grid; }
+  .hero--hrg-home .btn { justify-content: center; min-height: 3rem; }
+}
+/* The park band is taller than the scroll-reveal threshold allows for on a phone: show it at once. */
+.hero--hrg-home + .rider-watch + .band { opacity: 1; transform: none; }
 .hrg-destinations { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-block: 1.5rem; }
 .hrg-destination {
   display: block; border: 1px solid var(--line-strong); border-left: 4px solid var(--accent);
-  background: var(--surface); padding: 1.5rem; color: var(--ink); text-decoration: none;
+  background: var(--surface); padding: 1rem 1.25rem; color: var(--ink); text-decoration: none;
 }
-.hrg-destination h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); text-transform: uppercase; }
-.hrg-destination p { margin-top: .6rem; color: var(--ink-2); font-size: 1rem; }
+.hrg-destination h3 { font-size: 1.6rem; text-transform: uppercase; }
+.hrg-destination p { margin-top: .35rem; color: var(--ink-2); font-size: 1rem; }
 .hrg-destination:hover { border-color: var(--accent); background: var(--surface-2); }
 .hrg-destination:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
+.hrg-destinations + .stat-row { margin-bottom: 1rem; }
+.hrg-destinations + .stat-row .stat-row__value { font-size: 2.4rem; line-height: 1; }
 .hrg-network ul { display: flex; flex-wrap: wrap; gap: 1rem 2rem; list-style: none; padding: 0; }
 .hrg-network a { display: inline-block; padding-block: .5rem; text-underline-offset: .25em; }
 @media (max-width: 860px) {
-  .hero--hrg-home .hero__inner { grid-template-columns: 1fr; }
-  .hero--hrg-home .hero__title { max-width: 19ch; }
   .hrg-destinations { grid-template-columns: 1fr; }
 }
 
