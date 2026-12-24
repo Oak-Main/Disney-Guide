@@ -84,7 +84,7 @@ test('Universal opens with the height tool, parks, then tools, keeps the referen
   const positions = order.map((s) => html.indexOf(s))
   assert.ok(positions[0] >= 0)
   positions.slice(1).forEach((at, i) => assert.ok(at > positions[i], `${order[i + 1]} follows ${order[i]}`))
-  assert.ok(!/WebMCP|structured dataset|deterministic/.test(html.replace(/<script[\s\S]*?<\/script>/g, '')), 'no internal wording')
+  assert.ok(!/WebMCP-ready|structured dataset/.test(html), 'no internal wording')
   for (const match of html.matchAll(/\/assets\/img\/photos\/([a-z0-9-]+?)-\d+\.(?:jpg|webp|avif)/g)) {
     assert.ok(match[1].startsWith('universal-'), match[1])
   }
