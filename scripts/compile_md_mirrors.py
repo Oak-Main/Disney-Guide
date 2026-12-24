@@ -91,7 +91,8 @@ def extract_article_markdown(html_text: str, canonical_url: str, route: str, fal
     desc_meta = soup.find("meta", attrs={"name": re.compile(r"^description$", re.I)})
     description = normalize_ws(desc_meta.get("content", "")) if desc_meta else ""
 
-    article = soup.find("article") or soup.find("main") or soup.body or soup
+    # The reference brief may follow park cards, which are articles too, so look for it by class first.
+    article = soup.select_one("main article.aeo-brief") or soup.find("article") or soup.find("main") or soup.body or soup
     full_text = normalize_ws(article.get_text(" ", strip=True))
     m_updated = LAST_UPDATED_PATTERN.search(full_text)
     last_updated = m_updated.group(1) if m_updated else date.today().isoformat()

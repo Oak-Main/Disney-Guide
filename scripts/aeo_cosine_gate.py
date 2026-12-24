@@ -52,7 +52,7 @@ def extract_section_text(html_path: Path, section_id: str | None = None) -> str:
     soup = BeautifulSoup(html, "html.parser")
     for tag in soup(["script", "style", "template", "noscript"]):
         tag.decompose()
-    node = soup.find(id=section_id) if section_id else (soup.find("article") or soup.find("main") or soup.body)
+    node = soup.find(id=section_id) if section_id else (soup.select_one("main article.aeo-brief") or soup.find("article") or soup.find("main") or soup.body)
     if node is None:
         raise ValueError(f"Section {section_id!r} not found in {html_path}")
     return re.sub(r"\s+", " ", node.get_text(" ", strip=True)).strip()

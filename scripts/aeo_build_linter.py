@@ -273,7 +273,9 @@ def lint_master_html(html_text: str, rel_label: str, blacklist: list[str]) -> li
     main_el = soup.find("main")
     if main_el is None:
         errors.append(f"{rel_label}: missing <main> landmark")
-    article_el = main_el.find("article") if main_el is not None else soup.find("article")
+    # The reference brief may follow park cards, which are articles too, so look for it by class first.
+    article_scope = main_el if main_el is not None else soup
+    article_el = article_scope.select_one("article.aeo-brief") or article_scope.find("article")
     if article_el is None:
         errors.append(f"{rel_label}: missing <article> landmark inside <main>")
     else:

@@ -232,24 +232,32 @@ export function homePage (data, seasonal, buildMonth = buildMonthForPage(data.op
   const hollywood = isHollywoodEdition(site)
   const confirmedEnd = hollywood ? latestSeasonEnd(otherRunning).date : undefined
   const seasonalBandEnd = confirmedEnd && confirmedEnd > buildMonthEnd ? confirmedEnd : buildMonthEnd
-  const destinationChoice = hollywood ? html`
+  // Hollywood opens with the headline and the height tool, then the parks. The resort links and the
+  // catalogue counts follow the park cards, so they never push the button off a phone's first screen.
+  const belowParks = hollywood ? html`
         <div class="hrg-destinations">
           ${(site.resorts || []).map((resort) => html`
             <a class="hrg-destination" href="${urls.resort(resort.slug)}">
-              <h2>${resort.name}</h2>
+              <h3>${resort.name}</h3>
               <p>${resort.tagline}</p>
             </a>
           `)}
         </div>
+        ${C.statRow([
+          { value: totalAttractions, label: copy('hero.stats.attractions') },
+          { value: totalHeights, label: copy('hero.stats.heights') },
+          { value: totalFood, label: copy('hero.stats.food') },
+          { value: totalDining, label: copy('hero.stats.dining') },
+        ])}
         ${C.lastVerified(buildMonth, copy('hero.reviewLabel'))}
-      ` : undefined
+      ` : ''
   const parkSection = C.section({
     title: copy('parks.title'),
     kicker: copy('parks.kicker'),
     intro: coverageMode(data)
       ? 'Each park hub links to the attractions currently covered, recorded height rules, dining, a printable diagram, accessibility notes and a first-timer plan. Check official park information for the complete inventory and same-day availability.'
       : copy('parks.intro'),
-    children: C.cardGrid(parks.map((park) => parkCard(park, data.photo[park.heroImage])), { columns: 3 }),
+    children: html`${C.cardGrid(parks.map((park) => parkCard(park, data.photo[park.heroImage])), { columns: hollywood ? 4 : 3 })}${belowParks}`,
   })
   const toolSection = C.section({
     tone: 'tint',
@@ -286,12 +294,26 @@ export function homePage (data, seasonal, buildMonth = buildMonthForPage(data.op
       `,
   })
 
+  const trustStrip = C.trustStrip([
+    { title: copy('trust[0].title'),
+      body: copy('trust[0].body'),
+      icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.2 8.3 8 9 4.8-.7 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>' },
+    { title: copy('trust[1].title'),
+      body: copy('trust[1].body'),
+      icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>' },
+    { title: copy('trust[2].title'),
+      body: copy('trust[2].body'),
+      icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16"/><path d="M7 7v11a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V7"/><path d="M10 4h4"/><path d="M10 11v5M14 11v5"/></svg>' },
+    { title: copy('trust[3].title'),
+      body: copy('trust[3].body'),
+      icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/><path d="m3 3 18 18"/></svg>' },
+  ])
+
   const body = html`
     ${hollywood ? '' : landingBats(halloweenEnd.date, halloweenEnd.timeZone, buildMonth)}
     ${C.hero({
       eyebrow: copy('hero.kicker'),
       title: copy('hero.title'),
-      afterTitle: destinationChoice,
       lede: coverageMode(data)
         ? 'Recorded height requirements, attraction guides and curated snacks across the parks we cover — checked, dated, and built to work on park WiFi. Our catalog is guide coverage, not a complete official inventory or a report of what is open today.'
         : copy('hero.lede'),
@@ -300,13 +322,8 @@ export function homePage (data, seasonal, buildMonth = buildMonthForPage(data.op
         { href: urls.foodTracker(), label: copy('hero.actions.food') },
       ],
       tone: hollywood ? 'hrg-home' : undefined,
-      meta: hollywood ? [
-        { value: totalAttractions, label: copy('hero.stats.attractions') },
-        { value: totalHeights, label: copy('hero.stats.heights') },
-        { value: totalFood, label: copy('hero.stats.food') },
-        { value: totalDining, label: copy('hero.stats.dining') },
-      ] : undefined,
-      aside: hollywood ? undefined : html`
+      // This file holds the lagoon at night; `universal-resort-lagoon` holds the daytime queue.
+      aside: hollywood ? C.photo(data.photo['universal-express-lane'], { className: 'hrg-home-photo', sizes: '(min-width: 960px) 45vw, 100vw' }) : html`
         ${C.statRow([
           { value: totalAttractions, label: coverageMode(data) ? 'Current attractions covered' : copy('hero.stats.attractions') },
           { value: totalHeights, label: copy('hero.stats.heights') },
@@ -319,26 +336,13 @@ export function homePage (data, seasonal, buildMonth = buildMonthForPage(data.op
       video: hollywood ? undefined : site.heroVideo,
     })}
 
-    ${C.trustStrip([
-      { title: copy('trust[0].title'),
-        body: copy('trust[0].body'),
-        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.2 8.3 8 9 4.8-.7 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>' },
-      { title: copy('trust[1].title'),
-        body: copy('trust[1].body'),
-        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>' },
-      { title: copy('trust[2].title'),
-        body: copy('trust[2].body'),
-        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16"/><path d="M7 7v11a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V7"/><path d="M10 4h4"/><path d="M10 11v5M14 11v5"/></svg>' },
-      { title: copy('trust[3].title'),
-        body: copy('trust[3].body'),
-        icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/><path d="m3 3 18 18"/></svg>' },
-    ])}
+    ${hollywood ? '' : trustStrip}
 
-    ${AEO.homeAeoBlock(data)}
+    ${hollywood ? '' : AEO.homeAeoBlock(data)}
 
     <div class="rider-watch rider-watch--home" data-rider-watch hidden></div>
 
-    ${hollywood ? html`${parkSection}${toolSection}` : parkSection}
+    ${hollywood ? html`${parkSection}${toolSection}${trustStrip}` : parkSection}
 
     ${seasonSpotlight(site, runningNow, buildMonth)}
 
@@ -347,7 +351,7 @@ export function homePage (data, seasonal, buildMonth = buildMonthForPage(data.op
     ${hollywood ? '' : toolSection}
 
     ${C.photoBand({
-      image: hollywood ? data.photo['universal-resort-lagoon'] : data.photo.hero,
+      image: hollywood ? data.photo['universal-studio-backlot'] : data.photo.hero,
       kicker: copy('photoBand.kicker'),
       title: copy('photoBand.title'),
       lede: copy('photoBand.lede'),
@@ -435,7 +439,7 @@ export function homePage (data, seasonal, buildMonth = buildMonthForPage(data.op
       `,
     })}
 
-    <script type="application/json" id="rider-data">${raw(JSON.stringify(riderDataPayload(data)))}</script>
+    ${hollywood ? AEO.homeAeoBlock(data) : ''}<script type="application/json" id="rider-data">${raw(JSON.stringify(riderDataPayload(data)))}</script>
   `
 
   return {

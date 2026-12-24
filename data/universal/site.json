@@ -3,7 +3,7 @@
   "home": {
     "hero.kicker": "{parkCount} US parks · independent & unofficial",
     "hero.title": "Know exactly what your family can ride, eat, and skip.",
-    "hero.lede": "Every height requirement, every ride worth queueing for, every snack worth the money — checked, dated, and built to work on park WiFi. No affiliate-driven rankings, no reprinted press releases.",
+    "hero.lede": "Height limits, rides worth the wait and snacks worth the money at all four US Universal parks. Every page shows when it was checked.",
     "hero.actions.height": "Check what your kid can ride",
     "hero.actions.food": "Build a snack list",
     "hero.stats.attractions": "Attractions documented",
@@ -84,7 +84,7 @@
     },
     "motif": "studio-call-sheet",
     "chrome": "studio-board",
-    "assetVersion": "46-hrg-consent",
+    "assetVersion": "47-hrg-home",
     "hollywoodEdition": true,
     "networkLinksOnAboutOnly": true,
     "palette": {
