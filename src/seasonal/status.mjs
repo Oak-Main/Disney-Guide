@@ -61,8 +61,19 @@ const PARK_CLOSURES = {
   'legoland-florida': 'https://www.legoland.com/florida/plan-your-visit/know-before-you-go/temporary-closures/',
 }
 
+/** `"guestReports": false` in site.json removes the report layer where no store is attached. */
+const hasGuestReports = (site) => site.guestReports !== false
+
 /** The standing disclaimer. Persistent, above the fold, and repeated in the footer of the page. */
 function statusDisclaimer (site) {
+  if (!hasGuestReports(site)) {
+    return html`
+      <div class="callout callout--note status-disclaimer" role="note">
+        <h3>Read this first: what this page can and cannot tell you</h3>
+        <p>${site.brand.name} is an independent, unofficial publication with no affiliation to any park operator. The closures here come from our dated trackers. <strong>We cannot confirm whether a ride is running right now</strong>, and a ride with no closure listed may still be down. Before you walk to a ride, check the park’s official app.</p>
+      </div>
+    `
+  }
   if (site.operator === 'disney') {
     return html`
       <div class="callout callout--note status-disclaimer" role="note">
@@ -122,11 +133,13 @@ export function statusIndex (data, seasonal) {
   const body = html`
     ${C.breadcrumbs(trail)}
     ${C.hero({
-      eyebrow: 'Live-ish, and honest about which parts',
+      eyebrow: hasGuestReports(site) ? 'Live-ish, and honest about which parts' : 'Dated closure records',
       title: 'Ride status',
       lede: site.operator === 'disney'
         ? 'Check the last review of each closure tracker and see reports from the past twelve hours. Consult the park’s own app for today’s ride availability.'
-        : 'Check when each regional closure tracker was reviewed. Guest reports from inside the park expire after twelve hours. Consult the park’s own app for today’s ride availability.',
+        : !hasGuestReports(site)
+          ? 'Check when each regional closure tracker was reviewed and which rides it lists as closed. Consult the park’s own app for today’s ride availability.'
+          : 'Check when each regional closure tracker was reviewed. Guest reports from inside the park expire after twelve hours. Consult the park’s own app for today’s ride availability.',
       tone: 'compact',
     })}
 
@@ -143,7 +156,7 @@ export function statusIndex (data, seasonal) {
       `,
     })}
 
-    ${C.section({
+    ${hasGuestReports(site) ? C.section({
       tone: 'tint',
       title: 'How the guest-report tiers work',
       children: html`
@@ -159,7 +172,7 @@ export function statusIndex (data, seasonal) {
           </div>
         </div>
       `,
-    })}
+    }) : ''}
   `
 
   return {
@@ -170,10 +183,12 @@ export function statusIndex (data, seasonal) {
         url,
         ...(isHollywoodEdition(site) ? { bodyClass: 'hrg-seasonal' } : {}),
         title: 'Ride status',
-        titleTail: ' — scheduled closures and guest reports',
+        titleTail: hasGuestReports(site) ? ' — scheduled closures and guest reports' : ' — closures by park',
         description: site.operator === 'disney'
           ? 'Find scheduled ride closures by park, closure tracker reviews and guest reports from the past twelve hours.'
-          : 'Find scheduled ride closures by park, each regional tracker’s last review, and anonymous guest reports from the past twelve hours.',
+          : !hasGuestReports(site)
+            ? 'Find recorded ride closures by park and each regional tracker’s last review. Check the park’s own app for same-day operations.'
+            : 'Find scheduled ride closures by park, each regional tracker’s last review, and anonymous guest reports from the past twelve hours.',
         trail,
         modified: lastCheck && `${lastCheck}-01`,
       },
@@ -184,6 +199,7 @@ export function statusIndex (data, seasonal) {
 
 export function statusParkPage (park, data, seasonal, asOf = buildAsOf()) {
   const { site } = data
+  const guestReports = hasGuestReports(site)
   const url = urls.statusPark(park.slug)
   const trail = [{ label: 'Home', href: '/' }, { label: 'Ride status', href: urls.statusIndex() }, { label: park.shortLabel || park.name, href: url }]
   const scheduled = scheduledFor(seasonal, park)
@@ -224,8 +240,8 @@ export function statusParkPage (park, data, seasonal, asOf = buildAsOf()) {
       meta: [
         { label: 'No closure listed', value: String(rides.length - closedCount) },
         { label: 'Closed or scheduled', value: String(closedCount) },
-        { label: 'Guest reports', value: 'rolling 12-hour window' },
-      ],
+        guestReports ? { label: 'Guest reports', value: 'rolling 12-hour window' } : null,
+      ].filter(Boolean),
     })}
 
     ${C.section({
@@ -233,8 +249,8 @@ export function statusParkPage (park, data, seasonal, asOf = buildAsOf()) {
         ${statusDisclaimer(site)}
         ${tracker?.url ? html`<p class="small mt-4"><a href="${tracker.url}">Regional closure tracker and review notes</a></p>` : ''}
         ${official ? html`<p class="small mt-4">Official park source: <a href="${official.href}" rel="noopener">${official.label}</a></p>` : ''}
-        <div class="mt-5 status-board" data-status-board="${park.slug}" data-turnstile-key="0x4AAAAAAEuLe7a9JPDqEtAx">
-          <noscript><p class="callout callout--note">Guest reports need JavaScript. The scheduled-closure table below is complete without them.</p></noscript>
+        <div class="mt-5 status-board"${guestReports ? raw(` data-status-board="${escapeHtml(park.slug)}" data-turnstile-key="0x4AAAAAAEuLe7a9JPDqEtAx"`) : ''}>
+          ${guestReports ? html`<noscript><p class="callout callout--note">Guest reports need JavaScript. The scheduled-closure table below is complete without them.</p></noscript>` : ''}
           <div data-status-rows>
             ${rides.map((r) => {
               if (r.item) {
@@ -248,7 +264,7 @@ export function statusParkPage (park, data, seasonal, asOf = buildAsOf()) {
               return html`<div class="status-row" data-ride="${r.isOpen ? r.slug : ''}">
                 <span class="status-row__name">${r.url ? html`<a href="${r.url}">${r.name}</a>` : r.name}</span>
                 <span class="pill status-row__pill status-row__pill--open" data-open-pill>No closure listed</span>
-                <span class="status-row__report" data-report-slot></span>
+                ${guestReports ? html`<span class="status-row__report" data-report-slot></span>` : ''}
               </div>`
             })}
           </div>
@@ -265,14 +281,16 @@ export function statusParkPage (park, data, seasonal, asOf = buildAsOf()) {
         url,
         ...(isHollywoodEdition(site) ? { bodyClass: 'hrg-seasonal' } : {}),
         title: `${park.name} ride status`,
-        titleTail: ' — closures and guest reports',
-        description: `Ride status at ${park.name}, including dated closure records and guest reports from the past twelve hours. Check the park’s app for same-day operations.`,
+        titleTail: guestReports ? ' — closures and guest reports' : ' — recorded closures',
+        description: !guestReports
+          ? `Dated closure records for ${park.name}, with the date we last checked them. Check the park’s app for same-day operations.`
+          : `Ride status at ${park.name}, including dated closure records and guest reports from the past twelve hours. Check the park’s app for same-day operations.`,
         trail,
         modified: isMonth(lastCheck) ? `${lastCheck}-01` : undefined,
         noindex: false,
       },
       body,
-      scripts: ['/assets/js/status.js'],
+      scripts: guestReports ? ['/assets/js/status.js'] : [],
     }),
   }
 }

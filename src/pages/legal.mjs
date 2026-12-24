@@ -77,9 +77,51 @@ function docPage (data, { url, title, titleTail, h1, description, lede, sections
   }
 }
 
+/** Affiliate page sections for a site where no listed seller pays us. */
+function unpaidSections (site) {
+  return [
+    {
+      body: [
+        `Every ticket-seller link on this site sits below this notice: “${site.legal.affiliateDisclosure}”`,
+        'This page exists so that you can check that statement, and so that any change to it has an obvious place to appear.',
+      ],
+    },
+    {
+      heading: 'Which sellers we link to',
+      id: 'partners',
+      list: Object.values(site.affiliates).map((a) => `**${a.label}** — ${a.disclosure}`),
+    },
+    {
+      heading: 'What happens if a link starts to pay us',
+      id: 'placement',
+      body: [
+        'The US Federal Trade Commission requires a material connection between a publisher and a seller to be disclosed clearly and close to the recommendation it affects. We would update this page and the notice directly above the link before the arrangement started.',
+        'The notice already sits above every ticket-seller link. One template draws both, so a link cannot appear without its notice.',
+      ],
+    },
+    {
+      heading: 'What a commission could not do',
+      id: 'independence',
+      body: [
+        'Rankings, verdicts and confidence levels are set before any commercial question. A confidence level is a factual claim about whether the operator has announced something, and no payment could raise one.',
+        'Height charts would carry no paid link at all, because somebody reading one wants a fact rather than a product.',
+      ],
+    },
+    {
+      heading: 'Display advertising',
+      id: 'advertising',
+      body: ['No advertising script is loaded on any page of this site. If that changes, it will be described here first.'],
+    },
+  ]
+}
+
+
 export function legalPages (data, seasonal = null) {
   const { site } = data
   const isRideReady = site.operator === 'disney'
+  // True when no listed seller pays us, so the money copy must not claim a commission.
+  const earnsNothing = Object.values(site.affiliates).every((a) => a.commission === false)
+  const guestReports = site.guestReports !== false
   const isCoaster = site.operator === 'coasterguide'
   const scope = scopeOf(site)
   const pages = []
@@ -98,7 +140,7 @@ export function legalPages (data, seasonal = null) {
     // "About Ride Ready Guide | Ride Ready Guide" in a result page.
     title: 'About this site',
     h1: 'About this site',
-    updated: isCoaster ? '2026-10-09' : UPDATED,
+    updated: isCoaster ? '2026-12-24' : UPDATED,
     description: `What ${site.brand.name} covers, how source checks differ from firsthand visits, and how corrections are handled.`,
     lede: 'One guide to the US theme parks: the facts that stay true for years, and the ones that expire — each labeled for which it is.',
     sections: [
@@ -141,7 +183,7 @@ export function legalPages (data, seasonal = null) {
           site.operator === 'coasterguide'
             ? '**Attractions covered by this guide** — recorded height requirements, ride systems, scare and motion assessments, and queue information. Current catalog records are separate from closed or historical pages. This is guide coverage, not a complete official inventory or a report of what is open today.'
             : '**Every attraction** — height requirements, ride systems, scare and motion assessments, queue and single-rider detail, and a verdict on whether the wait is worth the payoff.',
-          '**Dining and snacks** — restaurants with a standing character rather than a menu transcription, and curated snack lists with dated prices.',
+          `**Dining and snacks** — restaurants with a standing character rather than a menu transcription, and curated snack lists ${data.allFood.some((item) => item.price != null) ? 'with dated prices' : 'whose prices are marked unverified'}.`,
           isCoaster
             ? '**Accessibility and maps** — sourced guidance with outstanding location checks identified, plus printable coverage diagrams. A diagram is not the official geographic park map. Offline access requires prior caching and a device check.'
             : '**Accessibility and maps** — the provisions each park actually makes, and printable schematic maps that work with no signal.',
@@ -190,7 +232,9 @@ export function legalPages (data, seasonal = null) {
         heading: 'How it is paid for',
         id: 'funding',
         body: [
-          `A small number of affiliate links, and display advertising if and when it ships. Much of what this site covers cannot be bought through anybody but the operator, so most pages here earn nothing at all. The full accounting is on the [affiliate disclosure](${urls.affiliate()}).`,
+          earnsNothing
+            ? `Today it earns nothing. No link here pays a commission and no advertising runs. If that changes, it will be stated on the [affiliate disclosure](${urls.affiliate()}) and above the link first.`
+            : `A small number of affiliate links, and display advertising if and when it ships. Much of what this site covers cannot be bought through anybody but the operator, so most pages here earn nothing at all. The full accounting is on the [affiliate disclosure](${urls.affiliate()}).`,
         ],
       },
       {
@@ -209,7 +253,7 @@ export function legalPages (data, seasonal = null) {
   /* ---------------- Editorial policy ---------------- */
   pages.push(docPage(data, {
     url: urls.editorial(),
-    updated: isCoaster ? '2026-10-09' : UPDATED,
+    updated: isCoaster ? '2026-12-24' : UPDATED,
     title: 'Editorial policy',
     titleTail: ': Confidence Levels & Corrections',
     h1: 'Editorial policy',
@@ -360,9 +404,11 @@ export function legalPages (data, seasonal = null) {
         id: 'money',
         body: [
           ...(isCoaster ? ['CoasterReady is independent and unofficial. Assistance with factual questions or media permissions does not grant favorable coverage or editorial control. The planned October 15, 2026 visit has no expectation of complimentary admission, compensation, promotion or reciprocal coverage.'] : []),
-          'This site carries a small number of affiliate links, and display advertising if and when it ships. No seller, operator, hotel, restaurant, or brand can buy a place on a list, a better month grade, a softer verdict, or inclusion of any kind. We decline sponsored posts, paid reviews, and paid link insertions, and those requests are declined without a reply.',
+          (earnsNothing ? 'No link on this site earns a commission today, and no advertising runs on it. ' : 'This site carries a small number of affiliate links, and display advertising if and when it ships. ') + 'No seller, operator, hotel, restaurant, or brand can buy a place on a list, a better month grade, a softer verdict, or inclusion of any kind. We decline sponsored posts, paid reviews, and paid link insertions, and those requests are declined without a reply.',
           'The confidence level deserves its own sentence, because it is the one a payment would be most valuable to move. Confidence is a factual claim about whether an announcement exists. It is not an opinion, it is not for sale, and there is no mechanism through which a commercial relationship could reach it — the level is set against a source note in a data file that a fact checker reads on every build.',
-          `Where we earn a commission, it is disclosed immediately above the link rather than only in the footer, and affiliate links stay on pages where a purchase is genuinely the next step. There are none on the height charts, where somebody is looking for a fact rather than a product. The commercial arrangements themselves are listed in full on the [affiliate disclosure](${urls.affiliate()}).`,
+          earnsNothing
+            ? `If a link ever earns a commission, the disclosure will appear immediately above it and on the [affiliate disclosure](${urls.affiliate()}). The height charts will carry no such link, because somebody reading one is looking for a fact rather than a product.`
+            : `Where we earn a commission, it is disclosed immediately above the link rather than only in the footer, and affiliate links stay on pages where a purchase is genuinely the next step. There are none on the height charts, where somebody is looking for a fact rather than a product. The commercial arrangements themselves are listed in full on the [affiliate disclosure](${urls.affiliate()}).`,
         ],
       },
       ...(isCoaster ? [{
@@ -408,9 +454,14 @@ export function legalPages (data, seasonal = null) {
     url: urls.affiliate(),
     title: 'Affiliate disclosure',
     h1: 'Affiliate disclosure',
-    description: 'Which links on Ride Ready Guide earn a commission, why most pages here earn nothing, and what a commission is structurally unable to change.',
-    lede: 'Some links here earn a commission. None of them can move a verdict, a grade, or a confidence level.',
-    sections: [
+    ...(earnsNothing ? { updated: '2026-12-24' } : {}),
+    description: earnsNothing
+      ? `No link on ${site.brand.name} earns a commission today. Which seller we link to, and what we will disclose if that changes.`
+      : 'Which links on Ride Ready Guide earn a commission, why most pages here earn nothing, and what a commission is structurally unable to change.',
+    lede: earnsNothing
+      ? 'No link here earns a commission today. If one ever does, it cannot move a verdict, a grade, or a confidence level.'
+      : 'Some links here earn a commission. None of them can move a verdict, a grade, or a confidence level.',
+    sections: earnsNothing ? unpaidSections(site) : [
       {
         body: [
           site.legal.affiliateDisclosure,
@@ -472,7 +523,7 @@ export function legalPages (data, seasonal = null) {
     url: urls.privacy(),
     title: 'Privacy policy',
     h1: 'Privacy policy',
-    updated: isCoaster ? '2026-10-09' : (usesGa4 ? '2026-09-26' : UPDATED),
+    updated: isCoaster ? '2026-12-24' : (usesGa4 ? '2026-09-26' : UPDATED),
     description: usesGa4
       ? `What ${site.brand.name} stores, which four values stay in your browser, what Google Analytics measures, and what our host necessarily sees.`
       : 'What Ride Ready Guide stores, which four values stay in your browser, what our host necessarily sees, and what happens before any analytics or advertising is added.',
@@ -532,7 +583,9 @@ export function legalPages (data, seasonal = null) {
           usesGa4
             ? 'We set none of our own, not for preferences and not for advertising. Google Analytics, described below, sets its own measurement cookies on this domain (`_ga` and `_ga_*`). The four values above use localStorage precisely because it is not sent with every request the way a cookie is.'
             : 'We set none. Not for preferences, not for measurement, not for advertising. The four values above use localStorage precisely because it is not sent with every request the way a cookie is.',
-          'A seller you reach through an affiliate link may set its own cookie on its own domain, so that it can attribute a purchase. That cookie is theirs, it is governed by their privacy policy, and it carries no personal information from us because we hold none to pass on.',
+          earnsNothing
+            ? 'A site you reach through a link here may set its own cookies on its own domain. Those are governed by its privacy policy, and we pass it no personal information.'
+            : 'A seller you reach through an affiliate link may set its own cookie on its own domain, so that it can attribute a purchase. That cookie is theirs, it is governed by their privacy policy, and it carries no personal information from us because we hold none to pass on.',
         ],
       },
       {
@@ -560,14 +613,14 @@ export function legalPages (data, seasonal = null) {
                 : 'No analytics are loaded on this site. Not a self-hosted script, not a privacy-focused one, not a tag firing quietly on page load. If that changes, this section is updated before the script ships rather than after.',
             ],
       },
-      {
+      ...(guestReports ? [{
         heading: 'Ride reports',
         id: 'ride-reports',
         body: [
           'The ride status pages let visitors report a ride as closed from inside the park. A report sends three things: the park, the ride, and a random id your browser generates for the day — rotated at midnight, stored only on your device, and never linked to a name, an account, or an email, because none exist here.',
           'To keep the endpoint honest, the server also stores a one-way hash of that daily id and a one-way hash of your IP address salted with the date, held for at most a day and used only to rate-limit duplicates. A Cloudflare Turnstile check runs at the moment of reporting to stop bots; it runs only then, and nothing from it loads anywhere else on the site. Reports are anonymous, cannot be traced back to you by us, and are deleted within a day of being made.',
         ],
-      },
+      }] : []),
       {
         heading: 'The order we will do this in',
         id: 'consent',
@@ -639,7 +692,9 @@ export function legalPages (data, seasonal = null) {
           'Anything that would ruin a trip if it turned out to be wrong — a height requirement you are counting on, a party night you are flying in for, a price you are budgeting against, an attraction you are going specifically to ride — should be confirmed with the operator before you commit money to it. We accept no liability for decisions taken on the basis of what is published here.',
           isRideReady
             ? `Guest reports on the ride status pages are unverified and may be wrong, duplicated or out of date. The public counts cover up to twelve hours. Our [privacy policy](${urls.privacy()}#ride-reports) explains how we process reports and remove older records. We do not confirm, moderate in real time or endorse guest reports. They carry no warranty and we accept no liability for acting or failing to act on them. Consult the operator’s official channels for current ride status.`
-            : 'That applies doubly to the ride status pages. Scheduled closures there come from the operator’s published calendars, but guest reports are anonymous, unverified submissions from park visitors: they may be wrong, duplicated, or out of date, they expire on a twelve-hour rolling window, and they are provided as-is with no warranty of any kind. We do not confirm, moderate in real time, or endorse any guest report, and we accept no liability for acting or failing to act on one. The operator’s own app and channels are authoritative; the status pages link to them from every park.',
+            : !guestReports
+              ? 'That applies doubly to the ride status pages. They list closures from our dated trackers, not live operating status. The operator’s own app and channels are authoritative for today; the status pages link to an official source from every park.'
+              : 'That applies doubly to the ride status pages. Scheduled closures there come from the operator’s published calendars, but guest reports are anonymous, unverified submissions from park visitors: they may be wrong, duplicated, or out of date, they expire on a twelve-hour rolling window, and they are provided as-is with no warranty of any kind. We do not confirm, moderate in real time, or endorse any guest report, and we accept no liability for acting or failing to act on one. The operator’s own app and channels are authoritative; the status pages link to them from every park.',
         ],
       },
       {
@@ -675,7 +730,7 @@ export function legalPages (data, seasonal = null) {
         heading: 'Third-party links',
         id: 'links',
         body: [
-          'We link to external sites, including a small number of affiliate links and, throughout, to operators\' own pages. None of them is under our control, and what those sites publish, charge, or do with a visitor is their responsibility rather than ours.',
+          `We link to external sites, ${earnsNothing ? 'mostly' : 'including a small number of affiliate links and, throughout,'} to operators’ own pages. None of them is under our control, and what those sites publish, charge, or do with a visitor is their responsibility rather than ours.`,
         ],
       },
       {

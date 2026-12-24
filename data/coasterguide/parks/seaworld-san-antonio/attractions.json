@@ -260,10 +260,10 @@
       "land": "entrance-plaza",
       "type": "roller-coaster",
       "opened": 1988,
-      "status": "open",
-      "closedNote": null,
+      "status": "closed",
+      "closedNote": "Permanently closed under this name. SeaWorld San Antonio replaced Shamu Express with Super Grover's Box Car Derby in 2019: https://www.sacurrent.com/arts/seaworlds-last-remaining-shamu-themed-ride-just-closed-19269400/. Wikipedia records that the renamed coaster closed in 2024: https://en.wikipedia.org/wiki/Shamu_Express. This record is kept as history.",
       "heightIn": null,
-      "heightNote": "Kid-tier minimum — verify on the park's own page.",
+      "heightNote": "Shamu Express is permanently closed. No historical minimum is verified here.",
       "durationMinutes": 1.5,
       "lightningLane": "none",
       "singleRider": false,
@@ -277,7 +277,7 @@
         "speed": 1,
         "loudness": 1,
         "startles": 1,
-        "notes": "A themed kid coaster — small drops, gentle speed, the first-credit tier."
+        "notes": "Historical ride description: a small children's coaster with gentle speed. Shamu Express is permanently closed."
       },
       "motionSickness": "none",
       "getsWet": "none",
@@ -294,28 +294,28 @@
         "assistiveListening": false,
         "signLanguage": false,
         "serviceAnimals": false,
-        "notes": "Transfer into kid-coaster trains."
+        "notes": "Historical ride configuration: transfer into kid-coaster trains. These details are not current access instructions."
       },
       "tier": "minor",
       "standalonePage": false,
-      "summary": "The kid coaster at the entrance — small, themed, and the first credit for the park's youngest visitors.",
+      "summary": "Historical attraction: the park's former children's coaster, renamed in 2019 and since closed.",
       "description": [
-        "Shamu Express is the park's kid coaster: a small themed circuit near the entrance plaza that exists to be someone's first roller coaster. It does that job completely.",
-        "For a family with riders at different stages, compare this ride’s verified rules with the larger coasters and build the day around each person’s eligibility."
+        "Shamu Express is permanently closed. It was a small children's coaster, and SeaWorld San Antonio replaced its theme with Super Grover's Box Car Derby in 2019. The renamed ride is recorded as closed in 2024.",
+        "For a family with riders at different stages, compare the verified rules of the current rides and build the day around each person’s eligibility."
       ],
       "tips": [
-        "The queue is short and the re-ride requests frequent — budget accordingly.",
-        "The natural pairing with the entrance exhibits in the first hour.",
-        "The parents' seat is the back row — you can see the whole circuit and exit with dignity."
+        "Treat this record as history. Do not promise a child this ride.",
+        "Check SeaWorld San Antonio's current ride list for children's coasters before you go.",
+        "The sources for the closure are in the status note on this record."
       ],
-      "bestTime": "Anytime.",
-      "typicalWait": "5–15 minutes.",
+      "bestTime": "Not applicable — permanently closed.",
+      "typicalWait": "Not applicable — permanently closed.",
       "faqs": [],
       "relatedSlugs": [
         "wave-breaker"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "orca-encounter",

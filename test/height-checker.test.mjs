@@ -16,7 +16,9 @@ test('height checker never treats an unverified minimum as rider eligibility', a
   assert.equal(sanDiego.rides.find((ride) => ride.n === 'Manta').h, 48)
   assert.equal(sanDiego.rides.find((ride) => ride.n === 'Journey to Atlantis').h, 42)
   assert.equal(sanDiego.rides.find((ride) => ride.n === 'Arctic Rescue').h, 48)
-  assert.equal(sanDiego.rides.find((ride) => ride.n === 'Tidal Twister').h, null)
+  assert.equal(sanDiego.rides.some((ride) => ride.n === 'Tidal Twister'), false, 'a removed ride never reaches the checker')
+  const knotts = payload.parks.find((park) => park.name.startsWith("Knott"))
+  assert.equal(knotts.rides.find((ride) => ride.n === 'Pony Express').h, null)
 
   const listeners = {}
   const attrs = {}
@@ -45,8 +47,8 @@ test('height checker never treats an unverified minimum as rider eligibility', a
     { matchMedia: () => ({ matches: true }) }, document, storage,
   )
 
-  function section () {
-    const marker = `<h3><a href="${sanDiego.url}">SeaWorld San Diego</a>`
+  function section (park = sanDiego) {
+    const marker = `<h3><a href="${park.url}">${park.name.replace(/'/g, '&#39;')}</a>`
     const start = result.innerHTML.indexOf(marker)
     assert.ok(start >= 0)
     return result.innerHTML.slice(start, result.innerHTML.indexOf('</section>', start))
@@ -57,27 +59,27 @@ test('height checker never treats an unverified minimum as rider eligibility', a
   }
 
   let html = section()
-  assert.match(html, /0 height conditions met · 1 need checking/)
+  assert.match(html, /<small>0 meet the height rule<\/small>/)
   assert.match(html, /data-blocked data-need="42">Journey to Atlantis/)
   assert.match(html, /data-blocked data-need="48">Manta/)
   assert.match(html, /data-blocked data-need="48">Arctic Rescue/)
-  assert.match(html, /data-unverified>Tidal Twister · height unverified/)
+  assert.match(section(knotts), /data-unverified>Pony Express · height unverified/)
   assert.equal(counts['[data-height-unknown]'].textContent > 0, true)
 
   move(42)
   html = section()
-  assert.match(html, /0 height conditions met · 2 need checking/)
-  assert.match(html, /data-unverified>Journey to Atlantis · check rider restrictions:/)
+  assert.match(html, /<small>1 meet the height rule \(1 with a supervising companion\)<\/small>/)
+  assert.match(html, /<li>Journey to Atlantis · with a supervising companion<\/li>/)
   assert.doesNotMatch(html, /data-blocked[^>]*>Journey to Atlantis/)
   assert.match(html, /data-blocked data-need="48">Manta/)
 
   move(48)
   html = section()
-  assert.match(html, /0 height conditions met · 4 need checking/)
-  assert.match(html, /data-unverified>Manta · check rider restrictions:/)
-  assert.match(html, /data-unverified>Arctic Rescue · check rider restrictions:/)
+  assert.match(html, /<small>3 meet the height rule<\/small>/)
+  for (const name of ['Journey to Atlantis', 'Manta', 'Arctic Rescue']) assert.match(html, new RegExp(`<li>${name}</li>`))
+  assert.match(html, /Height is one rule\. Check other rider rules with the park\./)
   assert.doesNotMatch(html, /data-blocked[^>]*>(?:Manta|Arctic Rescue)/)
-  assert.match(html, /data-unverified>Tidal Twister · height unverified/)
+  assert.match(section(knotts), /data-unverified>Pony Express · height unverified/, 'a missing height never counts as met')
 })
 
 test('the CoasterReady browser checker screens Captain Cranky companion inputs', async () => {
@@ -109,7 +111,7 @@ test('the CoasterReady browser checker screens Captain Cranky companion inputs',
   function element (tag) {
     return {
       style: {},
-      setAttribute () {},
+      setAttribute () {}, removeAttribute () {}, remove () {},
       append () {},
       set textContent (text) { if (tag === 'li') rendered.push(text) },
     }
@@ -140,11 +142,11 @@ test('the CoasterReady browser checker screens Captain Cranky companion inputs',
   assert.match(rendered.at(-1), /companion aged 14\+/)
   age.valueAsNumber = 14
   events.age()
-  assert.match(rendered.at(-1), /recorded height and companion rules met/)
+  assert.equal(rendered.at(-1), `${ride.n} · with your companion`)
   companionHeight.valueAsNumber = 41
   events.height()
   assert.match(move(41), /companion aged 14\+/)
-  assert.match(move(42), /solo height requirement met/)
+  assert.equal(move(42), ride.n)
 })
 
 test('near-miss labels remove float noise while every positive shortfall remains blocked', async () => {

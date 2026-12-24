@@ -254,7 +254,7 @@
       ],
       "relatedSlugs": [
         "the-dragon",
-        "fun-town-fire-academy"
+        "coastersaurus"
       ],
       "image": null,
       "lastVerified": "2026-12"
@@ -265,10 +265,10 @@
       "land": "fun-town",
       "type": "interactive-game",
       "opened": 1999,
-      "status": "open",
-      "closedNote": null,
+      "status": "closed",
+      "closedNote": "Permanently removed. LEGOLAND California no longer lists this ride. Theme Park Insider reported the park's plan to remove it in January 2024 (https://themeparkinsider.com/flume/202401/9998), and Wikipedia records Police and Fire Academy as closed in 2025 (https://en.wikipedia.org/wiki/Legoland_California). This page is kept as history.",
       "heightIn": null,
-      "heightNote": "Family participation — verify current requirements on the park's page.",
+      "heightNote": "Fun Town Fire Academy is permanently closed. No historical minimum is verified here.",
       "durationMinutes": 5,
       "lightningLane": "none",
       "singleRider": false,
@@ -282,7 +282,7 @@
         "speed": 2,
         "loudness": 2,
         "startles": 1,
-        "notes": "A participatory race: families pump levers to drive a fire truck and shoot water at targets. Physically tiring in the fun way."
+        "notes": "Historical ride description: families pumped levers to move a truck and aimed water at targets. The ride is permanently closed."
       },
       "motionSickness": "none",
       "getsWet": "light",
@@ -299,47 +299,37 @@
         "assistiveListening": false,
         "signLanguage": false,
         "serviceAnimals": false,
-        "notes": "Transfer into fire-truck vehicles; pumping action is required to move."
+        "notes": "Historical ride configuration: transfer into fire-truck vehicles, which moved by pumping. These details are not current access instructions."
       },
       "tier": "minor",
       "standalonePage": true,
-      "summary": "The family fire-truck race — pump to drive, spray to win, and the park's best parent-participation workout.",
+      "summary": "Historical attraction: the former family fire-truck race, no longer at the park.",
       "description": [
-        "The Fire Academy is a competitive family attraction: crews pump levers to power their fire truck down a track, then aim water cannons at a burning-building target. First crew to douse wins, and the competition is real in the way that makes siblings allies and then rivals again.",
-        "It belongs to the participatory core that separates Legoland from standard family parks — the children (and their parents) are the ride system."
+        "Fun Town Fire Academy is permanently closed. The park no longer lists it, so it is not a current option for a visit.",
+        "Families pumped levers to move their truck down a track, then aimed water at a burning-building target. The first crew to finish won."
       ],
       "experience": [
-        "Crews of four to six board a fire truck that only moves if someone pumps. The lever-pumping phase is a genuine workout — the truck crawls down the track at exactly the rate the crew produces — and then the race proper starts against the neighboring truck.",
-        "At the target end the aiming begins: water cannons at a burning-building facade, first crew to douse the flames wins. The division of labor decides it. Adults pumping, kids aiming wins races; everyone pumping and nobody aiming loses them.",
-        "Everyone gets wet. The mist is constant at the cannons and the losing crew gets sprayed too — there are no spectators in this attraction, only participants of varying accuracy. On a Carlsbad afternoon that is a feature, not a bug."
+        "Historical experience: each crew powered its own truck by pumping, raced a neighboring truck, then aimed water cannons at a building front.",
+        "This attraction is no longer a current option. Use the park’s own attraction list when planning a visit."
       ],
       "tips": [
-        "Assign the pumping to the adults and the aiming to the kids — division of labor wins races.",
-        "You will get misted. On a Carlsbad afternoon that is a feature.",
-        "The losing truck's crew gets sprayed too — there are no spectators in this attraction."
+        "Treat this page as history. Do not add this ride to a current itinerary.",
+        "For a current hands-on ride at the park, see Driving School.",
+        "The sources for the closure are in the status note on this record."
       ],
-      "bestTime": "Anytime; the queue moves in heats.",
-      "typicalWait": "10–25 minutes.",
+      "bestTime": "Not applicable — permanently closed.",
+      "typicalWait": "Not applicable — permanently closed.",
       "faqs": [
-        {
-          "q": "Do you get wet on Fun Town Fire Academy?",
-          "a": "Yes — reliably misted at the water cannons, and the losing truck’s crew takes a spray as well. It is a participatory water-target race, not a ride you watch. On a hot afternoon this is half the reason to do it."
-        },
-        {
-          "q": "How does the Fire Academy competition work?",
-          "a": "Two crews race fire trucks down parallel tracks — powered only by teammates pumping levers — then aim water cannons at a burning-building target. The first crew to douse the fire wins. Assign adults to the pumps and kids to the cannons; division of labor wins races."
-        },
-        {
-          "q": "Is Fire Academy a ride or a game?",
-          "a": "A competitive family attraction that is genuinely both: your crew’s effort is the ride system — the truck moves only as fast as it is pumped. It is the participatory core that separates Legoland from standard family parks."
-        }
+        {"q": "Is Fun Town Fire Academy still open?", "a": "No. LEGOLAND California no longer lists it, and it is recorded as closed in 2025. It is excluded from current counts and height tools."},
+        {"q": "Why is this page still here?", "a": "The page keeps its address so that old links lead to the correct status. It is not a recommendation to visit the ride."},
+        {"q": "What was Fun Town Fire Academy?", "a": "A family race in which each crew pumped levers to move its truck, then aimed water at a target. It has been removed, so this describes the former ride only."}
       ],
       "relatedSlugs": [
         "driving-school",
         "coastersaurus"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "miniland-usa",

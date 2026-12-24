@@ -95,8 +95,8 @@ test('SeaWorld Emperor uses operator-verified limits and other park rider rules 
     return { recorded: rides.filter(r => r.h != null).map(r => [r.n, r.h, r.max ?? null]).sort(), unverified }
   }
   assert.deepEqual(rules('seaworld-san-diego'), {
-    recorded: [['Arctic Rescue', 48, null], ['Electric Eel', 54, null], ['Emperor', 52, 78], ['Journey to Atlantis', 42, null], ['Manta', 48, null]].sort(),
-    unverified: ['Tidal Twister'],
+    recorded: [['Arctic Rescue', 48, 77], ['Electric Eel', 54, null], ['Emperor', 52, 78], ['Journey to Atlantis', 42, null], ['Manta', 48, null]].sort(),
+    unverified: [],
   })
   assert.deepEqual(rules('knotts-berry-farm'), {
     recorded: [['GhostRider', 48, null], ['HangTime', 48, 77], ['Jaguar!', 48, null], ['MonteZOOMa: The Forbidden Fortress', 48, 79], ['Xcelerator The Ride', 52, null]].sort(),
@@ -111,8 +111,8 @@ test('Emperor height checker rejects below 52 and above 78; height match is not 
   assert.equal(ride.h, 52)
   assert.equal(ride.max, 78)
   assert.equal(heightStatus(51.99, ride), 'near')
-  assert.equal(heightStatus(52, ride), 'review')
-  assert.equal(heightStatus(78, ride), 'review')
+  assert.equal(heightStatus(52, ride), 'meets')
+  assert.equal(heightStatus(78, ride), 'meets')
   assert.equal(heightStatus(78.01, ride), 'over')
 })
 

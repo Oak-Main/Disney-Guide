@@ -1,8 +1,8 @@
 {
   "operator": "coasterguide",
   "scriptVersions": {
-    "/assets/js/height-checker.js": "33.4",
-    "/assets/js/career-ladder.js": "33.1"
+    "/assets/js/height-checker.js": "34.4",
+    "/assets/js/career-ladder.js": "34.1"
   },
   "brand": {
     "name": "CoasterReady",
@@ -315,7 +315,7 @@
       "tagline": "Raging Bull, Goliath and Whizzer at Great America — Chicago's coaster park, with an American classic wooden racing coaster in the back corner.",
       "summary": "Six Flags Great America in Gurnee, 45 minutes north of Chicago, is the Midwest's flagship on this site's list: Raging Bull's hyper drops, Goliath's hybrid inversions, the original Batman invert, and American Eagle's racing woodies.",
       "intro": [
-        "Six Flags Great America is the Chicago area's answer to the big regional parks, and its coaster lineup is deeper than its reputation. Raging Bull is a 200-foot B&M hyper with a 65-degree first drop and the floating airtime that company's coasters are famous for. Goliath, the 2014 Rocky Mountain hybrid, inverts a wooden coaster twice and holds its own against anything in the region. Whizzer, a 1976 suspended family coaster, is the beloved anachronism worth riding between the giants.",
+        "Six Flags Great America is the Chicago area's answer to the big regional parks, and its coaster lineup is deeper than its reputation. Raging Bull is a 200-foot B&M hyper with a 65-degree first drop and the floating airtime that company's coasters are famous for. Goliath, the 2014 Rocky Mountain hybrid, inverts a wooden coaster twice and holds its own against anything in the region. Whizzer, a 1976 steel family coaster, is the beloved anachronism worth riding between the giants.",
         "Batman: The Ride here is the original — the 1992 invert that cloned a generation of coasters nationwide — and American Eagle's racing wooden tracks are a piece of 1981 Americana that still runs when parks twice as rich would have bulldozed them. The Mardi Gras section added in the 2020s gives the middle of the park a party-district feel with a first-rate freespin in The Joker.",
         "Great America's operating calendar varies by season. Check its official schedule for your exact date, especially before planning a winter visit; do not assume a December event is available."
       ],
@@ -530,20 +530,22 @@
       }
     ]
   },
+  "guestReports": false,
+  "home": {
+    "hero.stats.food": "Snacks listed, prices unverified",
+    "trust[2].body": "We earn nothing from any link on this site today. No payment changes an order or a verdict.",
+    "funding.body[0]": "Today it does not. No link on this site earns a commission and no advertising runs here. If either changes, we will say so here and directly above the link before it starts.",
+    "funding.body[1]": "Money would not buy placement either. No restaurant, ride or reseller can pay to be ranked higher, described more kindly, or added to a “best of” list. When we think something is overpriced or overrated, we say so."
+  },
   "affiliates": {
     "tickets": {
       "label": "Undercover Tourist",
-      "note": "Authorized reseller. Discounted single-day and season tickets for several parks on this site.",
+      "heading": "Compare a ticket reseller",
+      "note": "Undercover Tourist resells tickets for some parks on this site. Compare its total price and terms with the park’s own ticket page before you buy.",
+      "commission": false,
       "href": "https://www.undercovertourist.com/",
       "rel": "sponsored nofollow noopener",
-      "disclosure": "an authorized reseller of tickets for several parks on this site. We earn a commission on ticket sales made through our links."
-    },
-    "gear": {
-      "label": "Amazon",
-      "note": "Park bag gear.",
-      "href": "https://www.amazon.com/",
-      "rel": "sponsored nofollow noopener",
-      "disclosure": "Associates — park gear on the packing recommendations. We earn a small percentage of qualifying purchases."
+      "disclosure": "a ticket reseller. We link to its public home page with no tracking code, and we earn nothing if you buy."
     }
   },
   "analytics": {
@@ -556,7 +558,7 @@
   "legal": {
     "disclaimer": "CoasterReady is an independent publication. It is not affiliated with, endorsed by, sponsored by, or officially connected to Six Flags Entertainment Corporation (including Knott’s Berry Farm), Merlin Entertainments Group Limited or LEGOLAND, United Parks & Resorts Inc. or SeaWorld, or their subsidiaries or affiliates. Six Flags and Cedar Fair completed their merger on July 1, 2024; Cedar Fair, L.P. is retained only where relevant as a historical corporate or trademark name. Park, attraction, restaurant and event names are used for identification and editorial commentary. All trademarks belong to their respective owners.",
     "shortDisclaimer": "Independent and unofficial. Not affiliated with Six Flags, Knott's Berry Farm, LEGOLAND, or SeaWorld.",
-    "affiliateDisclosure": "This section contains affiliate links. If you buy through one, we may earn a commission at no additional cost to you. It never changes what we recommend or the order we rank it in.",
+    "affiliateDisclosure": "This is a plain link to a ticket seller. We have no paid arrangement with it and earn nothing if you buy. If that changes, this notice will say so before the link does.",
     "accuracyNote": "Every page carries the month its facts were checked. Anything that moves with the season also states how confident we are — confirmed, expected, or last confirmed cycle — and pages past their review date say so at the top. The site covers multiple park brands with park-specific rules; where a number could not be verified it is left unstated on purpose.",
     "copyrightHolder": "CoasterReady"
   },

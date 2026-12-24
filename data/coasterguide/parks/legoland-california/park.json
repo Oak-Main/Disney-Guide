@@ -31,11 +31,12 @@
     "Anyone expecting regional-park rides"
   ],
   "stats": {
-    "attractionCount": 8,
+    "attractionCount": 7,
     "ridesWithHeightRequirements": 3,
     "tallestRequirement": 48,
     "typicalFullDayHours": "7–9 hours",
-    "minimumDaysRecommended": 1
+    "minimumDaysRecommended": 1,
+    "scope": "operating"
   },
   "lands": [
     {
@@ -109,17 +110,16 @@
       "slug": "fun-town",
       "name": "Fun Town",
       "order": 4,
-      "summary": "The town square section — driving schools, the fire academy, and the rides where kids do the work.",
+      "summary": "The town square section — driving schools, boat school, and the rides where kids do the work.",
       "description": [
-        "Fun Town holds the park's participatory core: the driving school where kids earn their first license, the fire academy's pump-and-race attraction, and the boat school. These are the rides that differentiate a Legoland from a standard family park — the children operate them.",
+        "Fun Town holds the park's participatory core: the driving school where kids earn their first license, and the boat school. These are the rides that differentiate a Legoland from a standard family park — the children operate them.",
         "It is also the food-and-show heart, with the park's main theater and its best quick-service cluster. For the target age it is the section that eats the afternoon.",
         "The driving school queue is the section's bottleneck; the morning slot is the move, and the license at the end is a souvenir that outlives every brick set."
       ],
-      "vibe": "Kid-run town: small drivers, small firefighters, enormous pride.",
+      "vibe": "Kid-run town: small drivers, enormous pride.",
       "anchorAttraction": "driving-school",
       "highlights": [
         "The driving school and its license",
-        "The fire academy race",
         "The park's main theater"
       ],
       "eatHere": [
@@ -187,7 +187,7 @@
       },
       {
         "time": "Early afternoon",
-        "body": "Fire academy, boat school, the participatory tier."
+        "body": "Boat school and the participatory tier."
       }
     ],
     "eveningPlan": [
@@ -212,7 +212,7 @@
       "Driving school in the morning window.",
       "Miniland for a full hour.",
       "Theater show at the heat peak.",
-      "Fire academy and the participatory rides after.",
+      "Boat school and the participatory rides after.",
       "Miniland lit at close."
     ]
   },

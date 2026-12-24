@@ -2,12 +2,12 @@
   "resort": "southern-california",
   "slug": "southern-california",
   "title": "Southern California Closures and Construction",
-  "titleTail": ": Magic Mountain Retirement Updates, October 2026",
+  "titleTail": ": Removed and Closed Rides, December 2026",
   "h1": "Southern California closures: what this site can actually support",
   "description": "The closure tracker for Magic Mountain, Knott's, Legoland California and SeaWorld San Diego — only what we can support, honestly framed.",
   "intro": [
     "This tracker lists only closures this site can support with confidence. Where nothing qualifies, it says so and stays empty — an honest empty tracker beats a confidently wrong one, and every park here has a current attraction list on its own site that outranks any third-party summary.",
-    "Retirement items remain as historical planning warnings. The October 2026 update adds X2 and Superman: Escape from Krypton from the owner’s October 9 findings; the other retirement entries retain their original source dates."
+    "Retirement items remain as historical planning warnings. The October 2026 update adds X2 and Superman: Escape from Krypton from the owner’s October 9 findings; the December 24, 2026 update adds Tidal Twister and Fun Town Fire Academy. Other entries retain their original source dates."
   ],
   "note": "Knott’s Berry Farm lists MonteZOOMa: The Forbidden Fortress as reopened, with a height range of 48–79 inches. [Official ride information](https://www.sixflags.com/knotts/attractions/montezooma-the-forbidden-fortress).",
   "items": [
@@ -30,6 +30,26 @@
       "reopening": null,
       "reopeningConfidence": "confirmed",
       "note": "Permanent closure reported by Hometown Station in March 2025, attributing park confirmation to Magic Mountain President Jeff Harris through the Orange County Register: https://www.hometownstation.com/santa-clarita-news/community-news/six-flags-announces-permanent-closure-of-superman-ride-542671. Evidence type: reported park confirmation. The still-online official attraction page is a legacy ride description, not a closure announcement: https://www.sixflags.com/magicmountain/attractions/superman-escape-krypton."
+    },
+    {
+      "name": "Tidal Twister",
+      "parkSlug": "seaworld-san-diego",
+      "attractionSlug": "tidal-twister",
+      "status": "permanently-closed",
+      "since": null,
+      "reopening": null,
+      "reopeningConfidence": "confirmed",
+      "note": "Permanently removed. SeaWorld San Diego no longer lists Tidal Twister among its rides (https://seaworld.com/san-diego/rides, checked December 24, 2026), and Theme Park Insider reported in September 2023 that the park had taken it off its website and app: https://themeparkinsider.com/flume/202309/9798."
+    },
+    {
+      "name": "Fun Town Fire Academy",
+      "parkSlug": "legoland-california",
+      "attractionSlug": "fun-town-fire-academy",
+      "status": "permanently-closed",
+      "since": null,
+      "reopening": null,
+      "reopeningConfidence": "confirmed",
+      "note": "Permanently removed. LEGOLAND California no longer lists this ride. Theme Park Insider reported the park's plan to remove it in January 2024 (https://themeparkinsider.com/flume/202401/9998), and Wikipedia records Police and Fire Academy as closed in 2025 (https://en.wikipedia.org/wiki/Legoland_California)."
     },
     {
       "name": "Explorer River Quest",
@@ -60,7 +80,7 @@
   "freshness": {
     "verified": "2026-11",
     "confidence": "expected",
-    "sourceNote": "X2’s official Six Flags retirement announcement and Hometown Station’s March 2025 reported park confirmation of Superman’s permanent closure were retrieved through verified HTTPS in October 2026. The Superman report attributes confirmation to Magic Mountain President Jeff Harris through the Orange County Register; it is not a closure announcement on the legacy official attraction page. Knott’s official ride page confirms the renamed coaster reopened and lists a 48–79-inch height range. The November 28, 2026 addition is limited to dated LEGOLAND California ride rows; each row carries its own operator window, and those dates are not copied onto hotels or other parks.",
+    "sourceNote": "X2’s official Six Flags retirement announcement and Hometown Station’s March 2025 reported park confirmation of Superman’s permanent closure were retrieved through verified HTTPS in October 2026. The Superman report attributes confirmation to Magic Mountain President Jeff Harris through the Orange County Register; it is not a closure announcement on the legacy official attraction page. Knott’s official ride page confirms the renamed coaster reopened and lists a 48–79-inch height range. The November 28, 2026 addition is limited to dated LEGOLAND California ride rows; each row carries its own operator window, and those dates are not copied onto hotels or other parks. The December 24, 2026 addition covers Tidal Twister and Fun Town Fire Academy only.",
     "reviewBy": "2026-12",
     "cycle": "rolling"
   }

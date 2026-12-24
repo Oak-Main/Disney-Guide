@@ -628,7 +628,7 @@ export function heightCheckerFaqs (data) {
   }
   return [
     {
-      q: 'Why do 32 rides show up as needing rule checking on CoasterReady?',
+      q: 'Why do some rides need checking first on CoasterReady?',
       a: `CoasterReady records ${t.heightRequirements} verified numerical minimums across ${t.parkCount} regional parks and keeps ${t.unverifiedHeights} attractions explicitly marked unverified rather than inventing heights. Unverified rides are never counted as cleared.`,
     },
     {
@@ -693,7 +693,7 @@ export function heightCheckerAeoArticle (data, interactiveHtml) {
       citableSection({
         id: 'height-screening-methodology',
         heading: 'How this height checker screens eligibility',
-        lead: `The height checker compares your rider’s entered standing height in inches against every verified numerical minimum in our live ${data.site.brand.name} dataset, grouping current operating rides into height conditions met, outside height limits, near misses within 2 inches, and rules requiring verification at the park. Attraction staff perform the official measurement in shoes at the ride entrance and hold sole authority over final boarding.`,
+        lead: `The height checker compares your rider’s entered standing height in inches against every verified numerical minimum in our live ${data.site.brand.name} dataset, grouping current rides into those whose recorded height rule is met, those outside the height limits, near misses within 2 inches, and those needing a check with the park. Meeting the height rule does not cover other rider rules. Attraction staff perform the official measurement in shoes at the ride entrance and hold sole authority over final boarding.`,
       }),
       citableFaqSection({
         id: 'height-checker-faq',

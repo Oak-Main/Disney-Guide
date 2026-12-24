@@ -54,5 +54,5 @@ test('Captain Cranky is unchanged by the new records', () => {
 test('a sibling park keeps its recorded thresholds', () => {
   const knotts = data.parkBySlug.get('knotts-berry-farm')
   const montezooma = knotts.attractionBySlug.get('montezoomas-revenge')
-  assert.deepEqual([47.99, 48, 79, 79.01].map(h => heightStatus(h, montezooma)), ['near', 'review', 'review', 'over'])
+  assert.deepEqual([47.99, 48, 79, 79.01].map(h => heightStatus(h, montezooma)), ['near', 'meets', 'meets', 'over'])
 })

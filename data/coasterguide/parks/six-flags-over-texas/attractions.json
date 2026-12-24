@@ -432,10 +432,10 @@
       "land": "spain",
       "type": "roller-coaster",
       "opened": 1986,
-      "status": "open",
-      "closedNote": null,
+      "status": "closed",
+      "closedNote": "Permanently closed. Six Flags Over Texas removed La Vibora to make room for a new dive coaster, confirmed by park president Richard Douaihy: https://wfaa.com/article/news/local/six-flags-over-texas-arlington-roller-coasters-closed-la-vibora-el-diablo-new-ride/287-6acf5266-0f54-4dec-a059-3dc1075acb40. This record is kept as history.",
       "heightIn": null,
-      "heightNote": null,
+      "heightNote": "La Vibora is permanently closed. No historical minimum is verified here.",
       "durationMinutes": 2,
       "lightningLane": "none",
       "singleRider": false,
@@ -449,7 +449,7 @@
         "speed": 2,
         "loudness": 1,
         "startles": 1,
-        "notes": "A bobsled coaster without fixed track — the trains roll freely through the trough, so the forces vary with speed. Unusual rather than scary."
+        "notes": "Historical ride description: a bobsled coaster whose trains rolled freely through a trough, so forces varied with speed. La Vibora is permanently closed."
       },
       "motionSickness": "low",
       "getsWet": "none",
@@ -466,36 +466,36 @@
         "assistiveListening": false,
         "signLanguage": false,
         "serviceAnimals": false,
-        "notes": "Transfer into bobsled-style cars."
+        "notes": "Historical ride configuration: transfer into bobsled-style cars. These details are not current access instructions."
       },
       "tier": "minor",
       "standalonePage": false,
-      "summary": "The bobsled coaster — free-rolling cars in a smooth trough instead of fixed track, an increasingly rare ride type.",
+      "summary": "Historical attraction: the park's former bobsled coaster, closed to make room for a new dive coaster.",
       "description": [
-        "La Vibora ('the viper' in Spanish, fitting the Spain section) is an Intamin bobsled coaster: the cars are uncaptured, rolling through a half-pipe trough the way a bobsled runs ice. No two rides are identical because the line the car takes depends on its speed and load.",
-        "Bobsled coasters are a dying type — fewer than a dozen operate worldwide — and this 1986 installation is the park's quiet rarity. It is family-tier intensity with a novelty that enthusiasts cross the park for."
+        "La Vibora is permanently closed. Six Flags Over Texas confirmed that it was removed for a new dive coaster, so it is not a current riding option.",
+        "La Vibora ('the viper' in Spanish, fitting the Spain section) was an Intamin bobsled coaster. Its trains were not fixed to a track. They rolled through a trough the way a bobsled runs on ice."
       ],
       "tips": [
-        "Single riders get wilder rides — lighter cars swing higher in the trough.",
-        "The uniqueness is the reason; ride it before the genre disappears entirely.",
-        "The final helix is the fastest section — the trough's banking does the steering, so relax and let it."
+        "Treat this record as history. Do not add La Vibora to a current itinerary.",
+        "For current coasters in this part of the park, see Runaway Mine Train and Judge Roy Scream.",
+        "The sources for the closure are in the status note on this record."
       ],
-      "bestTime": "Anytime.",
-      "typicalWait": "5–15 minutes.",
+      "bestTime": "Not applicable — permanently closed.",
+      "typicalWait": "Not applicable — permanently closed.",
       "faqs": [],
       "relatedSlugs": [
         "runaway-mine-train",
         "judge-roy-scream"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "texas-skyscreamer",
       "name": "Texas SkyScreamer",
       "land": "entrance-plaza",
       "type": "spinner",
-      "opened": 2016,
+      "opened": 2013,
       "status": "open",
       "closedNote": null,
       "heightIn": 48,

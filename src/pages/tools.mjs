@@ -141,8 +141,8 @@ export function foodTrackerPage (data) {
             })}
             ${C.callout({
               type: 'note',
-              title: 'Prices are dated, not live',
-              body: 'Every price here carries the month we last checked it. Snack prices move once or twice a year, almost always upward. Treat an older date as a guide.',
+              title: data.allFood.some((item) => item.price != null) ? 'Prices are dated, not live' : 'Prices are not verified yet',
+              body: data.allFood.every((item) => item.price == null) ? 'No price on this list has been checked, so none is shown. Check the menu at the stand before you order.' : 'Every price here carries the month we last checked it. Snack prices move once or twice a year, almost always upward. Treat an older date as a guide.',
             })}
           </div>
         </div>
@@ -244,9 +244,9 @@ export function heightCheckerPage (data) {
             </fieldset>` : ''}
             <div class="hchecker__save-rider" data-save-rider-hook></div>
             <div class="hchecker__summary">
-              <div class="hchecker__stat"><b data-height-can>—</b><span>height conditions met</span></div>
+              <div class="hchecker__stat"><b data-height-can>—</b><span>meet the height rule</span></div>
               <div class="hchecker__stat"><b data-height-cant>—</b><span>outside height limits</span></div>
-              <div class="hchecker__stat"><b data-height-unknown>—</b><span>needs rule checking</span></div>
+              <div class="hchecker__stat"><b data-height-unknown>—</b><span>need checking first</span></div>
             </div>
             <p class="center mt-4" data-print-hide>
               <button class="chip" type="submit" data-height-submit>Check height</button>
@@ -273,7 +273,7 @@ export function heightCheckerPage (data) {
     ${C.hero({
       eyebrow: `Tool · all ${data.parks.length} parks`,
       title: 'What can my child ride?',
-      lede: 'Set one slider to your child’s height and see verified ride minimums, near misses, and rides whose height rules still need checking with the park. Height screens only the recorded rules; attraction staff make the final eligibility determination.',
+      lede: 'Set one slider to your child’s height and see which rides’ height rule they meet, which they nearly reach, and which still need checking with the park. Height is one rule; other rider rules apply, and attraction staff make the final eligibility determination.',
       tone: 'compact',
     })}
 

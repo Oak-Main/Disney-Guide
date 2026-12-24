@@ -20,11 +20,12 @@
   "bestFor": ["Mixed thrill-and-animal families", "Coaster enthusiasts collecting the dive", "San Diego visitors without a car", "Show-paced park days"],
   "notIdealFor": ["Pure-thrill visitors expecting a coaster park", "Readers who want hard land maps", "Guests avoiding marine-animal venues on principle"],
   "stats": {
-    "attractionCount": 7,
+    "attractionCount": 6,
     "ridesWithHeightRequirements": 5,
     "tallestRequirement": 54,
     "typicalFullDayHours": "7–9 hours",
-    "minimumDaysRecommended": 1
+    "minimumDaysRecommended": 1,
+    "scope": "operating"
   },
   "lands": [
     {
@@ -47,14 +48,14 @@
       "slug": "ocean-explorer",
       "name": "Ocean Explorer (coaster cluster)",
       "order": 2,
-      "summary": "The modern ride cluster — Electric Eel, Tidal Twister and the neighboring thrill additions, approximate as a zone.",
+      "summary": "The modern ride cluster — Electric Eel and the neighboring family rides, approximate as a zone.",
       "description": [
-        "The Ocean Explorer cluster holds the park's modern thrill additions: Electric Eel's triple-launch spike coaster, Tidal Twister's counter-rotating dueling design, and the surrounding family rides. The zone label is a convenience — SeaWorld doesn't publish hard boundaries — but the rides' concentration is real.",
+        "The Ocean Explorer cluster holds Electric Eel's triple-launch spike coaster and the surrounding family rides. The zone label is a convenience — SeaWorld doesn't publish hard boundaries — but the rides' concentration is real.",
         "This is where the coaster morning happens. The cluster sits mid-park and collects the day's ride crowd by ten."
       ],
       "vibe": "Compact thrill boardwalk between aquarium buildings.",
       "anchorAttraction": "electric-eel",
-      "highlights": ["Electric Eel's 150-foot spike", "Tidal Twister's dueling rotations", "The family flat cluster"],
+      "highlights": ["Electric Eel's 150-foot spike", "The family flat cluster"],
       "eatHere": [],
       "tips": ["Electric Eel first at open; its queue outgrows Emperor's on many days.", "The cluster's shade is thin — the morning window is the comfortable one."]
     },
@@ -86,7 +87,7 @@
     ],
     "morningPlan": [
       { "time": "Rope drop", "body": "Electric Eel in the Explorer cluster — the launch on an empty queue." },
-      { "time": "First hour", "body": "Manta, then Tidal Twister; the coaster cluster before the show crowd mobilizes." },
+      { "time": "First hour", "body": "Manta, then Electric Eel; the coaster cluster before the show crowd mobilizes." },
       { "time": "Mid-morning", "body": "Emperor on the waterfront, timed against the first orca presentation." }
     ],
     "middayPlan": [
@@ -105,7 +106,7 @@
     ],
     "ifYouOnlyHaveOneDay": [
       "Electric Eel at rope drop.",
-      "Manta and Tidal Twister in the first hour.",
+      "Manta and Electric Eel in the first hour.",
       "Emperor timed against the orca presentation.",
       "Shark tunnel at the heat peak.",
       "Waterfront lunch and the dolphin presentation.",

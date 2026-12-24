@@ -2,14 +2,35 @@
   "resort": "texas",
   "slug": "texas",
   "title": "Texas Closures and Construction",
-  "titleTail": ": What We Can Support, 2026-07",
+  "titleTail": ": Removed Rides, December 2026",
   "h1": "Texas closures: what this site can actually support",
   "description": "The closure tracker for Six Flags Over Texas and SeaWorld San Antonio — only what we can support, honestly framed.",
   "intro": [
     "This tracker lists only closures this site can support with confidence. Where nothing qualifies, it says so and stays empty — an honest empty tracker beats a confidently wrong one, and every park here has a current attraction list on its own site that outranks any third-party summary.",
-    "Items land here when a closure is confirmed and load-bearing for planning; they leave when the ride reopens or is removed. The verification month on each item says when it was last checked."
+    "Rides that have been removed stay here as planning warnings, each with its source. This list was checked in December 2026 and does not cover short maintenance closures, so check the park’s own schedule before you go."
   ],
-  "items": [],
+  "items": [
+    {
+      "name": "La Vibora",
+      "parkSlug": "six-flags-over-texas",
+      "attractionSlug": "la-vibora",
+      "status": "permanently-closed",
+      "since": null,
+      "reopening": null,
+      "reopeningConfidence": "confirmed",
+      "note": "Permanently closed. Six Flags Over Texas removed La Vibora to make room for a new dive coaster, confirmed by park president Richard Douaihy: https://wfaa.com/article/news/local/six-flags-over-texas-arlington-roller-coasters-closed-la-vibora-el-diablo-new-ride/287-6acf5266-0f54-4dec-a059-3dc1075acb40."
+    },
+    {
+      "name": "Shamu Express",
+      "parkSlug": "seaworld-san-antonio",
+      "attractionSlug": "shamu-express",
+      "status": "permanently-closed",
+      "since": null,
+      "reopening": null,
+      "reopeningConfidence": "confirmed",
+      "note": "Permanently closed under this name. SeaWorld San Antonio replaced Shamu Express with Super Grover's Box Car Derby in 2019: https://www.sacurrent.com/arts/seaworlds-last-remaining-shamu-themed-ride-just-closed-19269400/. Wikipedia records that the renamed coaster closed in 2024: https://en.wikipedia.org/wiki/Shamu_Express."
+    }
+  ],
   "crossLinks": [
     {
       "label": "All parks on this site",
@@ -18,10 +39,10 @@
     }
   ],
   "freshness": {
-    "verified": "2026-07",
+    "verified": "2026-12",
     "confidence": "expected",
-    "sourceNote": "Structure and policy of the tracker; the items carry their own verification months.",
-    "reviewBy": "2026-12",
+    "sourceNote": "WFAA’s report quoting the Six Flags Over Texas park president on La Vibora, and the San Antonio Current and Wikipedia on Shamu Express, checked December 24, 2026. The review covered removed rides only, not dated maintenance windows.",
+    "reviewBy": "2027-01",
     "cycle": "rolling"
   }
 }
