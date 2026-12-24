@@ -8,12 +8,12 @@
   "readingTimeMinutes": 10,
   "intro": [
     "A single rider line is a separate queue for people willing to ride alone in whatever seat happens to be empty. You give up sitting with your party; you get a wait that routinely runs at a third of standby or less. Universal operates them at more attractions than any other US theme park operator, they are free, and they require no app, no booking, and no advance decision.",
-    "This is the single biggest structural advantage Universal has over the Disney parks for adults travelling without small children. Eleven attractions across Universal Studios Florida and Islands of Adventure run one. Six run one at Universal Studios Hollywood, including Hollywood Drift. Two adults who are willing to be separated for four minutes at a time can clear both original Orlando parks in a day without buying anything, which is a claim no Disney park supports.",
+    "This is the single biggest structural advantage Universal has over the Disney parks for adults travelling without small children. Eleven attractions across Universal Studios Florida and Islands of Adventure run one. Seven have run one at Epic Universe, and six at Universal Studios Hollywood, including Hollywood Drift. Two adults who are willing to be separated for four minutes at a time can clear both original Orlando parks in a day without buying anything, which is a claim no Disney park supports.",
     "The trade is real and worth stating plainly. You will not sit together, you will not be in the same on-ride photo, and at several attractions the single rider route skips part of the queue that is genuinely worth walking. On your first ride at Harry Potter and the Forbidden Journey or Harry Potter and the Escape from Gringotts, that queue is a substantial part of what you came for. On your third ride it is a corridor.",
     "One hard limit before you plan around it: single rider lines are operational, not contractual. Universal closes them when a ride is running short-staffed, when the standby queue is being managed, or simply when the line has grown longer than the main one. Turning up and finding it shut is normal. Build the day so that it is a bonus rather than a dependency."
   ],
   "keyPoints": [
-    "Eleven attractions across the two original Orlando parks run single rider queues, and six do at Universal Studios Hollywood.",
+    "Eleven attractions across the two original Orlando parks run single rider queues. Seven have run them at Epic Universe, and six do at Universal Studios Hollywood.",
     "They routinely run at a third of standby or less, and at Revenge of the Mummy and Jurassic World VelociCoaster the saving is larger still.",
     "They cost nothing. For two adults, using them well delivers most of what an Express Pass buys.",
     "You give up sitting together, the shared on-ride photo, and at several rides part of the queue theming worth seeing once.",
@@ -53,7 +53,7 @@
       "heading": "Which attractions run one",
       "body": [
         "The rosters below reflect the attractions that have consistently operated single rider queues at each park. Universal does not publish a permanent list and it can change, so confirm at the attraction entrance on the day rather than planning your morning around a line that turns out to be closed.",
-        "Epic Universe is deliberately absent from this list. The park opened in May 2025 and its operational details — entry systems, Express coverage, queue arrangements — have moved more than once since. Check the app and the attraction entrances rather than relying on anything written more than a few months ago, including this page.",
+        "Epic Universe has run them at seven rides: Stardust Racers, Hiccup's Wing Gliders, Harry Potter and the Battle at the Ministry, Mario Kart: Bowser's Challenge, Mine-Cart Madness, Curse of the Werewolf and Monsters Unchained. The names come from Universal's app, as [reported by WDW News Today](https://wdwnt.com/2025/02/universal-orlando-reveals-single-rider-line-attractions-for-epic-universe/) and [listed by Disney Tourist Blog](https://www.disneytouristblog.com/single-rider-lines-epic-universe-universal-orlando/) after the park opened. Universal says each line may open or close at any time. Check the app and the ride entrance on the day.",
         "Two entries are worth calling out. Revenge of the Mummy at Universal Studios Florida has the most valuable single rider line at the resort: it regularly runs at a fifth of standby and the seat you end up in is no worse than any other. Jurassic World VelociCoaster at Islands of Adventure is a close second, and because it is the best ride at Universal Orlando you will want the repeat rides its single rider line makes possible."
       ],
       "list": null,
@@ -131,6 +131,48 @@
             "Harry Potter and the Forbidden Journey",
             "Substantial",
             "The castle walkthrough, which is the single biggest thing to lose on this list"
+          ],
+          [
+            "Epic Universe",
+            "Stardust Racers",
+            "Check the single rider wait against standby on the day",
+            "Sitting with your party"
+          ],
+          [
+            "Epic Universe",
+            "Hiccup's Wing Gliders",
+            "Check the single rider wait against standby on the day",
+            "Sitting with your party"
+          ],
+          [
+            "Epic Universe",
+            "Harry Potter and the Battle at the Ministry",
+            "Check the single rider wait against standby on the day",
+            "Sitting with your party"
+          ],
+          [
+            "Epic Universe",
+            "Mario Kart: Bowser's Challenge",
+            "Check the single rider wait against standby on the day",
+            "Sitting with your party"
+          ],
+          [
+            "Epic Universe",
+            "Mine-Cart Madness",
+            "Check the single rider wait against standby on the day",
+            "Sitting with your party"
+          ],
+          [
+            "Epic Universe",
+            "Curse of the Werewolf",
+            "Check the single rider wait against standby on the day",
+            "Sitting with your party"
+          ],
+          [
+            "Epic Universe",
+            "Monsters Unchained",
+            "Check the single rider wait against standby on the day",
+            "Sitting with your party"
           ],
           [
             "Universal Studios Hollywood",
@@ -329,7 +371,7 @@
   "faqs": [
     {
       "q": "Which Universal rides have single rider lines?",
-      "a": "At Universal Studios Florida: Revenge of the Mummy, Transformers, Harry Potter and the Escape from Gringotts, Men in Black Alien Attack and Despicable Me Minion Mayhem. At Islands of Adventure: Jurassic World VelociCoaster, The Incredible Hulk Coaster, The Amazing Adventures of Spider-Man, Doctor Doom's Fearfall, Skull Island: Reign of Kong and Harry Potter and the Forbidden Journey. At Universal Studios Hollywood: Fast & Furious: Hollywood Drift, Jurassic World — The Ride, Revenge of the Mummy, Transformers, Forbidden Journey and Mario Kart: Bowser's Challenge. Confirm at the entrance, because they open and close operationally."
+      "a": "At Universal Studios Florida: Revenge of the Mummy, Transformers, Harry Potter and the Escape from Gringotts, Men in Black Alien Attack and Despicable Me Minion Mayhem. At Islands of Adventure: Jurassic World VelociCoaster, The Incredible Hulk Coaster, The Amazing Adventures of Spider-Man, Doctor Doom's Fearfall, Skull Island: Reign of Kong and Harry Potter and the Forbidden Journey. At Epic Universe, seven rides have run one: Stardust Racers, Hiccup's Wing Gliders, Harry Potter and the Battle at the Ministry, Mario Kart: Bowser's Challenge, Mine-Cart Madness, Curse of the Werewolf and Monsters Unchained. At Universal Studios Hollywood: Fast & Furious: Hollywood Drift, Jurassic World — The Ride, Revenge of the Mummy, Transformers, Forbidden Journey and Mario Kart: Bowser's Challenge. Confirm at the entrance, because they open and close operationally."
     },
     {
       "q": "How much time does a single rider line actually save?",
@@ -357,7 +399,7 @@
     },
     {
       "q": "Are Universal's single rider lines better than Disney's?",
-      "a": "There are more of them and they are more consistently open. Universal runs eleven across the two original Orlando parks and six at Hollywood; the Disney parks run a handful, and several of those have been intermittent for years. For an adult party this is one of the clearest structural advantages Universal has."
+      "a": "There are more of them and they are more consistently open. Universal runs eleven across the two original Orlando parks and six at Hollywood, and seven rides at Epic Universe have had one; the Disney parks run a handful, and several of those have been intermittent for years. For an adult party this is one of the clearest structural advantages Universal has."
     }
   ],
   "related": [

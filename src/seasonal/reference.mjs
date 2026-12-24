@@ -20,7 +20,13 @@ import { buildAsOf, parkCalendarDate, presentClosureItem } from '../lib/closure-
 import * as f from '../lib/format.mjs'
 
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1)
-const RESORT_LABEL = { 'walt-disney-world': 'Walt Disney World', disneyland: 'Disneyland Resort', both: 'Both resorts' }
+const RESORT_LABEL = {
+  'walt-disney-world': 'Walt Disney World',
+  disneyland: 'Disneyland Resort',
+  'universal-orlando': 'Universal Orlando',
+  'universal-hollywood': 'Universal Studios Hollywood',
+  both: 'Both resorts',
+}
 
 const links = (entity) => (entity.crossLinks || []).filter((l) => l.resolved !== false)
 

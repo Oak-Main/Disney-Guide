@@ -819,7 +819,7 @@ export function accessibilityPage (park, data) {
 
   // Grouped by what the attraction requires. Built from the data rather than a fixed key list, so
   // an unexpected transfer value shows up on the page instead of quietly vanishing from it.
-  const transferGroups = { 'wheelchair-accessible': [], 'ecv-transfer': [], 'must-transfer': [] }
+  const transferGroups = { 'wheelchair-accessible': [], 'ecv-transfer': [], 'must-transfer': [], 'must-walk': [] }
   for (const attraction of park.attractions.filter(isCurrentAttraction)) {
     if (coverageMode(data) && !attraction.accessibility?.transfer) continue
     const key = attraction.accessibility?.transfer || 'must-transfer'

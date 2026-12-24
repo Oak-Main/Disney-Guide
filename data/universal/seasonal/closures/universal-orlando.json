@@ -2,49 +2,113 @@
   "resort": "universal-orlando",
   "slug": "universal-orlando",
   "title": "Universal Orlando Closures and Construction",
-  "titleTail": ": Nothing Verified, July 2026",
-  "h1": "Universal Orlando closures and construction: what we can actually support",
-  "description": "An honest, empty refurbishment tracker for Universal Orlando as of July 2026, with no invented closures and no invented reopening dates.",
-  "summary": "This tracker is empty as of July 2026. We have no Universal Orlando closure or refurbishment we can verify and support, and an empty tracker is a more useful thing to publish than a list assembled from rumour — check the operator's own app on the morning you travel.",
-  "scope": "This tracker would list attractions closed for refurbishment, closed permanently, or under construction at Universal Studios Florida, Islands of Adventure and Epic Universe. Routine short-term maintenance closures are deliberately out of scope, because they are announced weeks rather than months ahead and a tracker that tried to predict them would be wrong more often than right.",
-  "items": [],
+  "titleTail": ": Refurbishment Tracker",
+  "h1": "Universal Orlando closures and refurbishments",
+  "description": "Rides and shows that Universal Orlando lists as closed or scheduled to close, with the dates Universal publishes.",
+  "summary": "Universal lists five attractions as closed now or closing by February 2027, from Jurassic Park River Adventure to Fyre Drill at Epic Universe. We checked its park calendar on December 24, 2026. Check again before you travel, because dates move.",
+  "scope": "Attractions that Universal lists as closed or scheduled to close at Universal Studios Florida, Islands of Adventure and Epic Universe. Restaurants and Volcano Bay are covered in the note.",
+  "items": [
+    {
+      "name": "Jurassic Park River Adventure",
+      "parkSlug": "islands-of-adventure",
+      "attractionSlug": "jurassic-park-river-adventure",
+      "status": "scheduled",
+      "closedFrom": "2026-01-05",
+      "closedThrough": "2027-01-26",
+      "reopening": "January 27, 2027",
+      "reopeningConfidence": "confirmed",
+      "note": "Universal lists the reopening as January 27, 2027. The date has moved before, so check the app before you plan around it.",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Po Live",
+      "parkSlug": "universal-studios-florida",
+      "status": "scheduled",
+      "closedFrom": "2026-10-03",
+      "note": "Universal lists this DreamWorks Land show as closed from October 3, 2026 and gives no end date.",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Popeye & Bluto's Bilge-Rat Barges",
+      "parkSlug": "islands-of-adventure",
+      "attractionSlug": "popeye-and-blutos-bilge-rat-barges",
+      "status": "scheduled",
+      "closedFrom": "2027-01-15",
+      "closedThrough": "2027-02-15",
+      "note": "Universal's calendar lists the closure from January 15 through February 15, 2027.",
+      "checked": "2026-12-24",
+      "reopening": "After the listed dates",
+      "reopeningConfidence": "expected"
+    },
+    {
+      "name": "Fyre Drill",
+      "parkSlug": "epic-universe",
+      "attractionSlug": "fyre-drill",
+      "status": "scheduled",
+      "closedFrom": "2027-01-25",
+      "closedThrough": "2027-02-04",
+      "note": "Universal's calendar lists the closure from January 25 through February 4, 2027.",
+      "checked": "2026-12-24",
+      "reopening": "After the listed dates",
+      "reopeningConfidence": "expected"
+    },
+    {
+      "name": "Dudley Do-Right's Ripsaw Falls",
+      "parkSlug": "islands-of-adventure",
+      "attractionSlug": "dudley-do-rights-ripsaw-falls",
+      "status": "scheduled",
+      "closedFrom": "2027-02-17",
+      "closedThrough": "2027-02-21",
+      "note": "Universal's calendar lists the closure from February 17 through February 21, 2027.",
+      "checked": "2026-12-24",
+      "reopening": "After the listed dates",
+      "reopeningConfidence": "expected"
+    }
+  ],
   "sections": [
     {
-      "heading": "Why this page is empty",
+      "heading": "What this means for a winter trip",
       "body": [
-        "We publish closures we can verify and nothing else. As of July 2026 we have no Universal Orlando attraction closure or construction item that meets that bar, so the list is empty rather than padded. An empty tracker is a real state and a useful one, and it is a great deal more useful than a list assembled from forum posts and construction photographs.",
-        "That is not the same as saying nothing is closed. Universal takes attractions down for maintenance throughout the year at all three Orlando parks, most heavily in January and February, and it typically posts those closures a few weeks ahead rather than a few months. Anything currently down is very likely to be one of those.",
-        "The place to check is the operator's own app and refurbishment calendar in the fortnight before you travel, and again on the morning of your visit. No published tracker anywhere, including this one, moves fast enough to be the right source for a closure announced eleven days out."
+        "All three Islands of Adventure water rides have a closure on this list. River Adventure is due back on January 27, the Barges are closed from January 15 through February 15, and Ripsaw Falls is closed from February 17 through February 21. From January 15 through January 26, Ripsaw Falls is the only one of the three without a listed closure.",
+        "Fyre Drill is the only Epic Universe ride on Universal's list."
       ]
     },
     {
-      "heading": "What would appear here",
+      "heading": "What this page leaves out",
       "body": [
-        "Long-lead closures with a stated end, such as a headline attraction down for a multi-month rebuild. Those are announced with enough notice to be worth planning around and are exactly what a tracker is for.",
-        "Permanent closures, which change what a park is rather than what a week at it looks like. Those matter most to returning visitors working from a mental map more than a year old.",
-        "Construction with an announced opening, stated as a year or a season rather than a date, and labelled as expected rather than confirmed unless the operator has published a date we can cite. We would not print a fixed opening day for anything that is not yet open."
-      ]
-    },
-    {
-      "heading": "What we will not print",
-      "body": [
-        "Reopening dates we cannot source. A year on a construction wall in a photograph is not an announcement, and a date circulating on an enthusiast forum is not a source. Where we have nothing, this page says so.",
-        "Routine refurbishments guessed from past patterns. Most major attractions at this resort go down for maintenance at some point in a year, usually for a couple of weeks, and the timing moves. Predicting them would produce a page that is wrong more often than right at exactly the moment somebody consults it.",
-        "Construction walls, scrim and crane positions. Those change monthly and are a photography concern rather than a planning one. If that is the question, recent visitor reports closer to your dates will serve you better than any published tracker can."
+        "We list closures that Universal publishes. Short maintenance stops and same-day breakdowns are not here, and Universal can add or drop a closure with little notice. Check its app on the morning of your visit.",
+        "A closure leaves this page when Universal drops it from the calendar or its last day passes."
       ]
     }
   ],
+  "note": "Universal also lists Finnegan's Bar & Grill at Universal Studios Florida as closed for refurbishment through winter 2026, and the Volcano Bay water park as closed for maintenance until on or before April 1, 2027. See [Universal Orlando's park calendar](https://www.universalorlando.com/web/en/us/plan-your-visit/hours-information/park-hours) for the current list.",
   "crossLinks": [
-    { "label": "Universal Studios Florida ride list", "href": "/universal-orlando/universal-studios-florida/rides/", "site": 1 },
-    { "label": "Islands of Adventure ride list", "href": "/universal-orlando/islands-of-adventure/rides/", "site": 1 },
-    { "label": "Epic Universe ride list", "href": "/universal-orlando/epic-universe/rides/", "site": 1 },
-    { "label": "Universal Orlando resort overview", "href": "/universal-orlando/", "site": 1 }
+    {
+      "label": "Universal Studios Florida ride list",
+      "href": "/universal-orlando/universal-studios-florida/rides/",
+      "site": 1
+    },
+    {
+      "label": "Islands of Adventure ride list",
+      "href": "/universal-orlando/islands-of-adventure/rides/",
+      "site": 1
+    },
+    {
+      "label": "Epic Universe ride list",
+      "href": "/universal-orlando/epic-universe/rides/",
+      "site": 1
+    },
+    {
+      "label": "Universal Orlando resort overview",
+      "href": "/universal-orlando/",
+      "site": 1
+    }
   ],
   "freshness": {
-    "verified": "2026-07",
+    "verified": "2026-12",
     "confidence": "expected",
-    "sourceNote": "This tracker is intentionally empty. As of July 2026 we hold no verified closure, refurbishment or construction item for any of the three Universal Orlando parks that we are prepared to publish, and we would rather show nothing than a list we cannot support. Routine short-term maintenance is out of scope by design, because Universal announces it weeks rather than months ahead. Check the operator's own refurbishment calendar before travelling.",
-    "reviewBy": "2026-10",
+    "sourceNote": "Taken from the refurbishment list on Universal Orlando's own park calendar, read on December 24, 2026. The start date for Jurassic Park River Adventure comes from BlogMickey, because Universal's list gives only the reopening date. Universal changes this list often.",
+    "reviewBy": "2027-01",
     "cycle": "rolling"
   }
 }

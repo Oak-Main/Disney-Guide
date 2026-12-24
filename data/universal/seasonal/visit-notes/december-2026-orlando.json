@@ -21,7 +21,7 @@
     "note": "Universal lists River Adventure as temporarily closed, with January 27, 2027 as its planned reopening date. Check the park app for operating status before putting it in your itinerary.",
     "source": "https://www.universalorlando.com/web/en/us/plan-your-visit/hours-information/park-hours",
     "showInFirstTimer": true,
-    "checked": "2026-12-19",
+    "checked": "2026-12-24",
     "until": "2027-01-27"
   },
   {
@@ -29,7 +29,7 @@
     "name": "Popeye & Bluto’s Bilge-Rat Barges refurbishment",
     "note": "Universal plans to close Popeye & Bluto’s Bilge-Rat Barges January 15-February 15, 2027. Check the park calendar for schedule changes before your trip.",
     "source": "https://www.universalorlando.com/web/en/us/plan-your-visit/hours-information/park-hours",
-    "checked": "2026-12-19",
+    "checked": "2026-12-24",
     "showInFirstTimer": true,
     "until": "2027-02-15"
   },
@@ -38,18 +38,9 @@
     "name": "Dudley Do-Right’s Ripsaw Falls refurbishment",
     "note": "Universal plans to close Dudley Do-Right’s Ripsaw Falls February 17-21, 2027. Check the park calendar for schedule changes before your trip.",
     "source": "https://www.universalorlando.com/web/en/us/plan-your-visit/hours-information/park-hours",
-    "checked": "2026-12-19",
+    "checked": "2026-12-24",
     "showInFirstTimer": true,
     "until": "2027-02-21"
-  },
-  {
-    "parkSlug": "islands-of-adventure",
-    "name": "Harry Potter and the Forbidden Journey refurbishment",
-    "note": "Universal plans to close Harry Potter and the Forbidden Journey February 22-March 11, 2027. Check the park calendar for schedule changes before your trip.",
-    "source": "https://www.universalorlando.com/web/en/us/plan-your-visit/hours-information/park-hours",
-    "checked": "2026-12-19",
-    "showInFirstTimer": true,
-    "until": "2027-03-11"
   },
   {
     "parkSlug": "epic-universe",
@@ -57,7 +48,7 @@
     "note": "Universal lists Fyre Drill closed January 25–February 4, 2027. Check the park app for same-day operating status when planning time in Isle of Berk.",
     "source": "https://www.universalorlando.com/web/en/us/plan-your-visit/hours-information/park-hours",
     "showInFirstTimer": true,
-    "checked": "2026-12-19",
+    "checked": "2026-12-24",
     "until": "2027-02-04"
   },
   {
@@ -66,7 +57,7 @@
     "note": "Universal lists Volcano Bay closed for maintenance and plans to reopen it on or before April 1, 2027. Check the water park’s calendar before buying a ticket or planning a winter water-park day.",
     "source": "https://www.universalorlando.com/web/en/us/theme-parks/volcano-bay",
     "priceSlug": "park-tickets",
-    "checked": "2026-12-11",
+    "checked": "2026-12-24",
     "until": "2027-04-01"
   }
 ]

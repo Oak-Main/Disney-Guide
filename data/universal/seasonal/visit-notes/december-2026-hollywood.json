@@ -1,0 +1,13 @@
+[
+  {
+    "parkSlug": "universal-studios-hollywood",
+    "name": "Super Silly Fun Land Wet Play Area",
+    "note": "Universal lists the wet play area as closed for the season, with March 28, 2027 as the reopening date. The Silly Swirly spinner beside it is not on the closure list.",
+    "source": "https://www.universalstudioshollywood.com/web/en/us/calendar-and-hours/",
+    "showInFirstTimer": true,
+    "checked": "2026-12-24",
+    "status": "seasonal",
+    "reopening": "March 28, 2027 (planned)",
+    "until": "2027-03-27"
+  }
+]
