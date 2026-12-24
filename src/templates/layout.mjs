@@ -3,7 +3,7 @@ import * as S from '../lib/schema.mjs'
 import { urls } from '../lib/data.mjs'
 import { hasPalette, hasChrome, palettePaper, isHollywoodEdition } from '../lib/palette.mjs'
 import { BUILD_MONTH } from '../lib/staleness.mjs'
-import { ga4LoaderId } from '../lib/ga4.mjs'
+import { ga4AsksFirst, ga4LoaderId } from '../lib/ga4.mjs'
 
 // CSS/JS URLs are cached as immutable: increment this when publishing changed assets.
 export const ASSET_VERSION = '34'
@@ -230,7 +230,7 @@ ${(hasPalette(site) || hasChrome(site)) ? html`<link rel="stylesheet" href="${v(
 <link rel="apple-touch-icon" href="/assets/img/icon-180.png">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <script type="application/ld+json">${raw(jsonLd)}</script>
-${ga4LoaderId(site) ? html`<!-- ga4:start --><script async src="${v('/ga4.js')}"></script><script async src="https://www.googletagmanager.com/gtag/js?id=${ga4LoaderId(site)}"></script><!-- ga4:end -->` : ''}
+${ga4LoaderId(site) ? html`<!-- ga4:start --><script async src="${v('/ga4.js', ga4AsksFirst(site) ? site.brand.assetVersion || ASSET_VERSION : ASSET_VERSION)}"></script>${ga4AsksFirst(site) ? '' : html`<script async src="https://www.googletagmanager.com/gtag/js?id=${ga4LoaderId(site)}"></script>`}<!-- ga4:end -->` : ''}
 </head>
 <body class="${page.bodyClass || ''}">
 <a class="skip-link" href="#main">Skip to content</a>

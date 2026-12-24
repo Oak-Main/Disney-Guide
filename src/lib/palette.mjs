@@ -653,6 +653,7 @@ h1, h2, h3, .hero__title, .brandmark__name { font-weight: 400; letter-spacing: .
 .hrg-edition .grade--poor { border-style: dotted; border-width: 2px; }
 .hrg-edition .verified svg { color: var(--ink-2); }
 .hrg-edition .affiliate { border: 1px solid var(--line-strong); border-top: 3px solid var(--accent); background: var(--surface); }
+.hrg-edition .consent-bar { width: max-content; }
 .hrg-edition .link-tile { border: 1px solid var(--line-strong); }
 .hrg-edition .link-tile__chev { display: none; }
 .hrg-edition .search-panel { border-radius: 0; border: 1px solid var(--line-strong); border-top: 4px solid var(--accent); }

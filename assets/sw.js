@@ -47,7 +47,10 @@ function isHtml (request) {
 
 self.addEventListener('fetch', function (event) {
   var request = event.request
-  if (request.method !== 'GET' || new URL(request.url).origin !== self.location.origin) return
+  var url = new URL(request.url)
+  if (request.method !== 'GET' || url.origin !== self.location.origin) return
+  // Cloudflare answers these per visit (the visitor's country, for one), so a saved copy is wrong.
+  if (url.pathname.indexOf('/cdn-cgi/') === 0) return
   if (isHtml(request)) {
     event.respondWith(fetch(request, { cache: 'no-store' }).then(function (response) {
       if (response.status === 200) {

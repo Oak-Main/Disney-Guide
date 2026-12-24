@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 
 import { buildHeaders } from '../src/build.mjs'
 import { loadData } from '../src/lib/data.mjs'
-import { ga4Ids, ga4LoaderId, ga4Bootstrap } from '../src/lib/ga4.mjs'
+import { ga4Ids, ga4LoaderId, ga4Bootstrap, ga4AsksFirst } from '../src/lib/ga4.mjs'
 import { legalPages } from '../src/pages/legal.mjs'
 
 /**
@@ -18,6 +18,8 @@ const SITES = {
   universal: ['G-FGJR4ZZBG2', 'G-XN1QCDSSGL'],
   coasterguide: ['G-C1F9EFBL3R'], // no per-site property exists; roll-up only
 }
+/** Sites that ask visitors in Europe first; test/ga4-consent.test.mjs covers how they behave. */
+const ASKS_FIRST = ['universal']
 
 const directive = (csp, name) => {
   const d = csp.split(';').map((s) => s.trim()).find((s) => s.split(/\s+/)[0] === name)
@@ -29,6 +31,8 @@ for (const [slug, expected] of Object.entries(SITES)) {
     const data = await loadData(slug)
     assert.deepEqual(ga4Ids(data.site), expected)
     assert.equal(ga4LoaderId(data.site), expected[0])
+    assert.equal(ga4AsksFirst(data.site), ASKS_FIRST.includes(slug))
+    if (ASKS_FIRST.includes(slug)) return
 
     const js = ga4Bootstrap(data.site)
     const configured = [...js.matchAll(/gtag\("config", "([^"]+)"\)/g)].map((m) => m[1])
@@ -36,6 +40,7 @@ for (const [slug, expected] of Object.entries(SITES)) {
     assert.match(js, /gtag\("js", new Date\(\)\);/)
   })
 
+  if (ASKS_FIRST.includes(slug)) continue
   test(`${slug}: every page carries one gtag.js loader and the same-origin bootstrap, no inline config`, async () => {
     const data = await loadData(slug)
     // The privacy page goes through the same layout as every other page, and is the page that

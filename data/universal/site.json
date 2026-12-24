@@ -16,7 +16,7 @@
     "trust[1].title": "Every fact is dated",
     "trust[1].body": "Each page carries the month it was checked, and says so when it is overdue.",
     "trust[2].title": "Rankings are not for sale",
-    "trust[2].body": "Affiliate links exist and are disclosed. They never change an order or a verdict.",
+    "trust[2].body": "No link here pays us today. If one ever does, we will say so above it, and no order or verdict will change.",
     "trust[3].title": "Works without signal",
     "trust[3].body": "The tools keep running on park WiFi, or on none at all.",
     "parks.title": "Start with your park",
@@ -57,8 +57,8 @@
     "compare.intro": "We commit to an answer on every comparison page. Hedging is not a service.",
     "compare.allLabel": "All comparisons",
     "funding.title": "How this site pays for itself",
-    "funding.body[0]": "A small number of affiliate links, mostly to authorized ticket resellers, and nothing else at present. That is the entire business model today. Display advertising may follow; if it does, it will be disclosed here before it ships. Affiliate links are disclosed directly above the link, not buried in the footer.",
-    "funding.body[1]": "What that money does not buy is placement. No restaurant, ride, or reseller can pay to be ranked higher, described more kindly, or added to a “best of” list. When we think something is overpriced or overrated, we say so — including things we would earn a commission on.",
+    "funding.body[0]": "Today it does not. No link here pays a commission and no advertising runs. Ticket-seller links are plain links, and a notice above each one says so. If that changes, the notice and the affiliate disclosure page will say so first.",
+    "funding.body[1]": "What money could never buy is placement. No restaurant, ride, or reseller can pay to be ranked higher, described more kindly, or added to a “best of” list. When we think something is overpriced or overrated, we say so.",
     "funding.body[2]": "{shortDisclaimer} We buy our own tickets.",
     "funding.policyLabel": "Read the editorial policy",
     "funding.independenceTitle": "Independent and unofficial",
@@ -84,7 +84,7 @@
     },
     "motif": "studio-call-sheet",
     "chrome": "studio-board",
-    "assetVersion": "45-hrg-legal",
+    "assetVersion": "46-hrg-consent",
     "hollywoodEdition": true,
     "networkLinksOnAboutOnly": true,
     "palette": {
@@ -485,31 +485,28 @@
   "legal": {
     "disclaimer": "Hollywood Ride Guide is an independent publication. It is not affiliated with, endorsed by, sponsored by, or in any way officially connected to NBCUniversal, Universal Destinations & Experiences, or any of their subsidiaries. Park, attraction, restaurant, and character names are used for identification and editorial commentary only, and all trademarks remain the property of their respective owners.",
     "shortDisclaimer": "Independent and unofficial. Not affiliated with NBCUniversal or Universal Destinations & Experiences.",
-    "affiliateDisclosure": "This section contains affiliate links. If you buy through one, we may earn a commission at no additional cost to you. It never changes what we recommend or how we rank anything.",
+    "affiliateDisclosure": "This is a plain link to a ticket seller. We have no paid arrangement with it and earn nothing if you buy. If that changes, this notice will say so before the link does.",
     "accuracyNote": "Every page carries the month its facts were checked. Anything that moves with the season also states how confident we are — confirmed, expected, or last confirmed cycle — and pages past their review date say so in a banner we cannot switch off.",
     "copyrightHolder": "Hollywood Ride Guide"
   },
   "affiliates": {
     "tickets": {
       "label": "Undercover Tourist",
-      "note": "Authorized reseller. Discounted multi-day tickets for Universal Orlando and Hollywood.",
+      "heading": "Compare a ticket reseller",
+      "note": "Undercover Tourist resells Universal Orlando and Universal Studios Hollywood tickets. Compare its total price and terms with Universal’s own ticket page before you buy.",
+      "commission": false,
       "href": "https://www.undercovertourist.com/",
       "rel": "sponsored nofollow noopener",
-      "disclosure": "an authorized reseller of Universal Orlando and Universal Studios Hollywood tickets. We earn a commission on ticket sales made through our links."
+      "disclosure": "a ticket reseller. We link to its public home page with no tracking code, and we earn nothing if you buy."
     },
     "packagesDisneyland": {
       "label": "Get Away Today",
-      "note": "Southern California ticket and hotel packages, including Universal Studios Hollywood.",
+      "heading": "Compare a ticket and hotel seller",
+      "note": "Get Away Today sells Universal Studios Hollywood tickets and Southern California hotel packages. Compare its total price and terms with Universal’s own ticket page before you buy.",
+      "commission": false,
       "href": "https://www.getawaytoday.com/",
       "rel": "sponsored nofollow noopener",
-      "disclosure": "Southern California ticket and hotel packages. We earn a commission on bookings made through our links."
-    },
-    "gear": {
-      "label": "Amazon",
-      "note": "Park bag gear.",
-      "href": "https://www.amazon.com/",
-      "rel": "sponsored nofollow noopener",
-      "disclosure": "Associates — park gear on the packing recommendations. We earn a small percentage of qualifying purchases."
+      "disclosure": "a seller of Southern California ticket and hotel packages. We link to its public home page with no tracking code, and we earn nothing if you buy."
     }
   },
   "analytics": {
@@ -518,7 +515,8 @@
     "gtagRollupIds": [
       "G-XN1QCDSSGL"
     ],
-    "note": "enabled/token gate the cookieless Cloudflare Web Analytics beacon only (assets/js/analytics.js). gtagId is the site's own GA4 property and gtagRollupIds the cross-site roll-up stream(s); src/lib/ga4.mjs turns them into one gtag.js loader plus the same-origin /ga4.js config that the CSP allows. The per-site property is in-page rather than in Cloudflare Zaraz: Zaraz GA4 tools on this zone recorded zero sessions (checked 2026-09-26)."
+    "note": "enabled/token gate the cookieless Cloudflare Web Analytics beacon only (assets/js/analytics.js). gtagId is the site's own GA4 property and gtagRollupIds the cross-site roll-up stream(s); src/lib/ga4.mjs turns them into one gtag.js loader plus the same-origin /ga4.js config that the CSP allows. The per-site property is in-page rather than in Cloudflare Zaraz: Zaraz GA4 tools on this zone recorded zero sessions (checked 2026-09-26). consent \"europe\" makes /ga4.js ask visitors in the EEA, the UK and Switzerland, or in an unknown country, before it loads Google Analytics.",
+    "consent": "europe"
   },
   "expressRoi": {
     "asOf": "as of July 2026 — Express Pass is dynamically priced by date; these bands are shapes, and the park's ticketing page is the live number",
