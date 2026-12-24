@@ -81,7 +81,7 @@ export function parkHub (park, data) {
           <div class="prose prose--lede">
             ${paragraphs(park.intro)}
             ${coverageNotice(park, data)}
-            ${C.lastVerified(park.lastVerified)}${C.visitNotes(park.visitNotes)}
+            ${C.lastVerified(park.lastVerified, C.reviewLabel(site))}${C.visitNotes(park.visitNotes)}
           </div>
           <div class="split__aside">
             <div data-live-wait="${park.slug}" data-live-weather="${park.slug}" aria-live="polite">
@@ -283,7 +283,7 @@ export function ridesPage (park, data) {
           ],
           rows,
         })}
-        ${C.lastVerified(park.lastVerified)}
+        ${C.lastVerified(park.lastVerified, C.reviewLabel(site))}
       `,
     })}
 
@@ -407,7 +407,8 @@ export function attractionPage (attraction, data) {
         <div class="hrg-specs">
           ${C.factPanel(rideSpecItems(attraction, site), { title: current ? 'Ride facts' : historical ? 'Historical ride facts' : 'Recorded ride facts', columns: 1 })}
         </div>
-        ${C.lastVerified(attraction.lastVerified)}
+        ${C.factSourceNote(attraction.factSources)}
+        ${C.lastVerified(attraction.lastVerified, C.reviewLabel(site))}
       ` : html`
         ${C.factPanel([
           { label: 'Type', value: f.attractionType(attraction.type) },
@@ -422,7 +423,7 @@ export function attractionPage (attraction, data) {
           attraction.goesUpsideDown ? { label: 'Inversions', value: 'Yes' } : null,
           attraction.goesBackwards ? { label: 'Travels backwards', value: 'Yes' } : null,
         ].filter(Boolean), { title: current ? 'Ride facts' : historical ? 'Historical ride facts' : 'Recorded ride facts', columns: 1 })}
-        ${C.lastVerified(attraction.lastVerified)}
+        ${C.lastVerified(attraction.lastVerified, C.reviewLabel(site))}
       `,
     })}
 
@@ -693,7 +694,7 @@ export function heightsPage (park, data) {
             a.queueLabelShort,
           ]),
         })}
-        ${C.lastVerified(park.lastVerified)}
+        ${C.lastVerified(park.lastVerified, C.reviewLabel(site))}
       `,
     })}
 
@@ -851,7 +852,7 @@ export function accessibilityPage (park, data) {
               a.ecvRental ? { label: 'ECV rental', value: a.ecvRental.available ? a.ecvRental.location : 'Not available', hint: a.ecvRental.priceNote } : null,
               a.strollerRental ? { label: 'Stroller rental', value: a.strollerRental.available ? a.strollerRental.location : 'Not available', hint: a.strollerRental.priceNote } : null,
             ].filter(Boolean), { title: 'Rentals in this park', columns: 1 })}
-            ${C.lastVerified(park.lastVerified)}
+            ${C.lastVerified(park.lastVerified, C.reviewLabel(site))}
           </div>
         </div>
       `,
@@ -1206,7 +1207,7 @@ export function bestRidesPage (park, data) {
       meta: [
         { label: 'Ranked', value: `${ranked.length} attractions` },
         { label: 'Best in park', value: ranked.length ? ranked[0].attraction.name : '—' },
-        { label: 'Last verified', value: f.humanDate(doc.lastVerified) },
+        { label: C.reviewLabel(site), value: f.humanDate(doc.lastVerified) },
       ],
       actions: [
         { href: urls.rides(park), label: directoryLink(park, data), primary: true },
@@ -1286,7 +1287,7 @@ export function bestRidesPage (park, data) {
               </div>
             </div>` : ''}
         </div>
-        ${C.lastVerified(doc.lastVerified)}
+        ${C.lastVerified(doc.lastVerified, C.reviewLabel(site))}
       `,
     }) : ''}
 

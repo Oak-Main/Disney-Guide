@@ -80,7 +80,7 @@
       "name": "Quality of a full day",
       "winner": "islands-of-adventure",
       "cells": {
-        "islands-of-adventure": "The fullest day of the four. Enough attractions that the gaps between headliners fill themselves, and six single rider lines that turn two adults into an efficient machine.",
+        "islands-of-adventure": "The fullest day of the four. Enough attractions that the gaps between headliners fill themselves, and four single rider lines that turn two adults into an efficient machine.",
         "epic-universe": "Excellent and unforgiving. The hub-and-spoke layout means a badly sequenced day walks half again as far, and there is less to fall back on when a headliner goes down.",
         "universal-studios-florida": "Comfortable rather than full. The most indoor, air-conditioned attractions of the three Orlando parks and the best live show bench, with a ride list that runs out before the day does.",
         "universal-studios-hollywood": "The only one you genuinely finish, which is a real virtue. It is also the shortest day of the four, and the Starway escalators take a bite out of it."
@@ -130,12 +130,12 @@
         "Islands of Adventure is first because roster depth is the criterion this list weights most heavily and no other Universal park in the country is close. About 30 attractions on 101 acres, arranged as a ring of seven islands around a lagoon, and the great majority of them are rides rather than shows or walkthroughs.",
         "The top of the roster is the strongest at Universal. Jurassic World VelociCoaster opened in 2021 and is the best roller coaster in Florida — two launches, a 155-foot top hat, four inversions, and a stretch of track that skims the lagoon at speed. Hagrid's Magical Creatures Motorbike Adventure is the more inventive ride and the one people queue longest for, a story coaster with backward sections and a drop track and no real equivalent anywhere. The Incredible Hulk Coaster still launches out of a tube into an inversion at 54 inches. The Amazing Adventures of Spider-Man remains a landmark of ride design even as its screens age.",
         "Behind those, the depth is what separates the park. Doctor Doom's Fearfall at 52 inches. Dudley Do-Right's Ripsaw Falls and Popeye & Bluto's Bilge-Rat Barges, which do not mist you for atmosphere but empty water onto you. Jurassic Park River Adventure with an 85-foot drop at the end. Harry Potter and the Forbidden Journey inside Hogwarts Castle. Flight of the Hippogriff at 36 inches, which is the only Wizarding World ride in Orlando a small child can board. And Seuss Landing at the far end, with two rides at 36 inches, two with no numerical minimum, plus shade, benches and the only quiet corner in the park.",
-        "It also gives away the most free time of any Universal park. Six attractions run single rider lines — Hulk, Spider-Man, Doctor Doom's, Skull Island: Reign of Kong, VelociCoaster and Forbidden Journey — and two adults using them separately will often clear all six in the time standby takes for two. No Disney park in Orlando offers anything of that scale.",
+        "It also gives away the most free time of any Universal park. Four attractions run single rider lines — Hulk, Spider-Man, Doctor Doom's and Forbidden Journey — and two adults using them separately will often clear all four in the time standby takes for two. No Disney park in Orlando offers anything of that scale.",
         "**The counterargument:** it measures you harder than any other park in the category and it is showing its age in patches. Fourteen attractions carry a height requirement and the five the park is famous for all need 48 inches or more, which locks out an eight-year-old who has not grown into them. Toon Lagoon and much of Marvel Super Hero Island are visibly 1999 and have almost no shade. The Lost Continent has lost both of its attractions and is now a restaurant, a talking fountain and a walk-through. And Epic Universe is better built in every respect that a design critic would measure. Rank on quality per attraction rather than on how many good things you ride in a day, and this park is second."
       ],
       "pros": [
         "The best roller coaster slate in Florida, four deep.",
-        "Six single rider lines — the most useful free time-saver at Universal.",
+        "Four single rider lines — a useful free time-saver at Universal.",
         "Three water rides that genuinely soak you, which is a real August asset.",
         "Seuss Landing is the only purpose-built children's island at the resort.",
         "On the walkable campus, ten minutes from Universal Studios Florida and its Wizarding World half."
@@ -145,7 +145,7 @@
         "A closed ring with no path across the middle and a twenty-minute walk between its ends.",
         "Very little shade, and most of the ride list stops for a lightning hold.",
         "The Lost Continent has had no ride since 2023 and no show since 2018.",
-        "Hagrid's accepts no Express Pass and has no single rider line, so it eats a morning."
+        "Hagrid's accepts no Express Pass and has no dependable single rider line, so it eats a morning."
       ]
     },
     {
@@ -250,7 +250,7 @@
       "id": "close-calls",
       "heading": "The two placements that were genuinely close",
       "body": [
-        "**One versus two.** Islands of Adventure and Epic Universe are separated by roster depth and by a shuttle bus, and by almost nothing else. Epic Universe is better built, better fed, better lit, more coherent, and kinder to a child between 40 and 48 inches. Islands of Adventure has about nine more attractions, four coasters to two, three water rides to none of the same order, six single rider lines, and a location you walk to. If you value how good each individual thing is over how many good things you get through, flip these two. A great many people will, and the reason this page weights roster depth is stated openly above rather than smuggled in.",
+        "**One versus two.** Islands of Adventure and Epic Universe are separated by roster depth and by a shuttle bus, and by almost nothing else. Epic Universe is better built, better fed, better lit, more coherent, and kinder to a child between 40 and 48 inches. Islands of Adventure has about nine more attractions, four coasters to two, three water rides to none of the same order, four single rider lines, and a location you walk to. If you value how good each individual thing is over how many good things you get through, flip these two. A great many people will, and the reason this page weights roster depth is stated openly above rather than smuggled in.",
         "**Three versus four.** Universal Studios Florida has more attractions and the better single land. Universal Studios Hollywood has the better single attraction and the only day of the four you can actually finish. Universal Studios Florida takes third because a visitor with one day will do more there, and because the Wizarding World content in Orlando is twice the size and connected by a train. It is the placement most likely to be wrong for a specific reader, and the reader it is most likely to be wrong for lives in California.",
         "**What was not close.** Nothing above the top two. Epic Universe and Islands of Adventure are the two best parks Universal operates in the United States and the gap between second and third is wider than the gap between first and second."
       ]
@@ -286,7 +286,7 @@
     "islands-of-adventure": [
       "You want the most rides in a day of any Universal park in the country.",
       "Roller coasters are the reason you booked.",
-      "You will use the six single rider lines.",
+      "You will use the four single rider lines.",
       "You have a mixed-height group that needs to be able to split and meet again."
     ],
     "epic-universe": [
@@ -311,7 +311,7 @@
   "faqs": [
     {
       "q": "What is the best Universal park in the US?",
-      "a": "Islands of Adventure, on roster depth. About 30 attractions on 101 acres, four roller coasters including Jurassic World VelociCoaster, three water rides that genuinely soak you, half of the Wizarding World, and six single rider lines. Epic Universe is the better-built park and the better single day, and a ranking weighted toward craft rather than depth would put it first."
+      "a": "Islands of Adventure, on roster depth. About 30 attractions on 101 acres, four roller coasters including Jurassic World VelociCoaster, three water rides that genuinely soak you, half of the Wizarding World, and four single rider lines. Epic Universe is the better-built park and the better single day, and a ranking weighted toward craft rather than depth would put it first."
     },
     {
       "q": "Is Epic Universe the best Universal park?",

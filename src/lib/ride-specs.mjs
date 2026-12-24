@@ -1,5 +1,8 @@
 import * as f from './format.mjs'
 
+/** Universal publishes no list of these lines, so a report or an absence is never shown as settled. */
+const unconfirmedSingleRider = (reported) => reported ? 'Reported, check the app' : 'Not listed, check the app'
+
 /** Recorded facts only. Missing is not false, zero is not missing, unknown is not "no". */
 export function rideSpecItems (attraction, site) {
   const text = (value) => typeof value === 'boolean' ? (value ? 'Yes' : 'No') : String(value)
@@ -15,5 +18,10 @@ export function rideSpecItems (attraction, site) {
   ]
   return fields
     .filter(([key]) => Object.hasOwn(attraction, key) && attraction[key] != null && attraction[key] !== '')
-    .map(([key, label, format]) => ({ label, value: format(attraction[key]) }))
+    .map(([key, label, format]) => ({
+      label,
+      value: key === 'singleRider' && attraction.factSources?.singleRider === null
+        ? unconfirmedSingleRider(attraction[key])
+        : format(attraction[key]),
+    }))
 }

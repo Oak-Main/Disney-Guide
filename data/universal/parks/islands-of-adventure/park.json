@@ -152,12 +152,12 @@
         "The temple gate facade, the best piece of architecture in the park",
         "A queue with live performers in it rather than props",
         "The 16-foot Kong animatronic at the finale",
-        "A single rider line that regularly halves the wait"
+        "A bypass queue for anyone who would rather skip the dark walkthrough"
       ],
       "eatHere": [],
       "tips": [
         "Ask about the alternate queue if anyone in your group is nervous. The scary part is the indoor walkthrough, not the ride, and it can be skipped.",
-        "Use single rider. The trucks seat a lot of people in bench rows and the line moves faster than you expect.",
+        "Do not plan on single rider here. The line was reported closed indefinitely in September 2026.",
         "Ride it in the evening. The temple exterior and the queue both work considerably better in the dark than at 11 AM.",
         "There is no food or drink on this island at all. Fill your bottle in Toon Lagoon or Jurassic Park before you cross."
       ]
@@ -170,7 +170,7 @@
       "summary": "The 1993 film's visitor center rendered in full scale, plus the best roller coaster in Florida bolted onto the back of it.",
       "description": [
         "Jurassic Park is the island that has changed most since 1999, and the change made it the strongest part of the park. The original build was a faithful reconstruction of the film's visitor complex - the gates, the jeeps, the John Williams score, the river boat ride - and it was pleasant rather than essential. Then Jurassic World VelociCoaster opened in 2021 along the lagoon edge and the island acquired a headliner that competes with anything in the United States.",
-        "VelociCoaster is a launched coaster with two launches, a top speed around 70 mph, an 155-foot top hat, four inversions and a stretch of track that runs inches above the water of the lagoon. It is 51 inches, it has a single rider line, and it is the best ride at Universal Orlando. Anyone tall enough who does coasters should plan their morning around it.",
+        "VelociCoaster is a launched coaster with two launches, a top speed around 70 mph, an 155-foot top hat, four inversions and a stretch of track that runs inches above the water of the lagoon. It is 51 inches, and it is the best ride at Universal Orlando. Anyone tall enough who does coasters should plan their morning around it.",
         "The rest of the island is the counterweight and it is genuinely good. Jurassic Park River Adventure is a boat ride with a slow-build first half and an 85-foot drop at the end that soaks the front rows. Camp Jurassic is the best playground in Orlando - a multi-level structure of caves, nets, rope bridges and lava pits that swallows children for an hour. The Discovery Center is air-conditioned, free, quiet and virtually empty. Raptor Encounter puts you a few feet from a very convincing velociraptor puppet with a handler managing the interaction.",
         "Pteranodon Flyers is the island's problem child. It is a suspended gliding ride over the island with a 36-to-56-inch requirement, meaning adults may only ride as the companion of a child in that band. Its capacity is dismal, its queue moves at a crawl, and the ride lasts about eighty seconds. Manage expectations accordingly."
       ],
@@ -191,7 +191,7 @@
         "natural-selections"
       ],
       "tips": [
-        "VelociCoaster's single rider line is the most valuable one in the resort. Use it for every ride after your first.",
+        "VelociCoaster's single rider line was reported closed in December 2025. Plan on standby or Express, and check the app on the day.",
         "Sit in the back row of the River Adventure boat if you want to stay drier and the front two rows if you do not. The difference is dramatic and it is the only water ride here where seat choice really matters.",
         "Thunder Falls Terrace has floor-to-ceiling windows looking at the River Adventure drop, air conditioning, and rotisserie chicken that is better than any quick service at Walt Disney World. It is the correct lunch in this park.",
         "Send children into Camp Jurassic while the adults ride VelociCoaster. It is directly adjacent, shaded, and it will hold them longer than the queue takes."
@@ -206,7 +206,7 @@
       "description": [
         "Hogsmeade opened in 2010 and reset what a theme park land was allowed to cost. The village is a single continuous street of leaning, snow-capped rooflines with no visible modern signage, ending at Hogwarts Castle on the rock above. The trick that makes it work is compression: the buildings are built to a forced perspective that makes a small footprint read as a whole village, and the sightlines are managed so that you almost never see the rest of the park from inside it.",
         "Three rides sit here. Harry Potter and the Forbidden Journey, inside the castle, is a robotic-arm ride combining physical sets with dome screens, at 48 inches. Hagrid's Magical Creatures Motorbike Adventure, which opened in 2019, is a multi-launch story coaster with seven launches, a free-fall drop and a vertical spike, also at 48 inches, and it has the longest waits in the resort. Flight of the Hippogriff is a short family coaster at 36 inches and the only Hogsmeade ride most small children can do.",
-        "Two facts do more work here than anything else. The first is that Hagrid's is excluded from Universal Express Pass and has no single rider line, which makes it the one attraction in the park you cannot buy your way past. The second is that Hogsmeade is half of the Wizarding World - Diagon Alley sits in Universal Studios Florida across the walkway - and the Hogwarts Express train between them requires a park-to-park ticket. That ticket is the reason the two-park upgrade exists, and for a Potter fan it is not optional.",
+        "Two facts do more work here than anything else. The first is that Hagrid's is excluded from Universal Express Pass and has no dependable single rider line, which makes it the one attraction in the park you cannot buy your way past. The second is that Hogsmeade is half of the Wizarding World - Diagon Alley sits in Universal Studios Florida across the walkway - and the Hogwarts Express train between them requires a park-to-park ticket. That ticket is the reason the two-park upgrade exists, and for a Potter fan it is not optional.",
         "The retail here is a genuine attraction in its own right. Ollivanders runs a wand ceremony for a chosen child in a small room roughly every fifteen minutes, Honeydukes and Zonko's occupy one connected building, and interactive wands trigger about a dozen hidden spell effects around the village. The shops are cramped and the queues to enter them are real; do them early or late, not at 1 PM."
       ],
       "vibe": "Crooked snow-capped roofs, a castle on a rock, and a smell of butterscotch that never quite goes away.",
@@ -226,7 +226,7 @@
         "magic-neep-cart"
       ],
       "tips": [
-        "Hagrid's is not on Express Pass and has no single rider line. Ride it in the first thirty minutes of the day or the last hour, and treat any other plan as a two-hour queue.",
+        "Hagrid's is not on Express Pass and has no dependable single rider line. Ride it in the first thirty minutes of the day or the last hour, and treat any other plan as a two-hour queue.",
         "Do the castle walkthrough if you are not riding Forbidden Journey. Universal runs a non-rider tour of the queue - Dumbledore's office, the Defense Against the Dark Arts classroom, the portraits - and it is one of the best things in the park.",
         "Use the Forbidden Journey test seat outside the entrance before you queue. The restraint has a hard chest limit and larger guests are turned away at the platform, which is a miserable way to end an hour in line.",
         "Frozen Butterbeer beats the regular version in Florida heat and it is not close. Try the cold one anyway so you can have the argument.",
@@ -302,9 +302,9 @@
   "firstTimer": {
     "intro": [
       "The first thing to settle about Islands of Adventure is whether your group clears the heights, because the answer changes the entire shape of the day. Fourteen attractions measure riders. Five of them - Hulk at 54 inches, Doctor Doom's at 52, VelociCoaster at 51, Hagrid's at 48 and Forbidden Journey at 48 - are the reason people buy tickets. A group where everyone is over 51 inches has one of the great theme park days in the country ahead of it. A group with a 42-inch child has about six rides and needs a different plan.",
-      "The second thing is Hagrid's Magical Creatures Motorbike Adventure. It is excluded from Universal Express Pass, has no single rider line, and posts the longest waits at Universal Orlando on most days. There is no product you can buy to fix that. You ride it at rope drop, you ride it in the last hour before close, or you spend between ninety minutes and two hours in a queue. Every other headliner in this park has an escape hatch; this one does not.",
+      "The second thing is Hagrid's Magical Creatures Motorbike Adventure. It is excluded from Universal Express Pass, has no dependable single rider line, and posts the longest waits at Universal Orlando on most days. There is no product you can buy to fix that. You ride it at rope drop, you ride it in the last hour before close, or you spend between ninety minutes and two hours in a queue. Every other headliner in this park has an escape hatch; this one does not.",
       "Third, do the Express Pass arithmetic before you book anything. Universal Express Pass is a paid front-of-line product sold per day, and it is included for every guest staying in a room at three of Universal's hotels for the length of the stay. On a busy day for a family of four, the nightly premium on one of those hotels can come in under the cost of buying Express separately - which makes it a hotel decision rather than a ticket decision, and one you cannot make retroactively.",
-      "Fourth, Islands of Adventure has six single rider lines - Hulk, Spider-Man, Doctor Doom's, Kong, VelociCoaster and Forbidden Journey. Disney parks have almost none. If you are two adults who do not mind being split up for four minutes, single rider is close to free Express Pass, and using it well is worth more than most paid upgrades."
+      "Fourth, Islands of Adventure has four single rider lines - Hulk, Spider-Man, Doctor Doom's and Forbidden Journey. Disney parks have almost none. If you are two adults who do not mind being split up for four minutes, single rider is close to free Express Pass, and using it well is worth more than most paid upgrades."
     ],
     "beforeYouGo": [
       {
@@ -343,7 +343,7 @@
       },
       {
         "time": "First ride",
-        "body": "Hagrid's Magical Creatures Motorbike Adventure, standby, no exceptions. It has no Express Pass and no single rider line, so this is the only cheap way to ride it. If the ride is down for weather when you arrive, stay in Hogsmeade and come back the moment it reopens rather than leaving the island."
+        "body": "Hagrid's Magical Creatures Motorbike Adventure, standby, no exceptions. It has no Express Pass and no dependable single rider line, so this is the only cheap way to ride it. If the ride is down for weather when you arrive, stay in Hogsmeade and come back the moment it reopens rather than leaving the island."
       },
       {
         "time": "About 30 minutes after opening",
@@ -351,11 +351,11 @@
       },
       {
         "time": "About an hour in",
-        "body": "Walk into Jurassic Park and ride Jurassic World VelociCoaster in standby. It is the best ride in the resort, the queue is worth seeing once, and the wait at this hour is a fraction of what it will be at noon. Use single rider for every subsequent ride."
+        "body": "Walk into Jurassic Park and ride Jurassic World VelociCoaster in standby. It is the best ride in the resort, the queue is worth seeing once, and the wait at this hour is a fraction of what it will be at noon."
       },
       {
         "time": "Mid-morning",
-        "body": "Continue counterclockwise to Skull Island: Reign of Kong, using single rider if the posted wait is above thirty minutes. Then Jurassic Park River Adventure, taking the back row if you would rather stay dry this early in the day."
+        "body": "Continue counterclockwise to Skull Island: Reign of Kong. Then Jurassic Park River Adventure, taking the back row if you would rather stay dry this early in the day."
       },
       {
         "time": "Late morning",
@@ -399,7 +399,7 @@
       },
       {
         "time": "Around sunset",
-        "body": "Ride Jurassic World VelociCoaster again on single rider. The section that skims the lagoon is a completely different ride in low light, and the wait typically drops through the evening rather than building."
+        "body": "Ride Jurassic World VelociCoaster again. The section that skims the lagoon is a completely different ride in low light, and the wait typically drops through the evening rather than building."
       },
       {
         "time": "After dark",
@@ -415,10 +415,10 @@
       }
     ],
     "rookieMistakes": [
-      "Assuming Express Pass covers Hagrid's Magical Creatures Motorbike Adventure. It does not, it never has, and buying Express specifically to ride it is the single most common money mistake at this park.",
+      "Assuming Express Pass covers Hagrid's Magical Creatures Motorbike Adventure. It has not since July 1, 2026, and buying Express specifically to ride it is the single most common money mistake at this park.",
       "Riding Toon Lagoon first thing in the morning and spending the next eight hours in wet shoes and wet denim.",
       "Buying a one-park ticket and discovering at the Hogsmeade station that the Hogwarts Express requires park-to-park.",
-      "Ignoring the single rider lines. Six attractions have them, almost nobody uses them properly, and together they are worth more than most of what Universal sells.",
+      "Ignoring the single rider lines. Four attractions have them, almost nobody uses them properly, and together they are worth more than most of what Universal sells.",
       "Bringing a 45-inch child and planning the day around the headliners. Five of the six biggest rides here require 48 inches or more and there is no workaround.",
       "Walking the loop the wrong way at rope drop. Hogsmeade is the correct first stop and it is a genuine ten-minute walk from the turnstiles.",
       "Queuing for Forbidden Journey without using the test seat first. Larger guests are turned away at the platform after the full wait, which happens daily.",
@@ -435,7 +435,7 @@
       "Do both Toon Lagoon water rides back to back in the early afternoon with everything in a locker.",
       "Spend the hot middle of the afternoon in The Lost Continent's shade and Seuss Landing, which is at its emptiest then.",
       "Take the Hogwarts Express to Diagon Alley in the early evening if you hold a park-to-park ticket.",
-      "Return to VelociCoaster on single rider after dark, then Hagrid's again in the final hour."
+      "Return to VelociCoaster after dark, then Hagrid's again in the final hour."
     ]
   },
   "accessibility": {
@@ -512,7 +512,7 @@
       "Seuss Landing is the one area with no loud effects, no darkness and no sudden startles. If someone in your group needs to regulate, that is where to go rather than to a bench in Marvel."
     ],
     "mobilityNotes": [
-      "Nine attractions require a full transfer out of a wheelchair or ECV: Hulk, Doctor Doom's, Spider-Man, VelociCoaster, Hagrid's, Forbidden Journey, Flight of the Hippogriff, Ripsaw Falls and the Bilge-Rat Barges. That is a much higher proportion than any Disney park in Orlando.",
+      "Most of the height-restricted rides require a transfer out of a wheelchair or ECV, including Hulk, Doctor Doom's, Spider-Man, Flight of the Hippogriff, Ripsaw Falls and the Bilge-Rat Barges. VelociCoaster, Forbidden Journey and the motorbike seat at Hagrid's also require you to be able to walk independently. Guests can stay in a standard wheelchair on The Cat in the Hat and Skull Island: Reign of Kong. That is a much higher proportion than any Disney park in Orlando.",
       "Forbidden Journey has a hard restraint limit and a test bench outside the entrance. Larger guests and broad-chested guests are turned away at the platform daily; the test seat is the only reliable way to know in advance.",
       "Hagrid's uses a motorbike-and-sidecar seat. The bike side requires straddling the seat and leaning forward for the duration; the sidecar is a conventional seated position and is the right request for anyone with hip, knee or back limitations.",
       "The Bilge-Rat Barges require stepping down into a moving-ish raft with a low floor and no handrail on the approach, and Ripsaw Falls requires straddling a log seat. Both are among the harder transfers in the park.",
@@ -530,11 +530,11 @@
   "tips": [
     {
       "title": "Hagrid's is not on Express Pass, and that is the most useful fact about this park",
-      "body": "Hagrid's Magical Creatures Motorbike Adventure has been excluded from Universal Express Pass since it opened in 2019, and it has no single rider line either. It also posts the longest waits at Universal Orlando on most days. There are exactly three ways to ride it without losing two hours: be in the park at rope drop, use Early Park Admission if your hotel gives it to you, or queue in the final hour before close. People buy Express specifically for this ride and it does not work."
+      "body": "Hagrid's Magical Creatures Motorbike Adventure left Universal Express on July 1, 2026, and it has no dependable single rider line either. It also posts the longest waits at Universal Orlando on most days. There are exactly three ways to ride it without losing two hours: be in the park at rope drop, use Early Park Admission if your hotel gives it to you, or queue in the final hour before close. People buy Express specifically for this ride and it does not work."
     },
     {
-      "title": "Six single rider lines, and they are worth more than they look",
-      "body": "Hulk, Spider-Man, Doctor Doom's, Skull Island: Reign of Kong, VelociCoaster and Forbidden Journey all have single rider queues. Two adults using them separately will often clear all six of those rides in the time a standby queue takes for two. The trade is that you do not sit together and you may miss part of the themed queue, which is why you ride standby once and single rider every time after."
+      "title": "Four single rider lines, and they are worth more than they look",
+      "body": "Hulk, Spider-Man, Doctor Doom's and Forbidden Journey have single rider queues. VelociCoaster's was reported closed in December 2025 and Skull Island's in September 2026. Two adults using them separately will often clear all four of those rides in the time a standby queue takes for two. The trade is that you do not sit together and you may miss part of the themed queue, which is why you ride standby once and single rider every time after."
     },
     {
       "title": "The loop has no shortcut and people forget it",
@@ -580,7 +580,7 @@
     },
     {
       "q": "Does Universal Express Pass cover Hagrid's?",
-      "a": "No. Hagrid's Magical Creatures Motorbike Adventure has been excluded from Universal Express Pass since it opened in 2019 and it has no single rider line. Ride it at rope drop, during Early Park Admission if your hotel provides it, or in the final hour before close. No paid product will shorten that queue."
+      "a": "No. Hagrid's Magical Creatures Motorbike Adventure left Universal Express on July 1, 2026 and it has no dependable single rider line. Ride it at rope drop, during Early Park Admission if your hotel provides it, or in the final hour before close. No paid product will shorten that queue."
     },
     {
       "q": "How many days do you need at Islands of Adventure?",
@@ -596,7 +596,7 @@
     },
     {
       "q": "Which rides have single rider lines?",
-      "a": "The Incredible Hulk Coaster, The Amazing Adventures of Spider-Man, Doctor Doom's Fearfall, Skull Island: Reign of Kong, Jurassic World VelociCoaster and Harry Potter and the Forbidden Journey. That is a far richer set than any Disney park in Orlando offers and it is the closest thing to free front-of-line access at Universal. Hagrid's does not have one."
+      "a": "The Incredible Hulk Coaster, The Amazing Adventures of Spider-Man, Doctor Doom's Fearfall and Harry Potter and the Forbidden Journey. VelociCoaster's was reported closed in December 2025 and Skull Island's in September 2026. That is a far richer set than any Disney park in Orlando offers and it is the closest thing to free front-of-line access at Universal. Hagrid's line has opened and closed over the years, so do not count on it."
     },
     {
       "q": "What is the best ride at Islands of Adventure?",

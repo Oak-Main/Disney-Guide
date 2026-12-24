@@ -93,7 +93,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 40,
-      "heightNote": "Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (height requirements, verified December 24, 2026).",
+      "heightNote": "Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (checked December 24, 2026).",
       "accompaniedBelowIn": 48,
       "durationMinutes": 4.5,
       "lightningLane": "multi-pass",
@@ -172,7 +172,15 @@
         "revenge-of-the-mummy"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-07",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf"
+      }
     },
     {
       "slug": "transformers-character-meet",
@@ -248,7 +256,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 40,
-      "heightNote": "40 inches to ride the moving seats. Stationary seating is available on request with no height requirement, and it is a real option rather than a consolation. Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (height requirements, verified December 24, 2026).",
+      "heightNote": "Guests under 40 inches may use the stationary seating, which has no height requirement. Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (checked December 24, 2026).",
       "accompaniedBelowIn": 48,
       "durationMinutes": 5,
       "lightningLane": "multi-pass",
@@ -328,7 +336,15 @@
         "transformers-the-ride-3d"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-07",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf"
+      }
     },
     {
       "slug": "illuminations-villain-con-minion-blast",
@@ -576,7 +592,15 @@
         "transformers-the-ride-3d"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-07",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf"
+      }
     },
     {
       "slug": "the-blues-brothers-show",
@@ -809,7 +833,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 42,
-      "heightNote": "Universal lists a 42-inch (107 cm) minimum. Children 42–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (height requirements, verified December 24, 2026).",
+      "heightNote": "Universal lists a 42-inch (107 cm) minimum. Children 42–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (checked December 24, 2026).",
       "accompaniedBelowIn": 48,
       "durationMinutes": 5,
       "lightningLane": "multi-pass",
@@ -893,7 +917,15 @@
         "ollivanders-wand-shop"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-07",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": "https://www.universalorlando.com/web/en/us/things-to-do/rides-attractions/harry-potter-and-the-escape-from-gringotts",
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf"
+      }
     },
     {
       "slug": "hogwarts-express-kings-cross-station",
@@ -1416,7 +1448,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 42,
-      "heightNote": "Universal lists a 42-inch (107 cm) minimum. Children 42–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (height requirements, verified December 24, 2026).",
+      "heightNote": "Universal lists a 42-inch (107 cm) minimum. Children 42–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (checked December 24, 2026).",
       "accompaniedBelowIn": 48,
       "durationMinutes": 4.5,
       "lightningLane": "multi-pass",
@@ -1442,13 +1474,13 @@
       "hasSeasonalOverlay": false,
       "photoPass": false,
       "accessibility": {
-        "transfer": "must-transfer",
+        "transfer": "ecv-transfer",
         "audioDescription": false,
         "handheldCaptioning": false,
         "assistiveListening": false,
         "signLanguage": false,
         "serviceAnimals": false,
-        "notes": "Full transfer into a spinning vehicle with a lap bar and a mounted blaster. The vehicle rotates sharply when targets are hit, which is difficult for guests with limited trunk control or neck problems. Targets are small and illuminated in a dark environment, so the scoring is hard to engage with for guests with low vision."
+        "notes": "Guests may stay in a standard wheelchair on this ride; an ECV user transfers to a wheelchair first. The vehicle rotates sharply when targets are hit, which is difficult for guests with limited trunk control or neck problems. Targets are small and illuminated in a dark environment, so the scoring is hard to engage with for guests with low vision."
       },
       "tier": "headliner",
       "standalonePage": true,
@@ -1496,7 +1528,15 @@
         "the-simpsons-ride"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-07",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf"
+      }
     },
     {
       "slug": "the-simpsons-ride",
@@ -1507,7 +1547,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 40,
-      "heightNote": "Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (height requirements, verified December 24, 2026).",
+      "heightNote": "Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (checked December 24, 2026).",
       "accompaniedBelowIn": 48,
       "durationMinutes": 6,
       "lightningLane": "multi-pass",
@@ -1587,7 +1627,15 @@
         "despicable-me-minion-mayhem"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-07",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf"
+      }
     },
     {
       "slug": "kang-and-kodos-twirl-n-hurl",
@@ -1729,7 +1777,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 36,
-      "heightNote": "36 inches, and children under 48 inches must ride with a supervising companion.",
+      "heightNote": "Universal lists a 36-inch (92 cm) minimum. Children 36–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (checked December 24, 2026).",
       "accompaniedBelowIn": 48,
       "durationMinutes": 1,
       "lightningLane": "multi-pass",
@@ -1809,7 +1857,15 @@
         "shreks-swamp-meet"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-07",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf"
+      }
     },
     {
       "slug": "pos-kung-fu-training-camp",
@@ -2263,7 +2319,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 34,
-      "heightNote": "34 inches, the lowest height requirement in the park. Universal lists a 34-inch (86 cm) minimum. Children 34–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (height requirements, verified December 24, 2026).",
+      "heightNote": "34 inches, the lowest height requirement in the park. Universal lists a 34-inch (87 cm) minimum. Children 34–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (checked December 24, 2026).",
       "accompaniedBelowIn": 48,
       "durationMinutes": 4.5,
       "lightningLane": "multi-pass",
@@ -2289,13 +2345,13 @@
       "hasSeasonalOverlay": false,
       "photoPass": false,
       "accessibility": {
-        "transfer": "must-transfer",
+        "transfer": "ecv-transfer",
         "audioDescription": false,
         "handheldCaptioning": false,
         "assistiveListening": false,
         "signLanguage": false,
         "serviceAnimals": false,
-        "notes": "Transfer onto a suspended bicycle-style vehicle with a bench seat and a lap bar, which requires stepping up and swinging a leg over. That boarding motion is the main barrier here, and it is harder than the ride's gentleness suggests."
+        "notes": "Guests may stay in a standard wheelchair on this ride; an ECV user transfers to a wheelchair first. Anyone who boards a bicycle instead steps up and swings a leg over, which is harder than the ride's gentleness suggests."
       },
       "tier": "major",
       "standalonePage": true,
@@ -2343,7 +2399,15 @@
         "universal-orlandos-horror-make-up-show"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-07",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf"
+      }
     },
     {
       "slug": "cinesational-a-symphonic-spectacular",

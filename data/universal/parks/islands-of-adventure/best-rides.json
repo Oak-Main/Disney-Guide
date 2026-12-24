@@ -13,7 +13,7 @@
       "headline": "The best roller coaster in Florida, and one of the best in the country - two rides bolted into one layout.",
       "why": [
         "The structural trick is having two personalities. The first launch is deliberately modest, running you low and fast through a raptor paddock at ground level with animatronics either side, and it reads as fun rather than frightening. Then the second launch fires at full power into a 155-foot top hat and the ride becomes something else entirely. Very few coasters change gear like that, and it is why the layout never settles into predictability the way a single-launch ride does.",
-        "The other reason it is first is the restraint. A lap bar rather than an over-the-shoulder harness leaves riders feeling genuinely unheld, and that decision is what makes the airtime over the top hat and the stretch skimming the lagoon register as strongly as they do. Ride it in the front row for the water, the back row for the forces, and at dusk for both. It also has the best single rider line at Universal Orlando, which means you can do all three."
+        "The other reason it is first is the restraint. A lap bar rather than an over-the-shoulder harness leaves riders feeling genuinely unheld, and that decision is what makes the airtime over the top hat and the stretch skimming the lagoon register as strongly as they do. Ride it in the front row for the water, the back row for the forces, and at dusk for both."
       ],
       "skipIf": "Skip it if 51 inches is a problem, or if an exposed lap-bar restraint at 70 mph is the specific thing that stops you enjoying a coaster."
     },
@@ -23,7 +23,7 @@
       "headline": "The most inventive coaster Universal has built, and the only major ride here you cannot buy your way onto.",
       "why": [
         "Hagrid's is a coaster written as a story rather than assembled as a sequence of forces. Seven launches, one of them backwards, a vertical spike where the train stalls and falls back, a free-fall drop track with no warning, and a Forbidden Forest full of animatronics that are good enough to look at while moving at 50 mph. Nothing else in the country combines dark ride density with coaster hardware at this level, and the absence of inversions is a feature - the ride never needs them.",
-        "It ranks second rather than first for one reason: repeatability. The surprises that make the first ride extraordinary are surprises exactly once, and after four or five goes the layout settles into something merely very good. VelociCoaster gets better with familiarity and this gets slightly worse. It remains the ride most people talk about on the drive home, and it is worth restructuring an entire morning around because there is no Express Pass and no single rider line to rescue you."
+        "It ranks second rather than first for one reason: repeatability. The surprises that make the first ride extraordinary are surprises exactly once, and after four or five goes the layout settles into something merely very good. VelociCoaster gets better with familiarity and this gets slightly worse. It remains the ride most people talk about on the drive home, and it is worth restructuring an entire morning around because there is no Express Pass and no dependable single rider line to rescue you."
       ],
       "skipIf": "Skip it if you cannot be in the park at rope drop or in the final hour - the middle of the day costs two hours and no product shortens it."
     },
@@ -83,7 +83,7 @@
       "headline": "A queue that outclasses the ride, and a 16-foot animatronic finale that redeems both.",
       "why": [
         "The temple queue is the most committed piece of atmosphere Universal has built in this park - dark, tight, humid, with live performers stepping out of the walls and animatronic figures at head height. It is genuinely unsettling and it is too much for a fair number of children, which is why an alternate queue exists. As an attraction in its own right it beats the ride it leads to.",
-        "The ride is a large expedition truck through 3D creature encounters, and the projection is the weakest thing about it - it deflates a little more on each visit. What rescues it is the finish: a 16-foot articulated Kong at close range, physically present, correctly lit, immediately after five minutes of screens. That contrast is exactly the point of how the ride is assembled, and it is one of the best animatronics at Universal Orlando. Ride it at night, and use the single rider line."
+        "The ride is a large expedition truck through 3D creature encounters, and the projection is the weakest thing about it - it deflates a little more on each visit. What rescues it is the finish: a 16-foot articulated Kong at close range, physically present, correctly lit, immediately after five minutes of screens. That contrast is exactly the point of how the ride is assembled, and it is one of the best animatronics at Universal Orlando. Ride it at night."
       ],
       "skipIf": "Skip it if a long dark confined queue with live performers appearing without warning is a problem - or take the alternate queue and ride anyway."
     },
@@ -175,7 +175,7 @@
     },
     {
       "slug": "flight-of-the-hippogriff",
-      "why": "A sixty-second family coaster that regularly posts a forty-minute wait because it has a Harry Potter name on it. If there is nobody in your party between 36 and 48 inches, the same forty minutes buys you Forbidden Journey with its castle queue, or two rides on VelociCoaster using single rider. It is a fine first coaster and a poor use of an adult's afternoon."
+      "why": "A sixty-second family coaster that regularly posts a forty-minute wait because it has a Harry Potter name on it. If there is nobody in your party between 36 and 48 inches, the same forty minutes buys you Forbidden Journey with its castle queue, or a good part of the wait for VelociCoaster. It is a fine first coaster and a poor use of an adult's afternoon."
     },
     {
       "slug": "pteranodon-flyers",
@@ -211,11 +211,11 @@
     },
     {
       "q": "What should I ride first at Islands of Adventure?",
-      "a": "Hagrid's Magical Creatures Motorbike Adventure, without exception. It is excluded from Universal Express Pass, it has no single rider line, and it posts the longest waits at the resort on most days. Rope drop and the final hour before close are the only two cheap ways onto it, so it goes first and everything else follows."
+      "a": "Hagrid's Magical Creatures Motorbike Adventure, without exception. It is excluded from Universal Express Pass, it has no dependable single rider line, and it posts the longest waits at the resort on most days. Rope drop and the final hour before close are the only two cheap ways onto it, so it goes first and everything else follows."
     },
     {
       "q": "Which rides at Islands of Adventure have single rider lines?",
-      "a": "The Incredible Hulk Coaster, The Amazing Adventures of Spider-Man, Doctor Doom's Fearfall, Skull Island: Reign of Kong, Jurassic World VelociCoaster and Harry Potter and the Forbidden Journey. Using them properly is worth more than most paid upgrades. The rule of thumb is to ride standby once for the themed queue and single rider every time after that."
+      "a": "The Incredible Hulk Coaster, The Amazing Adventures of Spider-Man, Doctor Doom's Fearfall and Harry Potter and the Forbidden Journey. VelociCoaster's was reported closed in December 2025 and Skull Island's in September 2026. Using them properly is worth more than most paid upgrades. The rule of thumb is to ride standby once for the themed queue and single rider every time after that."
     },
     {
       "q": "How many rides at Islands of Adventure can a small child go on?",
