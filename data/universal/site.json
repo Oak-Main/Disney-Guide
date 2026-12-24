@@ -3,18 +3,18 @@
   "home": {
     "hero.kicker": "{parkCount} US parks · independent & unofficial",
     "hero.title": "Know exactly what your family can ride, eat, and skip.",
-    "hero.lede": "Height limits, rides worth the wait and snacks worth the money at all four US Universal parks. Every page shows when it was checked.",
+    "hero.lede": "Height limits, rides worth the wait and snacks worth the money at all four US Universal parks. Ride heights checked against Universal’s own guides.",
     "hero.actions.height": "Check what your kid can ride",
     "hero.actions.food": "Build a snack list",
     "hero.stats.attractions": "Attractions documented",
     "hero.stats.heights": "Height requirements",
-    "hero.stats.food": "Snacks with real prices",
+    "hero.stats.food": "Snacks with dated prices",
     "hero.stats.dining": "Places to eat",
     "hero.reviewLabel": "Seasonal guide edition",
     "trust[0].title": "Independent and unofficial",
     "trust[0].body": "We buy our own tickets. No park pays for a place on this site.",
-    "trust[1].title": "Every fact is dated",
-    "trust[1].body": "Each page carries the month it was checked, and says so when it is overdue.",
+    "trust[1].title": "Dates you can see",
+    "trust[1].body": "Ride pages link the Universal documents we checked. Seasonal pages say so when they are overdue.",
     "trust[2].title": "Rankings are not for sale",
     "trust[2].body": "No link here pays us today. If one ever does, we will say so above it, and no order or verdict will change.",
     "trust[3].title": "Works without signal",
@@ -63,7 +63,7 @@
     "funding.policyLabel": "Read the editorial policy",
     "funding.independenceTitle": "Independent and unofficial",
     "funding.knowledgeTitle": "We say what we actually know",
-    "funding.knowledgeBody": "Permanent facts carry the month we last checked them. Anything that moves with the season also says whether it is **confirmed**, **expected**, or **last cycle** — and a page past its own review date says so in a banner nobody here can switch off. Most sites publish this year’s dates whether or not anyone announced them."
+    "funding.knowledgeBody": "Height-limited rides link the Universal pages we checked. Anything that moves with the season also says whether it is **confirmed**, **expected**, or **last cycle** — and a page past its own review date says so in a banner nobody here can switch off. Most sites publish this year’s dates whether or not anyone announced them."
   },
   "brand": {
     "name": "Hollywood Ride Guide",
@@ -486,7 +486,7 @@
     "disclaimer": "Hollywood Ride Guide is an independent publication. It is not affiliated with, endorsed by, sponsored by, or in any way officially connected to NBCUniversal, Universal Destinations & Experiences, or any of their subsidiaries. Park, attraction, restaurant, and character names are used for identification and editorial commentary only, and all trademarks remain the property of their respective owners.",
     "shortDisclaimer": "Independent and unofficial. Not affiliated with NBCUniversal or Universal Destinations & Experiences.",
     "affiliateDisclosure": "This is a plain link to a ticket seller. We have no paid arrangement with it and earn nothing if you buy. If that changes, this notice will say so before the link does.",
-    "accuracyNote": "Every page carries the month its facts were checked. Anything that moves with the season also states how confident we are — confirmed, expected, or last confirmed cycle — and pages past their review date say so in a banner we cannot switch off.",
+    "accuracyNote": "Ride pages link the official documents we checked, and other entries show the month they were last reviewed. Anything that moves with the season also states how confident we are — confirmed, expected, or last confirmed cycle — and pages past their review date say so in a banner we cannot switch off.",
     "copyrightHolder": "Hollywood Ride Guide"
   },
   "affiliates": {

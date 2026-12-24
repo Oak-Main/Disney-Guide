@@ -388,5 +388,7 @@ test('every published guide clears real rides at 40, 48 and 54 inches and never 
   assert.equal(heightStatus(40, kong), 'companion', 'Universal requires a companion from 36 to under 48 inches')
   assert.equal(heightStatus(48, kong), 'meets')
   const hollywood = (await loadData('universal')).parkBySlug.get('universal-studios-hollywood')
-  assert.equal(heightStatus(44, eligibilityPayload(hollywood.attractionBySlug.get('jurassic-world-the-ride'))), 'review', 'an unchecked companion rule is never counted as met')
+  const river = eligibilityPayload(hollywood.attractionBySlug.get('jurassic-world-the-ride'))
+  assert.equal(heightStatus(44, river), 'companion', 'Universal requires a companion from 42 to under 48 inches')
+  assert.equal(heightStatus(44, { ...river, heightRuleCheck: true, accompaniedBelow: null }), 'review', 'an unchecked companion rule is never counted as met')
 })

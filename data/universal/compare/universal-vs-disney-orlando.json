@@ -22,7 +22,7 @@
     "body": [
       "This is the comparison every Orlando visitor actually wants and the one most sites get wrong, because most sites are written by people who have a favourite and are working backwards from it. This page is written by people who publish on Universal, which is exactly why the Disney column below is not softened.",
       "Walt Disney World is the better resort. Four parks and two water parks against three parks and one. Twenty-plus Disney hotels across genuine price tiers. A free transport network that lets you land at the airport and not touch a vehicle you paid for until you leave. Vastly more dining, vastly more character interaction, parades and nighttime shows at a scale Universal does not attempt, and — the number that matters most — Magic Kingdom operates 47 attractions of which only seven carry a height requirement. Universal's best park for a small child has roughly six rides a child under 40 inches can board.",
-      "Universal Orlando is the better theme park operator, on a narrower definition of better. Its thrill roster is genuinely serious where Disney's is moderate: Universal Orlando runs attractions at 48, 51, 52 and 54 inches, and Disney's tallest requirement in Orlando is 48. Its front-of-line product is structurally more generous. It has six Single Rider lines at Islands of Adventure and five at Universal Studios Florida where Disney has almost none. Its two original parks are a ten-minute walk apart. And it demands far less planning — one dining reservation covers a three-day trip.",
+      "Universal Orlando is the better theme park operator, on a narrower definition of better. Its thrill roster is genuinely serious where Disney's is moderate: Universal Orlando runs attractions at 48, 51, 52 and 54 inches, and Disney's tallest requirement in Orlando is 48. Its front-of-line product is structurally more generous. It has four Single Rider lines at Islands of Adventure and five at Universal Studios Florida where Disney has almost none. Its two original parks are a ten-minute walk apart. And it demands far less planning — one dining reservation covers a three-day trip.",
       "The trip lengths are also different products. Walt Disney World rewards five to eight days and punishes anything under four, because you are paying for scale you cannot use. Universal Orlando now needs three park days as an honest minimum since Epic Universe opened in May 2025, and rewards four. A visitor with a week can do Universal in three days and Disney in four and will have seen more of Orlando than someone who spent seven days at either.",
       "The single most common mistake is not choosing wrong. It is choosing Universal with a three-year-old because the marketing looked exciting, or choosing Disney with two teenagers because that is what families do. Both of those trips go badly, and both are avoidable by reading one row of the table below."
     ]
@@ -82,7 +82,7 @@
       "name": "Single rider lines",
       "winner": "universal",
       "cells": {
-        "universal": "Six at Universal Studios Florida, six at Islands of Adventure, five at Universal Studios Hollywood. They run at a third of standby or better, they are properly staffed, and Universal actively pushes guests into them. Two adults riding apart get most of what Express buys, for nothing.",
+        "universal": "Five at Universal Studios Florida, four at Islands of Adventure, five at Universal Studios Hollywood. They run at a third of standby or better, they are properly staffed, and Universal actively pushes guests into them. Two adults riding apart get most of what Express buys, for nothing.",
         "disney": "Very few in Orlando, and they are not a strategy the way they are at Universal. A pair of adults cannot plan a Disney day around them."
       },
       "note": "This is the most underrated free advantage Universal has, and it only helps people willing to sit in different rows."
@@ -163,7 +163,7 @@
       "name": "Repeat-visit value",
       "winner": "disney",
       "cells": {
-        "universal": "Built around re-riding rather than around new content. Six Single Rider lines at Islands of Adventure and five at Universal Studios Florida make repeating the headliners cheap in time, which is genuinely the point here. But a third Universal trip covers the same ground as the second.",
+        "universal": "Built around re-riding rather than around new content. Four Single Rider lines at Islands of Adventure and five at Universal Studios Florida make repeating the headliners cheap in time, which is genuinely the point here. But a third Universal trip covers the same ground as the second.",
         "disney": "Deep. Four parks, two water parks and a hotel roster large enough that a second and third trip feel different. There is more here than most families see in three visits."
       },
       "note": "Universal rewards the visitor who wants to ride VelociCoaster nine times. Disney rewards the visitor who wants to see something new on trip four."
@@ -196,7 +196,7 @@
         "**Thrills.** Universal Orlando runs attractions at 48, 51, 52 and 54 inches. Disney's tallest requirement in Orlando is 48. Jurassic World VelociCoaster is the best roller coaster in Florida, The Incredible Hulk Coaster launches out of an enclosed tube at 54 inches, and Hagrid's Magical Creatures Motorbike Adventure has no real equivalent anywhere. Disney's most aggressive rides are moderate by amusement-park standards; Universal's are not.",
         "**The queue product.** Universal Express Pass has no return windows and no booking discipline — you turn up at the ride entrance and show it. Express Unlimited lets you re-ride the same attraction as often as you like. Lightning Lane Multi Pass costs less per day and asks you to book return windows one at a time in an app and keep doing it all day. Neither is objectively better; they suit different people, and Universal's suits anyone who does not want to spend their holiday managing a booking queue.",
         "**The hotel perk.** Universal Express Unlimited comes free with every room at the three Premier hotels, for every guest in the room, for the whole stay. For a family of four on a busy date the nightly premium can be less than buying Express separately for a single day. No Disney hotel includes Lightning Lane at any price, and that asymmetry is the single most useful thing to know before booking either resort.",
-        "**Single rider lines.** Six at Universal Studios Florida, six at Islands of Adventure. They run at a third of standby or better and Universal actively pushes guests into them. Two adults riding apart get most of what Express buys, for nothing. Disney has almost none in Orlando and you cannot plan a day around them.",
+        "**Single rider lines.** Five at Universal Studios Florida, four at Islands of Adventure. They run at a third of standby or better and Universal actively pushes guests into them. Two adults riding apart get most of what Express buys, for nothing. Disney has almost none in Orlando and you cannot plan a day around them.",
         "**Walkability and pace.** The two original Universal parks are ten minutes apart across CityWalk, with the Hogwarts Express between them on a park-to-park ticket. Hopping is trivial. At Disney, only EPCOT and Hollywood Studios connect on foot, and a park-to-park transfer runs 30 to 60 minutes, which is why hopping is rarely worth it on a trip shorter than five days.",
         "**How little planning it needs.** One dining reservation covers a three-day Universal trip. There is no 60-day dining window, no permanent virtual queue, and no return-window management. A visitor who shows up with no plan will still have a decent day at Universal and can genuinely lose a day at Disney.",
         "**The newest thing in the category.** Epic Universe opened in May 2025 and is the first major theme park built in the United States in more than two decades. Disney has not opened a new Orlando gate since 1998, and three of its four parks are currently missing significant pieces to construction with only one stated reopening window."
@@ -212,7 +212,7 @@
       "body": [
         "This is the comparison that decides the most money and gets explained the worst, so here it is in structure rather than in dollars.",
         "**Disney's Lightning Lane** is a reservation system. Multi Pass, which replaced Genie+ in July 2024, covers more than 40 attractions and works by booking a return window for one ride at a time in the app; once you have used it, you book the next. It includes PhotoPass downloads. Single Pass is bought à la carte for the biggest headliners, and Magic Kingdom is the only park where you can hold two at once. Premier Pass is the all-in tier with no return windows, and it sells out. On-site hotel guests, plus the Swan, Dolphin, Swan Reserve and Shades of Green, can buy for their whole trip from seven days out at 7 AM Eastern; everyone else gets three days out.",
-        "**Universal's Express Pass** is an access pass. There are no return windows and nothing to book — you arrive at the ride, you use the Express entrance. Express Pass covers each participating attraction once per day; Express Unlimited removes that cap and is the version included with the three Premier hotel rooms. The most important thing to know is what it does not cover: Hagrid's Magical Creatures Motorbike Adventure has never accepted it and has no single rider line either, so no paid product will shorten that queue.",
+        "**Universal's Express Pass** is an access pass. There are no return windows and nothing to book — you arrive at the ride, you use the Express entrance. Express Pass covers each participating attraction once per day; Express Unlimited removes that cap and is the version included with the three Premier hotel rooms. The most important thing to know is what it does not cover: Hagrid's Magical Creatures Motorbike Adventure has never accepted it and has no dependable single rider line either, so no paid product will shorten that queue.",
         "The honest read on which is better: Disney's is cheaper per person per day and buys you less freedom; Universal's is more expensive and buys you more. A visitor who enjoys optimising an app will extract more value from Multi Pass than its price suggests. A visitor who wants to walk onto rides without thinking about it will find Express worth what it costs and Multi Pass exhausting.",
         "Both resorts price dynamically by date as of July 2026, and neither should be budgeted against a single figure. Check your own dates."
       ],
@@ -250,12 +250,12 @@
           ],
           [
             "Attractions excluded",
-            "Hagrid's, which also has no single rider line",
+            "Hagrid's, which also has no dependable single rider line",
             "Top headliners sit on Single Pass instead, bought separately"
           ],
           [
             "Free alternative",
-            "Single rider lines at six attractions per Orlando park",
+            "Single rider lines at about nine attractions across the two original Orlando parks",
             "Rope drop, and very few single rider lines"
           ],
           [
@@ -348,7 +348,7 @@
     },
     {
       "q": "Is Universal better than Disney for older kids and teenagers?",
-      "a": "Yes, clearly. Universal Orlando runs attractions at 48, 51, 52 and 54 inches where Disney's tallest requirement in Orlando is 48, and Jurassic World VelociCoaster, The Incredible Hulk Coaster and Hagrid's Magical Creatures Motorbike Adventure have no Disney equivalent for forces. Six Single Rider lines at Islands of Adventure and five at Universal Studios Florida also suit a group willing to ride apart."
+      "a": "Yes, clearly. Universal Orlando runs attractions at 48, 51, 52 and 54 inches where Disney's tallest requirement in Orlando is 48, and Jurassic World VelociCoaster, The Incredible Hulk Coaster and Hagrid's Magical Creatures Motorbike Adventure have no Disney equivalent for forces. Four Single Rider lines at Islands of Adventure and five at Universal Studios Florida also suit a group willing to ride apart."
     },
     {
       "q": "Is Disney better than Universal for toddlers?",

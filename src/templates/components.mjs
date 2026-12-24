@@ -191,9 +191,35 @@ export function heightRequirementCell (attraction, { centimetres = false, disclo
   return html`<span${attrs(fieldAttrs)}>${label}${details.length ? html`<span class="small muted"> · ${detailText}</span>` : ''}</span>`
 }
 
+/**
+ * Hollywood Ride Guide's month says when an entry was last gone over, not that every fact in it was
+ * rechecked with Universal. Rides that were checked say so separately, with links (factSources).
+ */
+export function reviewLabel (site) {
+  return site.operator === 'universal' ? 'Last reviewed' : 'Last verified'
+}
+
 export function lastVerified (date, label = 'Last verified') {
   if (!date) return raw('')
   return html`<p class="verified" data-pagefind-ignore><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 8.5 6 12l8-8"/></svg> ${label} ${f.humanDate(date)}</p>`
+}
+
+/** Which official documents a ride's facts were read in, and when. Renders nothing without a record. */
+export function factSourceNote (sources) {
+  if (!sources) return raw('')
+  const facts = [
+    ['height', 'height'],
+    ['inversions', 'inversions'],
+    ['access', 'access'],
+    ['express', 'Express'],
+    ['singleRider', 'single rider'],
+  ]
+  const byUrl = new Map()
+  for (const [key, label] of facts) {
+    if (sources[key]) byUrl.set(sources[key], [...(byUrl.get(sources[key]) || []), label])
+  }
+  const links = [...byUrl].map(([url, labels], i) => html`${i ? '; ' : ''}<a href="${url}" rel="noopener">${labels.join(', ')}</a>`)
+  return html`<p class="small muted" data-fact-sources>Checked against Universal’s own pages on ${f.humanDate(sources.checked)}: ${links}.${sources.singleRider ? '' : ' Universal’s website does not say whether this ride has a single rider line.'}</p>`
 }
 
 export function callout ({ type = 'note', title, body, children }) {

@@ -178,7 +178,7 @@ export function guidePage (guide, data) {
       tone: 'compact',
       meta: [
         guide.readingTimeMinutes ? { label: 'Reading time', value: `${guide.readingTimeMinutes} min` } : null,
-        { label: 'Last verified', value: f.humanDate(guide.lastVerified) },
+        { label: C.reviewLabel(site), value: f.humanDate(guide.lastVerified) },
       ].filter(Boolean),
     })}
 
@@ -191,7 +191,7 @@ export function guidePage (guide, data) {
             <div class="prose prose--lede">${paragraphs(guide.intro)}</div>
             ${C.keyPoints(guide.keyPoints)}
             ${C.renderSections(guide.sections)}
-            ${C.lastVerified(guide.lastVerified)}
+            ${C.lastVerified(guide.lastVerified, C.reviewLabel(site))}
           </div>
           <aside class="doc-layout__aside" data-print-hide>
             ${C.tableOfContents(guide.sections)}
@@ -274,7 +274,7 @@ export function guidesIndex (data) {
         eyebrow: guide.readingTimeMinutes ? `${guide.readingTimeMinutes} min read` : '',
         title: guide.h1 || guide.title,
         summary: guide.summary,
-        meta: [{ label: 'Verified', value: f.humanDate(guide.lastVerified) }],
+        meta: [{ label: site.operator === 'universal' ? 'Reviewed' : 'Verified', value: f.humanDate(guide.lastVerified) }],
       })), { columns: 3 }),
     }))}
   `
@@ -401,7 +401,7 @@ export function comparePage (page, data) {
       tone: 'compact',
       meta: [
         page.readingTimeMinutes ? { label: 'Reading time', value: `${page.readingTimeMinutes} min` } : null,
-        { label: 'Last verified', value: f.humanDate(page.lastVerified) },
+        { label: C.reviewLabel(site), value: f.humanDate(page.lastVerified) },
       ].filter(Boolean),
     })}
 
@@ -522,7 +522,7 @@ export function compareIndex (data) {
         eyebrow: page.contenders && page.contenders.length > 2 ? `${page.contenders.length} contenders` : 'Head to head',
         title: page.h1 || page.title,
         summary: page.verdict && page.verdict.short ? page.verdict.short : page.summary,
-        meta: [{ label: 'Verified', value: f.humanDate(page.lastVerified) }],
+        meta: [{ label: site.operator === 'universal' ? 'Reviewed' : 'Verified', value: f.humanDate(page.lastVerified) }],
       })), { columns: 2 }),
     })}
   `

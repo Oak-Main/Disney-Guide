@@ -10,7 +10,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 40,
-      "heightNote": "Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (height requirements, verified December 24, 2026).",
+      "heightNote": "Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (checked December 24, 2026).",
       "accompaniedBelowIn": 48,
       "durationMinutes": 4.5,
       "lightningLane": "multi-pass",
@@ -90,7 +90,15 @@
         "skull-island-reign-of-kong"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-07",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf"
+      }
     },
     {
       "slug": "the-incredible-hulk-coaster",
@@ -180,7 +188,15 @@
         "the-amazing-adventures-of-spider-man"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-07",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf"
+      }
     },
     {
       "slug": "doctor-dooms-fearfall",
@@ -270,7 +286,15 @@
         "storm-force-accelatron"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-07",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf"
+      }
     },
     {
       "slug": "storm-force-accelatron",
@@ -411,7 +435,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 44,
-      "heightNote": "Universal lists a 44-inch (112 cm) minimum. Children 44–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (height requirements, verified December 24, 2026).",
+      "heightNote": "Universal lists a 44-inch (112 cm) minimum. Children 44–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (checked December 24, 2026).",
       "accompaniedBelowIn": 48,
       "durationMinutes": 5,
       "lightningLane": "multi-pass",
@@ -491,7 +515,15 @@
         "me-ship-the-olive"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-07",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf"
+      }
     },
     {
       "slug": "popeye-and-blutos-bilge-rat-barges",
@@ -502,7 +534,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 42,
-      "heightNote": "Universal lists a 42-inch (107 cm) minimum. Children 42–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (height requirements, verified December 24, 2026).",
+      "heightNote": "Universal lists a 42-inch (107 cm) minimum. Children 42–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (checked December 24, 2026).",
       "accompaniedBelowIn": 48,
       "durationMinutes": 5,
       "lightningLane": "multi-pass",
@@ -582,7 +614,15 @@
         "jurassic-park-river-adventure"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-07",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf"
+      }
     },
     {
       "slug": "me-ship-the-olive",
@@ -724,11 +764,11 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 36,
-      "heightNote": "Universal lists a 36-inch (91 cm) minimum. Children 36–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (height requirements, verified December 24, 2026).",
+      "heightNote": "Universal lists a 36-inch (92 cm) minimum. Children 36–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (checked December 24, 2026).",
       "accompaniedBelowIn": 48,
       "durationMinutes": 5.5,
       "lightningLane": "multi-pass",
-      "singleRider": true,
+      "singleRider": false,
       "riderSwitch": true,
       "virtualQueue": false,
       "intensity": 3,
@@ -750,13 +790,13 @@
       "hasSeasonalOverlay": false,
       "photoPass": true,
       "accessibility": {
-        "transfer": "wheelchair-accessible",
+        "transfer": "ecv-transfer",
         "audioDescription": true,
         "handheldCaptioning": false,
         "assistiveListening": true,
         "signLanguage": false,
         "serviceAnimals": false,
-        "notes": "The expedition truck loads wheelchairs directly on a dedicated vehicle without transfer, which makes this one of the most accessible thrill attractions in the park. An alternate queue bypasses the dark walkthrough section - ask at the entrance rather than committing to the main queue."
+        "notes": "Guests may stay in a standard wheelchair on this ride; an ECV user transfers to a wheelchair first. An alternate queue bypasses the dark walkthrough section - ask at the entrance rather than committing to the main queue."
       },
       "tier": "major",
       "standalonePage": true,
@@ -773,13 +813,13 @@
       ],
       "tips": [
         "Ask about the alternate queue at the entrance if anyone is nervous. The walkthrough is the frightening part and it can be skipped without missing the ride.",
-        "Use single rider. The trucks hold a lot of people and the gaps are constant, so this line moves faster than almost any other here.",
+        "Do not plan on single rider. [WDW News Today reported](https://wdwnt.com/2026/09/skull-island-reign-of-kong-single-rider-line-replaced-by-free-express-ticket-at-universal-islands-of-adventure/) in September 2026 that the line is closed indefinitely, even though Universal's app still listed it.",
         "Take a back row if you are prone to simulator sickness and a front row if you want the effects. The difference is unusually large on this ride.",
         "Ride at night. The temple exterior lighting and the queue both improve substantially after dark, and the wait is shorter.",
         "Repeat-visitor note: the driver character is randomized. There are several, and collecting them is the only reason to ride this more than twice in a trip."
       ],
       "bestTime": "After dark, when the temple exterior is lit and the queue's live performers have the atmosphere they were designed for.",
-      "typicalWait": "Usually 30-60 minutes midday, dropping sharply in the evening. Single rider commonly halves it.",
+      "typicalWait": "Usually 30-60 minutes midday, dropping sharply in the evening.",
       "faqs": [
         {
           "q": "Is Reign of Kong scary?",
@@ -804,7 +844,15 @@
         "jurassic-world-velocicoaster"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-07",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf"
+      }
     },
     {
       "slug": "jurassic-world-velocicoaster",
@@ -818,7 +866,7 @@
       "heightNote": null,
       "durationMinutes": 2.5,
       "lightningLane": "multi-pass",
-      "singleRider": true,
+      "singleRider": false,
       "riderSwitch": true,
       "virtualQueue": false,
       "intensity": 5,
@@ -840,13 +888,13 @@
       "hasSeasonalOverlay": false,
       "photoPass": true,
       "accessibility": {
-        "transfer": "must-transfer",
+        "transfer": "must-walk",
         "audioDescription": false,
         "handheldCaptioning": false,
         "assistiveListening": false,
         "signLanguage": false,
         "serviceAnimals": false,
-        "notes": "Full transfer to a fixed seat with a lap-bar restraint and a seatbelt. There is a test seat outside the entrance with identical hardware. All loose articles must go in the free lockers and there is a metal detector before the platform."
+        "notes": "Universal requires riders to be able to walk independently, and prosthetic limbs are not permitted. Riders need at least one natural arm and both natural legs ending below the knee. There is a test seat outside the entrance. All loose articles must go in the free lockers and there is a metal detector before the platform."
       },
       "tier": "headliner",
       "standalonePage": true,
@@ -862,14 +910,14 @@
         "Then the second launch. You come out of a bend into a straight, the train accelerates hard to around 70 mph, and it goes almost vertically into the 155-foot top hat, cresting with a long slow moment of hang time before an 80-degree drop. From there it is inversions, an over-water section that skims the lagoon, and a final zero-g stall that holds you upside down for longer than feels reasonable. Sit in the back row for the strongest airtime and the front row for the view over the water."
       ],
       "tips": [
-        "Use the single rider line for everything after your first ride. It is the most valuable single rider queue at Universal Orlando and it is well signposted at the entrance.",
+        "Do not plan on single rider. [WDW News Today reported](https://wdwnt.com/2025/12/jurassic-world-velocicoaster-closes-single-rider-line-probably-wont-come-back/) in December 2025 that the line had closed and the team loads odd and even parties from two lines instead.",
         "Ride once in the front row for the lagoon view and once in the back row for the airtime. They are genuinely different rides.",
         "Everything goes in a locker, phones included, and there is a metal detector at the platform. Come with empty pockets.",
         "Use the test seat if there is any question about fit. The lap bar has to reach a fixed click point and there is no negotiating at the platform.",
         "Repeat-visitor note: ride it at dusk. The over-water section with the lights coming up on the lagoon is the best two seconds in the park."
       ],
       "bestTime": "Rope drop for the shortest standby, or dusk for the best ride. Single rider works at any hour.",
-      "typicalWait": "Usually 45-90 minutes through the middle of the day, under 30 at open and close. Single rider frequently 15-25.",
+      "typicalWait": "Usually 45-90 minutes through the middle of the day, under 30 at open and close.",
       "faqs": [
         {
           "q": "How tall do you have to be for VelociCoaster?",
@@ -881,7 +929,7 @@
         },
         {
           "q": "Does VelociCoaster have a single rider line?",
-          "a": "Yes, and it is the best one at Universal Orlando. It routinely cuts a 75-minute posted standby to 20 minutes or less. The trade is that you skip most of the raptor paddock queue, which is worth walking once."
+          "a": "Not at the moment, according to reports. WDW News Today reported in December 2025 that the line had closed and that a team member said it probably would not return. The ride does take Universal Express. Universal does not publish a list of single rider lines, so check the app or ask at the entrance."
         },
         {
           "q": "How many inversions does VelociCoaster have?",
@@ -894,7 +942,15 @@
         "hagrids-magical-creatures-motorbike-adventure"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-07",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf"
+      }
     },
     {
       "slug": "jurassic-park-river-adventure",
@@ -905,7 +961,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 42,
-      "heightNote": "Universal lists a 42-inch (107 cm) minimum. Children 42–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (height requirements, verified December 24, 2026).",
+      "heightNote": "Universal lists a 42-inch (107 cm) minimum. Children 42–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (checked December 24, 2026).",
       "accompaniedBelowIn": 48,
       "durationMinutes": 6,
       "lightningLane": "multi-pass",
@@ -985,7 +1041,15 @@
         "camp-jurassic"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-07",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf"
+      }
     },
     {
       "slug": "pteranodon-flyers",
@@ -996,7 +1060,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 36,
-      "heightNote": "Riders must be between 36 and 56 inches. Guests taller than 56 inches may ride only as the accompanying companion of a child in that range.",
+      "heightNote": "Riders must be between 36 and 56 inches. Children 36–48 inches require a supervising companion. Guests taller than 56 inches may ride only as the accompanying companion of a child in that range. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (checked December 24, 2026).",
       "durationMinutes": 1.5,
       "lightningLane": "none",
       "singleRider": false,
@@ -1075,7 +1139,16 @@
         "high-in-the-sky-seuss-trolley-train-ride"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-07",
+      "accompaniedBelowIn": 48,
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf"
+      }
     },
     {
       "slug": "camp-jurassic",
@@ -1339,7 +1412,7 @@
         "assistiveListening": false,
         "signLanguage": false,
         "serviceAnimals": false,
-        "notes": "Full transfer to either a motorbike seat, which requires straddling and leaning forward, or a sidecar seat, which is a conventional seated position. Request the sidecar at the platform if straddling is a problem. A test seat sits outside the entrance and all loose articles go in free lockers."
+        "notes": "Guests who transfer from a wheelchair ride in the sidecar, which is a conventional seated position. Universal requires riders on the motorbike seat to be able to walk independently; that seat means straddling and leaning forward. A test seat sits outside the entrance and all loose articles go in free lockers."
       },
       "tier": "headliner",
       "standalonePage": true,
@@ -1347,7 +1420,7 @@
       "description": [
         "Hagrid's Magical Creatures Motorbike Adventure opened in June 2019 in the space formerly occupied by Dragon Challenge, and it is the most inventive roller coaster Universal has built. It is a multi-launch layout with seven separate launches - some forward, one backwards - a vertical spike that stalls the train, and a free-fall drop track section that detaches the train from the track's momentum entirely. It has no inversions and its top speed is around 50 mph.",
         "What separates it from other coasters is that the layout is written as a story rather than as a sequence of forces. You ride through a Forbidden Forest populated with genuinely good animatronics - Fluffy, Cornish pixies, a Blast-Ended Skrewt, centaurs, a unicorn - and each launch is motivated by something happening around you. It is a dark ride and a coaster at the same time, and very little else manages both.",
-        "The operational fact that dominates any plan: Hagrid's is excluded from Universal Express Pass and has no single rider line. It is the only major attraction at Islands of Adventure with no paid or procedural shortcut, which is precisely why it posts the longest waits at the resort on most days. It is also unusually weather-sensitive and goes down in Central Florida's afternoon storms more often than anything else in the park."
+        "The operational fact that dominates any plan: Hagrid's is excluded from Universal Express Pass and has no dependable single rider line. It is the only major attraction at Islands of Adventure with no paid shortcut, which is precisely why it posts the longest waits at the resort on most days. It is also unusually weather-sensitive and goes down in Central Florida's afternoon storms more often than anything else in the park."
       ],
       "experience": [
         "The queue is largely outdoors, which matters given how long it can be, and winds through the ruins of a forest keeper's outbuildings. You choose - or are assigned - a motorbike seat or a sidecar. The bike requires straddling and leaning forward onto handlebars; the sidecar is a normal seated position with a better view sideways. Riders argue about which is better. The sidecar is the more comfortable ride and the bike is the more involving one.",
@@ -1355,7 +1428,7 @@
         "The signature moment is the drop track. Partway through, the ride vehicle falls straight down a short vertical section with no warning, and because there is no lift hill or brake run to telegraph it, first-time riders have no defense against it. The final sequence takes you past Fluffy and out through the forest at speed."
       ],
       "tips": [
-        "Hagrid's is not on Express Pass and never has been, and it has no single rider line. Ride it in the first thirty minutes of the day, during Early Park Admission if your hotel provides it, or in the final hour before close.",
+        "Hagrid's left Express Pass on July 1, 2026, and its single rider line has opened and closed over the years, so do not count on it. Ride it in the first thirty minutes of the day, during Early Park Admission if your hotel provides it, or in the final hour before close.",
         "Do not walk anywhere else first. If Hagrid's is your priority, it is the first thing you do after the turnstiles, before Forbidden Journey and before VelociCoaster.",
         "Ask for the sidecar if straddling a seat and leaning forward for three minutes is uncomfortable. It is a request the platform team handle routinely.",
         "This ride goes down in rain more than anything else in the park. If it closes for weather, stay in Hogsmeade and watch the app rather than leaving the island.",
@@ -1366,7 +1439,7 @@
       "faqs": [
         {
           "q": "Does Express Pass work on Hagrid's?",
-          "a": "No. Hagrid's Magical Creatures Motorbike Adventure has been excluded from Universal Express Pass since it opened in 2019, and it has no single rider line either. It is the only major attraction at Islands of Adventure with no way to shorten the queue, and buying Express in order to ride it is a common and expensive mistake."
+          "a": "No. Hagrid's Magical Creatures Motorbike Adventure left Universal Express on July 1, 2026. Its single rider line has opened and closed over the years, and Universal's website does not list one, so do not count on it. It is the only major attraction at Islands of Adventure with no dependable way to shorten the queue, and buying Express in order to ride it is a common and expensive mistake."
         },
         {
           "q": "How tall do you have to be for Hagrid's?",
@@ -1391,7 +1464,15 @@
         "jurassic-world-velocicoaster"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-07",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf"
+      }
     },
     {
       "slug": "harry-potter-and-the-forbidden-journey",
@@ -1427,13 +1508,13 @@
       "hasSeasonalOverlay": false,
       "photoPass": false,
       "accessibility": {
-        "transfer": "must-transfer",
+        "transfer": "must-walk",
         "audioDescription": false,
         "handheldCaptioning": false,
         "assistiveListening": true,
         "signLanguage": false,
         "serviceAnimals": false,
-        "notes": "Full transfer to a bench seat with a lap restraint that must close to a fixed point. There is a test bench outside the entrance and using it is genuinely important - larger and broader-chested guests are turned away at the loading platform daily. A non-riding castle walkthrough is available for anyone who cannot or does not want to ride."
+        "notes": "Universal requires riders to be able to walk independently, so a wheelchair transfer alone is not enough. There is a test bench outside the entrance and using it is genuinely important - the restraint must close to a fixed point. A non-riding castle walkthrough is available for anyone who cannot or does not want to ride."
       },
       "tier": "headliner",
       "standalonePage": true,
@@ -1485,7 +1566,15 @@
         "hogwarts-express-hogsmeade-station"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-07",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": "https://www.universalorlando.com/web/en/us/things-to-do/rides-attractions/harry-potter-and-the-forbidden-journey",
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf"
+      }
     },
     {
       "slug": "flight-of-the-hippogriff",
@@ -1496,7 +1585,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 36,
-      "heightNote": "Universal lists a 36-inch (92 cm) minimum. Children 36–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (height requirements, verified September 26, 2026).",
+      "heightNote": "Universal lists a 36-inch (92 cm) minimum. Children 36–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (checked December 24, 2026).",
       "accompaniedBelowIn": 48,
       "durationMinutes": 1,
       "lightningLane": "multi-pass",
@@ -1576,7 +1665,15 @@
         "high-in-the-sky-seuss-trolley-train-ride"
       ],
       "image": null,
-      "lastVerified": "2026-09"
+      "lastVerified": "2026-09",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf"
+      }
     },
     {
       "slug": "hogwarts-express-hogsmeade-station",
@@ -2094,7 +2191,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 36,
-      "heightNote": "Universal lists a 36-inch (91 cm) minimum. Children 36–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (height requirements, verified December 24, 2026).",
+      "heightNote": "Universal lists a 36-inch (92 cm) minimum. Children 36–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (checked December 24, 2026).",
       "accompaniedBelowIn": 48,
       "durationMinutes": 3.5,
       "lightningLane": "multi-pass",
@@ -2120,13 +2217,13 @@
       "hasSeasonalOverlay": false,
       "photoPass": false,
       "accessibility": {
-        "transfer": "must-transfer",
+        "transfer": "ecv-transfer",
         "audioDescription": false,
         "handheldCaptioning": false,
         "assistiveListening": false,
         "signLanguage": false,
         "serviceAnimals": false,
-        "notes": "Full transfer to a bench-style couch with a lap bar. The couch rotates continuously, so anyone with balance or neck issues should be aware that the spinning cannot be turned off. The load area is level."
+        "notes": "Guests may stay in a standard wheelchair on this ride; an ECV user transfers to a wheelchair first. The couch rotates, so anyone with balance or neck issues should be aware that the spinning cannot be turned off."
       },
       "tier": "major",
       "standalonePage": true,
@@ -2174,7 +2271,15 @@
         "one-fish-two-fish-red-fish-blue-fish"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-07",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf"
+      }
     },
     {
       "slug": "high-in-the-sky-seuss-trolley-train-ride",
@@ -2185,7 +2290,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 36,
-      "heightNote": "Universal lists a 36-inch (92 cm) minimum. Children 36–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (height requirements, verified September 26, 2026).",
+      "heightNote": "Universal lists a 36-inch (92 cm) minimum. Children 36–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf (checked December 24, 2026).",
       "accompaniedBelowIn": 48,
       "durationMinutes": 3,
       "lightningLane": "multi-pass",
@@ -2265,7 +2370,15 @@
         "pteranodon-flyers"
       ],
       "image": null,
-      "lastVerified": "2026-09"
+      "lastVerified": "2026-09",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/universal-orlando-riders-guide.pdf"
+      }
     },
     {
       "slug": "caro-seuss-el",

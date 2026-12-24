@@ -76,7 +76,7 @@ export function diningHub (park, data) {
               : [name, land, service, d.cuisine, price, reservations]
           }),
         })}
-        ${sourceBased ? html`<p class="small muted">Official dining and Fright Fest sources checked October 9, 2026. Prices were not verified. <a href="https://www.sixflags.com/magicmountain/dining">Official dining directory</a> · <a href="https://www.sixflags.com/magicmountain/events/fright-fest">Fright Fest menus</a></p>` : C.lastVerified(park.lastVerified)}
+        ${sourceBased ? html`<p class="small muted">Official dining and Fright Fest sources checked October 9, 2026. Prices were not verified. <a href="https://www.sixflags.com/magicmountain/dining">Official dining directory</a> · <a href="https://www.sixflags.com/magicmountain/events/fright-fest">Fright Fest menus</a></p>` : C.lastVerified(park.lastVerified, C.reviewLabel(site))}
       `,
     })}
 
@@ -182,7 +182,7 @@ export function restaurantPage (restaurant, data) {
       aside: html`
         ${C.factPanel([
           { label: 'Meals', value: (restaurant.mealPeriods || []).map(f.unslug).join(', ') },
-          restaurant.priceNote ? { label: sourceBased && !restaurant.priceVerified ? 'Price status' : 'Typical cost', value: restaurant.priceNote, hint: restaurant.priceVerified ? `Verified ${f.humanDate(restaurant.priceVerified)}` : null } : null,
+          restaurant.priceNote ? { label: sourceBased && !restaurant.priceVerified ? 'Price status' : 'Typical cost', value: restaurant.priceNote, hint: restaurant.priceVerified ? `${site.operator === 'universal' ? 'Recorded' : 'Verified'} ${f.humanDate(restaurant.priceVerified)}` : null } : null,
           { label: 'Mobile order', value: unknownBoolean(restaurant.mobileOrder, 'Yes', 'No') },
           { label: 'Dining plan', value: unknownBoolean(restaurant.diningPlan, 'Accepted', 'Not accepted') },
           { label: 'Alcohol', value: unknownBoolean(restaurant.alcohol, 'Served', 'Not served') },
@@ -190,7 +190,7 @@ export function restaurantPage (restaurant, data) {
           restaurant.characterDining ? { label: 'Character dining', value: 'Yes' } : null,
           (restaurant.dietary || []).length ? { label: 'Dietary', value: restaurant.dietary.map(f.diet).join(', ') } : null,
         ].filter(Boolean), { title: 'The facts', columns: 1 })}
-        ${sourceBased && restaurant.sourceNote ? html`<p class="small muted">${restaurant.sourceNote}</p>` : C.lastVerified(restaurant.lastVerified)}
+        ${sourceBased && restaurant.sourceNote ? html`<p class="small muted">${restaurant.sourceNote}</p>` : C.lastVerified(restaurant.lastVerified, C.reviewLabel(site))}
       `,
     })}
 
@@ -236,7 +236,7 @@ export function restaurantPage (restaurant, data) {
     ${linkedFood.length ? C.section({
       tone: 'tint',
       title: `Tracked items from ${restaurant.name}`,
-      intro: sourceBased ? 'Linked catalog items, with unknown prices labeled unverified. A legacy venue record does not establish current availability. Mark anything here and it saves to your device.' : 'Prices we have checked ourselves, with the month we checked them. Mark anything here and it saves to your device.',
+      intro: sourceBased ? 'Linked catalog items, with unknown prices labeled unverified. A legacy venue record does not establish current availability. Mark anything here and it saves to your device.' : site.operator === 'universal' ? 'Prices with the month each one was recorded. Menus change, so check before you order. Mark anything here and it saves to your device.' : 'Prices we have checked ourselves, with the month we checked them. Mark anything here and it saves to your device.',
       children: html`<div class="food-grid">${linkedFood.map((item) => C.foodCard(item, { tracker: true, site }))}</div>`,
     }) : ''}
 

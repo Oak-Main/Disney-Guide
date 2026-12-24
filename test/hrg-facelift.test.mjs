@@ -16,8 +16,9 @@ import { raw } from '../src/lib/html.mjs'
 const site = JSON.parse(await readFile(new URL('../data/universal/site.json', import.meta.url), 'utf8'))
 
 // Hollywood has no partner account, so its money copy departs from the shared default. Its opening
-// sentence is shorter so the height tool button fits on a phone's first screen.
-const HOLLYWOOD_COPY = ['hero.lede', 'trust[2].body', 'funding.body[0]', 'funding.body[1]']
+// sentence is shorter so the height tool button fits on a phone's first screen, and its freshness
+// copy claims only the source checks that the data records.
+const HOLLYWOOD_COPY = ['hero.lede', 'hero.stats.food', 'trust[1].title', 'trust[1].body', 'trust[2].body', 'funding.body[0]', 'funding.body[1]', 'funding.knowledgeBody']
 
 test('every approved homepage slot is editable and defaults to the pre-facelift text', () => {
   assert.deepEqual(Object.keys(site.home).sort(), Object.keys(HOME_COPY_SLOTS).sort())
@@ -93,7 +94,7 @@ test('Universal opens with the height tool, parks, then tools, keeps the referen
 
 test('the top ride spec panel is Universal-only and does not render a missing minimum', () => {
   const ride = data.parks.flatMap((p) => p.attractions).find((a) => a.hasPage)
-  const html = attractionPage({ ...ride, goesUpsideDown: false, singleRider: false, heightIn: null }, data).html
+  const html = attractionPage({ ...ride, goesUpsideDown: false, singleRider: false, heightIn: null, factSources: undefined }, data).html
   const panel = html.match(/<div class="hrg-specs">([\s\S]*?)<\/dl>/)?.[1]
   assert.ok(panel)
   assert.match(panel, /<dt>Inversions<\/dt>\s*<dd>No/)
