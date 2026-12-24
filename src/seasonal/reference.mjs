@@ -334,6 +334,8 @@ export function closuresPage (tracker, data, asOf = buildAsOf()) {
       children: SC.closureTable(rows, { caption: closureCaption(tracker, rows) }),
     })}
 
+    ${rows.length && tracker.sections && tracker.sections.length ? C.section({ children: SC.sectionBlocks(tracker.sections) }) : ''}
+
     ${tracker.note ? C.section({ tone: 'tint', children: html`<div class="prose shell--narrow">${inline(tracker.note)}</div>` }) : ''}
   `
 
