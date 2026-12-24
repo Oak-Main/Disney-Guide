@@ -101,6 +101,7 @@ const TRANSFER_LABEL = {
   'wheelchair-accessible': 'Stay in your wheelchair or ECV',
   'ecv-transfer': 'Transfer from ECV to a wheelchair',
   'must-transfer': 'Must transfer to the ride vehicle',
+  'must-walk': 'Must be able to walk independently',
 }
 export function transfer (value) { return TRANSFER_LABEL[value] || 'Check with a cast member' }
 

@@ -125,6 +125,10 @@ export const QUEUE_ASSIGNMENT = {
     // the park will not honour, which is the most expensive single error this site could make.
     hagrid: 'none',
   },
+  // Universal's Express page names this as the one Epic Universe ride without it (December 24, 2026).
+  'epic-universe': {
+    'dragon racer': 'none',
+  },
 }
 
 /**

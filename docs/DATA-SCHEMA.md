@@ -216,7 +216,7 @@ exception is an explicit comparison page where the contrast between the two prod
       "photoPass": true,
 
       "accessibility": {
-        "transfer": "must-transfer",          // wheelchair-accessible | ecv-transfer | must-transfer
+        "transfer": "must-transfer",          // wheelchair-accessible | ecv-transfer | must-transfer | must-walk
         "audioDescription": true,
         "handheldCaptioning": false,
         "assistiveListening": false,

@@ -12,7 +12,7 @@
       "heightIn": 48,
       "heightNote": null,
       "lightningLane": "multi-pass",
-      "singleRider": false,
+      "singleRider": true,
       "riderSwitch": true,
       "virtualQueue": false,
       "intensity": 5,
@@ -29,30 +29,30 @@
       "getsWet": "none",
       "indoorOutdoor": "outdoor",
       "airConditioned": false,
-      "goesUpsideDown": false,
+      "goesUpsideDown": true,
       "goesBackwards": false,
       "hasSeasonalOverlay": false,
       "photoPass": true,
       "accessibility": {
-        "transfer": "must-transfer",
+        "transfer": "must-walk",
         "audioDescription": false,
         "handheldCaptioning": false,
         "assistiveListening": false,
         "signLanguage": false,
         "serviceAnimals": false,
-        "notes": "Full transfer to the coaster train is required, and the restraints need reasonable upper-body stability. There is a test seat outside the queue — use it, because the restraint geometry on this train is tighter across the shoulders than the older Universal coasters."
+        "notes": "Guests who use mobility devices must be able to walk independently to ride. Prosthetic limbs are not permitted and must be removed. Riders need both natural legs, ending below the ankle at minimum, and must be able to brace with at least one natural arm. A cast that covers a required area rules out riding. Use the test seat outside the queue before you wait. Source: [Universal’s Epic Universe safety guide](https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf), effective September 2026."
       },
       "tier": "headliner",
       "standalonePage": true,
       "summary": "A dual-track launch coaster that races two trains against each other over the top of Celestial Park, and the best ride in the park.",
       "description": [
         "Stardust Racers is a racing coaster: two tracks, two trains, launched in sequence and then run against each other over and around the hub. It is the fastest and tallest thing at Epic Universe, and unusually for a modern headliner it hides nothing — the whole layout sits out in the open above Celestial Park where you can watch it from the path before you commit.",
-        "What it does well is airtime. The layout is built around sustained negative g-force rather than inversions, with a long sequence of hills and twists that keep lifting you out of the seat, and the two tracks are choreographed so the trains cross, converge and separate through the run. Riding it once tells you which side you prefer; riding it twice is how most people end their day here.",
+        "What it does well is airtime. The layout is built around sustained negative g-force, with a long sequence of hills and twists that keep lifting you out of the seat. It also goes upside down: Universal calls the inverted crisscross the Celestial Spin. The two tracks are choreographed so the trains cross, converge and separate through the run. Riding it once tells you which side you prefer; riding it twice is how most people end their day here.",
         "It is also the ride that most changes character between day and night. The coaster runs over lit ground with the hub's fountains and the Chronos structure underneath it, and the night lap reads as a genuinely different attraction. Universal built the best coaster in the park into the hub rather than behind a portal, which is the single smartest decision in the layout."
       ],
       "experience": [
         "The queue is short on story and quick on its feet, which is a relief in a park full of long themed transitions. You are sorted to one of the two tracks at the platform, and the choice matters more than the team members let on — the two sides do not do the same things at the same moments, and riders develop firm opinions fast.",
-        "The launch is smooth rather than violent, and then the ride never really lets up. The strongest stretch is the middle, where the two trains run close enough that you register the other one in peripheral vision while you are being lifted out of your seat. There are no inversions and no tunnels; the whole thing is speed, height and air.",
+        "The launch is smooth rather than violent, and then the ride never really lets up. The strongest stretch is the middle, where the two trains run close enough that you register the other one in peripheral vision while you are being lifted out of your seat. Expect to go upside down in the Celestial Spin, where the two trains cross while inverted. There are no tunnels.",
         "It runs about as long as a modern launch coaster does — short by the clock and dense by the second. Get straight back in line if the posted wait is reasonable, because the second lap on the other track is where you actually work out what the ride is doing."
       ],
       "tips": [
@@ -71,7 +71,7 @@
         },
         {
           "q": "Does Stardust Racers go upside down?",
-          "a": "No. There are no inversions. The layout is built around airtime hills and high-speed turns rather than loops, which makes it more approachable than its height and speed suggest for riders who dislike being inverted."
+          "a": "Yes. Universal describes an inverted crisscross called the Celestial Spin, where the two trains cross upside down, and its safety guide lists an inversion. If anyone in your party will not ride an inverting coaster, this is one to skip."
         },
         {
           "q": "Which side of Stardust Racers is better?",
@@ -88,7 +88,7 @@
         "curse-of-the-werewolf"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "constellation-carousel",
@@ -128,8 +128,8 @@
         "handheldCaptioning": false,
         "assistiveListening": false,
         "signLanguage": false,
-        "serviceAnimals": false,
-        "notes": "There is an accessible vehicle that loads from the platform without stairs — ask at the entrance rather than at the load point so the message travels ahead of you. Riders must transfer out of an ECV; wheelchairs can be brought to the platform edge."
+        "serviceAnimals": true,
+        "notes": "There is an accessible vehicle that loads from the platform without stairs — ask at the entrance rather than at the load point so the message travels ahead of you. Guests can stay in a standard wheelchair, and ECV users must transfer. Source: [Universal’s Epic Universe safety guide](https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf), effective September 2026."
       },
       "tier": "major",
       "standalonePage": true,
@@ -172,7 +172,7 @@
         "astronomica"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "astronomica",
@@ -249,7 +249,7 @@
       "heightNote": "Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalorlando.com/web/en/us/plan-your-visit/hours-information/ride-height-requirements (verified September 26, 2026).",
       "accompaniedBelowIn": 48,
       "lightningLane": "multi-pass",
-      "singleRider": false,
+      "singleRider": true,
       "riderSwitch": true,
       "virtualQueue": false,
       "intensity": 3,
@@ -273,7 +273,7 @@
       "accessibility": {
         "transfer": "must-transfer",
         "audioDescription": false,
-        "handheldCaptioning": false,
+        "handheldCaptioning": true,
         "assistiveListening": false,
         "signLanguage": false,
         "serviceAnimals": false,
@@ -325,7 +325,7 @@
         "monsters-unchained-the-frankenstein-experiment"
       ],
       "image": null,
-      "lastVerified": "2026-09"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "le-cirque-arcanus",
@@ -362,7 +362,7 @@
       "accessibility": {
         "transfer": "wheelchair-accessible",
         "audioDescription": false,
-        "handheldCaptioning": false,
+        "handheldCaptioning": true,
         "assistiveListening": true,
         "signLanguage": false,
         "serviceAnimals": true,
@@ -409,7 +409,7 @@
         "interactive-wand-magic"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "interactive-wand-magic",
@@ -487,7 +487,7 @@
       "heightNote": "Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf (height requirements, verified December 24, 2026).",
       "accompaniedBelowIn": 48,
       "lightningLane": "multi-pass",
-      "singleRider": false,
+      "singleRider": true,
       "riderSwitch": true,
       "virtualQueue": false,
       "intensity": 2,
@@ -505,17 +505,17 @@
       "indoorOutdoor": "indoor",
       "airConditioned": true,
       "goesUpsideDown": false,
-      "goesBackwards": false,
+      "goesBackwards": true,
       "hasSeasonalOverlay": false,
       "photoPass": false,
       "accessibility": {
-        "transfer": "must-transfer",
+        "transfer": "ecv-transfer",
         "audioDescription": false,
         "handheldCaptioning": false,
         "assistiveListening": false,
         "signLanguage": false,
         "serviceAnimals": false,
-        "notes": "Riders transfer into the kart and wear an AR visor that clips to a headset. The visor sits poorly over many prescription glasses, and the ride's content is delivered almost entirely through it — guests with significant vision limitations get very little from this attraction."
+        "notes": "Guests can stay in a standard wheelchair, and ECV users must transfer. Riders wear an AR visor that clips to a headset. The visor sits poorly over many prescription glasses, and the ride's content is delivered almost entirely through it — guests with significant vision limitations get very little from this attraction. Source: [Universal’s Epic Universe safety guide](https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf), effective September 2026."
       },
       "tier": "headliner",
       "standalonePage": true,
@@ -563,7 +563,7 @@
         "power-up-band-key-challenges"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "mine-cart-madness",
@@ -577,7 +577,7 @@
       "heightNote": "Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf (height requirements, verified December 24, 2026).",
       "accompaniedBelowIn": 48,
       "lightningLane": "multi-pass",
-      "singleRider": false,
+      "singleRider": true,
       "riderSwitch": true,
       "virtualQueue": false,
       "intensity": 3,
@@ -605,7 +605,7 @@
         "assistiveListening": false,
         "signLanguage": false,
         "serviceAnimals": false,
-        "notes": "Full transfer into the mine cart is required. The restraint is a lap bar and riders need to be able to hold themselves upright through lateral movement. There is a test seat at the entrance."
+        "notes": "Riders transfer from a wheelchair or ECV into the mine cart. Both legs, natural or prosthetic, must end below the knee, and prosthetics must be secured. The restraint is a lap bar, so riders need to hold themselves upright through sideways movement. There is a test seat at the entrance. Source: [Universal’s Epic Universe safety guide](https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf), effective September 2026."
       },
       "tier": "headliner",
       "standalonePage": true,
@@ -624,7 +624,7 @@
         "Ride it before Mario Kart if you get an early slot in this world. Lower capacity, faster-climbing wait, and it is the better attraction.",
         "Do not read up on how the jump works before you ride. It is the one effect in the park that genuinely benefits from surprise, and you cannot un-know it.",
         "Sit toward the back of the cart for more lateral movement, and toward the front for the clearest view of the track apparently ending in front of you.",
-        "It is a comfortable step up for a child who has outgrown gentle rides but is not ready for Stardust Racers. At 42 inches it sits neatly in the middle of the park's height ladder.",
+        "It is a comfortable step up for a child who has outgrown gentle rides but is not ready for Stardust Racers. The minimum is 40 inches, the same as Mario Kart.",
         "The Donkey Kong Country section is at the back of SUPER NINTENDO WORLD, so add the walk from the portal to whatever the app says the wait is."
       ],
       "bestTime": "First thing after you enter SUPER NINTENDO WORLD, or the last thirty minutes if the world is still admitting guests.",
@@ -632,7 +632,7 @@
       "faqs": [
         {
           "q": "What is the height requirement for Mine-Cart Madness?",
-          "a": "42 inches. That places it between Mario Kart at 40 and Stardust Racers at 48, and it makes a natural next step for a child who has done the gentler rides and wants something with actual speed."
+          "a": "40 inches, the same as Mario Kart and Hiccup’s Wing Gliders. Children between 40 and 48 inches need a supervising companion. It makes a natural next step for a child who has done the gentler rides and wants something with actual speed."
         },
         {
           "q": "Does the mine cart really jump off the track?",
@@ -653,7 +653,7 @@
         "hiccups-wing-gliders"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "yoshis-adventure",
@@ -694,14 +694,14 @@
         "handheldCaptioning": false,
         "assistiveListening": false,
         "signLanguage": false,
-        "serviceAnimals": false,
-        "notes": "Riders transfer onto a Yoshi vehicle from a level platform; the step is low and the ride can be slowed for boarding on request. Wheelchairs come to the platform edge, ECV users transfer earlier in the queue."
+        "serviceAnimals": true,
+        "notes": "Guests can stay in a standard wheelchair, and ECV users must transfer. Ask at the entrance for the accessible vehicle. Source: [Universal’s Epic Universe safety guide](https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf), effective September 2026."
       },
       "tier": "major",
       "standalonePage": true,
       "summary": "A slow elevated ride through the Mushroom Kingdom for small children, with the best views of SUPER NINTENDO WORLD from above.",
       "description": [
-        "Yoshi's Adventure is the small-child ride in a world otherwise built around a 40-inch and a 42-inch requirement, and its real value is exactly that. You ride a Yoshi at walking pace on an elevated track that loops around and above the Mushroom Kingdom, hunting for colored eggs hidden in the scenery along the way.",
+        "Yoshi's Adventure is the small-child ride in a world otherwise built around 40-inch requirements, and its real value is exactly that. You ride a Yoshi at walking pace on an elevated track that loops around and above the Mushroom Kingdom, hunting for colored eggs hidden in the scenery along the way.",
         "The ride is slight. Nobody would queue an hour for it on its merits, and yet it regularly draws a queue that long because it is the only thing here a four-year-old can do. That mismatch is the single most annoying planning problem in SUPER NINTENDO WORLD and the reason to take this one immediately on entry or not at all.",
         "What it does offer, to riders of any age, is the view. The elevated track is the only place you get to see the built landscape of the Mushroom Kingdom from above, with the moving Piranha Plants and question blocks laid out below you. Adults riding without children generally come off talking about the vantage point rather than the eggs."
       ],
@@ -738,7 +738,7 @@
         "constellation-carousel"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "power-up-band-key-challenges",
@@ -899,7 +899,7 @@
       "heightNote": "Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf (height requirements, verified December 24, 2026).",
       "accompaniedBelowIn": 48,
       "lightningLane": "multi-pass",
-      "singleRider": false,
+      "singleRider": true,
       "riderSwitch": true,
       "virtualQueue": false,
       "intensity": 3,
@@ -917,7 +917,7 @@
       "indoorOutdoor": "outdoor",
       "airConditioned": false,
       "goesUpsideDown": false,
-      "goesBackwards": false,
+      "goesBackwards": true,
       "hasSeasonalOverlay": false,
       "photoPass": true,
       "accessibility": {
@@ -971,7 +971,7 @@
         "mine-cart-madness"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "dragon-racers-rally",
@@ -983,7 +983,7 @@
       "closedNote": null,
       "heightIn": 48,
       "heightNote": "Universal lists a 48-inch (122 cm) minimum. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf (height requirements, verified December 24, 2026).",
-      "lightningLane": "multi-pass",
+      "lightningLane": "none",
       "singleRider": false,
       "riderSwitch": true,
       "virtualQueue": false,
@@ -995,30 +995,30 @@
         "speed": 3,
         "loudness": 2,
         "startles": 2,
-        "notes": "This one catches families out. It looks like a gentle village attraction and it flips riders over on a rotating arm, which is more than most people expect from something in the same world as a puppet show. There is no darkness and nothing hidden, but the inversion-adjacent motion is real and it is the ride in Isle of Berk most likely to upset a nervous child."
+        "notes": "This one catches families out. It looks like a gentle village attraction and it flips riders over on a rotating arm, which is more than most people expect from something in the same world as a puppet show. There is no darkness and nothing hidden, but the inversions are real and it is the ride in Isle of Berk most likely to upset a nervous child."
       },
       "motionSickness": "high",
       "getsWet": "none",
       "indoorOutdoor": "outdoor",
       "airConditioned": false,
-      "goesUpsideDown": false,
+      "goesUpsideDown": true,
       "goesBackwards": false,
       "hasSeasonalOverlay": false,
       "photoPass": false,
       "accessibility": {
-        "transfer": "must-transfer",
+        "transfer": "must-walk",
         "audioDescription": false,
         "handheldCaptioning": false,
         "assistiveListening": false,
         "signLanguage": false,
         "serviceAnimals": false,
-        "notes": "Full transfer into an over-the-shoulder restraint is required and riders need good upper-body control. The motion is aggressive relative to everything else in this world, and the transfer is the least forgiving in Isle of Berk."
+        "notes": "Guests who use mobility devices must be able to walk independently to ride. Prosthetic limbs are not permitted and must be removed. Riders need both natural legs, ending below the knee at minimum, and must be able to brace with at least one natural arm. A cast that covers a required area rules out riding. Source: [Universal’s Epic Universe safety guide](https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf), effective September 2026."
       },
       "tier": "major",
       "standalonePage": true,
       "summary": "A pair of rotating arm rides that swing and flip riders over the Viking village — much more intense than its position in a family world suggests.",
       "description": [
-        "Dragon Racer's Rally is two rotating rides working side by side over the courtyard of the Viking village, swinging riders out and around on arms and rolling them through the top of the arc. It looks like a piece of village scenery from the path and it is comfortably the most physically intense flat ride at Epic Universe.",
+        "Dragon Racer's Rally is two rotating rides working side by side over the courtyard of the Viking village, swinging riders out and around on arms and rolling them through the top of the arc. Riders control the tilting and can turn themselves upside down. It looks like a piece of village scenery from the path and it is comfortably the most physically intense flat ride at Epic Universe.",
         "That mismatch is the whole story of this attraction. It sits in the friendliest world in the park, between a family coaster and a puppet show, and a meaningful number of families put a nervous eight-year-old on it because everything else nearby was gentle. Read the ride before you queue, not after.",
         "Taken on its own terms it is a good, well-themed flat ride with a strong view over the harbor at the top of the arc, and thrill riders will enjoy it. It is simply in the wrong neighborhood for its intensity."
       ],
@@ -1030,15 +1030,20 @@
       "tips": [
         "Do not put a nervous child on this because the rest of Isle of Berk is gentle. Watch a cycle from the courtyard first — the whole ride is visible from the ground.",
         "Ride it before you eat, not after. This is the most reliable motion-sickness generator at Epic Universe.",
-        "The height minimum here matters and is posted at the entrance. Check it before your child gets attached to the idea.",
-        "It is one of the shortest queues in the park most of the day, which is a fair signal about who ends up riding it."
+        "The height minimum is 48 inches (122 cm), eight inches more than Hiccup’s Wing Gliders next door. Measure before your child gets attached to the idea.",
+        "It is one of the shortest queues in the park most of the day, which is a fair signal about who ends up riding it.",
+        "Universal Express does not work here. It is the one Epic Universe ride that Universal leaves off Express, so plan to use the standby line."
       ],
       "bestTime": "Mid-afternoon, when the queue is short and you have not just eaten.",
       "typicalWait": "Usually under twenty-five minutes, and often close to a walk-on.",
       "faqs": [
         {
           "q": "What is the height requirement for Dragon Racer's Rally?",
-          "a": "There is one, and we are not publishing a figure we have not verified against the park's own signage. Check the board at the entrance before you queue. It is meaningfully higher than the rest of Isle of Berk, which is the practical thing to know."
+          "a": "48 inches (122 cm), the same minimum as Stardust Racers and Monsters Unchained. Source: [Universal’s Epic Universe safety guide](https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf), effective September 2026."
+        },
+        {
+          "q": "Does Dragon Racer's Rally go upside down?",
+          "a": "Yes. Riders control the tilting and the inversions, so how often you turn over depends partly on what you do with the controls."
         },
         {
           "q": "Is Dragon Racer's Rally intense?",
@@ -1055,7 +1060,7 @@
         "the-untrainable-dragon"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "fyre-drill",
@@ -1095,8 +1100,8 @@
         "handheldCaptioning": false,
         "assistiveListening": false,
         "signLanguage": false,
-        "serviceAnimals": false,
-        "notes": "Riders transfer into the boat from a level dock; the step over the gunwale is the main obstacle. Operating the water cannon needs enough arm strength and reach to aim it, though a companion can do the work while another rider watches."
+        "serviceAnimals": true,
+        "notes": "Guests can stay in a standard wheelchair, and ECV users must transfer. Operating the water cannon needs enough arm strength and reach to aim it, though a companion can do the work while another rider watches. Source: [Universal’s Epic Universe safety guide](https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf), effective September 2026."
       },
       "tier": "major",
       "standalonePage": true,
@@ -1139,7 +1144,7 @@
         "viking-training-camp"
       ],
       "image": null,
-      "lastVerified": "2026-09"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "the-untrainable-dragon",
@@ -1176,7 +1181,7 @@
       "accessibility": {
         "transfer": "wheelchair-accessible",
         "audioDescription": false,
-        "handheldCaptioning": false,
+        "handheldCaptioning": true,
         "assistiveListening": true,
         "signLanguage": false,
         "serviceAnimals": true,
@@ -1223,7 +1228,7 @@
         "meet-hiccup-and-toothless"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "viking-training-camp",
@@ -1362,7 +1367,7 @@
       "heightIn": 48,
       "heightNote": null,
       "lightningLane": "multi-pass",
-      "singleRider": false,
+      "singleRider": true,
       "riderSwitch": true,
       "virtualQueue": false,
       "intensity": 4,
@@ -1384,13 +1389,13 @@
       "hasSeasonalOverlay": false,
       "photoPass": true,
       "accessibility": {
-        "transfer": "must-transfer",
+        "transfer": "must-walk",
         "audioDescription": false,
-        "handheldCaptioning": false,
+        "handheldCaptioning": true,
         "assistiveListening": false,
         "signLanguage": false,
         "serviceAnimals": false,
-        "notes": "Full transfer into the vehicle is required. The queue passes through Frankenstein Manor with changes of level and some tight sections; ask at the entrance for the accessible routing rather than partway through."
+        "notes": "Guests who use mobility devices must be able to walk independently to ride. Riders must be able to brace with at least one arm, and both legs, natural or prosthetic, must reach the seat edge and end below the knee. Prosthetics must be secured. A transfer station that does not move and a captioning device are available. The queue has changes of level and some tight sections, so ask at the entrance for the accessible route. Source: [Universal’s Epic Universe safety guide](https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf), effective September 2026."
       },
       "tier": "headliner",
       "standalonePage": true,
@@ -1438,7 +1443,7 @@
         "harry-potter-and-the-battle-at-the-ministry"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "curse-of-the-werewolf",
@@ -1452,7 +1457,7 @@
       "heightNote": "Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf (height requirements, verified December 24, 2026).",
       "accompaniedBelowIn": 48,
       "lightningLane": "multi-pass",
-      "singleRider": false,
+      "singleRider": true,
       "riderSwitch": true,
       "virtualQueue": false,
       "intensity": 3,
@@ -1470,7 +1475,7 @@
       "indoorOutdoor": "mixed",
       "airConditioned": false,
       "goesUpsideDown": false,
-      "goesBackwards": false,
+      "goesBackwards": true,
       "hasSeasonalOverlay": false,
       "photoPass": true,
       "accessibility": {
@@ -1524,7 +1529,7 @@
         "de-laceys-cottage"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "de-laceys-cottage",

@@ -108,7 +108,7 @@
       "name": "Express Pass value",
       "winner": "ioa",
       "cells": {
-        "epic": "Express is sold here and it is the only lever, because this park runs no single rider lines at all as of July 2026. It swings a busy day from two headliners to five, a bigger swing than at the older parks because there are fewer attractions to fall back on. The attraction coverage here has moved since the park opened, so confirm it at the point of purchase.",
+        "epic": "Express is sold here separately, and it covers every ride except Dragon Racer's Rally as of December 2026. The Express Unlimited pass from a Premier hotel room is not valid at this park. Express swings a busy day from two headliners to five, a bigger swing than at the older parks because there are fewer attractions to fall back on. Seven rides have also run single rider lines, which cost nothing.",
         "ioa": "Covered by the Universal Express Unlimited that comes with a Premier hotel room, which is the cheapest way anyone gets front-of-line access at this resort. The exception matters: Hagrid's has never accepted Express and has no single rider line."
       },
       "note": "As of July 2026 Express Pass at both parks is priced dynamically by date. The hotel-inclusion route is the one worth doing arithmetic on before booking."
@@ -118,7 +118,7 @@
       "winner": "ioa",
       "cells": {
         "epic": "SUPER NINTENDO WORLD has been access-managed since opening and the mechanism has changed more than once — virtual queue on some days, timed entry on others, straightforward walk-in on quiet ones. The app is the only reliable source on any given day, and that world fills first regardless.",
-        "ioa": "Conventional standby everywhere, plus six single rider lines. Two adults using them separately will often clear six rides in the time standby takes for two, which is a tool Epic Universe does not give you at all."
+        "ioa": "Conventional standby everywhere, plus six single rider lines. Two adults using them separately will often clear six rides in the time standby takes for two. Epic Universe has run single rider lines at seven rides too."
       },
       "note": "Do SUPER NINTENDO WORLD first at Epic Universe. If the app has gated it to a later slot, take Stardust Racers instead — it sits fifty yards inside the entrance and the morning crowd runs past it."
     },
@@ -190,12 +190,12 @@
           ],
           [
             "Attractions with a height stick",
-            "Seven",
+            "Nine",
             "Fourteen"
           ],
           [
             "Single rider lines",
-            "None as of July 2026",
+            "Reported at seven rides",
             "Six"
           ]
         ]
@@ -223,7 +223,7 @@
         "**Take Epic Universe if** this is your first Universal Orlando trip, if you want the newest thing in American theme parks, if your group has anyone in the 40-to-47-inch band, if food matters to you, or if you can stay until closing and want the park after dark.",
         "**Take Islands of Adventure if** anyone came for coasters, if your group is all over 51 inches, if you are staying on the walkable campus and want to go back to the hotel mid-afternoon, if you have a Premier hotel room with Express Unlimited included, or if you have a child under 40 inches and want Seuss Landing rather than a rider-swap day.",
         "**A quiet tiebreak:** if you are visiting in July or August without Express Pass, Islands of Adventure loses more of its ride list to an afternoon lightning hold than Epic Universe does, because more of what you came for is outdoors. That flips a hot-month decision toward Epic more often than people expect.",
-        "**With two days, do Epic first.** It asks more of your legs, it rewards being fresh, and it has the entry system you want to hit early. Islands of Adventure the following day works better tired than Epic Universe does, because single rider lines carry a tired group in a way sequencing discipline does not."
+        "**With two days, do Epic first.** It asks more of your legs, it rewards being fresh, and it has the entry system you want to hit early. Islands of Adventure the following day works better tired than Epic Universe does, because it is a shorter walk and it has no entry system to plan around."
       ],
       "list": {
         "style": "number",
@@ -288,7 +288,7 @@
     },
     {
       "q": "Which park should I do first?",
-      "a": "Epic Universe, if you are doing both. It asks more of your legs, it rewards arriving fresh, and SUPER NINTENDO WORLD's entry system is the one thing you cannot fix later in the day. Islands of Adventure carries a tired group better because six single rider lines do the work that careful sequencing has to do at Epic Universe."
+      "a": "Epic Universe, if you are doing both. It asks more of your legs, it rewards arriving fresh, and SUPER NINTENDO WORLD's entry system is the one thing you cannot fix later in the day. Islands of Adventure carries a tired group better because it is a shorter walk and it has no entry system to plan around."
     },
     {
       "q": "Is Epic Universe worth a full day?",

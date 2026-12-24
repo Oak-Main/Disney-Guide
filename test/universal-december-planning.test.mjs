@@ -61,6 +61,7 @@ test('Islands of Adventure uses the revised US maintenance windows', () => {
   const page = firstTimerPage(data.parkBySlug.get('islands-of-adventure'), data).html
   assert.match(page, /Barges January 15-February 15, 2027/)
   assert.match(page, /Ripsaw Falls February 17-21, 2027/)
-  assert.match(page, /Forbidden Journey February 22-March 11, 2027/)
+  // Universal dropped this closure from its calendar by December 24, 2026.
+  assert.doesNotMatch(page, /Forbidden Journey February 22/)
   assert.doesNotMatch(page, /January 4-8|January 9-February 2/)
 })
