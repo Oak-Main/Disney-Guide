@@ -13,17 +13,18 @@
   "summary": "LEGOLAND Florida in Winter Haven is the larger sister of the California park, built on the historic Cypress Gardens site — the same first-coasters formula with better landscaping and Florida weather.",
   "intro": [
     "Legoland Florida opened in 2011 on the site of Cypress Gardens, Florida's oldest theme park, and the bones of the 1936 gardens survive inside it: the historic banyans, the botanical walks, and the water-ski show tradition. It is the largest Legoland park and the target audience is identical to California's — families with children roughly three to ten.",
-    "The ride core mirrors the formula: the Dragon as the castle graduation coaster, Coastersaurus for the family woodie lap, Miniland USA as the craft centerpiece, and the driving schools as the participatory differentiator. Florida's version runs bigger — more land, more water (the attached water park is more substantial here), and the peerless flat-winter weather. In LEGO Galaxy, [Galacticoaster](https://www.legoland.com/florida/things-to-do/theme-park/rides-attractions/galacticoaster/) requires 36 inches with an adult or 48 inches to ride unaccompanied.",
+    "The ride core mirrors the formula: the Dragon as the castle graduation coaster, Coastersaurus for the family woodie lap, Miniland USA as the craft centerpiece, and the driving schools as the participatory differentiator. Florida's version runs bigger — more land, more water (the attached water park is more substantial here), and the peerless flat-winter weather. In LEGO Galaxy, [Galacticoaster](https://www.legoland.com/florida/things-to-do/theme-park/rides-attractions/galacticoaster/) requires 48 inches to ride alone, or 36 inches with a companion who is at least 13 years old and 48 inches tall.",
     "Logistics are the decision: Winter Haven is 45 minutes to an hour from the Orlando tourist district and closer to Tampa's orbit. The park rewards a dedicated day rather than a Disney-trip afterthought, and the on-site hotels make it a two-day resort experience for the target family."
   ],
   "bestFor": ["Families with children 3–10", "First coasters", "Garden-appreciating adults", "Winter visits"],
   "notIdealFor": ["Thrill-seekers over 12", "Visitors without a car", "Adult groups without kids"],
   "stats": {
-    "attractionCount": 7,
-    "ridesWithHeightRequirements": 1,
-    "tallestRequirement": 36,
+    "attractionCount": 6,
+    "ridesWithHeightRequirements": 4,
+    "tallestRequirement": 48,
     "typicalFullDayHours": "7–9 hours",
-    "minimumDaysRecommended": 1
+    "minimumDaysRecommended": 1,
+    "scope": "operating"
   },
   "lands": [
     {
@@ -46,14 +47,14 @@
       "slug": "legoland-city",
       "name": "LEGO City",
       "order": 2,
-      "summary": "The working-town section — driving schools, boat school, and the fire academy where kids do the work.",
+      "summary": "The working-town section — driving schools, Coast Guard Academy, and Rescue Academy, where kids do the work.",
       "description": [
-        "LEGO City is the participatory heart: the driving school with its earned license, the boat school, the fire academy. Florida's versions are the biggest of any Legoland, and the section eats afternoons happily.",
+        "LEGO City is the participatory heart: the driving school with its earned license, Coast Guard Academy, Rescue Academy. Florida's versions are the biggest of any Legoland, and the section eats afternoons happily.",
         "The driving school sign-up is the day's first fixed appointment — the bands fill by midday on busy days."
       ],
       "vibe": "Kid-run city: small drivers with enormous pride.",
       "anchorAttraction": "driving-school",
-      "highlights": ["Driving school and the license", "Boating school on the real lake", "Fire academy races"],
+      "highlights": ["Driving school and the license", "Coast Guard Academy, formerly Boating School", "Rescue Academy races"],
       "eatHere": [],
       "tips": ["Driving school in the first two hours, non-negotiable.", "The license upcharge is worth it — decide before the counter."]
     },
@@ -97,7 +98,7 @@
     "beforeYouGo": [
       { "title": "It is not in Orlando", "body": "Winter Haven is 45–60 minutes southwest of the tourist district, closer to Tampa. A dedicated day with a car is the honest plan; squeezing it between Magic Kingdom days exhausts everyone." },
       { "title": "The gardens are the adult product", "body": "The Cypress Gardens section is a restored 1936 botanical landmark. Give it a slow hour even on a ride-focused day — it is the best landscaping at any park on this site." },
-      { "title": "Check the adult requirement", "body": "Galacticoaster requires an adult for riders from 36 inches to under 48 inches. Riders 48 inches or taller meet the unaccompanied height threshold. Check the [park’s ride requirements](https://www.legoland.com/florida/things-to-do/theme-park/rides-attractions/galacticoaster/) and follow staff instructions." }
+      { "title": "Check the companion rules", "body": "Riders from 36 to under 48 inches can board Galacticoaster only with a companion who is at least 13 years old and 48 inches tall. The Dragon (40 inches) and Coast Guard Academy (34 inches) need a companion aged 14 or older for riders under 48. Check the [park’s height list](https://www.legoland.com/florida/plan-your-visit/know-before-you-go/attraction-height-restrictions/) and follow staff instructions." }
     ],
     "morningPlan": [
       { "time": "Rope drop", "body": "The Dragon in Castle Hill at its shortest." },
@@ -106,7 +107,7 @@
     ],
     "middayPlan": [
       { "time": "Noon", "body": "Lunch, then the Cypress Gardens shade hour and the ski show." },
-      { "time": "Early afternoon", "body": "LEGO City's participatory tier — boats, fire academy." }
+      { "time": "Early afternoon", "body": "LEGO City's participatory tier — Coast Guard Academy and Rescue Academy." }
     ],
     "eveningPlan": [
       { "time": "Late afternoon", "body": "Re-rides as the day-trippers drain; Miniland again." },
@@ -124,7 +125,7 @@
       "Driving school in the morning window.",
       "Miniland for a full hour.",
       "Cypress Gardens shade hour and the ski show.",
-      "Fire academy and boat school after.",
+      "Rescue Academy and Coast Guard Academy after.",
       "The Dragon again at close."
     ]
   },
@@ -166,7 +167,7 @@
   ],
   "faqs": [
     { "q": "What ages is Legoland Florida best for?", "a": "Three to ten, sweet spot five to eight, identical to the California park. Florida's version is larger with more water-park substance, but the audience is the same." },
-    { "q": "What are the height requirements at Legoland Florida?", "a": "Galacticoaster requires an adult for riders from 36 inches to under 48 inches. Riders 48 inches or taller meet the unaccompanied height threshold. Check the [park’s ride requirements](https://www.legoland.com/florida/things-to-do/theme-park/rides-attractions/galacticoaster/) and follow staff instructions." },
+    { "q": "What are the height requirements at Legoland Florida?", "a": "Coastersaurus requires 42 inches. The Dragon starts at 40 inches and Coast Guard Academy at 34, both with a companion aged 14 or older for riders under 48. Galacticoaster starts at 36 inches, and riders under 48 need a companion who is at least 13 years old and 48 inches tall. LEGO City’s driving school goes by age, 6 to 13, not height. Check the [park’s height list](https://www.legoland.com/florida/plan-your-visit/know-before-you-go/attraction-height-restrictions/) before you go." },
     { "q": "How far is Legoland Florida from Disney World?", "a": "45–60 minutes by car from the Orlando tourist district, depending on which park you start from. It is a dedicated-day trip, not a hop. Tampa is closer at about 40 minutes." },
     { "q": "Can you do Legoland Florida in one day?", "a": "Yes — the park covers comfortably in a day at family pace. Allow extra time for the water park on its scheduled operating days." },
     { "q": "Does Legoland Florida have a line-skip pass?", "a": "Yes. LEGOLAND Florida sells Fastrack Bronze for three uses, Silver for six, Gold for unlimited uses on its participating list excluding Galacticoaster, and Platinum for unlimited uses on its participating list including Galacticoaster. Those packages use dedicated queues without booked time slots. The separate [Fastrack One-Shot](https://florida-support.legoland.com/hc/en-us/articles/30945536715421-What-is-Fastrack-One-Shot-at-LEGOLAND-Florida-and-how-do-I-use-it) reserves one eligible ride at a selected time. Florida’s [Premium Annual Pass One Shot benefit](https://florida-support.legoland.com/hc/en-us/articles/38787864672029-How-Does-the-Fastrack-One-Shot-Benefit-Work-for-Premium-Passholders) covers one use at one participating ride per eligible visit, subject to availability. It excludes Galacticoaster, Technic Coaster and Coastersaurus. The December 25-January 2 blockout applies to this benefit. Check purchased Fastrack products separately. The [HERO Access Pass](https://www.legoland.com/florida/plan-your-visit/know-before-you-go/accessibility-information/) is a disability accommodation. Park admission is separate, availability is limited and the purchase is date-specific and nontransferable. It does not cover the Water Park or Peppa Pig Theme Park. Check Florida’s current prices and terms rather than applying California’s offer. Package terms checked October 9, 2026: https://florida-support.legoland.com/hc/en-us/articles/25142420661661-What-is-Fastrack-at-LEGOLAND-Florida-Resort." },

@@ -83,10 +83,66 @@ const OFFICIAL_SOURCES = {
  * height rules; `rides` maps an attraction slug to that ride's own official page and is cited
  * for each recorded minimum it covers. A park with neither cites its CoasterReady height records.
  */
+const sixFlagsRidePages = (park, base, rides) => Object.fromEntries(
+  Object.entries(rides).map(([slug, [name, path = slug]]) => [slug, {
+    label: `${park} ${name} ride page`,
+    url: `https://www.sixflags.com/${base}/attractions/${path}`,
+  }]),
+)
+
 export const COASTERGUIDE_PARK_FACT_SOURCES = {
+  'magic-mountain': {
+    rides: sixFlagsRidePages('Magic Mountain', 'magicmountain', {
+      tatsu: ['Tatsu'],
+      'twisted-colossus': ['Twisted Colossus'],
+      goliath: ['Goliath'],
+      'full-throttle': ['Full Throttle'],
+      'west-coast-racers': ['West Coast Racers'],
+      viper: ['Viper'],
+      'batman-the-ride': ['Batman: The Ride'],
+      'the-riddlers-revenge': ['The Riddler’s Revenge', 'riddlers-revenge'],
+      ninja: ['Ninja'],
+      goldrusher: ['Gold Rusher', 'gold-rusher'],
+    }),
+  },
+  'six-flags-over-texas': {
+    rides: sixFlagsRidePages('Over Texas', 'overtexas', {
+      'new-texas-giant': ['New Texas Giant'],
+      titan: ['Titan'],
+      'mr-freeze-reverse-blast': ['Mr. Freeze', 'mr-freeze'],
+      'shock-wave': ['Shock Wave'],
+      'runaway-mine-train': ['Runaway Mine Train'],
+      'judge-roy-scream': ['Judge Roy Scream'],
+      'texas-skyscreamer': ['Texas SkyScreamer'],
+    }),
+  },
+  'great-adventure': {
+    rides: sixFlagsRidePages('Great Adventure', 'greatadventure', {
+      'el-toro': ['El Toro'],
+      nitro: ['Nitro'],
+      'batman-the-ride': ['Batman: The Ride'],
+      'superman-ultimate-flight': ['Superman: Ultimate Flight'],
+      'jersey-devil-coaster': ['Jersey Devil Coaster'],
+      'the-dark-knight-coaster': ['The Dark Knight Coaster'],
+      'skull-mountain': ['Skull Mountain'],
+    }),
+  },
+  'great-america': {
+    rides: sixFlagsRidePages('Great America', 'greatamerica', {
+      'raging-bull': ['Raging Bull'],
+      goliath: ['Goliath'],
+      'batman-the-ride': ['Batman: The Ride', 'batman-ride'],
+      'superman-ultimate-flight': ['Superman: Ultimate Flight'],
+      'american-eagle': ['American Eagle'],
+      whizzer: ['Whizzer'],
+      'maxx-force': ['Maxx Force'],
+      'the-joker': ['The Joker', 'joker'],
+    }),
+  },
   'seaworld-san-diego': {
     heights: [
       { label: 'SeaWorld San Diego FAQ: ride height requirements', url: 'https://seaworld.com/san-diego/faq/' },
+      { label: 'SeaWorld San Diego rides', url: 'https://seaworld.com/san-diego/rides/' },
     ],
     rides: {
       // Emperor minimum and maximum are both explicit in the official Ride Accessibility Guide.
@@ -94,16 +150,28 @@ export const COASTERGUIDE_PARK_FACT_SOURCES = {
     },
   },
   'knotts-berry-farm': {
-    rides: {
-      ghostrider: { label: 'Knott’s GhostRider ride page', url: 'https://www.sixflags.com/knotts/attractions/ghostrider' },
-      hangtime: { label: 'Knott’s HangTime ride page', url: 'https://www.sixflags.com/knotts/attractions/hangtime' },
-      xcelerator: { label: 'Knott’s Xcelerator ride page', url: 'https://www.sixflags.com/knotts/attractions/xcelerator-the-ride-' },
-      jaguar: { label: 'Knott’s Jaguar! ride page', url: 'https://www.sixflags.com/knotts/attractions/jaguar' },
-      'montezoomas-revenge': { label: 'Knott’s MonteZOOMa: The Forbidden Fortress ride page', url: 'https://www.sixflags.com/knotts/attractions/montezooma-the-forbidden-fortress' },
-    },
+    rides: sixFlagsRidePages('Knott’s', 'knotts', {
+      ghostrider: ['GhostRider'],
+      hangtime: ['HangTime'],
+      xcelerator: ['Xcelerator', 'xcelerator-the-ride-'],
+      'silver-bullet': ['Silver Bullet'],
+      jaguar: ['Jaguar!'],
+      'montezoomas-revenge': ['MonteZOOMa: The Forbidden Fortress', 'montezooma-the-forbidden-fortress'],
+      'calico-mine-ride': ['Calico Mine Ride'],
+      'sol-spin': ['Sol Spin'],
+      'sierra-sidewinder': ['Sierra Sidewinder'],
+      'calico-river-rapids': ['Calico River Rapids'],
+      'pony-express': ['Pony Express'],
+    }),
   },
   'seaworld-orlando': {
-    heights: [OFFICIAL_SOURCES.coasterguide.seaworldOrlandoRides],
+    heights: [{ label: 'SeaWorld Orlando accessibility guide, July 2026', url: 'https://seaworld.com/orlando/-/media/commercial/seaworld-orlando/files/pdfs/swo_accessibility_guide_july_2026_english.pdf' }],
+  },
+  'seaworld-san-antonio': {
+    heights: [{ label: 'SeaWorld San Antonio accessibility guide, March 2026', url: 'https://seaworld.com/san-antonio/-/media/commercial/seaworld-san-antonio/files/texas-accessibility-guide--rev-03112026.pdf' }],
+  },
+  'legoland-florida': {
+    heights: [{ label: 'LEGOLAND Florida attraction height restrictions', url: 'https://www.legoland.com/florida/plan-your-visit/know-before-you-go/attraction-height-restrictions/' }],
   },
   'legoland-california': {
     heights: [OFFICIAL_SOURCES.coasterguide.legolandCaRides],
@@ -479,27 +547,27 @@ export function homeAeoBlock (data) {
       '34"',
       'Supervising companion aged 14+ and at least 42" required below 42"; solo at 42"',
       'None recorded at 34" rung',
-      'Captain Cranky’s Challenge (LEGOLAND California)',
+      'Captain Cranky’s Challenge (LEGOLAND California); Coast Guard Academy (LEGOLAND Florida, companion aged 14+ below 48")',
       'Verify current companion age and restraint seating rules at the ride entrance',
     ],
     [
       '36"',
-      'Adult aged 18+ required below 48"; riders 48"+ meet the unaccompanied threshold',
+      'Coastersaurus CA: adult aged 18+ below 48"; Galacticoaster: companion aged 13+ and 48" tall below 48"; Whizzer: companion below 42"',
       'None recorded at 36" rung',
-      'Coastersaurus (LEGOLAND CA), Galacticoaster (LEGOLAND FL)',
-      'Confirm separate park-specific adult accompaniment rules before boarding',
+      'Coastersaurus (LEGOLAND CA), Galacticoaster (LEGOLAND FL), Whizzer (Great America)',
+      'Confirm each park’s own companion rules before boarding',
     ],
     [
       '42"',
-      'Journey to Atlantis (SeaWorld SD) requires a supervising companion for 42–47" riders',
-      'None recorded at 42" rung',
-      'Ninja (Magic Mountain), Shock Wave (Over Texas), Whizzer (Great America), Journey to Atlantis (SeaWorld SD)',
+      'Journey to Atlantis (SeaWorld SD and Orlando), Infinity Falls, The Dark Knight and Sierra Sidewinder require a supervising companion for 42–47" riders',
+      '77" max on Infinity Falls (SeaWorld Orlando)',
+      'Ninja (Magic Mountain), Shock Wave (Over Texas), Rio Loco (SeaWorld San Antonio), Coastersaurus (LEGOLAND FL)',
       'Ninja at Magic Mountain carries posted upright-seating, transfer, and prosthesis restrictions',
     ],
     [
       '48"',
-      'Standard solo coaster rung; companion rules do not override minimum or maximum limits',
-      '77" max on HangTime; 79" max on MonteZOOMa: The Forbidden Fortress (Knott’s)',
+      'Standard solo coaster rung; Ice Breaker (SeaWorld Orlando) needs a supervising companion below 54"',
+      '77" max on HangTime, The Joker, Wave Breaker and Arctic Rescue; 79" max on MonteZOOMa: The Forbidden Fortress (Knott’s)',
       'Twisted Colossus, Goliath, GhostRider, HangTime, El Toro, Ice Breaker, New Texas Giant',
       'Magic Mountain accessibility guide prohibits prostheses on major coasters; consult Ride Information Center for supplemental-harness rules (Xcelerator is 52" min with no cataloged max)',
     ],
@@ -787,7 +855,7 @@ export function parkHubAeoBlock (park, data) {
   }
 
   const heightPhrase = data.operator === 'coasterguide'
-    ? `${park.heightAttractions.length} recorded numerical height minimums (${range}) and ${park.noHeightAttractions.length} attractions visibly marked unverified`
+    ? `${park.heightAttractions.length} recorded numerical height minimums (${range})${park.noHeightAttractions.length ? ` and ${park.noHeightAttractions.length} ${park.noHeightAttractions.length === 1 ? 'attraction' : 'attractions'} visibly marked unverified` : ''}`
     : `${park.heightAttractions.length} verified height requirements spanning ${range}`
 
   return citableArticle({

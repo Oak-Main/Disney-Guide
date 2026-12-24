@@ -411,7 +411,7 @@ export function attractionPage (attraction, data) {
       ` : html`
         ${C.factPanel([
           { label: 'Type', value: f.attractionType(attraction.type) },
-          { label: current ? 'Height' : historical ? 'Former height rule' : 'Recorded height rule', value: f.height(attraction.heightIn), hint: attraction.heightNote },
+          { label: current ? 'Height' : historical ? 'Former height rule' : 'Recorded height rule', value: f.height(attraction.heightIn), hint: C.heightNoteText(attraction.heightNote) },
           { label: 'Intensity', value: f.intensityLabel(attraction.intensity) },
           { label: 'Motion sickness', value: f.motion(attraction.motionSickness) },
           { label: 'Getting wet', value: f.getsWet(attraction.getsWet) },
@@ -644,21 +644,27 @@ export function heightsPage (park, data) {
   const thresholds = [...new Set(park.heightAttractions.map(heightBandMinimum))].sort((a, b) => a - b)
 
   const anyHeight = park.anyHeightAttractions
-  const anyHeightLede = anyHeight.length ? `${anyHeight.length} are listed by the park as open to any height. ` : ''
+  const anyHeightLede = anyHeight.length ? `${anyHeight.length} ${anyHeight.length === 1 ? 'is' : 'are'} listed by the park as open to any height. ` : ''
 
+  // CoasterReady states every current ride's height rule, so a park can have no unverified rides left.
+  const unverified = park.noHeightAttractions.length
+  const attractionsWord = (count) => (count === 1 ? 'attraction' : 'attractions')
+  const bandName = (a, threshold) => (data.operator === 'coasterguide' && a.accompaniedBelowIn > threshold
+    ? `${a.name} (with a supervising companion below ${a.accompaniedBelowIn}")`
+    : a.name)
   const hasMeasuredCompanion = park.heightAttractions.some((a) => a.companionMinimum)
   const body = html`
     ${C.breadcrumbs(trail)}
     ${C.hero({
       eyebrow: park.name,
       title: `${park.name} height requirements`,
-      lede: `${park.heightAttractions.length} attractions have a verified numerical minimum here. ${anyHeightLede}${park.noHeightAttractions.length} have no verified figure recorded; check those with the park before promising a rider.`,
+      lede: `${park.heightAttractions.length} attractions have a verified numerical minimum here. ${anyHeightLede}${unverified ? `${unverified} ${unverified === 1 ? 'has' : 'have'} no verified figure recorded; check ${unverified === 1 ? 'it' : 'those'} with the park before promising a rider.` : 'Confirm the posted rule at the park before promising a rider.'}`,
       tone: 'compact',
       meta: [
         { label: 'Shortest requirement', value: thresholds.length ? f.height(thresholds[0]) : '—' },
         { label: 'Tallest requirement', value: thresholds.length ? f.height(thresholds[thresholds.length - 1]) : '—' },
-        anyHeight.length ? { label: 'Any height', value: `${anyHeight.length} attractions` } : null,
-        { label: 'Height unverified', value: `${park.noHeightAttractions.length} attractions` },
+        anyHeight.length ? { label: 'Any height', value: `${anyHeight.length} ${attractionsWord(anyHeight.length)}` } : null,
+        { label: 'Height unverified', value: `${unverified} ${attractionsWord(unverified)}` },
       ].filter(Boolean),
       actions: [{ href: urls.heightChecker(), label: 'Open the height checker', primary: true }],
     })}
@@ -706,8 +712,8 @@ export function heightsPage (park, data) {
           return html`
             <div class="doc-section" id="height-${threshold}">
               <h2>At ${threshold} inches (${Math.round(threshold * 2.54)}cm)</h2>
-              <p>A child who measures ${threshold} inches meets <strong>${unlocked.length}</strong> of the ${park.heightAttractions.length} verified numerical minimums at ${park.name}.${anyHeight.length ? ` The ${anyHeight.length} any-height attractions listed below are open at this height too.` : ''} Another ${park.noHeightAttractions.length} attractions have no verified height figure here; check them with the park.</p>
-              <p><strong>Minimum first met at this height:</strong> ${f.list(justUnlocked.map((a) => a.name))}.</p>
+              <p>A child who measures ${threshold} inches meets <strong>${unlocked.length}</strong> of the ${park.heightAttractions.length} verified numerical minimums at ${park.name}.${anyHeight.length ? ` The ${anyHeight.length} any-height ${attractionsWord(anyHeight.length)} listed below ${anyHeight.length === 1 ? 'is' : 'are'} open at this height too${anyHeight.some((a) => a.accompaniedBelowIn > threshold) ? ', some only with a supervising companion' : ''}.` : ''}${unverified ? ` Another ${unverified} ${attractionsWord(unverified)} ${unverified === 1 ? 'has' : 'have'} no verified height figure here; check ${unverified === 1 ? 'it' : 'them'} with the park.` : ''}</p>
+              <p><strong>Minimum first met at this height:</strong> ${f.list(justUnlocked.map((a) => bandName(a, threshold)))}.</p>
               ${blocked.length
                 ? html`<p><strong>Still too short for:</strong> ${f.list(blocked.map((a) => `${a.name} (${heightBandMinimum(a)}")`))}.</p>`
                 : html`<p>At ${threshold} inches your child meets every <strong>verified numerical minimum</strong> listed here. Check any unverified restrictions and other rider rules with the park.</p>`}
@@ -726,7 +732,7 @@ export function heightsPage (park, data) {
         className: 'data-table--stack',
         columns: ['Attraction', 'Land', 'Type', { label: 'Scare factor', align: 'center', sort: 'number' }],
         rows: anyHeight.map((a) => [
-          a.hasPage ? html`<a href="${a.url}">${a.name}</a>` : a.name,
+          html`${a.hasPage ? html`<a href="${a.url}">${a.name}</a>` : a.name}${a.accompaniedBelowIn ? html` <span class="small muted">(companion required below ${a.accompaniedBelowIn}")</span>` : ''}`,
           a.landInfo ? a.landInfo.name : '—',
           f.attractionType(a.type),
           html`<span data-value="${a.scary && a.scary.score ? a.scary.score : 0}">${a.scary && a.scary.score ? `${a.scary.score}/5` : '—'}</span>`,
@@ -734,7 +740,7 @@ export function heightsPage (park, data) {
       }),
     }) : ''}
 
-    ${C.section({
+    ${unverified ? C.section({
       title: `Attractions with no verified height figure`,
       kicker: `${park.noHeightAttractions.length} of them`,
       intro: 'These attractions have no numerical minimum verified in this guide. Some may have no height rule, while others have an unverified restriction. Check the park’s current rules before planning a ride.',
@@ -751,7 +757,7 @@ export function heightsPage (park, data) {
           ]),
         })}
       `,
-    })}
+    }) : ''}
 
     ${C.section({
       tone: 'tint',

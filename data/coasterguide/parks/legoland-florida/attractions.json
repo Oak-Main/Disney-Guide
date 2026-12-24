@@ -10,22 +10,22 @@
       "type": "roller-coaster",
       "status": "open",
       "heightIn": 36,
+      "heightNote": "LEGOLAND Florida lists a 36-inch minimum. Riders under 48 inches need a companion who is at least 13 years old and 48 inches tall. Source: https://www.legoland.com/florida/plan-your-visit/know-before-you-go/attraction-height-restrictions/ (checked December 24, 2026).",
       "accompaniedBelowIn": 48,
-      "companionType": "adult",
-      "heightNote": "36 inches with an adult. At 48 inches riders meet the height threshold to ride unaccompanied. Other rider requirements still apply.",
+      "companionMinimum": { "age": 13, "heightIn": 48 },
       "lightningLane": "multi-pass",
       "queueParticipation": "listed",
       "queueParticipationNote": "Listed for Platinum Fastrack and the separate ride-specific One-Shot, subject to availability.",
       "tier": "major",
       "standalonePage": false,
-      "summary": "Design a spacecraft before boarding this indoor coaster in LEGO Galaxy. Riders must be at least 36 inches with an adult or 48 inches to ride unaccompanied.",
+      "summary": "Design a spacecraft before boarding this indoor coaster in LEGO Galaxy. Riders need 48 inches to ride alone, or 36 inches with a companion who is at least 13 and 48 inches tall.",
       "description": [
         "The [official Galacticoaster page](https://www.legoland.com/florida/things-to-do/theme-park/rides-attractions/galacticoaster/) describes the spacecraft design station and space-themed ride.",
         "The pre-show introduces the mission before riders board."
       ],
       "tips": [
         "Measure before the visit.",
-        "An adult must ride with someone who meets the 36-inch minimum but is under 48 inches.",
+        "Riders from 36 to under 48 inches need a companion who is at least 13 years old and 48 inches tall.",
         "Check the [official ride page](https://www.legoland.com/florida/things-to-do/theme-park/rides-attractions/galacticoaster/) and follow staff directions."
       ],
       "lastVerified": "2026-11"
@@ -38,8 +38,9 @@
       "opened": 2011,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
-      "heightNote": "Check the park’s current height and supervision rules for The Dragon.",
+      "heightIn": 40,
+      "heightNote": "LEGOLAND Florida lists a 40-inch minimum. Riders under 48 inches need a supervising companion aged 14 or older. Source: https://www.legoland.com/florida/plan-your-visit/know-before-you-go/attraction-height-restrictions/ (checked December 24, 2026).",
+      "accompaniedBelowIn": 48,
       "durationMinutes": 3,
       "lightningLane": "none",
       "singleRider": false,
@@ -99,7 +100,7 @@
         },
         {
           "q": "What is the height requirement?",
-          "a": "Check the park’s own ride page for The Dragon’s height and supervision rules."
+          "a": "40 inches, according to LEGOLAND Florida. Riders under 48 inches need a supervising companion aged 14 or older."
         },
         {
           "q": "How long is the Dragon's ride?",
@@ -108,7 +109,7 @@
       ],
       "relatedSlugs": [
         "coastersaurus",
-        "flying-school"
+        "galacticoaster"
       ],
       "image": null,
       "lastVerified": "2026-07"
@@ -121,8 +122,8 @@
       "opened": 2011,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
-      "heightNote": "Low family minimum — verify on the park's own page.",
+      "heightIn": 42,
+      "heightNote": "LEGOLAND Florida lists a 42-inch minimum. Source: https://www.legoland.com/florida/plan-your-visit/know-before-you-go/attraction-height-restrictions/ (checked December 24, 2026).",
       "durationMinutes": 2,
       "lightningLane": "none",
       "singleRider": false,
@@ -191,7 +192,7 @@
       ],
             "relatedSlugs": [
         "the-dragon",
-        "flying-school"
+        "galacticoaster"
       ],
       "image": null,
       "lastVerified": "2026-07"
@@ -202,14 +203,14 @@
       "land": "the-beginning",
       "type": "roller-coaster",
       "opened": 2011,
-      "status": "open",
-      "closedNote": null,
+      "status": "closed",
+      "closedNote": "Permanently closed August 16, 2023. LEGOLAND Florida announced the closure in July 2023 (https://www.clickorlando.com/theme-parks/2023/07/13/flying-school-roller-coaster-set-to-close-at-legoland-florida-resort/), and Galacticoaster now stands on the site (https://www.fox35orlando.com/news/legoland-florida-ready-launch-indoor-space-themed-galacticoaster). This record is kept as history.",
       "heightIn": null,
-      "heightNote": "Verify the current minimum on the park's own page.",
+      "heightNote": "Flying School is permanently closed. No historical minimum is verified here.",
       "durationMinutes": 2,
       "lightningLane": "none",
       "singleRider": false,
-      "riderSwitch": true,
+      "riderSwitch": false,
       "virtualQueue": false,
       "intensity": 2,
       "scary": {
@@ -219,7 +220,7 @@
         "speed": 2,
         "loudness": 1,
         "startles": 1,
-        "notes": "A suspended family coaster — trains hang below the track and swing gently through the turns. The dangling feet are the thrill; the forces are gentle."
+        "notes": "Historical ride description: a suspended family coaster whose trains hung below the track. Flying School is permanently closed."
       },
       "motionSickness": "low",
       "getsWet": "none",
@@ -236,48 +237,47 @@
         "assistiveListening": false,
         "signLanguage": false,
         "serviceAnimals": false,
-        "notes": "Transfer into suspended family-coaster trains."
+        "notes": "Historical ride configuration: transfer into suspended trains. These details are not current access instructions."
       },
       "tier": "minor",
       "standalonePage": true,
-      "summary": "The suspended family coaster — hanging trains that swing through the course, Florida's kid version of the big invert style.",
+      "summary": "Historical attraction: the former suspended family coaster, permanently closed on August 16, 2023.",
       "description": [
-        "Flying School is a suspended family coaster: trains hang beneath the track and swing outward through the banked turns, giving kids the dangling-feet thrill of the big inverted coasters at thoroughly family forces.",
-        "It is the park's third coaster credit and the one that feels the most 'grown-up' per unit of actual intensity — the format does the work."
+        "Flying School is permanently closed. Its last day at LEGOLAND Florida was August 16, 2023, and Galacticoaster was built on the site.",
+        "It was a suspended family coaster: trains hung beneath the track and swung outward through the turns. The ride ran as Swamp Thing at Cypress Gardens before LEGOLAND Florida opened in 2011."
       ],
       "experience": [
-        "The trains hang beneath the track with feet dangling, and the format does the work: every banked turn swings the car outward, so the ride feels a size bigger than its forces actually are. The dangling feet are the thrill; the physics stays thoroughly family.",
-        "The swing amplitude builds through the second half — early turns sway, late turns dance. Hold the harness lightly and let the car move; riders who brace against the swing fight the one sensation the ride exists to deliver.",
-        "It slots third on the park’s coaster ladder — Dragon, Coastersaurus, then this — and pairs naturally with Coastersaurus in the morning loop. For a kid building toward inverted coasters at bigger parks, this is the honest preview."
+        "Flying School no longer operates, so there is no current boarding process or queue to plan for.",
+        "Its trains hung below the track, so riders felt each banked turn as an outward swing. Galacticoaster is the current indoor coaster on the same site."
       ],
       "tips": [
-        "The swing is the point; let the car do the moving.",
-        "A natural pairing with Coastersaurus in the morning loop.",
-        "The swing amplitude builds through the second half — hold the harness lightly and let the car dance."
+        "Treat this record as history. Do not add Flying School to a current itinerary.",
+        "For current coasters, compare Galacticoaster, The Dragon and Coastersaurus.",
+        "The sources for the closure are in the status note on this record."
       ],
-      "bestTime": "Anytime.",
-      "typicalWait": "10–20 minutes.",
-      "faqs": [],
-"faqs": [
+      "bestTime": "Not applicable — permanently closed.",
+      "typicalWait": "Not applicable — permanently closed.",
+      "faqs": [
         {
-          "q": "Is Flying School scary?",
-          "a": "Mildly thrilling, not scary: trains hang below the track and swing gently through the turns with feet dangling. The forces are gentle — the dangling-feet format supplies all of the thrill."
+          "q": "Is Flying School still open at LEGOLAND Florida?",
+          "a": "No. It closed permanently on August 16, 2023."
         },
         {
-          "q": "Does Flying School go upside down?",
-          "a": "No. It is a suspended family coaster — the cars swing outward on banked turns but never invert. Riders get the dangling-feet feeling of the big inverted coasters at family forces."
+          "q": "What replaced Flying School?",
+          "a": "Galacticoaster, an indoor space-themed coaster that opened on February 27, 2026, stands on the former Flying School site."
         },
         {
-          "q": "What order should a kid ride the coasters at Legoland Florida?",
-          "a": "The ladder: the Dragon first at rope drop, Coastersaurus second for the woodie credit, Flying School third for the dangling-feet format. Each step adds a sensation without adding real intensity, which is the point of the ladder."
+          "q": "What was Flying School’s height requirement?",
+          "a": "This guide has no verified historical figure. The ride is permanently closed, so no height makes it a current option."
         }
       ],
-            "relatedSlugs": [
+      "relatedSlugs": [
+        "galacticoaster",
         "the-dragon",
         "coastersaurus"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "driving-school",
@@ -288,7 +288,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": null,
-      "heightNote": "Age-banded — check the park's own page for the current bands.",
+      "heightNote": "Age rule, not a height rule: riders must be 6 to 13 years old. The park publishes no height minimum for this attraction. Source: https://www.legoland.com/florida/plan-your-visit/know-before-you-go/attraction-height-restrictions/ (checked December 24, 2026).",
       "durationMinutes": 8,
       "lightningLane": "none",
       "singleRider": false,
@@ -364,14 +364,16 @@
     },
     {
       "slug": "boating-school",
-      "name": "Boating School",
+      "name": "Coast Guard Academy",
+      "aliases": ["Boating School"],
       "land": "legoland-city",
       "type": "boat-ride",
       "opened": 2011,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
-      "heightNote": null,
+      "heightIn": 34,
+      "heightNote": "LEGOLAND Florida lists a 34-inch minimum. Riders under 48 inches need a companion aged 14 or older in the same boat. Source: https://www.legoland.com/florida/plan-your-visit/know-before-you-go/attraction-height-restrictions/ (checked December 24, 2026).",
+      "accompaniedBelowIn": 48,
       "durationMinutes": 6,
       "lightningLane": "none",
       "singleRider": false,
@@ -406,19 +408,19 @@
       },
       "tier": "minor",
       "standalonePage": true,
-      "summary": "The self-driven boat course — kids captain their own vessel around the city harbor with a working horn.",
+      "summary": "The self-driven boat course — kids captain a boat around the city harbor with a working horn. It was called Boating School until 2022.",
       "description": [
-        "Boating School lets children drive their own battery boats around a guided channel through the LEGO City harbor. The steering is real within the guide, the horn is functional, and the captain's face at the wheel is the product.",
+        "Coast Guard Academy, called Boating School until 2022, lets children drive battery boats around a guided channel through the LEGO City harbor. LEGOLAND lists a 34-inch minimum, and riders under 48 inches need a companion aged 14 or older in the same boat. The steering is real within the guide, the horn is functional, and the captain's face at the wheel is the product.",
         "It is the calmest of the participatory trio and the one with the most re-ride requests per capita."
       ],
       "experience": [
-        "Each child captains their own battery boat around a guided channel through the LEGO City harbor — real steering inside the guide, a working horn, and the captain’s face at the wheel as the product. Parents ride along or watch from the dockside.",
+        "Each child captains a battery boat around a guided channel through the LEGO City harbor — real steering inside the guide, a working horn, and the captain’s face at the wheel as the product. Riders under 48 inches need a companion aged 14 or older aboard; taller captains can go alone while parents watch from the dockside.",
         "The channel is forgiving until the final turn, which is the tightest arc on the course. Young captains should slow before it, not during it — the one piece of genuine boat-handling the ride teaches.",
-        "It is the calmest of the participatory trio and the re-ride champion: the horn alone buys repeat requests. Pairs naturally with the Fire Academy for a participatory afternoon."
+        "It is the calmest of the participatory trio and the re-ride champion: the horn alone buys repeat requests. Pairs naturally with Rescue Academy for a participatory afternoon."
       ],
       "tips": [
         "The horn is the joy — let the small captain use it generously.",
-        "Pairs with the fire academy for the participatory afternoon.",
+        "Pairs with Rescue Academy for the participatory afternoon.",
         "The channel's final turn is the tightest — young captains should slow before it, not during it."
       ],
       "bestTime": "Anytime.",
@@ -426,16 +428,16 @@
       "faqs": [],
 "faqs": [
         {
-          "q": "Do kids really drive the boats at Boating School?",
-          "a": "Yes — each child pilots their own battery boat on a guided channel, with real steering inside the guide rails and a functional horn. The guidance keeps the course safe; the steering, and the pride, are genuinely the child’s."
+          "q": "Do kids really drive the boats at Coast Guard Academy?",
+          "a": "Yes — each child pilots a battery boat on a guided channel, with real steering inside the guide rails and a functional horn. The guidance keeps the course safe; the steering, and the pride, are genuinely the child’s."
         },
         {
-          "q": "Do you get wet on Boating School?",
+          "q": "Do you get wet on Coast Guard Academy?",
           "a": "No — the boats are calm, splash-free and gentle on the guide channel. It is the calmest of the park’s participatory attractions, pure steering-and-horn joy."
         },
         {
-          "q": "What age is Boating School best for?",
-          "a": "The youngest end of the participatory attractions: captains who can reach and work a simple wheel. The final turn is the course’s one challenge — tell young captains to slow before it, not during."
+          "q": "How tall do you need to be for Coast Guard Academy?",
+          "a": "34 inches, according to LEGOLAND Florida. Riders under 48 inches need a companion aged 14 or older in the same boat. It suits captains who can reach and work a simple wheel."
         }
       ],
             "relatedSlugs": [
@@ -453,8 +455,8 @@
       "opened": 2011,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
-      "heightNote": null,
+      "heightIn": 0,
+      "heightNote": "LEGOLAND Florida lists no height restriction. Source: https://www.legoland.com/florida/plan-your-visit/know-before-you-go/attraction-height-restrictions/ (checked December 24, 2026).",
       "durationMinutes": 60,
       "lightningLane": "none",
       "singleRider": false,

@@ -17,8 +17,8 @@ test('height checker never treats an unverified minimum as rider eligibility', a
   assert.equal(sanDiego.rides.find((ride) => ride.n === 'Journey to Atlantis').h, 42)
   assert.equal(sanDiego.rides.find((ride) => ride.n === 'Arctic Rescue').h, 48)
   assert.equal(sanDiego.rides.some((ride) => ride.n === 'Tidal Twister'), false, 'a removed ride never reaches the checker')
-  const knotts = payload.parks.find((park) => park.name.startsWith("Knott"))
-  assert.equal(knotts.rides.find((ride) => ride.n === 'Pony Express').h, null)
+  const legolandFlorida = payload.parks.find((park) => /^Legoland Florida/i.test(park.name))
+  assert.equal(legolandFlorida.rides.find((ride) => ride.n === 'Driving School').h, null)
 
   const listeners = {}
   const attrs = {}
@@ -63,7 +63,7 @@ test('height checker never treats an unverified minimum as rider eligibility', a
   assert.match(html, /data-blocked data-need="42">Journey to Atlantis/)
   assert.match(html, /data-blocked data-need="48">Manta/)
   assert.match(html, /data-blocked data-need="48">Arctic Rescue/)
-  assert.match(section(knotts), /data-unverified>Pony Express · height unverified/)
+  assert.match(section(legolandFlorida), /data-unverified>Driving School · height unverified/)
   assert.equal(counts['[data-height-unknown]'].textContent > 0, true)
 
   move(42)
@@ -79,7 +79,7 @@ test('height checker never treats an unverified minimum as rider eligibility', a
   for (const name of ['Journey to Atlantis', 'Manta', 'Arctic Rescue']) assert.match(html, new RegExp(`<li>${name}</li>`))
   assert.match(html, /Height is one rule\. Check other rider rules with the park\./)
   assert.doesNotMatch(html, /data-blocked[^>]*>(?:Manta|Arctic Rescue)/)
-  assert.match(section(knotts), /data-unverified>Pony Express · height unverified/, 'a missing height never counts as met')
+  assert.match(section(legolandFlorida), /data-unverified>Driving School · height unverified/, 'a missing height never counts as met')
 })
 
 test('the CoasterReady browser checker screens Captain Cranky companion inputs', async () => {

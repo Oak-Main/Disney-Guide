@@ -157,6 +157,13 @@ export function heightBadge (inches) {
   return html`<span class="hbadge hbadge--${tone}"><strong>${inches}"</strong><span>${Math.round(inches * 2.54)}cm</span></span>`
 }
 
+/** Show a height note's "Source: <address> (checked <date>)." ending as a link instead of a bare address. */
+export function heightNoteText (note) {
+  const match = /^([\s\S]*?)\s*Source: (https:\/\/[^\s)]+) \(checked ([A-Z][a-z]+ \d{1,2}, \d{4})\)\.$/.exec(note || '')
+  if (!match) return note
+  return html`${match[1]} <a href="${match[2]}" rel="noopener">Official source</a>, checked ${match[3]}.`
+}
+
 /** Keep numerical height screening and independent rider rules visible to people and tools. */
 export function heightRequirementCell (attraction, { centimetres = false, disclosure = false } = {}) {
   const rules = eligibilityPayload(attraction)
@@ -165,6 +172,7 @@ export function heightRequirementCell (attraction, { centimetres = false, disclo
     rules.accompaniedBelow != null ? `Accompaniment required below ${rules.accompaniedBelow}"` : null,
     ...rules.restrictions,
   ].filter(Boolean)
+  const detailText = details.map((detail, i) => html`${i ? '; ' : ''}${heightNoteText(detail)}`)
   const label = rules.h == null
     ? 'Unverified'
     : rules.h === 0 ? 'No minimum' : `${rules.h}"${centimetres ? ` · ${Math.round(rules.h * 2.54)}cm` : ''}`
@@ -178,9 +186,9 @@ export function heightRequirementCell (attraction, { centimetres = false, disclo
     'data-rider-restrictions': rules.restrictions.length ? JSON.stringify(rules.restrictions) : null,
   }
   if (disclosure && details.length) {
-    return html`<details class="hrg-height-rule"${attrs(fieldAttrs)}><summary>${label}</summary><div class="small muted">${details.join('; ')}</div></details>`
+    return html`<details class="hrg-height-rule"${attrs(fieldAttrs)}><summary>${label}</summary><div class="small muted">${detailText}</div></details>`
   }
-  return html`<span${attrs(fieldAttrs)}>${label}${details.length ? html`<span class="small muted"> · ${details.join('; ')}</span>` : ''}</span>`
+  return html`<span${attrs(fieldAttrs)}>${label}${details.length ? html`<span class="small muted"> · ${detailText}</span>` : ''}</span>`
 }
 
 export function lastVerified (date, label = 'Last verified') {
