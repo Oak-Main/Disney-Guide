@@ -15,11 +15,14 @@ import { raw } from '../src/lib/html.mjs'
 
 const site = JSON.parse(await readFile(new URL('../data/universal/site.json', import.meta.url), 'utf8'))
 
+// Hollywood has no partner account, so its money copy departs from the shared default.
+const HOLLYWOOD_COPY = ['trust[2].body', 'funding.body[0]', 'funding.body[1]']
+
 test('every approved homepage slot is editable and defaults to the pre-facelift text', () => {
   assert.deepEqual(Object.keys(site.home).sort(), Object.keys(HOME_COPY_SLOTS).sort())
   for (const [key, [text, max]] of Object.entries(HOME_COPY_SLOTS)) {
-    assert.equal(site.home[key], text, key)
-    assert.ok(text.length <= max, `${key} fits its limit`)
+    if (!HOLLYWOOD_COPY.includes(key)) assert.equal(site.home[key], text, key)
+    assert.ok(text.length <= max && site.home[key].length <= max, `${key} fits its limit`)
   }
   assert.equal(homeCopy({}, { parkCount: 4 })('hero.kicker'), '4 US parks · independent & unofficial')
   assert.equal(homeCopy({ home: { 'hero.title': 'Owner title' } }, {})('hero.title'), 'Owner title')

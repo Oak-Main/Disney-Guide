@@ -20,6 +20,7 @@ import * as C from '../templates/components.mjs'
 import { urls } from '../lib/data.mjs'
 import { ga4Ids } from '../lib/ga4.mjs'
 import { rideReadyPrivacy, RIDE_READY_PRIVACY_DATE } from './ride-ready-privacy.mjs'
+import { hollywoodPrivacy } from './hollywood-privacy.mjs'
 import { isHollywoodEdition } from '../lib/palette.mjs'
 import * as AEO from '../lib/aeo.mjs'
 
@@ -519,7 +520,7 @@ export function legalPages (data, seasonal = null) {
   // GA4 is disclosed whenever the layout loads it (src/lib/ga4.mjs), so the copy cannot drift
   // from the tag.
   const usesGa4 = ga4Ids(site).length > 0
-  pages.push(docPage(data, isRideReady ? rideReadyPrivacy(site) : {
+  pages.push(docPage(data, isRideReady ? rideReadyPrivacy(site) : isHollywoodEdition(site) ? hollywoodPrivacy(site) : {
     url: urls.privacy(),
     title: 'Privacy policy',
     h1: 'Privacy policy',

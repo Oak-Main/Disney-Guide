@@ -54,7 +54,8 @@ test('independent park editions do not inherit the Ride Ready notice', async () 
   for (const slug of ['universal', 'coasterguide']) {
     const data = await loadData(slug)
     const policy = legalPages(data).find(p => p.url === urls.privacy()).html
-    assert.doesNotMatch(policy, /mailto:hello@ridereadyguide\.com|cf_zaraz_client/)
+    assert.doesNotMatch(policy, /mailto:hello@ridereadyguide\.com/)
+    if (slug === 'coasterguide') assert.doesNotMatch(policy, /cf_zaraz_client/)
     assert.doesNotMatch(myRidersPage(data).html, /form-action 'none'/)
     assert.doesNotMatch(statusIndex(data).html, /href="\/privacy\/#ride-reports"/)
   }
