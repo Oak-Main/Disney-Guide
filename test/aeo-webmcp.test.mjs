@@ -90,7 +90,7 @@ test('Height Checker SubmitEvent.agentInvoked returns deterministic JSON matchin
       style: {}, attrs: {},
       setAttribute (name, value) { this.attrs[name] = value ?? '' },
       append () {},
-      set textContent (value) { this.text = value; if (tag === 'li' && /^Emperor(?:$| )/.test(value)) renderedChips.push(this) },
+      set textContent (value) { this.text = value; if (tag === 'li' && /^Emperor(?:$| (?!:))/.test(value)) renderedChips.push(this) },
     })
     const document = {
       readyState: 'complete',
@@ -122,7 +122,8 @@ test('Height Checker SubmitEvent.agentInvoked returns deterministic JSON matchin
     assert.equal(String(json.summary.outsideHeightLimits), cantEl.textContent)
     assert.equal(String(json.summary.needsRuleChecking), unknownEl.textContent)
     if (operator === 'coasterguide') {
-      assert.ok(json.summary.needsRuleChecking >= 32, 'CoasterReady must preserve all 32 unverified ride heights')
+      const unverified = payload.parks.flatMap(p => p.rides).filter(r => r.h == null).length
+      assert.ok(unverified > 0 && json.summary.needsRuleChecking >= unverified, 'every unverified ride height stays under needs checking')
       for(const [height,blocked] of [[51.99,true],[52,false],[78,false],[78.01,true]]){
         renderedChips.length = 0
         slider.value = String(height)
@@ -132,10 +133,12 @@ test('Height Checker SubmitEvent.agentInvoked returns deterministic JSON matchin
         assert.equal(boundary.riderHeightInches,height)
         assert.equal(String(boundary.summary.outsideHeightLimits),cantEl.textContent)
         assert.equal(String(boundary.summary.needsRuleChecking),unknownEl.textContent)
-        const chip=renderedChips.find(chip=>Object.hasOwn(chip.attrs,blocked?'data-blocked':'data-unverified'))
+        const chip=renderedChips.find(chip=>Object.hasOwn(chip.attrs,'data-blocked')===blocked)
         assert.ok(chip,'visible Emperor classification at '+height)
         assert.equal(sd.blockedRides.some(r=>r.name==='Emperor'),blocked)
-        assert.equal(sd.needsCheckingRides.some(r=>r.name==='Emperor'),!blocked)
+        assert.equal(sd.eligibleRides.includes('Emperor'),!blocked)
+        assert.equal(sd.checkOtherRiderRules.includes('Emperor'),!blocked,'meeting the height rule still points to the other rider rules')
+        assert.equal(sd.needsCheckingRides.some(r=>r.name==='Emperor'),false)
         if(height>78)assert.match(chip.text,/exceeds 78 in maximum/)
       }
     }

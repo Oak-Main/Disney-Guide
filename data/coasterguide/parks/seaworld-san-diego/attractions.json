@@ -168,7 +168,7 @@
       ],
       "relatedSlugs": [
         "emperor",
-        "tidal-twister"
+        "manta"
       ],
       "image": null,
       "lastVerified": "2026-07",
@@ -249,6 +249,7 @@
       "closedNote": null,
       "heightIn": 42,
       "heightNote": "SeaWorld San Diego lists a 42-inch minimum; guests 42–47 inches need a supervising companion. Verify at the ride entrance.",
+      "accompaniedBelowIn": 48,
       "durationMinutes": 6,
       "lightningLane": "multi-pass",
       "singleRider": false,
@@ -309,12 +310,12 @@
       "land": "ocean-explorer",
       "type": "spinner",
       "opened": 2019,
-      "status": "open",
-      "closedNote": null,
+      "status": "closed",
+      "closedNote": "Permanently removed. SeaWorld San Diego no longer lists Tidal Twister among its rides (https://seaworld.com/san-diego/rides, checked December 24, 2026), and Theme Park Insider reported in September 2023 that the park had taken it off its website and app: https://themeparkinsider.com/flume/202309/9798. This record is kept as history.",
       "heightIn": null,
-      "heightNote": "Verify the current minimum on the park's own page.",
+      "heightNote": "Tidal Twister is no longer at the park. No historical minimum is verified here.",
       "durationMinutes": 2,
-      "lightningLane": "multi-pass",
+      "lightningLane": "none",
       "singleRider": false,
       "riderSwitch": true,
       "virtualQueue": false,
@@ -326,7 +327,7 @@
         "speed": 3,
         "loudness": 2,
         "startles": 1,
-        "notes": "A dueling counter-rotating ride — two arms spinning opposite directions with near-miss moments. Disorienting rather than forceful; the near-misses read more intense from the ground than they feel."
+        "notes": "Historical ride description: a dueling ride whose two trains passed each other in opposite directions. Tidal Twister is no longer at the park."
       },
       "motionSickness": "high",
       "getsWet": "none",
@@ -343,29 +344,29 @@
         "assistiveListening": false,
         "signLanguage": false,
         "serviceAnimals": false,
-        "notes": "Transfer into spinner gondolas."
+        "notes": "Historical ride configuration: transfer into ride seats. These details are not current access instructions."
       },
       "tier": "minor",
       "standalonePage": false,
-      "summary": "The dueling counter-spinner — two arms rotating opposite each other in a figure-eight chase, the cluster's disorienting middle ride.",
+      "summary": "Historical attraction: the former dueling coaster, no longer on SeaWorld San Diego's ride list.",
       "description": [
-        "Tidal Twister is a Sky Warp-style ride: two trains of seats rotate in opposite directions around a figure-eight track, passing each other in choreographed near-misses. The format is rare, the sensation is unique, and the queue moves fast.",
-        "It sits between Manta and Electric Eel in the cluster's intensity ladder — more than a flat ride, less than a coaster. Motion-sensitive riders should note: counter-rotation is a specific kind of challenging."
+        "Tidal Twister is no longer at SeaWorld San Diego. The park's ride list does not include it, and it was reported off the park's website and app in September 2023.",
+        "It opened in 2019. Two trains ran in opposite directions around a figure-eight track and passed each other in near-misses."
       ],
       "tips": [
-        "Ride before Electric Eel, not after — the counter-rotation compounds.",
-        "The near-miss moments are timed; mid-cycle is the peak.",
-        "Sit on the outside seats for the wider arc — the rotation amplitude is meaningfully bigger at the edges."
+        "Treat this record as history. Do not add Tidal Twister to a current itinerary.",
+        "For current thrill rides, compare Emperor, Electric Eel, Manta and Arctic Rescue.",
+        "The sources for the closure are in the status note on this record."
       ],
-      "bestTime": "The first two hours.",
-      "typicalWait": "10–25 minutes.",
+      "bestTime": "Not applicable — permanently closed.",
+      "typicalWait": "Not applicable — permanently closed.",
       "faqs": [],
       "relatedSlugs": [
         "electric-eel",
         "manta"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "arctic-rescue",
@@ -376,7 +377,8 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 48,
-      "heightNote": "SeaWorld San Diego lists a 48-inch minimum; verify current restrictions at the ride entrance.",
+      "heightNote": "SeaWorld San Diego lists a 48-inch minimum; verify current restrictions at the ride entrance. The park also lists a 77-inch maximum (https://seaworld.com/san-diego/rides, checked December 24, 2026).",
+      "heightMaxIn": 77,
       "durationMinutes": 1.5,
       "lightningLane": "multi-pass",
       "singleRider": false,

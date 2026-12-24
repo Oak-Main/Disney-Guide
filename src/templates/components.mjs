@@ -166,13 +166,14 @@ export function heightRequirementCell (attraction, { centimetres = false, disclo
   ].filter(Boolean)
   const label = rules.h == null
     ? 'Unverified'
-    : `${rules.h}"${centimetres ? ` · ${Math.round(rules.h * 2.54)}cm` : ''}`
+    : rules.h === 0 ? 'No minimum' : `${rules.h}"${centimetres ? ` · ${Math.round(rules.h * 2.54)}cm` : ''}`
   const fieldAttrs = {
     'data-value': rules.h ?? 'unverified',
     'data-status': rules.s,
     'data-height-max': rules.max,
     'data-accompanied-below': rules.accompaniedBelow,
     'data-restrictions-known': String(rules.restrictionsKnown),
+    'data-height-rule-check': rules.heightRuleCheck ? 'true' : null,
     'data-rider-restrictions': rules.restrictions.length ? JSON.stringify(rules.restrictions) : null,
   }
   if (disclosure && details.length) {
@@ -625,12 +626,15 @@ export function tableOfContents (sections, { title = 'On this page' } = {}) {
 export function affiliateBox (site, { kind = 'tickets', heading, body }) {
   const partner = site.affiliates[kind]
   if (!partner) return raw('')
+  // A partner marked `commission: false` is a plain link, so page copy written for a paid
+  // relationship ("where we buy", "the one we use") gives way to the partner's own wording.
+  const unpaid = partner.commission === false
   return html`
     <aside class="affiliate" data-pagefind-ignore>
       <p class="affiliate__disclosure">${site.legal.affiliateDisclosure}</p>
       <div class="affiliate__body">
-        <h3>${heading || 'Where we buy tickets'}</h3>
-        <p>${inline(body || partner.note)}</p>
+        <h3>${unpaid ? partner.heading : heading || 'Where we buy tickets'}</h3>
+        <p>${inline(unpaid ? partner.note : body || partner.note)}</p>
         <a class="btn btn--primary" href="${partner.href}" rel="${partner.rel}">${partner.label}</a>
       </div>
     </aside>

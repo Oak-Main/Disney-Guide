@@ -139,19 +139,19 @@ test('missing, null or malformed rider restrictions never become verified empty 
     const canonical = { heightIn: 48, heightNote: null, riderRestrictions: rules }
     const compact = eligibilityPayload(canonical)
     assert.equal(compact.restrictionsKnown, false)
-    assert.equal(heightStatus(54, canonical), 'review')
-    assert.equal(heightStatus(54, compact), 'review')
-    assert.equal(riders.math.statusFor(54, compact), 'review')
-    assert.equal(career._internals.statusFor(54, compact), 'review')
-    assert.equal(heightStatus(54, compact, { restrictionsConfirmed: true }), 'review', 'unknown rules cannot be confirmed away')
+    assert.equal(heightStatus(54, canonical), 'meets')
+    assert.equal(heightStatus(54, compact), 'meets')
+    assert.equal(riders.math.statusFor(54, compact), 'meets')
+    assert.equal(career._internals.statusFor(54, compact), 'meets')
+    assert.equal(heightStatus(54, compact, { restrictionsConfirmed: true }), 'meets', 'unknown rules cannot be confirmed away')
   }
   const knownEmpty = eligibilityPayload({ heightIn: 48, riderRestrictions: [] })
   assert.equal(knownEmpty.restrictionsKnown, true)
   assert.equal(heightStatus(48, knownEmpty), 'now')
   const legacy = { h: 48 }
-  assert.equal(heightStatus(48, legacy), 'review')
-  assert.equal(riders.math.statusFor(48, legacy), 'review')
-  assert.equal(career._internals.statusFor(48, legacy), 'review')
+  assert.equal(heightStatus(48, legacy), 'meets')
+  assert.equal(riders.math.statusFor(48, legacy), 'meets')
+  assert.equal(career._internals.statusFor(48, legacy), 'meets')
 })
 
 test('verified maxima, companion requirements, and other rider conditions are independent of the minimum', () => {
@@ -162,7 +162,7 @@ test('verified maxima, companion requirements, and other rider conditions are in
     [{ h: 42, accompaniedBelow: 48 }, 42, { accompanied: true }, 'now'],
     [{ h: 42, accompaniedBelow: 48 }, 48, {}, 'now'],
     [{ h: 42, accompaniedBelow: 48 }, 41, { accompanied: true }, 'near'],
-    [{ h: 42, restrictions: ['Restraint must close correctly'] }, 54, {}, 'review'],
+    [{ h: 42, restrictions: ['Restraint must close correctly'] }, 54, {}, 'meets'],
     [{ h: 42, restrictions: ['Restraint must close correctly'] }, 54, { restrictionsConfirmed: true }, 'now'],
     [{ h: 42, s: 'closed' }, 54, { accompanied: true, restrictionsConfirmed: true }, 'closed'],
   ]
@@ -230,7 +230,7 @@ test('saved-rider badges read all independent height conditions and preserve mis
   assert.match(rows[1].cell.html, /Height conditions met/)
   assert.match(rows[2].cell.html, /Exceeds maximum height/)
   assert.match(rows[3].cell.html, /Supervising companion required/)
-  assert.match(rows[4].cell.html, /Check rider restrictions/)
+  assert.match(rows[4].cell.html, /Meets the height rule/)
   assert.match(rows[5].cell.html, /Not currently operating/)
 })
 
@@ -255,15 +255,15 @@ test('corrected Magic Mountain minima and retired exclusions reach every current
   const gold = checker.find((ride) => ride.n === 'Gold Rusher')
   const west = checker.find((ride) => ride.n === 'West Coast Racers')
   assert.equal(heightStatus(47, gold), 'near')
-  assert.equal(heightStatus(48, gold), 'review', 'meeting the minimum still requires the official nonheight rule check')
+  assert.equal(heightStatus(48, gold), 'meets', 'meeting the minimum still requires the official nonheight rule check')
   assert.equal(heightStatus(48, gold, { restrictionsConfirmed: true }), 'now')
   assert.equal(heightStatus(48, west), 'later')
-  assert.equal(heightStatus(54, west), 'review')
+  assert.equal(heightStatus(54, west), 'meets')
   assert.equal(heightStatus(54, west, { restrictionsConfirmed: true }), 'now')
   for (const name of ['Gold Rusher', 'West Coast Racers', 'Ninja', 'Full Throttle']) {
     const ride = checker.find((entry) => entry.n === name)
     assert.ok(ride.restrictions.length, `${name} preserves separately sourced rider restrictions`)
-    assert.equal(heightStatus(ride.h, ride), 'review')
+    assert.equal(heightStatus(ride.h, ride), 'meets')
     assert.equal(heightStatus(ride.h, ride, { restrictionsConfirmed: true }), 'now')
   }
   assert.ok(west.restrictions.some((rule) => /Diabetes/i.test(rule)), 'the guide’s separate warning reaches the tool payload')
@@ -313,15 +313,15 @@ test('Height Checker excludes retirement, respects maximum boundaries and never 
   }
   const source = await readFile(new URL('../assets/js/height-checker.js', import.meta.url), 'utf8')
   new Function('window', 'document', 'localStorage', source)({ matchMedia: () => ({ matches: true }) }, document, { getItem () { return null }, setItem () {} })
-  assert.equal(counts['[data-height-can]'].textContent, '2', 'minimum zero and exact maximum boundary qualify for the height screening')
-  assert.equal(counts['[data-height-unknown]'].textContent, '5')
+  assert.equal(counts['[data-height-can]'].textContent, '4', 'minimum zero, the exact maximum, a ride with other rules and an accompanied ride all meet their height rule')
+  assert.equal(counts['[data-height-unknown]'].textContent, '3')
   assert.doesNotMatch(result.innerHTML, /Retired|Any height|verified rideable/)
   assert.match(result.innerHTML, /Unknown · height unverified/)
-  assert.match(result.innerHTML, /Companion · supervising companion required below 54 in/)
-  assert.match(result.innerHTML, /Restraint · check rider restrictions: Restraint must close correctly/)
+  assert.match(result.innerHTML, /4 meet the height rule \(1 with a supervising companion\)[\s\S]*<li>Companion · with a supervising companion<\/li>/)
+  assert.match(result.innerHTML, /<li><strong>Restraint:<\/strong> Restraint must close correctly<\/li>/)
   slider.value = '49'
   listeners.input()
-  assert.equal(counts['[data-height-can]'].textContent, '1')
+  assert.equal(counts['[data-height-can]'].textContent, '3')
   assert.equal(counts['[data-height-cant]'].textContent, '1')
   assert.match(result.innerHTML, /Maximum · exceeds 48 in maximum/)
 })
@@ -366,4 +366,27 @@ test('saving from the metric Height Checker preserves canonical inches in My Rid
   assert.equal(passport.store.all()[0].heightIn, 40, 'the saved measurement stays in inches')
   assert.equal(passport.math.statusFor(passport.store.all()[0].heightIn, 48), 'later')
   assert.equal(save.disabled, true)
+})
+
+test('every published guide clears real rides at 40, 48 and 54 inches and never clears unverified or closed ones', async () => {
+  for (const operator of ['disney', 'universal', 'coasterguide']) {
+    const data = await loadData(operator)
+    const rides = payload(heightCheckerPage(data), 'height-data').parks.flatMap((park) => park.rides)
+    let previous = 1
+    for (const inches of [40, 48, 54]) {
+      const met = rides.filter((ride) => ['now', 'meets'].includes(heightStatus(inches, ride, { accompanied: true })))
+      assert.ok(met.length >= previous, `${operator} counts at least as many rides at ${inches} inches as at the height before`)
+      previous = met.length
+      for (const ride of met) {
+        assert.ok(isKnownHeight(ride.h) && ride.h <= inches, `${ride.n} has a recorded minimum at or below ${inches}`)
+        assert.notEqual(ride.s, 'closed')
+      }
+    }
+  }
+  const orlando = (await loadData('universal')).parkBySlug.get('islands-of-adventure')
+  const kong = eligibilityPayload(orlando.attractionBySlug.get('skull-island-reign-of-kong'))
+  assert.equal(heightStatus(40, kong), 'companion', 'Universal requires a companion from 36 to under 48 inches')
+  assert.equal(heightStatus(48, kong), 'meets')
+  const hollywood = (await loadData('universal')).parkBySlug.get('universal-studios-hollywood')
+  assert.equal(heightStatus(44, eligibilityPayload(hollywood.attractionBySlug.get('jurassic-world-the-ride'))), 'review', 'an unchecked companion rule is never counted as met')
 })

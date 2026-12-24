@@ -40,7 +40,7 @@ test('MonteZOOMa retains its historical anchor as a single current attraction', 
   assert.equal(ride.name, 'MonteZOOMa: The Forbidden Fortress')
   const listed = seasonal.closuresByResort.get('southern-california').items
   assert.ok(listed.every(item => !/montezooma/i.test(item.name)))
-  assert.deepEqual([47.99, 48, 79, 79.01, 80].map(h => heightStatus(h, ride)), ['near', 'review', 'review', 'over', 'over'])
+  assert.deepEqual([47.99, 48, 79, 79.01, 80].map(h => heightStatus(h, ride)), ['near', 'meets', 'meets', 'over', 'over'])
 })
 
 test('Knott’s preserves the Iron Reef anchor in the archive and excludes it from current lists', () => {
@@ -98,8 +98,8 @@ test('Captain Cranky screens the rider and companion using separate height and a
   for (const candidate of [ride, entry]) {
     const heights = [33, 34, 41, 42]
     const qualifying = { companion: { age: 14, heightIn: 42 } }
-    assert.deepEqual(heights.map(h => heightStatus(h, candidate)), ['near', 'companion', 'companion', 'review'])
-    assert.deepEqual(heights.map(h => heightStatus(h, candidate, qualifying)), ['near', 'review', 'review', 'review'])
+    assert.deepEqual(heights.map(h => heightStatus(h, candidate)), ['near', 'companion', 'companion', 'meets'])
+    assert.deepEqual(heights.map(h => heightStatus(h, candidate, qualifying)), ['near', 'meets', 'meets', 'meets'])
     assert.equal(heightStatus(41, candidate, { companion: { age: 13, heightIn: 42 } }), 'companion')
     assert.equal(heightStatus(41, candidate, { companion: { age: 14, heightIn: 41 } }), 'companion')
     assert.equal(heightStatus(41, candidate, { accompanied: true }), 'companion')
@@ -113,9 +113,9 @@ test('Galacticoaster keeps adult and unaccompanied height conditions distinct', 
   assert.equal(ride.companionType, 'adult')
   for (const accompanied of [true, false]) assert.equal(heightStatus(35.99, ride, { accompanied }), 'near')
   assert.equal(heightStatus(36, ride), 'companion')
-  assert.equal(heightStatus(36, ride, { accompanied: true }), 'review')
+  assert.equal(heightStatus(36, ride, { accompanied: true }), 'meets')
   assert.equal(heightStatus(47.99, ride), 'companion')
-  assert.equal(heightStatus(48, ride), 'review')
+  assert.equal(heightStatus(48, ride), 'meets')
 })
 
 test('the CoasterReady Career Ladder requires an adult only within Galacticoaster’s accompanied height range', async () => {
@@ -131,9 +131,9 @@ test('the CoasterReady Career Ladder requires an adult only within Galacticoaste
     assert.equal(statusFor(height, coaster), 'companion')
     assert.equal(rideNote(height, coaster), ' · adult required from 36 to under 48 inches')
   }
-  assert.equal(statusFor(48, coaster), 'review')
-  assert.match(rideNote(48, coaster), /check rider restrictions/)
+  assert.equal(statusFor(48, coaster), 'meets')
+  assert.equal(rideNote(48, coaster), '')
   assert.equal(rideNote(40, { ...coaster, companionType: undefined }), ' · supervising companion required below 48 in')
-  assert.match(page.html, /src="\/assets\/js\/career-ladder\.js\?v=33\.1"/)
+  assert.match(page.html, /src="\/assets\/js\/career-ladder\.js\?v=34\.1"/)
   assert.match(page.html, /<template data-career-links>/)
 })

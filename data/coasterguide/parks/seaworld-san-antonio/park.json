@@ -20,11 +20,12 @@
   "bestFor": ["Families combining coasters and animal presentations", "Texas families combining water and rides", "San Antonio visitors", "Show-paced visits"],
   "notIdealFor": ["Pure-thrill visitors in peak summer", "Readers wanting hard land maps", "Guests avoiding marine-animal venues on principle"],
   "stats": {
-    "attractionCount": 6,
+    "attractionCount": 5,
     "ridesWithHeightRequirements": 2,
     "tallestRequirement": 54,
     "typicalFullDayHours": "8–10 hours",
-    "minimumDaysRecommended": 1
+    "minimumDaysRecommended": 1,
+    "scope": "operating"
   },
   "lands": [
     {
@@ -38,7 +39,7 @@
         "Grab the day's show schedule here. At this park more than either sister, the schedule (animal presentations plus the summer water-park hours) writes the day."
       ],
       "vibe": "Hill-country entrance plaza with the park's calmest acre.",
-      "anchorAttraction": "shamu-express",
+      "anchorAttraction": null,
       "highlights": ["Show schedule pickup", "The entry exhibits"],
       "eatHere": [],
       "tips": ["Photograph the schedule board — the day's shape comes from it.", "Water-park locker strategy: rent at the plaza, not at the slides."]

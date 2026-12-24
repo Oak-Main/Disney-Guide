@@ -6,7 +6,7 @@ import { BUILD_MONTH } from '../lib/staleness.mjs'
 import { ga4LoaderId } from '../lib/ga4.mjs'
 
 // CSS/JS URLs are cached as immutable: increment this when publishing changed assets.
-export const ASSET_VERSION = '33'
+export const ASSET_VERSION = '34'
 const v = (path, version = ASSET_VERSION) => `${path}?v=${version}`
 
 export function scriptUrl (site, path) {

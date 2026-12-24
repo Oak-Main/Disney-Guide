@@ -97,9 +97,10 @@ var RiderProfiles = (function () {
     if (knownHeight(ride.max) && heightIn > ride.max) return 'over'
     if (heightIn < requirementIn) return requirementIn - heightIn <= 2 ? 'near' : 'later'
     if (knownHeight(ride.accompaniedBelow) && heightIn < ride.accompaniedBelow && !confirmations.accompanied) return 'companion'
-    if (structured && (ride.restrictionsKnown === false || !Array.isArray(ride.restrictions) || ride.restrictions.some(function (restriction) { return typeof restriction !== 'string' || !restriction.trim() }))) return 'review'
-    if (ride.restrictions && ride.restrictions.length && !confirmations.restrictionsConfirmed) return 'review'
-    if (heightIn >= requirementIn) return 'now'
+    if (!structured) return 'now'
+    var known = ride.restrictionsKnown !== false && Array.isArray(ride.restrictions) && ride.restrictions.every(function (restriction) { return typeof restriction === 'string' && restriction.trim() })
+    if (known && (!ride.restrictions.length || confirmations.restrictionsConfirmed)) return 'now'
+    return ride.heightRuleCheck ? 'review' : 'meets'
   }
 
   function esc (s) {
@@ -222,13 +223,14 @@ var RiderProfiles = (function () {
 
   var BADGES = {
     now: { cls: 'rider-badge--now', text: 'Height conditions met' },
+    meets: { cls: 'rider-badge--now', text: 'Meets the height rule' },
     near: { cls: 'rider-badge--near', text: 'Near miss' },
     later: { cls: 'rider-badge--later', text: 'Not yet' },
     unknown: { cls: 'rider-badge--unknown', text: 'Height unverified' },
     closed: { cls: 'rider-badge--unknown', text: 'Not currently operating' },
     over: { cls: 'rider-badge--unknown', text: 'Exceeds maximum height' },
     companion: { cls: 'rider-badge--unknown', text: 'Supervising companion required' },
-    review: { cls: 'rider-badge--unknown', text: 'Check rider restrictions' },
+    review: { cls: 'rider-badge--unknown', text: 'Check height and companion rules' },
     measurement: { cls: 'rider-badge--unknown', text: 'Measurement needs confirmation' },
   }
 
@@ -251,6 +253,7 @@ var RiderProfiles = (function () {
         accompaniedBelow: rawAccompanied == null || !rawAccompanied.trim() ? null : Number(rawAccompanied),
         restrictionsKnown: cell.getAttribute('data-restrictions-known') === 'true',
         restrictions: restrictions,
+        heightRuleCheck: cell.getAttribute('data-height-rule-check') === 'true',
       })
       if (rider.measurementNeedsConfirmation) status = 'measurement'
       var proj = ''
@@ -260,7 +263,7 @@ var RiderProfiles = (function () {
         if (p.soonest) proj = ' · ~' + (p.soonest === p.latest ? p.soonest : p.soonest + '–' + p.latest)
       }
       var b = BADGES[status]
-      rows[i].classList.remove('rider-row--now', 'rider-row--near', 'rider-row--later', 'rider-row--unknown', 'rider-row--closed', 'rider-row--over', 'rider-row--companion', 'rider-row--review', 'rider-row--measurement')
+      rows[i].classList.remove('rider-row--now', 'rider-row--meets', 'rider-row--near', 'rider-row--later', 'rider-row--unknown', 'rider-row--closed', 'rider-row--over', 'rider-row--companion', 'rider-row--review', 'rider-row--measurement')
       rows[i].classList.add('rider-row--' + status)
       cell.insertAdjacentHTML('beforeend',
         ' <span class="rider-badge ' + b.cls + '">' + esc(rider.name) + ': ' + b.text + proj + '</span>')
@@ -295,7 +298,7 @@ var RiderProfiles = (function () {
     payload.attractions.forEach(function (a) {
       if (!currentRide(a)) return
       var s = rider.measurementNeedsConfirmation ? 'unknown' : statusFor(rider.heightIn, a)
-      byPark[a.p] = byPark[a.p] || { p: a.p, u: a.u, now: 0, near: 0, later: 0, unknown: 0, over: 0, companion: 0, review: 0, misses: [] }
+      byPark[a.p] = byPark[a.p] || { p: a.p, u: a.u, now: 0, meets: 0, near: 0, later: 0, unknown: 0, over: 0, companion: 0, review: 0, misses: [] }
       byPark[a.p][s]++
       if (s === 'near') byPark[a.p].misses.push(a)
     })
@@ -420,7 +423,7 @@ var RiderProfiles = (function () {
   function riderCard (rider, payload) {
     var age = ageAt(rider.birthday)
     var parks = parkSummary(rider, payload)
-    var totalNow = parks.reduce(function (n, p) { return n + p.now }, 0)
+    var totalNow = parks.reduce(function (n, p) { return n + p.now + p.meets }, 0)
     var ladder = ladderFor(rider, payload, 5)
     var band = growthBand(age)
     var header = '<article class="rider-card" data-rider-id="' + esc(rider.id) + '">' +
@@ -437,18 +440,18 @@ var RiderProfiles = (function () {
       '<p class="rider-note">Confirm a current measurement before height screening. Older saved heights may have been rounded or saved in the wrong units. Use Edit, check the measurement in inches, then Save. Your rider details remain on this device.</p></article>'
     return header +
       rulerHTML(rider, payload) +
-      '<p class="rider-card__verdict">Meets <strong>' + totalNow + '</strong> verified height conditions across this site. Attraction staff make the final eligibility determination.' +
+      '<p class="rider-card__verdict">Meets <strong>' + totalNow + '</strong> recorded height rules across this site. Other rider rules still apply. Attraction staff make the final eligibility determination.' +
         (ladder.length ? ' Next minimums:' : '') + '</p>' +
       (ladder.length ? '<ol class="rider-ladder">' + ladder.map(function (s) {
         return '<li><strong>' + esc(s.ride.n) + '</strong> <span class="muted">(' + esc(s.ride.p) + ')</span>' +
           ' — ' + s.gap + ' in to go, estimated minimum reached ~' + s.when + '; other restrictions apply.</li>'
       }).join('') + '</ol>' : '') +
       '<details class="rider-card__parks"><summary>By park</summary><ul>' + parks.map(function (p) {
-        return '<li><a href="' + esc(p.u) + '">' + esc(p.p) + '</a>: ' + p.now + ' height conditions met' +
+        return '<li><a href="' + esc(p.u) + '">' + esc(p.p) + '</a>: ' + (p.now + p.meets) + ' height rules met' +
           (p.near ? ', <strong>' + p.near + ' near miss' + (p.near === 1 ? '' : 'es') + '</strong>' : '') +
           (p.later ? ', ' + p.later + ' below minimum' : '') +
           (p.over ? ', ' + p.over + ' above maximum' : '') +
-          (p.unknown + p.companion + p.review ? ', ' + (p.unknown + p.companion + p.review) + ' need restrictions checked' : '') + '</li>'
+          (p.unknown + p.companion + p.review ? ', ' + (p.unknown + p.companion + p.review) + ' need rules checked' : '') + '</li>'
       }).join('') + '</ul></details>' +
       '</article>'
   }

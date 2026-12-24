@@ -25,8 +25,8 @@
         : ride.companionType === 'adult' && companion.adult
       if (!confirmed) return 'companion'
     }
-    if (ride.restrictionsKnown === false || !Array.isArray(ride.restrictions) || ride.restrictions.some(function (rule) { return typeof rule !== 'string' || !rule.trim() }) || ride.restrictions.length) return 'review'
-    return 'now'
+    if (ride.restrictionsKnown !== false && Array.isArray(ride.restrictions) && !ride.restrictions.length) return 'now'
+    return ride.heightRuleCheck ? 'review' : 'meets'
   }
 
   function companionRequirement (ride) {
@@ -35,6 +35,21 @@
         ride.companionMinimum.age + '+ and at least ' + ride.companionMinimum.heightIn + ' in tall'
     }
     return (ride.companionType === 'adult' ? 'adult required below ' : 'supervising companion required below ') + ride.accompaniedBelow + ' in'
+  }
+
+  /** The rider meets the minimum, and the only open height rule is to bring a supervising companion. */
+  function needsCompanion (status, ride) {
+    return status === 'companion' && !ride.companionMinimum && ride.companionType !== 'adult'
+  }
+
+  function meetsHeightRule (status, ride) {
+    return status === 'now' || status === 'meets' || needsCompanion(status, ride)
+  }
+
+  /** Sourced rider rules other than height, kept with the rides that meet the height rule. */
+  function otherRules (ride) {
+    return ride.restrictionsKnown === false || !Array.isArray(ride.restrictions) ? []
+      : ride.restrictions.filter(function (rule) { return typeof rule === 'string' && rule.trim() })
   }
 
   function gapLabel (gap) {
@@ -114,7 +129,7 @@
         toast.setAttribute('role', 'status')
         host.appendChild(toast)
       }
-      toast.textContent = ride.n + ' now meets the verified height conditions. Staff make the final decision.'
+      toast.textContent = ride.n + ' now meets the recorded height rule. Staff make the final decision.'
       toast.setAttribute('data-open', '')
       clearTimeout(toastTimer)
       toastTimer = setTimeout(function () { toast.removeAttribute('data-open') }, 2500)
@@ -145,19 +160,18 @@
           var status = heightStatus(inches, ride, companion)
           if (status === 'closed') return
           ride._heightStatus = status
-          if (status === 'unknown' || status === 'companion' || status === 'review') {
-            unknown.push(ride)
-            totalUnknown++
-          } else if (status === 'now') {
+          if (meetsHeightRule(status, ride)) {
             can.push(ride)
             totalCan++
             /* Crossing a threshold on this movement is the unlock moment; the tallest such
                ride is the one worth naming. */
-            if (prevInches != null && heightStatus(prevInches, ride, companion) !== 'now') {
+            if (prevInches != null && !meetsHeightRule(heightStatus(prevInches, ride, companion), ride)) {
               if (!unlocked || ride.h > unlocked.h) unlocked = ride
             }
-          }
-          else {
+          } else if (status === 'unknown' || status === 'companion' || status === 'review') {
+            unknown.push(ride)
+            totalUnknown++
+          } else {
             cant.push(ride)
             totalCant++
           }
@@ -166,12 +180,15 @@
            decides whether a family waits a season or books now. */
         var nearMiss = cant.filter(function (r) { return r._heightStatus === 'near' })
           .sort(function (a, b) { return a.h - b.h })
+        var accompanied = can.filter(function (r) { return needsCompanion(r._heightStatus, r) })
         structuredParks.push({
           park: park.name,
           url: park.url,
           heightConditionsMet: can.length,
           outsideHeightLimits: cant.length,
           needsRuleChecking: unknown.length,
+          checkOtherRiderRules: can.filter(function (r) { return r._heightStatus !== 'now' }).map(function (r) { return r.n }),
+          companionRequiredRides: accompanied.map(function (r) { return { name: r.n, belowInches: r.accompaniedBelow } }),
           eligibleRides: can.map(function (r) { return r.n }),
           nearMissRides: nearMiss.map(function (r) { return { name: r.n, requiredInches: r.h, shortfallInches: Number((r.h - inches).toFixed(2)) } }),
           blockedRides: cant.map(function (r) { return { name: r.n, requiredInches: r.h, maxInches: knownHeight(r.max) ? r.max : null } }),
@@ -183,7 +200,8 @@
         var link = parkLinks.get(park.url)
         var parkName = link ? link.cloneNode(false) : element('span')
         parkName.textContent = park.name
-        var count = can.length + ' height conditions met' +
+        var count = can.length + ' meet the height rule' +
+          (accompanied.length ? ' (' + accompanied.length + ' with a supervising companion)' : '') +
           (unknown.length ? ' · ' + unknown.length + ' need checking' : '')
         heading.append(parkName, ' ', element('small', '', count))
         section.append(heading)
@@ -212,7 +230,9 @@
 
         var rides = element('ul', 'ride-chiplist')
         can.forEach(function (r) {
-          var item = element('li', '', r.n)
+          var note = needsCompanion(r._heightStatus, r) ? ' · with a supervising companion'
+            : knownHeight(r.accompaniedBelow) && inches < r.accompaniedBelow ? ' · with your companion' : ''
+          var item = element('li', '', r.n + note)
           if (unlocked && r.n === unlocked.n && r.h === unlocked.h) item.setAttribute('data-unlocked', '')
           rides.append(item)
         })
@@ -224,17 +244,25 @@
           rides.append(item)
         })
         unknown.forEach(function (r) {
-          var reason = r._heightStatus === 'review' && r.companionMinimum
-            ? (inches < r.accompaniedBelow ? 'recorded height and companion rules met.' : 'solo height requirement met.') +
-              ' Check other rider restrictions with the park.'
-            : r._heightStatus === 'companion'
+          var reason = r._heightStatus === 'companion'
             ? companionRequirement(r)
-            : r._heightStatus === 'review' ? 'check rider restrictions: ' + (Array.isArray(r.restrictions) && r.restrictions.length ? r.restrictions.filter(function (rule) { return typeof rule === 'string' && rule.trim() }).join('; ') : 'current rider restrictions need verification') : 'height unverified'
+            : r._heightStatus === 'review' ? 'check height and companion rules: ' + (r.note || 'companion rule not verified') : 'height unverified'
           var item = element('li', '', r.n + ' · ' + reason)
           item.setAttribute('data-unverified', '')
           rides.append(item)
         })
         section.append(rides)
+        if (can.some(function (r) { return r._heightStatus !== 'now' })) {
+          section.append(element('p', 'small muted', 'Height is one rule. Check other rider rules with the park.'))
+          var listed = can.filter(function (r) { return otherRules(r).length })
+          if (listed.length) {
+            var rules = element('ul')
+            listed.forEach(function (r) { rules.append(element('li', '', r.n + ': ' + otherRules(r).join(' '))) })
+            var details = element('details', 'small')
+            details.append(element('summary', '', 'Other rules recorded for ' + listed.length + (listed.length === 1 ? ' ride' : ' rides')), rules)
+            section.append(details)
+          }
+        }
         output.append(section)
       })
 
@@ -262,7 +290,7 @@
 
       announceResult(
         (useMetric ? cm + ' centimetres' : inches + ' inches') + ': ' +
-        totalCan + ' meet verified height conditions, ' + totalCant + ' outside height limits, ' +
+        totalCan + ' meet the recorded height rule, ' + totalCant + ' outside height limits, ' +
         totalUnknown + ' need checking. Attraction staff make the final eligibility determination.'
       )
 
@@ -273,7 +301,7 @@
         var allClear = document.createElement('p')
         allClear.className = 'hchecker__toast'
         allClear.setAttribute('role', 'status')
-        allClear.textContent = 'All listed height conditions are met. Attraction staff make the final eligibility determination.'
+        allClear.textContent = 'All recorded height rules are met. Attraction staff make the final eligibility determination.'
         document.querySelector('.hchecker') && document.querySelector('.hchecker').appendChild(allClear)
         setTimeout(function () { allClear.removeAttribute('data-open') }, 3000)
         setTimeout(function () { allClear.setAttribute('data-open', '') }, 50)

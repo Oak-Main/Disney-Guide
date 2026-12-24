@@ -49,9 +49,10 @@ var CareerLadder = (function () {
     if (knownHeight(ride.max) && heightIn > ride.max) return 'over'
     if (heightIn < reqIn) return reqIn - heightIn <= 2 ? 'near' : 'later'
     if (knownHeight(ride.accompaniedBelow) && heightIn < ride.accompaniedBelow && !confirmations.accompanied) return 'companion'
-    if (structured && (ride.restrictionsKnown === false || !Array.isArray(ride.restrictions) || ride.restrictions.some(function (restriction) { return typeof restriction !== 'string' || !restriction.trim() }))) return 'review'
-    if (ride.restrictions && ride.restrictions.length && !confirmations.restrictionsConfirmed) return 'review'
-    if (heightIn >= reqIn) return 'now'
+    if (!structured) return 'now'
+    var known = ride.restrictionsKnown !== false && Array.isArray(ride.restrictions) && ride.restrictions.every(function (restriction) { return typeof restriction === 'string' && restriction.trim() })
+    if (known && (!ride.restrictions.length || confirmations.restrictionsConfirmed)) return 'now'
+    return ride.heightRuleCheck ? 'review' : 'meets'
   }
 
   /** Summary counts for one height against every coaster. */
@@ -63,7 +64,7 @@ var CareerLadder = (function () {
       current++
       var s = statusFor(heightIn, c)
       if (s === 'unknown') unverified++
-      else if (s === 'now') now++
+      else if (s === 'now' || s === 'meets') now++
       else if (s === 'near') near++
       else if (s === 'later') later++
       else if (s === 'over') over++
@@ -193,11 +194,9 @@ var CareerLadder = (function () {
       if (ride.companionType === 'adult') return ' · adult required from ' + ride.h + ' to under ' + ride.accompaniedBelow + ' inches'
       return ' · supervising companion required below ' + ride.accompaniedBelow + ' in'
     }
-    if (state === 'review') {
-      var rules = Array.isArray(ride.restrictions) ? ride.restrictions.filter(function (rule) {
-        return typeof rule === 'string' && rule.trim()
-      }) : []
-      return ' · check rider restrictions: ' + (rules.join('; ') || 'current rider restrictions need verification')
+    if (state === 'review') return ' · check height and companion rules: ' + (ride.note || 'companion rule not verified')
+    if (state === 'meets' && ride.restrictionsKnown !== false && Array.isArray(ride.restrictions) && ride.restrictions.length) {
+      return ' · other rider rules: ' + ride.restrictions.join('; ')
     }
     return ''
   }
@@ -228,9 +227,9 @@ var CareerLadder = (function () {
     var band = math && chosen.birthday ? math.growthBand(math.ageAt(chosen.birthday)) : null
 
     var summaryText = element('p', '', name, ' at ', element('strong', '', heightIn + ' in'), ' meets ',
-      element('strong', '', String(summary.now)), ' verified height conditions among ' + summary.current + ' current coaster records covered by this guide')
+      element('strong', '', String(summary.now)), ' recorded height rules among ' + summary.current + ' current coaster records covered by this guide')
     if (summary.near) summaryText.append(', with ', element('strong', '', String(summary.near)), ' within two inches')
-    if (summary.checking + summary.unverified) summaryText.append('; ' + (summary.checking + summary.unverified) + ' need rider restrictions checked')
+    if (summary.checking + summary.unverified) summaryText.append('; ' + (summary.checking + summary.unverified) + ' need height or companion rules checked')
     if (summary.over) summaryText.append('; ' + summary.over + ' exceed a maximum height')
     summaryText.append('. Attraction staff make the final eligibility determination. Credits: ',
       element('strong', '', String(ridden)), ' of ' + summary.total + ' documented coasters ridden, including historical rides.')

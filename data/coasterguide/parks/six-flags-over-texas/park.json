@@ -31,11 +31,12 @@
     "Show-driven visitors"
   ],
   "stats": {
-    "attractionCount": 8,
+    "attractionCount": 7,
     "ridesWithHeightRequirements": 5,
     "tallestRequirement": 54,
     "typicalFullDayHours": "8–10 hours",
-    "minimumDaysRecommended": 1
+    "minimumDaysRecommended": 1,
+    "scope": "operating"
   },
   "lands": [
     {
