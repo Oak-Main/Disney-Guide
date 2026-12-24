@@ -77,7 +77,8 @@ function assertWindowsAgree (page) {
 }
 
 test('Carlsbad tracker and index keep one dated label per ride across the Pacific boundaries', async () => {
-  const fixed = await surfaces()
+  // A stated day, so the comparison does not move when the build date does.
+  const fixed = await surfaces('2026-12-22T12:00:00Z')
   for (const instant of [undefined, ...boundaryCases.map(([instant]) => instant)]) {
     const pages = await surfaces(instant)
     for (const page of [pages.tracker, pages.index]) {
@@ -87,7 +88,8 @@ test('Carlsbad tracker and index keep one dated label per ride across the Pacifi
       assert.equal(row(pages.tracker, ride), row(fixed.tracker, ride))
       assert.equal(row(pages.index, ride), row(fixed.index, ride))
     }
-    assert.equal(pages.floridaTracker, fixed.floridaTracker)
+    // Florida has a dated row of its own, which leaves the real build after February 12, 2027.
+    if (instant !== undefined) assert.equal(pages.floridaTracker, fixed.floridaTracker)
     assert.equal(pages.status, fixed.status)
     assert.match(pages.tracker, /Checked November 2026/)
     assert.match(row(pages.tracker, 'X2'), /Permanently closed/)

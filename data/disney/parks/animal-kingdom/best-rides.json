@@ -4,7 +4,7 @@
   "intro": [
     "Animal Kingdom has four rides most people would call major and about thirty other things worth doing, which makes a straight ride ranking the wrong shape for the park. Rank only the attractions with a track and a restraint and you end up with a four-item list that misrepresents the day. So this list mixes ride systems, stage shows and walking trails, and defends each placement on the same terms: what did the twenty minutes give you that nothing else at Walt Disney World does.",
     "Two things shape the order more than anything else. The first is that the animal exhibits here are genuinely world-class zoo work rather than set dressing, so the good ones outrank mediocre rides on merit. The second is that the park's peak-hour heat is punishing enough that shade, seating and air conditioning are part of the experience, not a footnote. A show that runs thirty minutes in a covered theater at 1 PM is doing more for your day than a five-minute outdoor spinner, and the ranking reflects that.",
-    "One structural caveat: DinoLand U.S.A. is mid-demolition. DINOSAUR is gone permanently, Primeval Whirl went years ago, and the Tropical Americas rebuild with its Indiana Jones and Encanto attractions is not due until 2027. That quarter of the park currently contributes one stage show, one playground and one spinner to this list, and nothing else."
+    "One structural caveat: DinoLand U.S.A. is mid-demolition. DINOSAUR is gone permanently, Primeval Whirl went years ago, and the Tropical Americas rebuild with its Indiana Jones and Encanto attractions is not due until 2027. That quarter of the park currently contributes one stage show to this list and nothing else."
   ],
   "ranking": [
     {
@@ -129,13 +129,13 @@
     },
     {
       "rank": 13,
-      "slug": "the-boneyard",
-      "headline": "The best playground at Walt Disney World, and the only place in the park a child can run.",
+      "slug": "blueys-wild-world",
+      "headline": "The park's best stop for under-sixes, at the far end of a train ride.",
       "why": [
-        "A multi-level dig site with slides, cargo nets, tunnels and a sand pit where children uncover a buried mammoth skeleton with brushes. It is a real playground rather than a themed corridor, with enough vertical structure to absorb an hour of a seven-year-old and enough shade and seating for the adults not doing the climbing. Nothing else on property serves that function nearly as well.",
-        "It is on this list because for families it does more work than several rides above it. An hour here at 1 PM buys back an entire afternoon of cooperation, and it costs nothing but the willingness to sit down."
+        "Bluey and Bingo, music, bubbles and games taken straight from the show, in an air-conditioned building. It opened in May 2026 and gives Animal Kingdom something it had lost: a place built for small children, after the Boneyard playground and TriceraTop Spin both closed in 2025.",
+        "It is on this list because for families with young fans it does more work than several rides above it. It is not higher because the trip out on the Wildlife Express takes time and the line forms at the train as well as the door."
       ],
-      "skipIf": "Skip it if you are visiting without children — there is nothing here for you."
+      "skipIf": "Skip it if nobody in your group is young enough to know who Bluey is."
     },
     {
       "rank": 14,
@@ -196,10 +196,6 @@
     {
       "slug": "tree-of-life-theater",
       "why": "The 4D theater under the tree trades on the reputation of the space it occupies rather than what it currently shows. The effects package is the same set of seat pokes, air blasts and water sprays it has always been, the runtime is short, and it burns a Multi Pass reservation that Safaris or Everest would use far better. Fine if you walk on; not worth planning around."
-    },
-    {
-      "slug": "triceratop-spin",
-      "why": "It is Dumbo with a dinosaur shell — identical hub-and-spoke mechanics, identical up-and-down lever, a fraction of the theming budget. Families queue for it out of habit because it looks like a ride for small children, and it is, but it delivers about ninety seconds of nothing while the Boneyard sits fifty yards away offering an hour of actual play for the same zero dollars."
     }
   ],
   "underrated": [
@@ -212,8 +208,8 @@
       "why": "A dozen small habitats sit in the planted corridor between the turnstiles and Discovery Island, and essentially everybody power-walks through them at 9:02 AM heading for Pandora. Do them on the way out instead, when the light is low, the animals are active again and you have no reason to hurry. It converts a dead ten minutes into the calmest part of the day."
     },
     {
-      "slug": "the-animation-experience",
-      "why": "A free 25-minute drawing class taught by an actual Disney artist, indoors and seated, where you leave with the page you drew. It is the only hands-on creative activity at Animal Kingdom and one of very few anywhere on property, and it is buried at the far end of a train ride where almost nobody finds it."
+      "slug": "conservation-station",
+      "why": "Most guests who take the train now come for Bluey and walk straight past the window into a working veterinary treatment room. If a procedure is under way, a cast member explains it while you watch. Ask on arrival whether anything is expected."
     },
     {
       "slug": "discovery-island-trails",
@@ -243,7 +239,7 @@
     },
     {
       "q": "What happened to DinoLand U.S.A. and DINOSAUR?",
-      "a": "DINOSAUR closed permanently in early 2026, Primeval Whirl went several years before that, and the area is being rebuilt as Tropical Americas with an Indiana Jones adventure, an Encanto ride-through and a village called Pueblo Esperanza. Disney has said 2027 for the opening. Until then the only things operating in that corner are Finding Nemo: The Big Blue... and Beyond!, the Boneyard playground and TriceraTop Spin."
+      "a": "DINOSAUR closed permanently in early 2026, Primeval Whirl went several years before that, and the area is being rebuilt as Tropical Americas with an Indiana Jones adventure, an Encanto ride-through and a village called Pueblo Esperanza. Disney has said 2027 for the opening. Until then the only thing operating in that corner is Finding Nemo: The Big Blue... and Beyond! TriceraTop Spin closed in January 2025 and the Boneyard playground closed after September 1, 2025."
     }
   ],
   "lastVerified": "2026-07"

@@ -602,7 +602,10 @@ async function validateClosures (s1Data) {
       const hasWindowStatus = item.status === 'scheduled' || item.status === 'scheduled-window'
       if (hasWindowStatus || item.closedFrom || item.closedThrough) {
         if (!hasWindowStatus) err(scope, 'a dated closure window requires status "scheduled" or "scheduled-window"')
-        if (!isCalendarDay(item.closedFrom) || !isCalendarDay(item.closedThrough)) {
+        if (item.status === 'scheduled' && item.closedThrough == null) {
+          // A start with no announced end is a real state. The note has to say the end is unknown.
+          if (!isCalendarDay(item.closedFrom)) err(scope, 'an open-ended scheduled closure requires closedFrom as a real YYYY-MM-DD date')
+        } else if (!isCalendarDay(item.closedFrom) || !isCalendarDay(item.closedThrough)) {
           err(scope, 'scheduled closures require closedFrom and closedThrough as real YYYY-MM-DD dates')
         } else if (item.closedFrom > item.closedThrough) {
           err(scope, 'closedFrom is after closedThrough')

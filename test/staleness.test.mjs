@@ -82,7 +82,7 @@ test('a stale page cannot wear a confirmed ribbon', () => {
   // The label still says what was claimed; the colour refuses to endorse it.
   assert.equal(stale.ribbonTone, 'danger')
 
-  const live = staleness(fresh('2027-01'))
+  const live = staleness(fresh('2099-12'))
   assert.equal(live.ribbonTone, 'good')
 })
 

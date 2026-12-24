@@ -117,7 +117,7 @@
       "description": [
         "Frontierland holds two of the park's most-ridden attractions. Big Thunder Mountain Railroad reopened on May 3 2026 with its height requirement lowered to 38 inches, which makes it the most accessible real coaster at Magic Kingdom for families with mixed heights. Tiana's Bayou Adventure opened in 2024 in the flume that previously held Splash Mountain, keeping the fifty-foot drop and replacing everything else with new scenes, animatronics and an original zydeco score.",
         "Be honest with yourself about the state of the land right now. Rivers of America, Tom Sawyer Island and the Liberty Belle Riverboat all closed permanently in 2025, and the waterway behind Frontierland is being filled in for the announced Piston Peak National Park expansion and a Villains Land. Construction walls line the western edge of the land, the loop walk behind Big Thunder is narrowed, and there is intermittent construction noise during operating hours. Ride operations are unaffected; the atmosphere in that corner of the park is not.",
-        "What remains beyond the two headliners is quieter than it used to be. The Country Bear Musical Jamboree, reworked in 2024 into a country and bluegrass set list, is eleven minutes of air conditioning with a wait that rarely exceeds fifteen minutes and is one of the most-skipped attractions in the park. The Frontierland Shootin' Arcade is a coin-operated shooting gallery that costs extra and is almost never occupied.",
+        "What remains beyond the two headliners is quieter than it used to be. The Country Bear Musical Jamboree, reworked in 2024 into a country and bluegrass set list, is eleven minutes of air conditioning with a wait that rarely exceeds fifteen minutes and is one of the most-skipped attractions in the park. The Frontierland Shootin' Arcade, which older guides still list, closed in June 2024.",
         "Frontierland's other job is throughput. It sits between Adventureland and Liberty Square on the main circulation loop, and it is where the afternoon parade begins, which means it is both the best place to watch the parade and the first place to become impassable when it starts."
       ],
       "vibe": "Wide dusty walkways and red rockwork, with construction fencing along the back edge that you cannot unsee.",
@@ -126,8 +126,7 @@
         "Big Thunder Mountain Railroad after dark, in the back row",
         "The fifty-foot drop and finale room on Tiana's Bayou Adventure",
         "The Country Bear Musical Jamboree's gospel number, performed straight",
-        "Watching the afternoon parade from the shaded side of the Frontierland walkway",
-        "The tombstone epitaphs at the Shootin' Arcade, free to read"
+        "Watching the afternoon parade from the shaded side of the Frontierland walkway"
       ],
       "eatHere": [
         "pecos-bill-tall-tale-inn-and-cafe",
@@ -218,7 +217,7 @@
       "description": [
         "Tomorrowland holds the park's two most intense rides. TRON Lightcycle / Run, opened in 2023, is the fastest coaster at Walt Disney World — a launched ride taken lying forward on a motorcycle-style seat, with a 48-inch requirement that makes it the tallest at Magic Kingdom. Space Mountain, from 1975, is slower on paper and scarier in practice, because it runs in near-total darkness and you cannot see the track.",
         "Buzz Lightyear's Space Ranger Spin reopened in 2026 following an update to its scenes, effects and target systems. It remains what it always was: a competitive shooting dark ride where the score is the point, with a scoring system that rewards riders who take the blaster out of its mount and aim at the awkward targets rather than the obvious ones.",
-        "The land's real secret is its low-effort attractions. The Tomorrowland Transit Authority PeopleMover is a ten-minute elevated tour on a linear-motor track with no line at any hour, and it passes through the inside of Space Mountain. Walt Disney's Carousel of Progress is a twenty-one-minute rotating-theater show in a thousand-seat cold room. Doing both back to back buys you half an hour of sitting down for zero wait time, and it is the standard regular's move on a brutal afternoon.",
+        "The land's real secret is its low-effort attractions. The Tomorrowland Transit Authority PeopleMover is a ten-minute elevated tour on a linear-motor track with no line at any hour, and it passes through the inside of Space Mountain. Monsters, Inc. Laugh Floor is a seated, air-conditioned comedy show a short walk away. Walt Disney's Carousel of Progress, the other classic rest stop here, has been closed since July 6, 2026 and is due back in 2027.",
         "Tomorrowland's aesthetic is a 1990s reimagining of a retro-future, and it has aged into something more coherent than it was designed to be. It is also the best-lit land in the park after dark, which is why the PeopleMover at night is worth going out of your way for."
       ],
       "vibe": "White concrete, neon and a low mechanical hum — the loudest land by day and the best-looking one at night.",
@@ -303,7 +302,7 @@
     "middayPlan": [
       {
         "time": "12:30 to 2:00",
-        "body": "This is the worst window of the day for waits and heat and the best window for shows. The Hall of Presidents, Walt Disney's Carousel of Progress, Mickey's PhilharMagic, Country Bear Musical Jamboree and the Enchanted Tiki Room are all air conditioned, seated, and functionally walk-on. Chain two or three of them together."
+        "body": "This is the worst window of the day for waits and heat and the best window for shows. The Hall of Presidents, Mickey's PhilharMagic, Country Bear Musical Jamboree and the Enchanted Tiki Room are all air conditioned, seated, and functionally walk-on. Chain two or three of them together."
       },
       {
         "time": "Around the parade",
@@ -354,7 +353,7 @@
       "Trying to cross the park during the afternoon parade. Crossings shut in Frontierland and Liberty Square long before the parade reaches Main Street, and you will be stuck on the wrong side for twenty minutes.",
       "Taking the monorail out at close. It backs up badly. The ferry sails slower and moves six hundred people at a time, and it is usually twenty minutes faster.",
       "Assuming a ride with no height requirement is gentle. Pirates of the Caribbean has a drop in complete darkness, the Haunted Mansion stretching room has no exit once the doors close, and Astro Orbiter is the most intense flat ride in the park.",
-      "Skipping the shows because they sound boring. The Hall of Presidents and Carousel of Progress are the two best air-conditioned rest stops at Magic Kingdom, both with no line, and they are what makes a long day survivable.",
+      "Skipping the shows because they sound boring. The Hall of Presidents and Mickey's PhilharMagic are two of the best air-conditioned rest stops at Magic Kingdom, both with little or no line, and they are what makes a long day survivable.",
       "Buying Lightning Lane Multi Pass and then spending selections on rides that never have long lines. Under the Sea, Buzz Lightyear and Mickey's PhilharMagic are all fine by standby. Spend your selections on Peter Pan's Flight, Space Mountain and Jungle Cruise.",
       "Planning around Tom Sawyer Island, the Liberty Belle Riverboat or Rivers of America. All three closed permanently in 2025 and none of them will return."
     ],
@@ -410,11 +409,6 @@
         "note": "A large, dim, aggressively air-conditioned theater with a twenty-three-minute show and essentially no line. The best place in the park to sit in low stimulation without leaving."
       },
       {
-        "name": "Walt Disney's Carousel of Progress",
-        "where": "Tomorrowland",
-        "note": "A thousand-seat rotating theater that is rarely more than a third full. Twenty-one minutes, cool and dark, with a gentle mechanical rotation between scenes."
-      },
-      {
         "name": "The upstairs rooms at Columbia Harbour House",
         "where": "Liberty Square",
         "note": "A second floor of small nautical dining rooms most guests never find. Quiet, air conditioned, and available to sit in even when the ground floor is packed."
@@ -454,7 +448,7 @@
     ],
     "visionHearingNotes": [
       "Audio description devices and handheld captioning devices are available free from Guest Relations at City Hall in Town Square with a refundable deposit. Audio description covers most major rides here, including Pirates, the Haunted Mansion, Jungle Cruise and it's a small world.",
-      "Assistive listening devices work at the theater shows — The Hall of Presidents, Carousel of Progress, Mickey's PhilharMagic, Country Bear Musical Jamboree and Monsters, Inc. Laugh Floor — and are worth collecting before you start your day rather than doubling back.",
+      "Assistive listening devices work at the theater shows — The Hall of Presidents, Mickey's PhilharMagic, Country Bear Musical Jamboree and Monsters, Inc. Laugh Floor — and are worth collecting before you start your day rather than doubling back.",
       "Sign language interpretation is scheduled on specific days of the week at Magic Kingdom rather than on demand. Ask at City Hall on arrival for the current schedule; the parade and several theater shows are the usual coverage.",
       "Monsters, Inc. Laugh Floor relies almost entirely on live spoken comedy with no visual redundancy, which makes it the hardest attraction here for guests with hearing loss even with captioning.",
       "Braille guidebooks and tactile park maps are available at Guest Relations. Cast members will also read menus aloud at any quick service on request, which is standard practice and not a special accommodation.",
@@ -480,7 +474,7 @@
     },
     {
       "title": "The shows are the infrastructure that makes a long day possible",
-      "body": "The Hall of Presidents (23 minutes), Carousel of Progress (21), Mickey's PhilharMagic (12), Country Bear Musical Jamboree (11) and the Enchanted Tiki Room (10) are all air conditioned, all seated, and all functionally walk-on. Chaining two together in the 1-to-3 p.m. window is what separates people who last until fireworks from people who leave at four."
+      "body": "The Hall of Presidents (23 minutes), Mickey's PhilharMagic (12), Country Bear Musical Jamboree (11) and the Enchanted Tiki Room (10) are all air conditioned, all seated, and all functionally walk-on. Chaining two together in the 1-to-3 p.m. window is what separates people who last until fireworks from people who leave at four."
     },
     {
       "title": "Anyone in a queue at closing time still rides",

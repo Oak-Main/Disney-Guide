@@ -9,7 +9,7 @@
       "opened": 1971,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 20,
       "lightningLane": "none",
@@ -48,7 +48,7 @@
       "summary": "A real steam train circling the park with stops at Main Street, Frontierland and Storybook Circus.",
       "description": [
         "Four narrow-gauge steam locomotives, all built in the 1920s and rescued from freight service in Mexico, run a loop around the park's perimeter. They are genuinely old machines burning genuine fuel, and that is most of the appeal — you can smell the boiler, hear the injectors, and watch the engineer work the reverser from the Main Street platform.",
-        "There are three stations: Main Street U.S.A. above the park entrance, Frontierland near Big Thunder Mountain, and Storybook Circus at the back of Fantasyland. The full loop runs about twenty minutes. The railroad returned to service in late 2023 after a long closure for TRON construction, and the route now threads past that coaster's canopy on the Storybook Circus side.",
+        "There are three stations: Main Street U.S.A. above the park entrance, Frontierland near Big Thunder Mountain, and Storybook Circus at the back of Fantasyland. The full loop runs about twenty minutes. The railroad returned to service in late 2023 after a long closure for TRON construction, and the route now threads past that coaster's canopy on the Storybook Circus side. In December 2026 the trains were reported to be running a shorter shuttle between Main Street and Storybook Circus, without the Frontierland stop, so check the app before you count on the full loop.",
         "Practically, it is the best free transport in the park for one specific trip: Storybook Circus to Frontierland or Main Street. Walking that same distance through Fantasyland at midday takes longer than the train does, and you get to sit down in the shade of the train shed while you wait."
       ],
       "experience": [],
@@ -646,7 +646,7 @@
       "opened": 1971,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 10,
       "lightningLane": "multi-pass",
@@ -740,7 +740,7 @@
       "opened": 1973,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 8.5,
       "lightningLane": "multi-pass",
@@ -789,7 +789,7 @@
       ],
       "tips": [
         "Left side, front two rows. The fortress battle and the drop both read best from there, and you avoid the deadened audio at the back of the boat.",
-        "Use this as your afternoon heat break. Eight minutes of ride plus a long indoor queue is thirty minutes out of the sun, and unlike Carousel of Progress it is a headliner you would ride anyway.",
+        "Use this as your afternoon heat break. Eight minutes of ride plus a long indoor queue is thirty minutes out of the sun, and it is a headliner you would ride anyway.",
         "The drop is genuinely dark and genuinely unannounced. If you are riding with a small child, put them on the inside and tell them about it in the queue — the surprise is the problem, not the height.",
         "Waits here are erratic rather than steadily high. It regularly drops to fifteen minutes for stretches in the late morning, so check the app before spending a Lightning Lane Multi Pass selection on it.",
         "The gift shop at the exit sells the only decent pirate merchandise in the park and is a legitimate shortcut into central Adventureland when the walkway outside is jammed for the parade."
@@ -835,7 +835,7 @@
       "opened": 1971,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 10,
       "lightningLane": "none",
@@ -889,8 +889,7 @@
       "faqs": [],
       "relatedSlugs": [
         "swiss-family-treehouse",
-        "jungle-cruise",
-        "walt-disneys-carousel-of-progress"
+        "jungle-cruise"
       ],
       "image": null,
       "lastVerified": "2026-07"
@@ -903,7 +902,7 @@
       "opened": 1971,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 10,
       "lightningLane": "none",
@@ -971,7 +970,7 @@
       "opened": 2001,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 1.5,
       "lightningLane": "multi-pass",
@@ -1039,7 +1038,7 @@
       "opened": 2013,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 20,
       "lightningLane": "none",
@@ -1093,8 +1092,7 @@
       "faqs": [],
       "relatedSlugs": [
         "pirates-of-the-caribbean",
-        "swiss-family-treehouse",
-        "frontierland-shootin-arcade"
+        "swiss-family-treehouse"
       ],
       "image": null,
       "lastVerified": "2026-07"
@@ -1299,7 +1297,7 @@
       "opened": 1971,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 11,
       "lightningLane": "multi-pass",
@@ -1365,8 +1363,8 @@
       "land": "frontierland",
       "type": "interactive-game",
       "opened": 1971,
-      "status": "open",
-      "closedNote": null,
+      "status": "closed",
+      "closedNote": "Closed permanently in June 2024.",
       "heightIn": null,
       "heightNote": null,
       "durationMinutes": 5,
@@ -1403,21 +1401,19 @@
       },
       "tier": "minor",
       "standalonePage": false,
-      "summary": "A coin-operated shooting gallery with infrared rifles and a boot-hill diorama full of hidden gags.",
+      "summary": "The coin-operated Frontierland shooting gallery that closed permanently in June 2024.",
       "description": [
-        "Twenty-odd rifles aimed at a Western boneyard diorama. Hitting a target sets off a reaction — a tombstone spins with a new epitaph, a windmill turns, a skeleton pops out of a coffin, a train rolls. The guns fire infrared, not pellets, and each play costs a small amount paid at the machine.",
-        "This is one of the very few things inside a Disney park that costs extra beyond food and merchandise, which is why plenty of people walk past it for years without trying it. It is also almost never occupied, which makes it a reliable ten-minute distraction when a child needs to do something with their hands.",
-        "The diorama itself is dense with jokes written into the tombstone epitaphs and shop signs. Reading it is free."
+        "The Frontierland Shootin' Arcade was a paid shooting gallery with infrared rifles aimed at a Western boneyard diorama, where hits spun tombstones and set off small gags.",
+        "It closed permanently in June 2024. Disneyland Park in California still has its own version, the Frontierland Shootin' Exposition."
       ],
       "experience": [],
       "tips": [
-        "Aim for the tombstones and the moving train rather than the static targets — those trigger the multi-part reactions that make the diorama worth the money.",
-        "It costs extra. It is one of a tiny handful of paid experiences inside the park, and cash is not needed — the machines take cards.",
-        "Kids under about four feet cannot reach the rifles comfortably; the barrels are on a fixed rail and there is no step provided. Bring realistic expectations for a five-year-old.",
-        "Read the epitaphs on the tombstones even if you do not play. The writing on that diorama is some of the driest humor in Frontierland."
+        "It is gone, so there is no reason to look for it between Country Bear Musical Jamboree and the Frontierland shops.",
+        "Disneyland Park's Frontierland Shootin' Exposition is the surviving version.",
+        "If you have an old map or list that shows it, check the rest of Frontierland too. The river, the riverboat and Tom Sawyer Island are also gone."
       ],
-      "bestTime": "Anytime; it is rarely busy, and it is covered so it works in light rain.",
-      "typicalWait": "Walk-up, occasionally a two-minute wait for a free rifle.",
+      "bestTime": "Not applicable; closed.",
+      "typicalWait": "Not applicable; closed.",
       "faqs": [],
       "relatedSlugs": [
         "a-pirates-adventure-treasures-of-the-seven-seas",
@@ -1425,7 +1421,7 @@
         "big-thunder-mountain-railroad"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "tom-sawyer-island",
@@ -1570,7 +1566,7 @@
       "opened": 1971,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 9,
       "lightningLane": "multi-pass",
@@ -1667,7 +1663,7 @@
       "opened": 1971,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 23,
       "lightningLane": "none",
@@ -1721,7 +1717,6 @@
       "faqs": [],
       "relatedSlugs": [
         "haunted-mansion",
-        "walt-disneys-carousel-of-progress",
         "country-bear-musical-jamboree"
       ],
       "image": null,
@@ -1780,7 +1775,7 @@
       "experience": [],
       "tips": [
         "It is gone permanently, not under refurbishment. Do not build an itinerary around it or look for it on the app.",
-        "The best remaining substitutes for a long, seated, no-line breather are the PeopleMover in Tomorrowland, Carousel of Progress and The Hall of Presidents.",
+        "The best remaining substitutes for a long, seated, no-line breather are the PeopleMover in Tomorrowland and The Hall of Presidents. Carousel of Progress is closed until 2027.",
         "The dock area in Liberty Square is behind construction walls, which changes the walking route between Liberty Square and Frontierland. Give yourself an extra couple of minutes crossing there during parade time.",
         "Guests who remember the riverboat's upper deck as the best photo position for the Big Thunder rockwork should shoot instead from the walkway bridge between Frontierland and Adventureland."
       ],
@@ -1899,7 +1894,7 @@
       "opened": 1971,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 3,
       "lightningLane": "multi-pass",
@@ -1990,7 +1985,7 @@
       "opened": 1971,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 11,
       "lightningLane": "multi-pass",
@@ -2081,7 +2076,7 @@
       "opened": 1999,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 4,
       "lightningLane": "multi-pass",
@@ -2172,7 +2167,7 @@
       "opened": 2012,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 6,
       "lightningLane": "multi-pass",
@@ -2263,7 +2258,7 @@
       "opened": 2003,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 12,
       "lightningLane": "multi-pass",
@@ -2340,8 +2335,7 @@
       "relatedSlugs": [
         "its-a-small-world",
         "enchanted-tales-with-belle",
-        "the-many-adventures-of-winnie-the-pooh",
-        "walt-disneys-carousel-of-progress"
+        "the-many-adventures-of-winnie-the-pooh"
       ],
       "image": null,
       "lastVerified": "2026-07"
@@ -2354,7 +2348,7 @@
       "opened": 1971,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 1.5,
       "lightningLane": "multi-pass",
@@ -2422,7 +2416,7 @@
       "opened": 1971,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 2,
       "lightningLane": "none",
@@ -2490,7 +2484,7 @@
       "opened": 2012,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 20,
       "lightningLane": "multi-pass",
@@ -2694,7 +2688,7 @@
       "opened": 1971,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 1.5,
       "lightningLane": "multi-pass",
@@ -2876,7 +2870,7 @@
       "opened": 2012,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 15,
       "lightningLane": "none",
@@ -3204,7 +3198,7 @@
       "opened": 1998,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 4.5,
       "lightningLane": "multi-pass",
@@ -3295,7 +3289,7 @@
       "opened": 1975,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 10,
       "lightningLane": "none",
@@ -3349,7 +3343,6 @@
       "typicalWait": "Under 10 minutes at nearly every hour.",
       "faqs": [],
       "relatedSlugs": [
-        "walt-disneys-carousel-of-progress",
         "space-mountain",
         "astro-orbiter",
         "walt-disney-world-monorail"
@@ -3363,9 +3356,9 @@
       "land": "tomorrowland",
       "type": "show",
       "opened": 1975,
-      "status": "open",
-      "closedNote": null,
-      "heightIn": null,
+      "status": "closed",
+      "closedNote": "Temporarily closed since July 6, 2026 for refurbishment. Disney says it will reopen in 2027; no day has been announced.",
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 21,
       "lightningLane": "none",
@@ -3409,14 +3402,14 @@
       ],
       "experience": [],
       "tips": [
-        "Twenty-one minutes of upholstered seating in a cold, dark theater with no wait. This is the best nap in the park and it is not close. Nobody will wake you.",
+        "It is closed until 2027, so do not plan around it yet. When it runs, it is twenty-one minutes of upholstered seating in a cold, dark theater with no wait. This is the best nap in the park and it is not close. Nobody will wake you.",
         "The dog is in every scene and it is a different dog each time; finding it is the standard game for kids who are otherwise bored by the show.",
         "Sit toward the middle of your theater section rather than the ends. The stage is wide and the end seats view it at a bad angle.",
         "Note the changes in the final scene against the earlier ones. That scene has been rewritten several times and the seams show, which is more interesting than the script itself.",
         "It is right next to the PeopleMover. Doing both back to back is roughly half an hour of sitting down for zero wait time, which is the standard regular's move on a brutal afternoon."
       ],
-      "bestTime": "1 to 4 p.m., when you need to be sitting in the dark in air conditioning.",
-      "typicalWait": "Under 15 minutes; effectively just the wait for the next rotation.",
+      "bestTime": "Closed until 2027. When open: 1 to 4 p.m., when you need to be sitting in the dark in air conditioning.",
+      "typicalWait": "Not applicable while it is closed.",
       "faqs": [],
       "relatedSlugs": [
         "tomorrowland-transit-authority-peoplemover",
@@ -3424,7 +3417,7 @@
         "walt-disneys-enchanted-tiki-room"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "astro-orbiter",
@@ -3434,7 +3427,7 @@
       "opened": 1974,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 1.5,
       "lightningLane": "none",
@@ -3504,6 +3497,7 @@
       "closedNote": null,
       "heightIn": 32,
       "heightNote": "32in to ride with an adult, 54in to drive alone",
+      "accompaniedBelowIn": 54,
       "durationMinutes": 5,
       "lightningLane": "multi-pass",
       "singleRider": false,
@@ -3593,7 +3587,7 @@
       "opened": 2007,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 15,
       "lightningLane": "multi-pass",
@@ -3647,7 +3641,6 @@
       "faqs": [],
       "relatedSlugs": [
         "buzz-lightyears-space-ranger-spin",
-        "walt-disneys-carousel-of-progress",
         "mickeys-philharmagic"
       ],
       "image": null,

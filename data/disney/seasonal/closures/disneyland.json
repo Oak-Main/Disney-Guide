@@ -2,12 +2,117 @@
   "resort": "disneyland",
   "slug": "disneyland",
   "title": "Disneyland Resort Closures and Construction",
-  "titleTail": ": What Is Actually Gone, July 2026",
-  "h1": "Disneyland Resort closures and construction: what is gone and what is being built",
-  "description": "A short, checked list of what is closed or under construction at Disneyland Park and Disney California Adventure as of July 2026, with no invented dates.",
-  "summary": "This list covers closures and construction at Disneyland Park and Disney California Adventure. Check Disney’s daily schedule for shorter interruptions.",
-  "scope": "This tracker lists attractions that closed from 2023 onward plus anything currently under construction. Older permanent closures and rethemes — Tarzan's Treehouse, the original Tower of Terror — are carried on Ride Ready Guide's park pages with a closed status and are not repeated here.",
+  "titleTail": ": January 2027 Refurbishments",
+  "h1": "Disneyland Resort closures: January 2027 refurbishments, plus what is gone and being built",
+  "description": "Rides scheduled to close at Disneyland Park and Disney California Adventure in January 2027, with dates, plus permanent closures and construction.",
+  "summary": "January is refurbishment season in Anaheim. Nine attractions have closures reported for January 2027, and three of them have no reopening date. Monsters, Inc. at Disney California Adventure is still open.",
+  "scope": "This tracker lists scheduled refurbishments we could date, attractions that closed from 2023 onward, and anything under construction. Older permanent closures and rethemes, such as Tarzan's Treehouse and the original Tower of Terror, are on the park pages with a closed status and are not repeated here.",
   "items": [
+    {
+      "name": "Pinocchio's Daring Journey",
+      "parkSlug": "disneyland-park",
+      "attractionSlug": "pinocchios-daring-journey",
+      "status": "scheduled",
+      "reopening": "the second week of January 2027",
+      "reopeningConfidence": "expected",
+      "note": "Reported closed January 4 to 7, 2027. Snow White's Enchanted Wish, next to it, is closed on the same days, so Fantasyland has two fewer dark rides that week.",
+      "closedFrom": "2027-01-04",
+      "closedThrough": "2027-01-07",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Snow White's Enchanted Wish",
+      "parkSlug": "disneyland-park",
+      "attractionSlug": "snow-whites-enchanted-wish",
+      "status": "scheduled",
+      "reopening": "the second week of January 2027",
+      "reopeningConfidence": "expected",
+      "note": "Reported closed January 4 to 7, 2027, the same days as Pinocchio's Daring Journey.",
+      "closedFrom": "2027-01-04",
+      "closedThrough": "2027-01-07",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Redwood Creek Challenge Trail",
+      "parkSlug": "california-adventure",
+      "attractionSlug": "redwood-creek-challenge-trail",
+      "status": "scheduled",
+      "reopening": "late January 2027",
+      "reopeningConfidence": "expected",
+      "note": "Reported closed January 7 to 23, 2027. This is the park's climbing and running space, so plan another break for small children. Grizzly River Run beside it closes during the same stretch.",
+      "closedFrom": "2027-01-07",
+      "closedThrough": "2027-01-23",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Mark Twain Riverboat",
+      "parkSlug": "disneyland-park",
+      "attractionSlug": "mark-twain-riverboat",
+      "status": "scheduled",
+      "reopening": "the middle of January 2027",
+      "reopeningConfidence": "expected",
+      "note": "Reported closed January 11 to 14, 2027. The Sailing Ship Columbia is due to close the following week.",
+      "closedFrom": "2027-01-11",
+      "closedThrough": "2027-01-14",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Haunted Mansion",
+      "parkSlug": "disneyland-park",
+      "attractionSlug": "haunted-mansion",
+      "status": "scheduled",
+      "reopening": "late January 2027",
+      "reopeningConfidence": "expected",
+      "note": "Reported closed January 11 to 21, 2027. If it matters to your group, go before January 11 or from January 22.",
+      "closedFrom": "2027-01-11",
+      "closedThrough": "2027-01-21",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Grizzly River Run",
+      "parkSlug": "california-adventure",
+      "attractionSlug": "grizzly-river-run",
+      "status": "scheduled",
+      "reopening": null,
+      "reopeningConfidence": "unannounced",
+      "note": "Reported closed from January 11, 2027. No end date has been given.",
+      "closedFrom": "2027-01-11",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Sailing Ship Columbia",
+      "parkSlug": "disneyland-park",
+      "attractionSlug": "sailing-ship-columbia",
+      "status": "scheduled",
+      "reopening": "late January 2027",
+      "reopeningConfidence": "expected",
+      "note": "Reported closed January 18 to 21, 2027. It sails only on busier days, so check the daily schedule even outside these dates.",
+      "closedFrom": "2027-01-18",
+      "closedThrough": "2027-01-21",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Disneyland Railroad",
+      "parkSlug": "disneyland-park",
+      "attractionSlug": "disneyland-railroad",
+      "status": "scheduled",
+      "reopening": null,
+      "reopeningConfidence": "unannounced",
+      "note": "Reported closed from January 18, 2027. No end date has been given. Do not count on the train to cross the park with a tired child.",
+      "closedFrom": "2027-01-18",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "it's a small world",
+      "parkSlug": "disneyland-park",
+      "attractionSlug": "its-a-small-world",
+      "status": "scheduled",
+      "reopening": null,
+      "reopeningConfidence": "unannounced",
+      "note": "Reported closed from January 25, 2027, for roughly ten days. No reopening day has been given.",
+      "closedFrom": "2027-01-25",
+      "checked": "2026-12-24"
+    },
     {
       "name": "Splash Mountain",
       "parkSlug": "disneyland-park",
@@ -16,27 +121,7 @@
       "since": "2023",
       "reopening": null,
       "reopeningConfidence": "not-applicable",
-      "note": "Replaced by Tiana's Bayou Adventure in the same building, which our sister site carries as open. Listed here only because people still search for it and arrive expecting to find it on a map."
-    },
-    {
-      "name": "Monsters, Inc. Mike & Sulley to the Rescue",
-      "parkSlug": "california-adventure",
-      "attractionSlug": "monsters-inc-mike-and-sulley-to-the-rescue",
-      "status": "permanently-closed",
-      "since": "2025",
-      "reopening": null,
-      "reopeningConfidence": "not-applicable",
-      "note": "Closed permanently as Hollywood Land is redeveloped for the Avengers Campus expansion. Disney California Adventure has lost a gentle indoor dark ride, which narrows an already short list of attractions suitable for a three-year-old at that park."
-    },
-    {
-      "name": "The Magic of Disney Animation",
-      "parkSlug": "california-adventure",
-      "attractionSlug": "the-magic-of-disney-animation",
-      "status": "under-construction",
-      "since": "2025",
-      "reopening": "not verified",
-      "reopeningConfidence": "unannounced",
-      "note": "Our sister site carries this as under construction while Animation Academy, in the same building, remains open. Treat the Animation Building as partly available and check the day's entertainment schedule on arrival rather than planning an afternoon around it."
+      "note": "Replaced by Tiana's Bayou Adventure in the same building, which is open. Listed here only because people still search for it and arrive expecting to find it on a map."
     },
     {
       "name": "Avengers Infinity Defense",
@@ -61,27 +146,33 @@
   ],
   "sections": [
     {
-      "heading": "What this changes about planning an Anaheim trip",
+      "heading": "How to plan around January 2027",
       "body": [
-        "When the Monorail is running, you can board in Downtown Disney for Tomorrowland with valid Disneyland Park admission and any required reservation. Check [Disney’s Monorail schedule](https://disneyland.disney.go.com/attractions/disneyland/disneyland-monorail/) before you set out. If service stops, walk to the main entrance via the Esplanade.",
-        "Disney California Adventure is the park under real construction, and Hollywood Land is where it is happening. Walls, reduced walkways and a closed dark ride are the current state. The park's headline attractions in Cars Land, Pixar Pier and the existing Avengers Campus are unaffected.",
-        "For families with children under five, the Monsters, Inc. closure matters more than the construction does. Disney California Adventure's list of gentle indoor rides was short before it closed, and the practical consequence is that a toddler day at the Disneyland Resort now leans harder on Disneyland Park than it used to."
+        "The week of January 11 is the hardest one at Disneyland Park. Haunted Mansion is out from January 11 to 21, and the two river craft take turns closing. At Disney California Adventure, Grizzly River Run and Redwood Creek Challenge Trail are both out from January 11.",
+        "Families with children under five should look at January 4 to 7 first. Pinocchio and Snow White are both closed then, which takes two short indoor rides out of Fantasyland. The small world closure starts on January 25.",
+        "These dates come from published refurbishment calendars, not from an announcement for each ride. Disney can move them. Check the daily schedules for [Disneyland Park](https://disneyland.disney.go.com/calendars/disneyland-park/) and [Disney California Adventure](https://disneyland.disney.go.com/calendars/disney-california-adventure/) before you book, and again on the morning of your visit."
       ]
     },
     {
-      "heading": "Why this list is short",
+      "heading": "Monsters, Inc. is still open",
       "body": [
-        "The tracker covers longer closures and construction recorded in the attraction guides. A ride missing from this list may still be unavailable on your visit date.",
-        "Attractions that closed before 2023 are excluded by the same rule we apply in Florida. Tarzan's Treehouse became the Adventureland Treehouse and the original Tower of Terror became Guardians of the Galaxy — Mission: BREAKOUT, and both successors are carried as open on our sister site. Those are answered questions rather than planning risks.",
-        "Routine refurbishments are not tracked. Anaheim's major attractions go down for maintenance for two to six weeks at a time, usually in January and February, and those closures are announced weeks rather than months ahead. Check the operator's own refurbishment calendar in the month before you travel."
+        "Many guides, including an earlier version of this page, listed Monsters, Inc. Mike & Sulley to the Rescue as closed for good. It is not. Disney first planned to close it in early 2026, then said it would stay open through 2026 and close permanently in 2027. No closing day has been announced.",
+        "It matters most to families with small children, because it is the only ride in Hollywood Land and has no height requirement. If your trip is in 2027, check the app for your dates and do not promise it to a child until you have."
       ]
     },
     {
-      "heading": "What we will not print",
+      "heading": "What may change next",
       "body": [
-        "No reopening date appears on this page, for any item, because we could not verify one for any item. Three entries are marked as unverified and one as not announced, and that is the honest state of the Anaheim tracker in July 2026.",
-        "The Avengers Campus expansion has been discussed publicly by Disney and it would be easy to publish a year for it. We have not confirmed a date against the operator's own materials, so this page does not carry one. If you are choosing between travel years on the strength of that expansion, treat it as unscheduled.",
-        "Construction walls and sightlines change monthly and are not tracked here. If the concern is photographs rather than attractions, recent visitor reports closer to your dates will tell you more than any published tracker can."
+        "Autopia's gas engines are due to be replaced, and a closure early in 2027 has been discussed. We found no date for it on a current calendar, so it is not in the table.",
+        "Avengers Infinity Defense and Stark Flight Lab are under construction at Avengers Campus. We have not found an opening date from Disney for either, so this page does not print a year. Treat both as unscheduled when you choose between travel years.",
+        "When the Monorail is running, you can board in Downtown Disney for Tomorrowland with valid Disneyland Park admission and any required reservation. Check [Disney’s Monorail schedule](https://disneyland.disney.go.com/attractions/disneyland/disneyland-monorail/) before you set out. If service stops, walk to the main entrance via the Esplanade."
+      ]
+    },
+    {
+      "heading": "What is not on this list",
+      "body": [
+        "Shops, restaurants and hotel pools have their own closures and are left out. So are same-day breakdowns. A ride missing from this list can still be down on your visit date.",
+        "Attractions that closed before 2023 are left out too. Tarzan's Treehouse became the Adventureland Treehouse, and the original Tower of Terror became Guardians of the Galaxy — Mission: BREAKOUT. Both successors are open."
       ]
     }
   ],
@@ -108,10 +199,10 @@
     }
   ],
   "freshness": {
-    "verified": "2026-07",
+    "verified": "2026-12",
     "confidence": "expected",
-    "sourceNote": "Every item on this tracker is cross-checked against Ride Ready Guide's attraction dataset, which carries the status field reported here, and nothing appears that our sister site does not carry as closed or under construction. No reopening date is published for any Anaheim item because we could not verify one for any of them, including the Avengers Campus expansion, which Disney has discussed publicly. Routine short-term refurbishments are not tracked.",
-    "reviewBy": "2026-10",
+    "sourceNote": "January 2027 dates were checked on December 24, 2026 against refurbishment calendars published by Disney Tourist Blog and The Main Street Mouse in December 2026. They are reported dates, not Disney announcements. The Monsters, Inc. timing follows WDW News Today and Disney Food Blog reports of Disney's 2026 statement. Rides with no reported end date are listed without one.",
+    "reviewBy": "2027-01",
     "cycle": "rolling"
   },
   "note": "When the Monorail is running, you can board in Downtown Disney for Tomorrowland with valid Disneyland Park admission and any required reservation. Check [Disney’s Monorail schedule](https://disneyland.disney.go.com/attractions/disneyland/disneyland-monorail/) before you set out. If service stops, walk to the main entrance via the Esplanade."

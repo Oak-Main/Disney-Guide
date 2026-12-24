@@ -152,6 +152,7 @@ export function pill (label, tone = '') {
 
 export function heightBadge (inches) {
   if (!isKnownHeight(inches)) return html`<span class="hbadge hbadge--unverified">Height unverified</span>`
+  if (inches === 0) return html`<span class="hbadge hbadge--short"><strong>Any height</strong></span>`
   const tone = inches >= 44 ? 'tall' : inches >= 40 ? 'mid' : 'short'
   return html`<span class="hbadge hbadge--${tone}"><strong>${inches}"</strong><span>${Math.round(inches * 2.54)}cm</span></span>`
 }
@@ -457,7 +458,8 @@ export function linkGrid (links, { columns = 3 } = {}) {
 
 export function attractionCard (attraction) {
   const badges = [
-    isKnownHeight(attraction.heightIn) ? { label: `${attraction.heightIn}" ${isCurrentAttraction(attraction) ? 'min' : attraction.status === 'closed' ? 'former min' : 'recorded min'}`, tone: 'height' } : { label: 'Height unverified', tone: '' },
+    attraction.heightIn === 0 ? { label: 'Any height', tone: '' }
+      : isKnownHeight(attraction.heightIn) ? { label: `${attraction.heightIn}" ${isCurrentAttraction(attraction) ? 'min' : attraction.status === 'closed' ? 'former min' : 'recorded min'}`, tone: 'height' } : { label: 'Height unverified', tone: '' },
     isCurrentAttraction(attraction) && attraction.lightningLane !== 'none' ? { label: attraction.queueLabelShort, tone: 'll' } : null,
     !isCurrentAttraction(attraction) ? { label: 'Closed', tone: 'closed' } : null,
     isCurrentAttraction(attraction) && attraction.singleRider ? { label: 'Single rider', tone: '' } : null,

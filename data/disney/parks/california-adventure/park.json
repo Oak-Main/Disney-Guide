@@ -18,7 +18,7 @@
     "That fix is what you visit today. Cars Land, Buena Vista Street, Pixar Pier, Avengers Campus and San Fransokyo Square all arrived after 2012, each replacing something that had failed. The park still carries some of the original bones — the pier layout around Paradise Bay, the mountain at the north end, the airfield — but the experience is unrecognizable from what opened. It is now a genuinely good park with one structural weakness: it is short on rides, and shorter still on rides for children under 40 inches.",
     "What it does better than any of the other five Disney parks in the United States is food and drink. Carthay Circle is the only restaurant inside a Disney gate in America that would earn a second visit on its own merits. Lamplight Lounge, the Alfresco Tasting Terrace, the Pym Tasting Lab and the waterfront bar in San Fransokyo Square give the park a real drinking culture. The corn dog, the fried biscuits, the Cookie Num Num and the Chili Cone Queso are all better than they need to be. If you plan a day here around eating rather than around ride count, you will have a better time.",
     "The ride roster is top-heavy and excellent at the top. Radiator Springs Racers is the best attraction at the Disneyland Resort. Guardians of the Galaxy – Mission: BREAKOUT! is the best thrill ride. Soarin', Incredicoaster, Grizzly River Run, Toy Story Midway Mania and WEB SLINGERS fill out a headliner tier that most parks would be pleased with. Below that the roster thins fast into flat rides and spinners, several of which carry 40-inch or 42-inch requirements that catch families out.",
-    "Two things are changing. Monsters, Inc. Mike & Sulley to the Rescue! closed in early 2026 and its show building is being turned over to a Disney Avatar project that remains in early development with no announced date. The Avengers Campus expansion — Avengers Infinity Defense plus Stark Flight Lab — is under construction, and the 2027 to 2028 window widely attached to it is a projection rather than anything Disney has stated. Plan the park you can walk into today."
+    "Two things are changing. Monsters, Inc. Mike & Sulley to the Rescue! is still open, but Disney has said it will close permanently in 2027 for a planned Avatar land that has no announced opening date. The Avengers Campus expansion — Avengers Infinity Defense plus Stark Flight Lab — is under construction, and the 2027 to 2028 window widely attached to it is a projection rather than anything Disney has stated. Plan the park you can walk into today."
   ],
   "bestFor": [
     "Adults who want to eat and drink well",
@@ -34,8 +34,8 @@
     "Anyone expecting the ride count of Disneyland Park"
   ],
   "stats": {
-    "attractionCount": 44,
-    "ridesWithHeightRequirements": 13,
+    "attractionCount": 43,
+    "ridesWithHeightRequirements": 11,
     "tallestRequirement": 48,
     "typicalFullDayHours": "8–10 hours",
     "minimumDaysRecommended": 1
@@ -80,10 +80,10 @@
       "opened": 2001,
       "summary": "The park's studio district, now thinner than it has ever been and built almost entirely around theaters.",
       "description": [
-        "Hollywood Land opened with the park in 2001 as the Hollywood Pictures Backlot and was renamed in 2012. It has been steadily hollowed out: the Tower of Terror became part of Avengers Campus, a bug's land next door became Avengers Campus outright, and Monsters, Inc. Mike & Sulley to the Rescue! closed in early 2026 for the Avatar project.",
-        "What remains is a land of theaters and the Disney Animation building. The Hyperion Theater stages large-scale limited-run productions. Mickey's PhilharMagic runs on a fast cycle. The Disney Junior show plays to preschoolers all day. Animation Academy teaches you to draw a character in twenty-five minutes, and Disney has said The Magic of Disney Animation returns to that building in September 2026 — a Disney-stated month rather than a verified opening.",
-        "That leaves Hollywood Land with no ride at all, which is the single most important planning fact about it. It is the emptiest walking territory in the park, which makes it excellent for shade, seating and short theater waits, and useless if you are counting attractions.",
-        "The Avatar project is in early development with no announced opening date, and the construction footprint sits behind the old Monsters, Inc. show building. Expect walls and altered walking routes in this corner for years."
+        "Hollywood Land opened with the park in 2001 as the Hollywood Pictures Backlot and was renamed in 2012. It has been steadily hollowed out: the Tower of Terror became part of Avengers Campus, a bug's land next door became Avengers Campus outright, and Monsters, Inc. Mike & Sulley to the Rescue! is due to close in 2027 for the Avatar project.",
+        "What you have today is one gentle dark ride, a set of theaters and the Disney Animation building. The Hyperion Theater stages large-scale limited-run productions. Mickey's PhilharMagic runs on a fast cycle. The Disney Junior show plays to preschoolers all day. Animation Academy teaches you to draw a character in twenty-five minutes. The Magic of Disney Animation, which opened in September 2026, is at Disney's Hollywood Studios in Florida, not here.",
+        "That leaves Hollywood Land with a single ride, Monsters, Inc., which has no height requirement and is the easy win here for small children. It is the emptiest walking territory in the park, which makes it excellent for shade, seating and short theater waits, and thin if you are counting attractions.",
+        "The Avatar project is in early development with no announced opening date, and it takes over the Monsters, Inc. show building once that ride closes. Expect walls and altered walking routes in this corner for years."
       ],
       "vibe": "A studio backlot with the crews gone home — quiet, shaded, and full of theater doors.",
       "anchorAttraction": "animation-academy",
@@ -100,7 +100,7 @@
         "fairfax-market"
       ],
       "tips": [
-        "This land has no ride. Budget it as theater time, not queue time, and it stops being disappointing.",
+        "This land has one ride, Monsters, Inc., and it is gentle. Budget the rest as theater time, not queue time, and it stops being disappointing.",
         "Award Wieners has the most reliably available shaded seating in the park at lunchtime — use it even if you bought food elsewhere.",
         "Check the Animation building's posted class schedule when you first pass it in the morning; the character taught at Animation Academy differs by session.",
         "The Schmoozies! window is the shortest cold-drink line in the park between 1pm and 4pm precisely because nobody walks through here any more."
@@ -335,7 +335,7 @@
       },
       {
         "title": "Know what is closed and what is not open yet",
-        "body": "Monsters, Inc. Mike & Sulley to the Rescue! closed permanently in early 2026 for the Avatar project. The Avengers Campus expansion is under construction with no Disney-stated opening date, despite the 2027 to 2028 window in circulation. The Magic of Disney Animation is announced to return in September 2026, a date Disney has stated rather than one that is verified."
+        "body": "Monsters, Inc. Mike & Sulley to the Rescue! is open now and due to close permanently in 2027 for the Avatar project, with no day announced. The Avengers Campus expansion is under construction with no Disney-stated opening date, despite the 2027 to 2028 window in circulation. January is maintenance season, so check our Disneyland Resort closures page as well."
       }
     ],
     "morningPlan": [
@@ -418,9 +418,9 @@
       "Standing in the Radiator Springs Racers standby line at 2pm when the single rider line is a quarter of the wait and the ride randomizes which scene you get anyway.",
       "Riding Grizzly River Run in the evening and spending the rest of the night cold and wet.",
       "Skipping the row request on Soarin'. Row B center is a materially better ride than the back rows and costs nothing but asking.",
-      "Planning a full day around a park with 44 attractions when Hollywood Land now has no ride at all and San Fransokyo Square never did.",
+      "Reading the attraction count as a ride count. Much of the list is shows, play areas and character meets. Hollywood Land has one gentle ride, and San Fransokyo Square has none.",
       "Booking a nighttime-show dining package without checking whether a Lightning Lane reservation would get you a comparable spot for less.",
-      "Bringing a child between 36 and 40 inches expecting to fill a day. Jumpin' Jellyfish, Silly Symphony Swings, the Emotional Whirlwind and Mission: BREAKOUT! all require 40 inches, and Racers does too."
+      "Bringing a child between 36 and 40 inches expecting to fill a day. Jumpin' Jellyfish, Silly Symphony Swings and Mission: BREAKOUT! all require 40 inches, and Racers does too."
     ],
     "ifYouOnlyHaveOneDay": [
       "Be at the turnstiles 30 minutes before the posted opening and walk directly to Radiator Springs Racers.",
@@ -551,7 +551,7 @@
     },
     {
       "title": "Height requirements here are higher than they look",
-      "body": "Jumpin' Jellyfish, Silly Symphony Swings and Inside Out Emotional Whirlwind all require 40 inches for rides that are genuinely gentle, and Golden Zephyr requires 42. If you are traveling with a child between 36 and 40 inches, this park has far less for them than Disneyland Park does, and it is worth knowing that before you buy the ticket."
+      "body": "Jumpin' Jellyfish and Silly Symphony Swings both require 40 inches for rides that are genuinely gentle. Golden Zephyr and Inside Out Emotional Whirlwind have no minimum, so use those instead. If you are traveling with a child between 36 and 40 inches, this park has far less for them than Disneyland Park does, and it is worth knowing that before you buy the ticket."
     },
     {
       "title": "Eat here rather than across the esplanade",
@@ -577,11 +577,11 @@
     },
     {
       "q": "What are the height requirements at this park?",
-      "a": "Incredicoaster is 48 inches, the tallest here. Goofy's Sky School, Grizzly River Run, Golden Zephyr and the Redwood Creek zip line are 42 inches. Radiator Springs Racers, Mission: BREAKOUT!, Soarin', Jumpin' Jellyfish, Silly Symphony Swings and Inside Out Emotional Whirlwind are 40 inches. Mater's Junkyard Jamboree and Luigi's Rollickin' Roadsters are 32 inches. Thirteen attractions have a requirement in total."
+      "a": "Incredicoaster is 48 inches, the tallest here. Goofy's Sky School, Grizzly River Run and the Redwood Creek zip line are 42 inches. Radiator Springs Racers, Mission: BREAKOUT!, Soarin', Jumpin' Jellyfish and Silly Symphony Swings are 40 inches, with 48 to ride a single swing alone. Mater's Junkyard Jamboree and Luigi's Rollickin' Roadsters are 32 inches. Eleven attractions have a requirement in total."
     },
     {
       "q": "Is this park good for toddlers?",
-      "a": "Less than you would hope. Closing a bug's land in 2018 removed five rides scaled for the under-40-inch crowd, and nothing replaced them. What remains is The Little Mermaid ~ Ariel's Undersea Adventure, Toy Story Midway Mania, Jessie's Critter Carousel, WEB SLINGERS, Pixar Pal-A-Round and the Disney Junior show — all with no height requirement. That is a half day, not a full one."
+      "a": "Less than you would hope. Closing a bug's land in 2018 removed five rides scaled for the under-40-inch crowd, and nothing replaced them. What remains is Monsters, Inc. Mike & Sulley to the Rescue!, The Little Mermaid ~ Ariel's Undersea Adventure, Toy Story Midway Mania, Jessie's Critter Carousel, WEB SLINGERS, Golden Zephyr, Inside Out Emotional Whirlwind, Pixar Pal-A-Round and the Disney Jr. show — all with no height requirement. That is a half day, not a full one."
     },
     {
       "q": "How does Lightning Lane work at Disneyland Resort?",
@@ -592,8 +592,8 @@
       "a": "No. As of mid-2026 no attraction at either Disneyland Resort park permanently uses a virtual queue. They now appear only temporarily for brand-new ride openings. If a guide tells you to set an alarm for a boarding group at this park, it is out of date."
     },
     {
-      "q": "What happened to Monsters, Inc. Mike & Sulley to the Rescue?",
-      "a": "It closed permanently in early 2026 so its show building could be turned over to a Disney Avatar project. The Avatar development is in early stages and Disney has not announced an opening date or a specific attraction lineup. Hollywood Land now has no ride at all, which is worth knowing before you plan time there."
+      "q": "Is Monsters, Inc. Mike & Sulley to the Rescue still open?",
+      "a": "Yes. It was due to close in early 2026, but Disney moved the permanent closure to 2027 and has not named a day. The building is earmarked for an Avatar land with no announced opening date. The ride has no height requirement, so it is worth catching while it runs."
     },
     {
       "q": "When does the Avengers Campus expansion open?",

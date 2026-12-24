@@ -35,7 +35,7 @@
     "Guests looking for classic gentle dark rides"
   ],
   "stats": {
-    "attractionCount": 42,
+    "attractionCount": 45,
     "ridesWithHeightRequirements": 7,
     "tallestRequirement": 48,
     "typicalFullDayHours": "10-12 hours",
@@ -249,20 +249,20 @@
       "name": "Animation Courtyard",
       "order": 7,
       "opened": 1989,
-      "summary": "A dead-end plaza off the central hub holding the park's two quietest indoor attractions and no dining at all.",
+      "summary": "A plaza off the central hub that reopened in 2026 with a new animation building, two family stage shows and the park's quietest museum.",
       "description": [
-        "Animation Courtyard is a short cul-de-sac to the right of the Chinese Theatre, built around the old animation studio building. For its first fifteen years there was a working animation department behind the glass here, and several Disney features were partly produced in this building. That ended in 2004 and the tour closed in 2015.",
-        "What operates now are three indoor experiences that almost nobody queues for. Walt Disney Presents is a museum corridor of original artifacts, park models and artwork ending in a small theater; it is the best free thirty minutes at Hollywood Studios for anyone over about twelve and there is never a wait. Star Wars Launch Bay is a prop hall with queued character greetings, and it is the reliable alternative when the roaming encounters in Galaxy's Edge do not materialize. Disney Junior Play and Dance is a participatory show for preschoolers in an air-conditioned room.",
+        "Animation Courtyard is a short cul-de-sac to the right of the Chinese Theatre, built around the old animation studio building. For its first fifteen years there was a working animation department behind the glass here, and several Disney features were partly produced in this building. That ended in 2004, the tour closed in 2015, and the building spent ten years as Star Wars Launch Bay.",
+        "The courtyard was rebuilt in 2025 and 2026, and animation is back. The Magic of Disney Animation reopened on September 14, 2026 with a drawing class led by Olaf, character greetings, a short film and an indoor play area for children 5 and under. Disney Jr. Mickey Mouse Clubhouse Live! opened on May 26, 2026, and The Little Mermaid – A Musical Adventure has played here since May 2025. Walt Disney Presents, the museum of original artifacts and park models, is still the best free thirty minutes at Hollywood Studios for anyone over about twelve.",
         "There is no dining in this land at all, which is worth planning around. The nearest food is on Hollywood Boulevard or at Sunset Ranch Market, both a few minutes away.",
-        "Treat Animation Courtyard as the park's release valve. When a headliner goes down, when the heat becomes a problem, or when a small child needs to sit somewhere cool, this is where you go, and you will not queue to do it."
+        "Treat Animation Courtyard as the park's release valve. When a headliner goes down, when the heat becomes a problem, or when a small child needs to sit somewhere cool, this is where you go. It is busier than it used to be, but Walt Disney Presents still has no wait."
       ],
-      "vibe": "A quiet plaza where the buildings remember being a working studio and nobody is waiting for anything.",
+      "vibe": "The old studio buildings, back in use for animation and full of small children.",
       "anchorAttraction": "walt-disney-presents",
       "highlights": [
         "Walt Disney Presents, with original artifacts and a theater that runs continuously",
-        "Star Wars Launch Bay, the queued alternative for guaranteed character photos",
-        "Disney Junior Play and Dance, one of the few attractions here for children under 32 inches",
-        "The shortest waits anywhere in the park, at any hour"
+        "The Magic of Disney Animation, with a drawing class, characters and an indoor play area",
+        "Disney Jr. Mickey Mouse Clubhouse Live!, made for young children",
+        "The Little Mermaid – A Musical Adventure, half an hour in a cool seat"
       ],
       "eatHere": [],
       "tips": [
@@ -431,7 +431,7 @@
       "Echo Lake, beside the Backlot Express dining area",
       "Star Wars: Galaxy's Edge, near the Docking Bay 7 seating rooms",
       "Toy Story Land, beside the Alien Swirling Saucers entrance",
-      "Animation Courtyard, near the Star Wars Launch Bay entrance"
+      "Animation Courtyard, near The Magic of Disney Animation"
     ],
     "quietSpaces": [
       {
@@ -440,9 +440,9 @@
         "note": "Air conditioned, real seating, a film on a continuous loop, and no cast member counting how long you stay. The single best decompression space in the park."
       },
       {
-        "name": "Star Wars Launch Bay prop hall",
+        "name": "The Little Mermaid theater",
         "where": "Animation Courtyard",
-        "note": "A large, dim, cool room that is empty most of the day. Low lighting and low noise, with room to move a wheelchair freely."
+        "note": "Not silent, but half an hour of seated, air-conditioned dark. Star Wars Launch Bay, the quiet hall many older guides suggest, closed in September 2025."
       },
       {
         "name": "Mickey Shorts Theater",
@@ -463,7 +463,7 @@
     "serviceAnimalRelief": [
       "Behind Oscar's Super Service near the main entrance",
       "Near the restrooms at the end of Sunset Boulevard, toward the Fantasmic amphitheater entrance",
-      "Behind the Star Wars Launch Bay building in Animation Courtyard",
+      "Behind The Magic of Disney Animation building in Animation Courtyard",
       "Near the Toy Story Land entrance archway, off the main walkway"
     ],
     "sensoryNotes": [
@@ -487,7 +487,7 @@
       "Sign language interpretation is offered on a published schedule rather than at every performance, and the shows that carry it are the Indiana Jones stunt show, Beauty and the Beast and the Frozen sing-along; check the schedule in the app on the day.",
       "Handheld captioning is supported at Mickey & Minnie's Runaway Railway, Star Tours, Millennium Falcon: Smugglers Run, Rise of the Resistance and Walt Disney Presents; devices are collected at Guest Relations near the entrance.",
       "Audio description devices work at the major ride attractions and can be collected at Guest Relations with a refundable deposit.",
-      "Dok-Ondar's Den of Antiquities and Star Wars Launch Bay are both deliberately dim with small, low-contrast labels; using a phone torch is accepted and cast members will not object.",
+      "Dok-Ondar's Den of Antiquities is deliberately dim with small, low-contrast labels; using a phone torch is accepted and cast members will not object.",
       "The Chinese Theatre projection shows have no audio description and rely entirely on visuals, so they offer little to a guest with significant vision loss compared with the live shows."
     ]
   },
@@ -514,7 +514,7 @@
     },
     {
       "title": "Animation Courtyard is the release valve",
-      "body": "When a headliner goes down and every posted wait in the app jumps at once, Animation Courtyard does not change. Walt Disney Presents and Star Wars Launch Bay are air conditioned, free, never busy, and long enough to absorb a bad hour."
+      "body": "When a headliner goes down and every posted wait in the app jumps at once, go to Animation Courtyard. Walt Disney Presents is air conditioned, free and never busy, and The Magic of Disney Animation next to it has a drawing class, characters and a play area for small children."
     },
     {
       "title": "Measure children before you book, not at the ride",
@@ -544,7 +544,7 @@
     },
     {
       "q": "Is Hollywood Studios good for toddlers?",
-      "a": "It is the weakest of the four Florida parks for children under about 40 inches. Seven rides have a height requirement and only three of them go below 40 inches. What is left for a toddler is Toy Story Midway Mania, Mickey & Minnie's Runaway Railway, Alien Swirling Saucers, Disney Junior Play and Dance, the Frozen sing-along and a handful of character meets. That is a real day, but it is a short one."
+      "a": "It is the weakest of the four Florida parks for children under about 40 inches. Seven rides have a height requirement and only three of them go below 40 inches. What is left for a toddler is Toy Story Midway Mania, Mickey & Minnie's Runaway Railway, Alien Swirling Saucers, Disney Jr. Mickey Mouse Clubhouse Live!, the play area at The Magic of Disney Animation, the Frozen sing-along and a handful of character meets. That is a real day, but it is a short one."
     },
     {
       "q": "Which rides at Hollywood Studios have no height requirement?",

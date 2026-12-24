@@ -402,13 +402,13 @@ async function validatePark (meta) {
   if (park.stats) {
     if (park.stats.scope != null && !['all-records', 'operating'].includes(park.stats.scope)) err(P, 'stats.scope must be all-records or operating')
     const countedAttractions = park.stats.scope === 'operating' ? attractions.filter(isCurrentAttraction) : attractions
-    const withHeight = countedAttractions.filter((a) => isKnownHeight(a.heightIn))
+    const withHeight = countedAttractions.filter((a) => isKnownHeight(a.heightIn) && a.heightIn > 0)
     const tallest = withHeight.reduce((max, a) => Math.max(max, heightBandMinimum(a)), 0)
     if (park.stats.attractionCount != null && park.stats.attractionCount !== countedAttractions.length) {
       err(P, `stats.attractionCount is ${park.stats.attractionCount} but its ${park.stats.scope || 'all-records'} scope has ${countedAttractions.length}`)
     }
     if (park.stats.ridesWithHeightRequirements != null && park.stats.ridesWithHeightRequirements !== withHeight.length) {
-      err(P, `stats.ridesWithHeightRequirements is ${park.stats.ridesWithHeightRequirements} but ${withHeight.length} attractions have a heightIn`)
+      err(P, `stats.ridesWithHeightRequirements is ${park.stats.ridesWithHeightRequirements} but ${withHeight.length} attractions have a minimum height`)
     }
     if (tallest && park.stats.tallestRequirement != null && park.stats.tallestRequirement !== tallest) {
       err(P, `stats.tallestRequirement is ${park.stats.tallestRequirement} but the tallest height band is ${tallest}`)

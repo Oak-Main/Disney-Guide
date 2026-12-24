@@ -1,6 +1,8 @@
 /**
  * Dated closure windows are inclusive park-local calendar days.
  * A scheduled row drops after the last day. A scheduled-window row retains its dates.
+ * A scheduled row may have closedFrom alone, when the operator has announced a start and no end.
+ * From that day it reads as a refurbishment until somebody edits the tracker.
  *
  * The published pages use buildAsOf(), the fixed BUILD_DATE, so a commit renders one way.
  */
@@ -51,6 +53,12 @@ export function parkCalendarDate (instant, timeZone) {
 export function presentClosureItem (item, day) {
   if (!item) return null
   if (!item.closedFrom && !item.closedThrough) return item
+  if (item.status === 'scheduled' && item.closedThrough == null) {
+    if (!isCalendarDay(item.closedFrom) || !isCalendarDay(day)) {
+      throw new TypeError(`Closure start for ${item.name || 'item'} needs a real YYYY-MM-DD day and a park day`)
+    }
+    return day < item.closedFrom ? item : { ...item, status: 'refurbishment' }
+  }
   if (!isCalendarDay(item.closedFrom) || !isCalendarDay(item.closedThrough) || !isCalendarDay(day)) {
     throw new TypeError(`Closure window for ${item.name || 'item'} needs real YYYY-MM-DD bounds and a park day`)
   }
@@ -63,8 +71,11 @@ export function presentClosureItem (item, day) {
   return { ...item, status: 'active-window' }
 }
 
+/** The dates belong in the label, which the closures table and the status board both show first. */
 export function scheduledClosureLabel (item) {
-  if (item.status !== 'scheduled-window') return ''
+  const prefix = { 'scheduled-window': 'Closure window:', scheduled: 'Scheduled', 'active-window': 'Closed' }[item.status]
+  if (!prefix || !item.closedFrom) return ''
+  if (!item.closedThrough) return `${prefix} from ${closureDateFormat.format(new Date(item.closedFrom))}`
   const range = closureDateFormat.formatRange(new Date(item.closedFrom), new Date(item.closedThrough))
-  return `Closure window: ${range.replace(/\s*–\s*/u, '–')}`
+  return `${prefix} ${range.replace(/\s*–\s*/u, '–')}`
 }

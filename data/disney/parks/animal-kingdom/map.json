@@ -76,7 +76,6 @@
     { "slug": "kali-river-rapids", "kind": "headliner", "at": [760, 250] },
     { "slug": "maharajah-jungle-trek", "kind": "attraction", "at": [855, 215] },
     { "slug": "yak-and-yeti-restaurant", "kind": "dining", "at": [700, 340] },
-    { "slug": "the-boneyard", "kind": "attraction", "at": [760, 610] },
     { "slug": "finding-nemo-the-big-blue-and-beyond", "kind": "attraction", "at": [855, 690] }
   ]
 }

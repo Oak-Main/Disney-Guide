@@ -1,0 +1,59 @@
+name: Build date
+
+# Every morning, moves BUILD_DATE in src/lib/staleness.mjs when the new day would change a page: a new
+# month, a dated closure that starts or ends, or a visit note that expires. On other days it does
+# nothing. A commit to main publishes all three sites, so everything the Build workflow checks about
+# data and pages runs here first, on the changed tree. A failure leaves the sites as they were and
+# shows up as a failed run.
+
+on:
+  schedule:
+    # 09:20 UTC is after midnight in Los Angeles all year.
+    - cron: '20 9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-date
+  cancel-in-progress: false
+
+jobs:
+  bump:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Move the build date if a page would change
+        id: bump
+        run: |
+          node scripts/bump-build-date.mjs | tee /tmp/bump.txt
+          if git diff --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; else echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Check that this workflow may push
+        run: git push --dry-run origin HEAD:main
+
+      - name: Test, validate, build and audit
+        if: steps.bump.outputs.changed == 'true'
+        run: |
+          npm ci
+          npm test
+          node scripts/audio-script.mjs disney
+          npm run build
+          npm run audit:site
+
+      - name: Commit and push
+        if: steps.bump.outputs.changed == 'true'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add src/lib/staleness.mjs build/audio-scripts
+          git commit -F /tmp/bump.txt
+          git push origin HEAD:main

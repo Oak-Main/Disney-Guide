@@ -362,10 +362,14 @@ function index (data) {
     }
     park.lands = (park.lands || []).slice().sort((a, b) => (a.order || 99) - (b.order || 99))
 
-    // Height rollup: every attraction with a requirement, tallest last.
+    // Height rollup: every attraction with a requirement, tallest last. A recorded zero is a verified
+    // "any height" and belongs in its own list; only a missing figure counts as unverified.
     park.heightAttractions = park.attractions
-      .filter((a) => isKnownHeight(a.heightIn) && a.isOpen)
+      .filter((a) => isKnownHeight(a.heightIn) && a.heightIn > 0 && a.isOpen)
       .sort((a, b) => a.heightIn - b.heightIn || a.name.localeCompare(b.name))
+    park.anyHeightAttractions = park.attractions
+      .filter((a) => a.heightIn === 0 && a.isOpen)
+      .sort((a, b) => a.name.localeCompare(b.name))
     park.noHeightAttractions = park.attractions
       .filter((a) => !isKnownHeight(a.heightIn) && a.isOpen)
       .sort((a, b) => a.name.localeCompare(b.name))

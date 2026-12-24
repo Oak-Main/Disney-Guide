@@ -6,7 +6,7 @@
  * deliberately, in the same commit, when reality changes.
  *
  * One file per operator. A new operator brings its own tables rather than editing anyone else's,
- * which keeps "verified July 2026" a claim about a specific dataset rather than about the network.
+ * which keeps "verified December 2026" a claim about a specific dataset rather than about the network.
  */
 
 export const HEIGHTS = {
@@ -45,21 +45,30 @@ export const HEIGHTS = {
     'space mountain': 40,
     "tiana's bayou adventure": 40,
     'rise of the resistance': 40,
-    'millennium falcon': 40,
+    'star tours': 40,
+    'millennium falcon': 38,
     'matterhorn bobsleds': 42,
     'indiana jones adventure': 46,
   },
   'california-adventure': {
     'jumpin jellyfish': 40,
     'silly symphony swings': 40,
-    'inside out emotional whirlwind': 40,
     'mission: breakout': 40,
     'radiator springs racers': 40,
     "goofy's sky school": 42,
     'grizzly river run': 42,
-    'golden zephyr': 42,
     'incredicoaster': 48,
   },
+}
+
+/**
+ * Attractions Disney lists as "any height", which a dataset must record as a verified zero.
+ *
+ * Both have been published here with a minimum they do not have, so they are named rather than left
+ * to the absence of a row above.
+ */
+export const NO_MINIMUM = {
+  'california-adventure': ['inside out emotional whirlwind', 'golden zephyr'],
 }
 
 /**
@@ -107,18 +116,23 @@ export const QUEUE_CLAIMS = {
 
 /** Attractions that must be present AND marked closed. */
 export const MUST_BE_CLOSED = {
-  'magic-kingdom': ['rivers of america', 'tom sawyer island', 'liberty belle'],
+  'magic-kingdom': ['rivers of america', 'tom sawyer island', 'liberty belle', "shootin' arcade", 'carousel of progress'],
   // "muppet vision", not "muppet" — Rock 'n' Roller Coaster Starring The Muppets is operating.
-  'hollywood-studios': ['muppet vision'],
-  'animal-kingdom': ['dinosaur'],
-  'california-adventure': ['mike & sulley'],
+  'hollywood-studios': ['muppet vision', 'star wars launch bay', 'racing academy', 'play and dance'],
+  'animal-kingdom': [
+    'dinosaur', 'triceratop spin', 'the boneyard', 'affection section', 'habitat habit',
+    'animation experience', 'tough to be a bug',
+  ],
 }
 
 /** Attractions that must be present AND operating. */
 export const MUST_BE_OPEN = {
   'magic-kingdom': ['big thunder mountain', 'buzz lightyear'],
   epcot: ['test track', 'guardians of the galaxy'],
-  'hollywood-studios': ["rock 'n' roller coaster"],
+  'hollywood-studios': ["rock 'n' roller coaster", 'magic of disney animation', 'clubhouse live', 'unfairly ever after'],
+  'animal-kingdom': ["bluey's wild world", 'jumping junction'],
+  // Disney moved this closure from early 2026 to 2027 and has given no day.
+  'california-adventure': ['mike & sulley'],
   'disneyland-park': ['tom sawyer island', 'mark twain', 'indiana jones adventure', 'matterhorn'],
 }
 

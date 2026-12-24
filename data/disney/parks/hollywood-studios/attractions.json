@@ -9,7 +9,7 @@
       "opened": 2020,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 5,
       "lightningLane": "multi-pass",
@@ -486,7 +486,7 @@
       "relatedSlugs": [
         "mickey-and-minnies-runaway-railway",
         "toy-story-land-character-meets",
-        "star-wars-launch-bay"
+        "the-magic-of-disney-animation"
       ],
       "image": null,
       "lastVerified": "2026-07"
@@ -564,7 +564,7 @@
       "type": "stage-show",
       "opened": 2016,
       "status": "closed",
-      "closedNote": "The Center Stage show in front of the Chinese Theatre stopped performing in 2020 and has not returned; Star Wars character appearances moved to Galaxy's Edge and Star Wars Launch Bay.",
+      "closedNote": "The Center Stage show in front of the Chinese Theatre stopped performing in 2020 and has not returned; Star Wars character appearances moved to Galaxy's Edge.",
       "heightIn": null,
       "heightNote": null,
       "durationMinutes": 20,
@@ -604,12 +604,12 @@
       "summary": "A short daytime stage show of Star Wars characters and film clips on Hollywood Boulevard; it has not performed since 2020.",
       "description": [
         "This was a compact stage show in front of the Chinese Theatre that brought out characters from across the Star Wars films with clip montages between appearances. It ran several times a day and was the easiest way to see a large number of Star Wars characters in one place before Galaxy's Edge opened.",
-        "It stopped performing in 2020 and has not been reinstated. Star Wars character encounters at this park now happen inside Galaxy's Edge, where they are roaming and unscheduled, and at Star Wars Launch Bay in Animation Courtyard, where they are a queued meet.",
+        "It stopped performing in 2020 and has not been reinstated. Star Wars character encounters at this park now happen inside Galaxy's Edge, where they are roaming and unscheduled.",
         "It is listed here because people still look for it by name when planning a Star Wars day at Hollywood Studios and deserve a straight answer."
       ],
       "tips": [
         "For Star Wars characters today, walk Galaxy's Edge in the first two hours after opening; the roaming encounters are most frequent then.",
-        "Star Wars Launch Bay in Animation Courtyard is the reliable, queued alternative and is rarely busy.",
+        "Star Wars Launch Bay, the queued alternative for years, closed in September 2025. There is no scheduled Star Wars character meet to replace it.",
         "Do not confuse this with the nighttime Star Wars fireworks show, which is also not in the current lineup.",
         "Repeat visitors: the Center Stage platform in front of the theater is still there and is used for other programming, so an empty stage does not mean this show is coming back."
       ],
@@ -617,8 +617,8 @@
       "typicalWait": "Not applicable; the show is not currently performing.",
       "faqs": [],
       "relatedSlugs": [
-        "star-wars-launch-bay",
-        "galaxys-edge-character-encounters"
+        "galaxys-edge-character-encounters",
+        "star-tours-the-adventures-continue"
       ],
       "image": null,
       "lastVerified": "2026-07"
@@ -712,7 +712,7 @@
       "relatedSlugs": [
         "millennium-falcon-smugglers-run",
         "star-wars-rise-of-the-resistance",
-        "star-wars-launch-bay"
+        "galaxys-edge-character-encounters"
       ],
       "image": null,
       "lastVerified": "2026-07"
@@ -899,7 +899,7 @@
       ],
       "relatedSlugs": [
         "beauty-and-the-beast-live-on-stage",
-        "disney-junior-play-and-dance",
+        "disney-jr-mickey-mouse-clubhouse-live",
         "meet-olaf-at-celebrity-spotlight"
       ],
       "image": null,
@@ -1280,14 +1280,14 @@
       },
       "tier": "minor",
       "standalonePage": false,
-      "summary": "The oversized backyard playground that ran from 1990 to 2016; the park has had no dedicated playground since it closed.",
+      "summary": "The oversized backyard playground that ran from 1990 to 2016; the park has had no outdoor playground since it closed.",
       "description": [
         "Giant blades of grass, a rope net made of spider web, an ant to climb on, a slide down a roll of film and water sprays that soaked whoever was standing in the wrong place. It was a straightforward playground scaled up, and for twenty-six years it was where parents let children run off energy in the middle of a park day.",
         "It closed in April 2016 when the whole Streets of America section came down for Toy Story Land and Galaxy's Edge. Nothing at Hollywood Studios replaced it, and that absence is a real planning problem: this park now has no unstructured play space at all.",
         "If your children need to move rather than queue, the practical substitutes are the interactive elements scattered through Galaxy's Edge, the open plaza in Toy Story Land, and the seated shows."
       ],
       "tips": [
-        "The park has had no playground since 2016. Plan a midday break at the hotel pool if your children need to burn energy.",
+        "The park has no outdoor playground. Drawn to Wonderland, inside The Magic of Disney Animation, is an indoor play area for children 5 and under.",
         "The closest thing to free play is the Play Disney Parks app content in Galaxy's Edge, which turns the land into a scavenger hunt.",
         "Toy Story Land's oversized props are photo ops, not climbable. Cast members will ask children to get down.",
         "Repeat visitors: the site sits under what is now the walkway between Grand Avenue and Toy Story Land, so there is nothing left to point at."
@@ -1849,7 +1849,6 @@
       "typicalWait": "No formal queue. Ad-hoc groups form around performers and clear within a few minutes.",
       "faqs": [],
       "relatedSlugs": [
-        "star-wars-launch-bay",
         "star-wars-rise-of-the-resistance",
         "star-wars-datapad-and-play-disney-parks"
       ],
@@ -1958,7 +1957,7 @@
       "opened": 2008,
       "status": "open",
       "closedNote": null,
-      "heightIn": null,
+      "heightIn": 0,
       "heightNote": null,
       "durationMinutes": 6,
       "lightningLane": "multi-pass",
@@ -2733,12 +2732,12 @@
       "land": "sunset-boulevard",
       "type": "show",
       "opened": 2019,
-      "status": "open",
-      "closedNote": null,
+      "status": "closed",
+      "closedNote": "Closed permanently; its last day was October 7, 2024. The Sunset Showcase theater now holds Disney Villains: Unfairly Ever After.",
       "heightIn": null,
       "heightNote": null,
       "durationMinutes": 10,
-      "lightningLane": "multi-pass",
+      "lightningLane": "none",
       "singleRider": false,
       "riderSwitch": false,
       "virtualQueue": false,
@@ -2771,20 +2770,18 @@
       },
       "tier": "minor",
       "standalonePage": false,
-      "summary": "A ten-minute standing show in the Sunset Showcase where a full-size Lightning McQueen vehicle appears on a wraparound screen stage.",
+      "summary": "The Cars show that ran in the Sunset Showcase until October 2024, since replaced by a Disney Villains stage show.",
       "description": [
-        "The Sunset Showcase theater holds a wide wraparound screen and a physical Lightning McQueen vehicle on a rig in front of it. The show has him deliver a racing lesson that goes wrong, with the screen simulating a track, and it lasts about ten minutes standing.",
-        "It is aimed squarely at children under about eight who like the Cars films, and for them it lands well. For anyone else it is ten minutes of air conditioning in a part of the park that badly needs more of it, which is a reasonable enough reason to walk in.",
-        "The queue is short and the theater turns over quickly, so this is one of the lowest-commitment things at Hollywood Studios. It is also right next door to two of the park's two longest coaster queues, which makes it a useful place to stash half your party."
+        "Lightning McQueen's Racing Academy was a ten-minute standing show with a full-size Lightning McQueen in front of a wraparound screen.",
+        "It closed in October 2024. The theater reopened on May 27, 2025 with Disney Villains: Unfairly Ever After."
       ],
       "tips": [
-        "It is standing room only for about ten minutes. Bring a stroller-free plan or be ready to hold a small child.",
-        "Stand toward the back and center. The screen wraps, and from the front you cannot take in the whole image.",
-        "There are character photo ops in the exit area that most people walk straight past.",
-        "Repeat visitors: the Sunset Showcase is a flexible venue that Disney uses for other programming at times, so confirm in the app that this show is running on the day you visit."
+        "It is gone. The theater next to Rock 'n' Roller Coaster now plays the Villains show.",
+        "For Cars at a Disney park, go to Cars Land at Disney California Adventure.",
+        "For small children at this park, use Disney Jr. Mickey Mouse Clubhouse Live! in Animation Courtyard."
       ],
-      "bestTime": "Midday, as an air-conditioned break between Tower of Terror and Rock 'n' Roller Coaster.",
-      "typicalWait": "5 to 20 minutes, driven by where the current showing is in its cycle.",
+      "bestTime": "Not applicable; closed.",
+      "typicalWait": "Not applicable; closed.",
       "faqs": [],
       "relatedSlugs": [
         "the-twilight-zone-tower-of-terror",
@@ -2792,7 +2789,73 @@
         "beauty-and-the-beast-live-on-stage"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "disney-villains-unfairly-ever-after",
+      "name": "Disney Villains: Unfairly Ever After",
+      "land": "sunset-boulevard",
+      "type": "stage-show",
+      "status": "open",
+      "closedNote": null,
+      "heightIn": null,
+      "heightNote": null,
+      "durationMinutes": 15,
+      "lightningLane": "none",
+      "singleRider": false,
+      "riderSwitch": false,
+      "virtualQueue": false,
+      "intensity": 1,
+      "scary": {
+        "score": 2,
+        "darkness": 3,
+        "drops": 1,
+        "speed": 1,
+        "loudness": 3,
+        "startles": 2,
+        "notes": "A comic villains show in a dark theater. Maleficent, Cruella de Vil and Captain Hook are the stars, so a child who is frightened of them in the films may not enjoy it."
+      },
+      "motionSickness": "none",
+      "getsWet": "none",
+      "indoorOutdoor": "indoor",
+      "airConditioned": true,
+      "goesUpsideDown": false,
+      "goesBackwards": false,
+      "hasSeasonalOverlay": false,
+      "photoPass": false,
+      "accessibility": {
+        "transfer": "wheelchair-accessible",
+        "audioDescription": false,
+        "handheldCaptioning": false,
+        "assistiveListening": false,
+        "signLanguage": false,
+        "serviceAnimals": true,
+        "notes": "Guests can stay in a wheelchair or ECV. The outdoor queue has little shade."
+      },
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A 15-minute stage show in the Sunset Showcase where three villains argue over who has been treated most unfairly and the audience decides.",
+      "description": [
+        "The Magic Mirror hosts, and Cruella de Vil, Captain Hook and Maleficent each make the case that they are the most misunderstood. The audience's cheers pick the winner, so the ending can change from show to show.",
+        "It opened on May 27, 2025 in the theater that used to hold Lightning McQueen's Racing Academy, beside Rock 'n' Roller Coaster. The seats are padded and the room is air conditioned, which on Sunset Boulevard in July is a selling point of its own."
+      ],
+      "experience": [],
+      "tips": [
+        "Sit about halfway back and slightly off center. Too close, and the mirror effect around the stage flattens out.",
+        "It is a scheduled show, so check showtimes in the app and use it to fill the gap before a Tower of Terror return time.",
+        "There is no Lightning Lane for it."
+      ],
+      "bestTime": "Mid-afternoon, when you want a cool seat near the two Sunset Boulevard thrill rides.",
+      "typicalWait": "Shows run on a posted schedule; arrive about 15 minutes early.",
+      "faqs": [],
+      "relatedSlugs": [
+        "the-twilight-zone-tower-of-terror",
+        "rock-n-roller-coaster-starring-the-muppets",
+        "beauty-and-the-beast-live-on-stage"
+      ],
+      "image": null,
+      "lastVerified": "2026-12",
+      "opened": 2025
     },
     {
       "slug": "walt-disney-presents",
@@ -2853,7 +2916,7 @@
         "There is never a wait. This is the reliable fallback when a ride goes down and you need somewhere to be for thirty minutes.",
         "The theater at the end is air conditioned with real seats and runs continuously, which makes it the best free sit-down in the park.",
         "The preview area near the front changes and is not the point. Walk past it if the current preview does not interest you; the permanent exhibition is behind it.",
-        "Do not bring a child under eight expecting them to engage. Pair this with the Disney Junior show next door and split the party.",
+        "Do not bring a child under eight expecting them to engage. Pair this with the Disney Jr. show in the same courtyard and split the party.",
         "Repeat visitors: the display cases are rotated periodically as items go out on loan or into conservation, so a case you remember may hold something different now."
       ],
       "bestTime": "Any time; it is never busy. Best used in the afternoon heat or when a headliner goes down.",
@@ -2882,7 +2945,6 @@
       ],
       "relatedSlugs": [
         "the-magic-of-disney-animation",
-        "star-wars-launch-bay",
         "vacation-fun-an-original-animated-short"
       ],
       "image": null,
@@ -2893,12 +2955,12 @@
       "name": "Disney Junior Play and Dance!",
       "land": "animation-courtyard",
       "type": "stage-show",
-      "status": "open",
-      "closedNote": null,
+      "status": "closed",
+      "closedNote": "Closed permanently; final performances were May 24, 2025. Disney Jr. Mickey Mouse Clubhouse Live! opened in Animation Courtyard on May 26, 2026.",
       "heightIn": null,
       "heightNote": null,
       "durationMinutes": 20,
-      "lightningLane": "multi-pass",
+      "lightningLane": "none",
       "singleRider": false,
       "riderSwitch": false,
       "virtualQueue": false,
@@ -2931,46 +2993,34 @@
       },
       "tier": "major",
       "standalonePage": true,
-      "summary": "A 20-minute interactive dance party for preschoolers with Disney Junior characters, in an air-conditioned theater with an open floor.",
+      "summary": "The Disney Junior dance party that ended in May 2025, since replaced by Disney Jr. Mickey Mouse Clubhouse Live!",
       "description": [
-        "This is a live show built for children roughly two to seven: a host leads dancing and games, Disney Junior characters appear, bubbles and streamers come out, and the whole room is encouraged to move. There is no seating in the traditional sense; families sit or stand on an open floor and children go to the front.",
-        "It is one of only a handful of things at Hollywood Studios designed for children too small for the height requirements, which is why it matters more here than the equivalent show would at Magic Kingdom. This park has seven attractions with height sticks and very little else for a four-year-old.",
-        "For accompanying adults, it is twenty minutes of air conditioning and a place to sit on a floor. That is not nothing on day three of a trip."
+        "Disney Junior Play and Dance! was a twenty-minute dance party for preschoolers, with a host, bubbles, streamers and Disney Junior characters on an open floor.",
+        "It gave its final performances on May 24, 2025. Animation Courtyard was then rebuilt, and Disney Jr. Mickey Mouse Clubhouse Live! opened there on May 26, 2026 as its successor."
       ],
       "experience": [
-        "The theater fills between shows and empties completely, so the practical approach is to arrive about ten minutes before a scheduled start. Children are encouraged forward and parents hang back, which works better than it sounds because the room is flat and open.",
-        "The show runs through a set of songs and games with two or three character appearances. The characters do not do individual greetings, so this is not a substitute for a meet, though children get close enough for a decent photo from the floor.",
-        "The finale involves streamers or bubbles over the front of the room. If your child wants to be in the middle of that, get them to the front early; if you would rather not pick confetti out of a stroller, stay back."
+        "Families sat or stood on an open floor, children went forward, and the finale dropped streamers and bubbles over the front of the room.",
+        "The new show keeps the same purpose, a sing-and-dance party for small children, with a Mickey Mouse Clubhouse story."
       ],
       "tips": [
-        "Send children forward and stand at the back. The room is designed for that split and the sightlines work from anywhere.",
-        "It is genuinely one of the few Hollywood Studios attractions for a child under 32 inches, which makes it a scheduling anchor rather than a filler.",
-        "The character lineup rotates and is not published far in advance, so check the app the morning of if a specific character matters.",
-        "There is no seating. If standing for twenty minutes is a problem, sit on the floor with everyone else or use a wheelchair space at the side.",
-        "Repeat visitors: this show has been restaged more than once under different names in the same theater, so the format you remember from a previous trip may not be the current one."
+        "Do not look for this show in the app. Look for Disney Jr. Mickey Mouse Clubhouse Live! instead.",
+        "The Magic of Disney Animation in the same courtyard has an indoor play area for children 5 and under.",
+        "Mickey & Minnie's Runaway Railway and Toy Story Mania! have no height requirement."
       ],
-      "bestTime": "Mid-morning or mid-afternoon, when you need air conditioning and the ride queues are long.",
-      "typicalWait": "No queue between shows; arrive about 10 minutes before a scheduled start.",
+      "bestTime": "Not applicable; closed.",
+      "typicalWait": "Not applicable; closed.",
       "faqs": [
         {
-          "q": "What age is Disney Junior Play and Dance for?",
-          "a": "Roughly two to seven. Children older than about eight tend to find it too young, and children under two mostly enjoy the noise and the bubbles without following the games."
+          "q": "Is Disney Junior Play and Dance still open?",
+          "a": "No. The final performances were on May 24, 2025. Disney Jr. Mickey Mouse Clubhouse Live! replaced it and opened on May 26, 2026."
         },
         {
-          "q": "Is there seating?",
-          "a": "No traditional seating. The theater has an open flat floor where families sit or stand, with children encouraged toward the front. Wheelchair and ECV spaces are available at the sides and rear."
+          "q": "What replaced it?",
+          "a": "Disney Jr. Mickey Mouse Clubhouse Live!, in Animation Courtyard at Disney's Hollywood Studios. Mickey and Minnie look for Goofy, Daisy and Pluto so they can all party together."
         },
         {
-          "q": "Do you get to meet the characters?",
-          "a": "No. Characters appear on stage during the show but there are no individual greetings, photos or autographs. It is a performance, not a meet and greet."
-        },
-        {
-          "q": "Is it worth a Lightning Lane Multi Pass?",
-          "a": "No. The theater empties completely between performances and arriving ten minutes early is enough on almost any day. Save the selection for a ride."
-        },
-        {
-          "q": "How long is the show?",
-          "a": "About 20 minutes, running several times a day. Times are posted in the entertainment section of the app on the day of your visit."
+          "q": "Where can a toddler go at Hollywood Studios now?",
+          "a": "The Clubhouse show, the Drawn to Wonderland play area inside The Magic of Disney Animation, Mickey & Minnie's Runaway Railway and Toy Story Mania! None of those rides has a height requirement."
         }
       ],
       "relatedSlugs": [
@@ -2979,7 +3029,73 @@
         "vacation-fun-an-original-animated-short"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "disney-jr-mickey-mouse-clubhouse-live",
+      "name": "Disney Jr. Mickey Mouse Clubhouse Live!",
+      "land": "animation-courtyard",
+      "type": "stage-show",
+      "status": "open",
+      "closedNote": null,
+      "heightIn": null,
+      "heightNote": null,
+      "durationMinutes": null,
+      "lightningLane": "multi-pass",
+      "singleRider": false,
+      "riderSwitch": false,
+      "virtualQueue": false,
+      "intensity": 1,
+      "scary": {
+        "score": 1,
+        "darkness": 1,
+        "drops": 1,
+        "speed": 1,
+        "loudness": 3,
+        "startles": 1,
+        "notes": "A bright, loud, participatory dance party aimed at preschoolers. There is nothing frightening in it. The volume and the crowd of excited children can overwhelm a sensory-sensitive child, which is the only real caution."
+      },
+      "motionSickness": "none",
+      "getsWet": "none",
+      "indoorOutdoor": "indoor",
+      "airConditioned": true,
+      "goesUpsideDown": false,
+      "goesBackwards": false,
+      "hasSeasonalOverlay": false,
+      "photoPass": false,
+      "accessibility": {
+        "transfer": "wheelchair-accessible",
+        "audioDescription": false,
+        "handheldCaptioning": false,
+        "assistiveListening": false,
+        "signLanguage": false,
+        "serviceAnimals": true,
+        "notes": "Ask a cast member at the door about wheelchair spaces and captioning; we have not verified the details for this show."
+      },
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A sing-and-dance show for young children with Mickey, Minnie and friends, opened in Animation Courtyard in May 2026.",
+      "description": [
+        "Mickey and Minnie are ready for a party, but Goofy, Daisy and Pluto have not turned up, so everyone goes looking for them. The audience sings and dances along.",
+        "It opened on May 26, 2026, a year after Disney Junior Play and Dance! ended. The same show has played at Disney California Adventure since May 2025. It is one of the few things at Hollywood Studios made for children who are too small for the rides."
+      ],
+      "experience": [],
+      "tips": [
+        "Showtimes are in the app. Pick one before lunch, while small children still have the energy to dance.",
+        "It is on Lightning Lane Multi Pass, but save the pass for a ride if anyone in your group is tall enough.",
+        "Pair it with the Drawn to Wonderland play area in The Magic of Disney Animation, in the same courtyard."
+      ],
+      "bestTime": "Mid-morning, before naps.",
+      "typicalWait": "Shows run on a posted schedule; arrive about 15 minutes early.",
+      "faqs": [],
+      "relatedSlugs": [
+        "the-magic-of-disney-animation",
+        "the-little-mermaid-a-musical-adventure",
+        "for-the-first-time-in-forever-a-frozen-sing-along-celebration"
+      ],
+      "image": null,
+      "lastVerified": "2026-12",
+      "opened": 2026
     },
     {
       "slug": "star-wars-launch-bay",
@@ -2987,8 +3103,8 @@
       "land": "animation-courtyard",
       "type": "walkthrough",
       "opened": 2015,
-      "status": "open",
-      "closedNote": null,
+      "status": "closed",
+      "closedNote": "Closed permanently on September 24, 2025. The building reopened on September 14, 2026 as The Magic of Disney Animation.",
       "heightIn": null,
       "heightNote": null,
       "durationMinutes": 20,
@@ -3025,20 +3141,18 @@
       },
       "tier": "minor",
       "standalonePage": false,
-      "summary": "An indoor Star Wars exhibition hall with film props, replicas and queued character greetings, and almost always the shortest line in the park.",
+      "summary": "The Star Wars exhibition hall and character meets that closed in September 2025; the building is now The Magic of Disney Animation.",
       "description": [
-        "Launch Bay opened in 2015 in the old animation building and it has been quietly useful ever since. It is a large, cool, dim hall containing film props and replicas, a screening room, and separate rooms where you queue to meet Star Wars characters with a PhotoPass photographer.",
-        "Galaxy's Edge overshadowed it completely, which is precisely why it is worth knowing about. The character greetings here are the reliable, queued alternative to the roaming encounters in Galaxy's Edge: you know who you are meeting, you know you will get a photo, and the wait is usually under twenty minutes.",
-        "It is also a large air-conditioned room in a part of the park where those are scarce, and nobody is in a hurry to move you along."
+        "Star Wars Launch Bay opened in 2015 in the old animation building, with film props, replicas and queued character greetings.",
+        "It closed permanently on September 24, 2025. The building went back to animation and reopened on September 14, 2026 as The Magic of Disney Animation."
       ],
       "tips": [
-        "This is where you go if a child specifically wants a guaranteed photo with a named Star Wars character. Galaxy's Edge encounters are better but entirely unpredictable.",
-        "The character lineup rotates. Check the app the morning of if a particular character is the point of the visit.",
-        "The prop hall is genuinely worth ten minutes on its own, and it is empty most of the day while every ride queue nearby runs over an hour.",
-        "Repeat visitors: the exhibition contents have been revised several times since 2015 as new films arrived, so the props you saw on a previous trip are unlikely to all still be there."
+        "Star Wars characters are now met in Galaxy's Edge, where encounters are roaming and cannot be scheduled.",
+        "The building is open again, but nothing inside it is about Star Wars.",
+        "For Star Wars rides here, go to Star Tours, Rise of the Resistance and Millennium Falcon: Smugglers Run."
       ],
-      "bestTime": "Afternoon, when you need a cool indoor room and the character queues elsewhere are at their longest.",
-      "typicalWait": "10 to 25 minutes for character greetings; no wait for the exhibition hall itself.",
+      "bestTime": "Not applicable; closed.",
+      "typicalWait": "Not applicable; closed.",
       "faqs": [],
       "relatedSlugs": [
         "galaxys-edge-character-encounters",
@@ -3046,7 +3160,7 @@
         "star-tours-the-adventures-continue"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
       "slug": "voyage-of-the-little-mermaid",
@@ -3055,7 +3169,7 @@
       "type": "stage-show",
       "opened": 1992,
       "status": "closed",
-      "closedNote": "Stopped performing in March 2020 and never reopened. The theater in Animation Courtyard has since been used for other programming.",
+      "closedNote": "Stopped performing in March 2020 and never reopened. The theater now plays The Little Mermaid – A Musical Adventure, which opened May 27, 2025.",
       "heightIn": null,
       "heightNote": null,
       "durationMinutes": 17,
@@ -3092,53 +3206,50 @@
       },
       "tier": "minor",
       "standalonePage": false,
-      "summary": "The puppet-and-live-performer stage show that ran from 1992 to 2020; the theater still stands but the show has not returned.",
+      "summary": "The puppet-and-live-performer stage show that ran from 1992 to 2020; a new Little Mermaid show now plays in the same theater.",
       "description": [
         "A seventeen-minute condensed staging of the film using black-light puppetry, live performers, laser effects and a water curtain, in a dark theater built to feel like being underwater. The sea witch was staged as an enormous puppet that filled the proscenium and was the moment everyone remembered, for better or worse.",
-        "It stopped performing in March 2020 and never came back. The theater still stands in Animation Courtyard and has been used for other purposes since.",
-        "It is one of the most-searched closed attractions at this park because it ran for twenty-eight years and a generation of visitors remembers it. There is no announced plan to bring it back."
+        "It stopped performing in March 2020 and never came back. A different show based on the same film, The Little Mermaid – A Musical Adventure, opened in that theater on May 27, 2025.",
+        "It is one of the most-searched closed attractions at this park because it ran for twenty-eight years and a generation of visitors remembers it. If you loved it, the new show is the one to see."
       ],
       "tips": [
-        "The show has not performed since 2020 and no return has been announced.",
-        "Beauty and the Beast: Live on Stage on Sunset Boulevard is the surviving condensed-musical show at this park and is the closest equivalent.",
-        "The Animation Courtyard theater building is still there, so an operating-looking facade does not mean the show is running.",
-        "Repeat visitors: the black-light puppetry technique used here is no longer used in any operating show at Walt Disney World."
+        "This version has not performed since 2020. The Little Mermaid – A Musical Adventure is the current show.",
+        "The new show also uses puppets and live performers, so returning visitors will recognize the idea.",
+        "Beauty and the Beast: Live on Stage on Sunset Boulevard is the park's other condensed film musical."
       ],
       "bestTime": "Not applicable; the show is not currently performing.",
       "typicalWait": "Not applicable; the show is not currently performing.",
       "faqs": [],
       "relatedSlugs": [
-        "beauty-and-the-beast-live-on-stage",
-        "the-magic-of-disney-animation",
-        "disney-junior-play-and-dance"
+        "the-little-mermaid-a-musical-adventure",
+        "beauty-and-the-beast-live-on-stage"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12"
     },
     {
-      "slug": "the-magic-of-disney-animation",
-      "name": "The Magic of Disney Animation",
+      "slug": "the-little-mermaid-a-musical-adventure",
+      "name": "The Little Mermaid – A Musical Adventure",
       "land": "animation-courtyard",
-      "type": "walkthrough",
-      "opened": 1989,
-      "status": "closed",
-      "closedNote": "Closed July 12, 2015. The building was repurposed and now houses Star Wars Launch Bay.",
+      "type": "stage-show",
+      "status": "open",
+      "closedNote": null,
       "heightIn": null,
       "heightNote": null,
-      "durationMinutes": 35,
-      "lightningLane": "none",
+      "durationMinutes": 30,
+      "lightningLane": "multi-pass",
       "singleRider": false,
       "riderSwitch": false,
       "virtualQueue": false,
       "intensity": 1,
       "scary": {
-        "score": 1,
-        "darkness": 2,
+        "score": 2,
+        "darkness": 3,
         "drops": 1,
         "speed": 1,
-        "loudness": 1,
-        "startles": 1,
-        "notes": "A tour of a working animation studio with a film and a drawing class. Nothing in it frightened anyone. Historical entry only."
+        "loudness": 3,
+        "startles": 2,
+        "notes": "A dark theater with loud songs. Ursula is the only part likely to worry a small child."
       },
       "motionSickness": "none",
       "getsWet": "none",
@@ -3155,32 +3266,99 @@
         "assistiveListening": false,
         "signLanguage": false,
         "serviceAnimals": true,
-        "notes": "Historical entry. The attraction is not operating and the building now houses Star Wars Launch Bay."
+        "notes": "Guests can stay in a wheelchair. Ask at the theater about captioning and assistive listening; we have not verified them for this show."
       },
-      "tier": "minor",
+      "tier": "major",
       "standalonePage": false,
-      "summary": "The tour of the park's working animation studio, with a drawing class at the end; closed in 2015 and now the Star Wars Launch Bay building.",
+      "summary": "A half-hour stage version of the film with live singers, puppets and projected effects, in the theater where Voyage of the Little Mermaid used to play.",
       "description": [
-        "For its first decade this was a tour of a genuine, functioning Disney animation studio with artists working behind glass on films that were actually in production. Several features were animated in part in this building. After the Florida studio closed in 2004 the attraction continued in a reduced form, with a film, character greetings and an animation class where a Disney artist taught guests to draw a character step by step.",
-        "It closed in July 2015 and the building became Star Wars Launch Bay. The drawing class was the part people miss most, and nothing at Walt Disney World currently replaces it.",
-        "The loss of this attraction, along with the Backlot Tour, is the clearest marker of this park's shift away from being about how films get made."
+        "Live performers, puppets and digital scenery retell The Little Mermaid in just under thirty minutes. It opened on May 27, 2025 in the theater that had been dark since Voyage of the Little Mermaid stopped in 2020.",
+        "It is a proper seated show in air conditioning, long enough to be a real rest, and it plays through most of the day. Bubbles fall from the ceiling, but you do not get wet."
       ],
+      "experience": [],
       "tips": [
-        "The attraction closed in 2015. The building is now Star Wars Launch Bay, which you can still walk into.",
-        "Walt Disney Presents next door is the surviving attraction about how Disney animation actually worked, and it is worth thirty minutes.",
-        "There is no animation drawing class at any Walt Disney World park today.",
-        "Repeat visitors: the exterior architecture of Animation Courtyard is largely unchanged, so the building you remember is the one Launch Bay occupies."
+        "Use the restroom first. Half an hour in a dark theater is a long time for a small child.",
+        "It is on Lightning Lane Multi Pass. On most days arriving before the posted showtime does the same job.",
+        "Use it for the hottest part of the afternoon."
       ],
-      "bestTime": "Not applicable; the attraction is permanently closed.",
-      "typicalWait": "Not applicable; the attraction is permanently closed.",
+      "bestTime": "Early to mid-afternoon, when you want half an hour in a cool seat.",
+      "typicalWait": "Shows run on a posted schedule; arrive 15 to 20 minutes early.",
       "faqs": [],
       "relatedSlugs": [
-        "star-wars-launch-bay",
-        "walt-disney-presents",
-        "studio-backlot-tour"
+        "beauty-and-the-beast-live-on-stage",
+        "the-magic-of-disney-animation",
+        "disney-jr-mickey-mouse-clubhouse-live"
       ],
       "image": null,
-      "lastVerified": "2026-07"
+      "lastVerified": "2026-12",
+      "opened": 2025
+    },
+    {
+      "slug": "the-magic-of-disney-animation",
+      "name": "The Magic of Disney Animation",
+      "land": "animation-courtyard",
+      "type": "walkthrough",
+      "opened": 2026,
+      "status": "open",
+      "closedNote": null,
+      "heightIn": null,
+      "heightNote": null,
+      "durationMinutes": 45,
+      "lightningLane": "none",
+      "singleRider": false,
+      "riderSwitch": false,
+      "virtualQueue": false,
+      "intensity": 1,
+      "scary": {
+        "score": 1,
+        "darkness": 1,
+        "drops": 1,
+        "speed": 1,
+        "loudness": 2,
+        "startles": 1,
+        "notes": "Drawing, characters and a play area. Nothing here is meant to frighten anyone."
+      },
+      "motionSickness": "none",
+      "getsWet": "none",
+      "indoorOutdoor": "indoor",
+      "airConditioned": true,
+      "goesUpsideDown": false,
+      "goesBackwards": false,
+      "hasSeasonalOverlay": false,
+      "photoPass": false,
+      "accessibility": {
+        "transfer": "wheelchair-accessible",
+        "audioDescription": false,
+        "handheldCaptioning": false,
+        "assistiveListening": false,
+        "signLanguage": false,
+        "serviceAnimals": true,
+        "notes": "A walk-through building. Disney's page does not list accessibility details for each area, so ask at the entrance about seating and captioning for the class and the film."
+      },
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A walk-through animation building with a drawing class led by Olaf, character meets, a short film and an indoor play area for small children.",
+      "description": [
+        "The Magic of Disney Animation returned to its old building on September 14, 2026, eleven years after the original closed and a year after Star Wars Launch Bay moved out. It is four things under one roof rather than a single ride.",
+        "Olaf Draws! is a drawing class where an Audio-Animatronic Olaf and a Disney animator teach the room to draw a character. Off the Page! is a set of character greetings themed to the departments of an animation studio. Drawn to Wonderland is an indoor play area for children 5 and under, inspired by Mary Blair's art for Alice in Wonderland. The Once Upon a Studio Theater shows the short film with extra effects in the room.",
+        "For families it fills a gap this park has had for years: somewhere cool and indoors where a small child is the intended audience."
+      ],
+      "tips": [
+        "Ask about Olaf Draws! first. The class has limited space, and at busy times a cast member may take a phone number and text you a time to return.",
+        "Character greetings can finish earlier than the rest of the building. Check the times in the My Disney Experience app that morning.",
+        "Drawn to Wonderland is for children 5 and under, so it will not hold an older sibling.",
+        "Repeat visitors: this is not the old studio tour, and nothing from Star Wars Launch Bay is left."
+      ],
+      "bestTime": "Soon after it opens, usually at 10 AM, or in the afternoon heat.",
+      "typicalWait": "Varies by area; the drawing class and the character greetings have their own waits.",
+      "faqs": [],
+      "relatedSlugs": [
+        "walt-disney-presents",
+        "disney-jr-mickey-mouse-clubhouse-live",
+        "the-little-mermaid-a-musical-adventure"
+      ],
+      "image": null,
+      "lastVerified": "2026-12"
     },
     {
       "slug": "the-legend-of-captain-jack-sparrow",
@@ -3235,14 +3413,14 @@
       "tips": [
         "The attraction closed in 2018 and there is nothing to see at the site.",
         "For Pirates of the Caribbean content at Walt Disney World, the ride at Magic Kingdom is the only current option.",
-        "Star Wars Launch Bay in the same building is the current walkthrough in Animation Courtyard and is worth a stop.",
+        "The Magic of Disney Animation is the current walk-through in Animation Courtyard and is worth a stop.",
         "Repeat visitors: the entrance that led to this show is no longer marked, so do not go looking for it in the courtyard."
       ],
       "bestTime": "Not applicable; the attraction is permanently closed.",
       "typicalWait": "Not applicable; the attraction is permanently closed.",
       "faqs": [],
       "relatedSlugs": [
-        "star-wars-launch-bay",
+        "the-magic-of-disney-animation",
         "voyage-of-the-little-mermaid",
         "walt-disney-presents"
       ],

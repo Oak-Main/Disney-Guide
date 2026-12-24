@@ -293,12 +293,14 @@ Every figure is a **range** with an `asOf`. Shape: `rows[]` of
 back, and collapsing "down for six weeks" and "gone forever" into one word makes the tracker useless
 at exactly the moment somebody consults it.
 
-Both scheduled statuses require a dated ride window. `closedFrom` and `closedThrough` are inclusive real `YYYY-MM-DD`
+Both scheduled statuses require a dated ride window, with one exception: a `scheduled` row may leave out
+`closedThrough` when the operator has announced a start and no end. It reads Scheduled until `closedFrom`,
+then Refurbishment until the tracker is edited. Say in the note that no end date has been given. `closedFrom` and `closedThrough` are inclusive real `YYYY-MM-DD`
 dates in the park’s time zone, and `closedFrom` is on or before `closedThrough`. `checked` is the
 real `YYYY-MM-DD` the operator page was read. Its month cannot be later than `freshness.verified` or
 the build month.
 
-`scheduled` rows display Scheduled before `closedFrom`, Closed for these dates through
+`scheduled` rows display Scheduled with their dates before `closedFrom`, Closed with their dates through
 `closedThrough`, and drop after the last date. Published pages use the fixed build date for
 that evaluation. `scheduled-window` rows always display the operator’s published date range.
 The file’s `freshness.confidence` stays the confidence of the tracker
