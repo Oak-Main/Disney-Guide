@@ -86,7 +86,7 @@ export function rideReadyPrivacy (site) {
           ...(ids.length ? [
             'Google Analytics can set \`_ga\` and \`_ga_*\` cookies to distinguish visits. Google may receive information about activity over time across sites that use its services. See [how Google uses data from partner sites](https://policies.google.com/technologies/partner-sites) and [Google’s privacy policy](https://policies.google.com/privacy).',
           ] : []),
-          `Cloudflare Zaraz can set a cookie called \`cf_zaraz_client\`. If you follow an [affiliate link](${urls.affiliate()}), the seller may use its own cookies or referral identifiers to credit a purchase. The seller’s privacy policy applies on its site.`,
+          `Cloudflare Zaraz can set a cookie called \`cf_zaraz_client\`. If you follow a [ticket-seller link](${urls.affiliate()}), the seller may set its own cookies. Those links carry no tracking code from us. The seller’s privacy policy applies on its site.`,
         ],
       },
       {
