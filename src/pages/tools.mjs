@@ -281,12 +281,7 @@ export function heightCheckerPage (data) {
       tone: 'compact',
     })}
 
-    ${coasterReady ? html`
-    <section id="interactive-height-checker" class="band band--tight hchecker-first" aria-label="Height checker">
-      <div class="shell">${interactiveChecker}</div>
-    </section>` : ''}
-
-    ${AEO.heightCheckerAeoArticle(data, coasterReady ? null : interactiveChecker)}
+    ${AEO.heightCheckerAeoArticle(data, interactiveChecker)}
 
     ${C.section({
       tone: 'tint',

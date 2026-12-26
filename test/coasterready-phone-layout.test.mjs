@@ -21,9 +21,11 @@ test('the phone table layout ships only to the operator that asks for it', async
 
 test('the height checker puts the slider and its totals ahead of the reference brief', async () => {
   const page = heightCheckerPage(data).html
-  const order = ['data-height-slider', 'data-height-can', 'data-height-companion-age', 'data-height-results', 'aeo-brief']
+  const order = ['data-height-slider', 'data-height-can', 'data-height-companion-age', 'data-height-results', 'class="aeo-bluf"']
     .map((mark) => page.indexOf(mark))
   assert.ok(order.every((at, i) => at > 0 && (i === 0 || at > order[i - 1])), order.join(', '))
+  const article = page.slice(page.indexOf('<article id="coasterready-height-checker"'), page.indexOf('</article>'))
+  assert.match(article, /data-height-slider[\s\S]*data-height-results/)
   assert.equal(page.match(/id="interactive-height-checker"/g).length, 1)
   assert.doesNotMatch(page, /WebMCP-ready/)
 })

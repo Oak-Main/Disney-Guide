@@ -301,10 +301,10 @@ const factCitation = (fact) => {
 }
 
 /** Shared CITABLE <article> wrapper placed inside <main> as the primary machine-readable brief. */
-export function citableArticle ({ id, kicker, heading, changelog, bluf, keyFacts, sections = [], pagefindIgnore = true, lastUpdated = AEO_LAST_UPDATED, dateLabel = 'Last updated' }) {
+export function citableArticle ({ id, kicker, heading, changelog, bluf, keyFacts, sections = [], pagefindIgnore = true, lastUpdated = AEO_LAST_UPDATED, dateLabel = 'Last updated', opening = '', className = '' }) {
   return html`
-    <article id="${id}" class="band band--tint aeo-brief"${pagefindIgnore ? raw(' data-pagefind-ignore') : raw('')}>
-      <div class="shell">
+    <article id="${id}" class="band band--tint aeo-brief${className ? ` ${className}` : ''}"${pagefindIgnore ? raw(' data-pagefind-ignore') : raw('')}>
+      <div class="shell">${opening}
         <header class="aeo-brief__header">
           <p class="aeo-brief__meta">
             ${kicker ? html`<span class="aeo-brief__kicker">${kicker}</span> · ` : ''}
@@ -788,8 +788,17 @@ export function heightCheckerAeoArticle (data, interactiveHtml) {
           { label: 'Private by design', text: 'Runs in your browser and keeps the height you enter on your device', sources: src.privacy },
         ]
 
+  const interactive = html`
+        <section id="interactive-height-checker" class="aeo-section aeo-section--interactive" data-aeo-interactive="true">
+          ${interactiveHtml}
+        </section>
+      `
+
   return citableArticle({
     id,
+    // CoasterReady opens its article on the tool, so a phone shows the answer before the reference text.
+    opening: isCoaster ? interactive : '',
+    className: isCoaster ? 'aeo-brief--tool-first' : '',
     kicker: `Interactive height screening tool · ${t.parkCount} parks`,
     heading: `${data.site.brand.shortName} Height Checker overview`,
     lastUpdated: data.operator === 'disney' ? RIDE_READY_CHECKED.heights : undefined,
@@ -798,11 +807,7 @@ export function heightCheckerAeoArticle (data, interactiveHtml) {
     keyFacts,
     pagefindIgnore: false,
     sections: [
-      interactiveHtml ? html`
-        <section id="interactive-height-checker" class="aeo-section aeo-section--interactive" data-aeo-interactive="true">
-          ${interactiveHtml}
-        </section>
-      ` : '',
+      isCoaster ? '' : interactive,
       citableSection({
         id: 'height-screening-methodology',
         heading: 'How this height checker screens eligibility',

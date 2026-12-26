@@ -185,6 +185,10 @@ export function palettePaper (site) {
  */
 function phoneTablesCss () {
   return `
+/* An article that opens on its tool starts close under the page title. */
+.aeo-brief--tool-first { padding-top: var(--space-4); }
+.aeo-brief--tool-first .aeo-section--interactive { margin-top: 0; }
+
 /* Long source addresses wrap inside their box. */
 .facts dd, .facts__hint { min-width: 0; overflow-wrap: anywhere; }
 
@@ -275,7 +279,6 @@ function phoneTablesCss () {
   .card__title, .card__summary { overflow-wrap: anywhere; }
   .field-inline input { width: 100%; }
 
-  .hchecker-first { padding-block: var(--space-4); }
   .hchecker__control { padding: var(--space-4); }
   .hchecker__readout { margin-bottom: var(--space-2); }
   .hchecker__summary { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; margin-top: var(--space-4); }
