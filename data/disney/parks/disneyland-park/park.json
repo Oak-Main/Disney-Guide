@@ -318,7 +318,7 @@
         "Tomorrowland has been rebuilt so many times that it no longer commits to a single look, and it shows. Bronze, white, and rust-orange from different eras sit next to each other with no through-line. It is the weakest land aesthetically at Disneyland and one of the strongest by attraction quality, which is an odd combination to plan around.",
         "Space Mountain is the anchor: a single-track indoor coaster with two-across seating and a synchronized onboard score, requiring 40 inches — four inches lower than Magic Kingdom's version. The same supervision rule as the Matterhorn applies, with one adult permitted to accompany only one child under seven. Star Tours randomizes its destinations from a growing pool, so two rides in a row genuinely differ.",
         "The Finding Nemo Submarine Voyage runs the original 1959 submarine lagoon, and it divides people completely. Thirteen minutes on a fixed stool inside a narrow steel hull looking through a porthole is either the most unusual thing at Disneyland or a claustrophobic mistake, and there is no accessible boarding route — it is the least accessible attraction in the park.",
-        "Autopia has run since 1955 and is where the numbers surprise people: 32 inches to ride with an adult, but 54 inches to drive alone, which is roughly a nine or ten-year-old. Buzz Lightyear Astro Blasters has detachable handheld blasters that the Florida version does not, and Astro Orbitor sits at ground level at the land's entrance rather than on a roof."
+        "At Autopia, riders 32 to under 54 inches tall need a companion at least 54 inches tall. Driving alone requires 54 inches. Buzz Lightyear Astro Blasters has detachable handheld blasters that the Florida version does not, and Astro Orbitor sits at ground level at the land's entrance rather than on a roof."
       ],
       "vibe": "Three different futures layered on top of each other, with a rocket spinning at the entrance.",
       "anchorAttraction": "space-mountain",
@@ -335,7 +335,7 @@
       ],
       "tips": [
         "Space Mountain requires 40 inches here versus 44 at Magic Kingdom — a child too short in Florida may clear it in California.",
-        "Autopia needs 54 inches to drive alone. Set expectations before you queue, and let a child steer while an adult works the pedal.",
+        "Autopia requires 32 inches with a companion at least 54 inches tall, or 54 inches solo.",
         "Skip Finding Nemo entirely if anyone in your party is claustrophobic. There is no discreet exit once the sub is moving.",
         "Take the blaster out of its holster on Astro Blasters and aim freely — most first-timers never realize it detaches."
       ]
@@ -447,7 +447,7 @@
       "Assuming Toontown opens with the park. It frequently opens an hour or more later and closes earlier, which wrecks rope-drop plans built around Runaway Railway.",
       "Standing thirty minutes at the Little Red Wagon for a corn dog that Stage Door Cafe in Frontierland serves to a five-person line.",
       "Queueing for Dole Whip at the Tiki Juice Bar when the Tropical Hideaway sells the same thing ninety seconds away with more flavors.",
-      "Promising a child they can drive at Autopia. It is 54 inches to drive alone, not 32 — that number is for riding with an adult.",
+      "Check both riders’ heights for Autopia. A rider under 54 inches needs to be at least 32 inches tall and ride with someone at least 54 inches tall.",
       "Trying to cross the park during the parade. The route bisects Disneyland and cast members will not let you through once it is roped.",
       "Leaving the park at the end of the fireworks with everyone else. Wait fifteen minutes, walk the Emporium's interior, or ride something — the crowd clears fast.",
       "Booking dinner between 6 and 8 PM, which is when every kitchen in the park is at its worst."
@@ -646,9 +646,9 @@
     "transportation": [
       "Walking — the three Disneyland Resort hotels and dozens of Harbor Boulevard and Katella Avenue hotels are within a 5 to 20 minute walk of the entrance esplanade, and walking is frequently faster than any shuttle",
       "Parking trams from the Mickey & Friends and Pixar Pals structures to the esplanade, running continuously during operating hours",
-      "The Toy Story parking shuttle drops off in the East Esplanade. [Disney’s November 19 update](https://disneyland.disney.go.com/en-ca/construction-closures-updates/) describes a planned move slightly north toward Harbor Boulevard, still within the East Esplanade.",
+      "[Disney’s transportation update](https://disneyland.disney.go.com/construction-closures-updates/) places the Harbor rideshare area west of Harbor Boulevard at Disney Way. The Toy Story lot shuttle now drops off slightly farther north in the East Esplanade, closer to Harbor Boulevard.",
       "Good Neighbor and third-party hotel shuttles drop off in Downtown Disney near lululemon. Check with your hotel for its service.",
-      "Rideshare and taxi drop-off at designated points on Harbor Boulevard and near the Toy Story lot; expect significant delays at park closing",
+      "For a Harbor rideshare pickup or drop-off, use the entrance at Disney Way",
       "Amtrak and Metrolink to the Anaheim Regional Transportation Intermodal Center (ARTIC), roughly two miles away, with connecting bus and rideshare service",
       "The Disneyland Monorail connects Downtown Disney and Tomorrowland when operating. Valid park admission and any required reservation apply at the Downtown Disney station. [Check Disney’s schedule](https://disneyland.disney.go.com/attractions/disneyland/disneyland-monorail/) or walk through the Esplanade if service is interrupted."
     ],
