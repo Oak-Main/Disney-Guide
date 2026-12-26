@@ -1,126 +1,187 @@
 {
   "slug": "parking-and-transportation",
   "title": "Universal Parking and Transport Costs",
-  "titleTail": ": Both Resorts, July 2026",
+  "titleTail": ": Both Resorts, December 2026",
   "h1": "Universal parking and transport costs, and when not to bring a car at all",
-  "description": "Parking charges at Universal Orlando and Universal Studios Hollywood as of July 2026, airport transfer costs, and the one park you can reach without driving.",
-  "summary": "Parking is a per-car per-day charge at both Universal resorts and it is the line item most trip budgets forget entirely, which for a week in Orlando adds up to more than a day's admission.",
+  "description": "Parking prices at Universal Orlando and Universal Studios Hollywood as of December 2026, when parking is free or cheap, and what airport rides cost.",
+  "summary": "Regular parking costs $35 a day at Universal Orlando and $40 at Universal Studios Hollywood, but arriving in the evening is free or far cheaper on most nights, and one Orlando payment covers both campuses for the day.",
   "ownership": "This page covers what it costs to get there and to park. Getting around inside the parks, and the walkways, boats and shuttles that connect them, are covered on the evergreen resort pages.",
   "rows": [
     {
-      "label": "Theme park self-parking, per car per day",
+      "label": "Regular self-parking, per day",
       "resort": "universal-orlando",
       "rangeUsd": [
-        30,
-        40
+        35,
+        35
       ],
-      "asOf": "July 2026",
-      "note": "Charged per car per day at both Orlando campuses, and paying at one does not automatically cover the other on the same day. As of December 2026, Gold and Platinum annual passes include regular self-parking, Silver takes half off, and Bronze has no parking benefit."
+      "asOf": "December 2026",
+      "fixedPrice": true,
+      "note": "The same price online or at the toll plaza, tax included, for the main garages and for Epic Universe. Keep the receipt: it covers both locations on the same day. Gold and Platinum annual passes include it after the first visit, Silver takes half off, and Bronze has no parking benefit."
     },
     {
-      "label": "Preferred or prime parking, per car per day",
+      "label": "Prime self-parking, per day",
       "resort": "universal-orlando",
       "rangeUsd": [
         50,
-        70
-      ],
-      "asOf": "July 2026",
-      "note": "Closer rows in the same structures. What you are buying is a shorter walk through the garage rather than a shorter walk to the park, because the moving walkways from the Orlando garages are long regardless of where you park. Worth it in July, hard to justify in February."
-    },
-    {
-      "label": "Valet parking, per car per day",
-      "resort": "universal-orlando",
-      "rangeUsd": [
-        40,
-        90
-      ],
-      "asOf": "July 2026",
-      "note": "Priced by duration on some versions, which is why this band is wide. Its case is an evening at CityWalk rather than a full park day, and for a short evening visit the cheaper valet rate can undercut a full day of self-parking."
-    },
-    {
-      "label": "General parking, per car per day",
-      "resort": "universal-hollywood",
-      "rangeUsd": [
-        30,
-        40
-      ],
-      "asOf": "July 2026",
-      "note": "Charged per car per day in the structures below the park. Prices step up on peak dates. As of December 2026, Gold, Platinum and Diamond annual passes include general parking, with some evening exceptions."
-    },
-    {
-      "label": "Preferred and front gate parking, per car per day",
-      "resort": "universal-hollywood",
-      "rangeUsd": [
-        45,
-        80
-      ],
-      "asOf": "July 2026",
-      "note": "The park sits on a hillside and the general structures are a walk and an escalator ride from the gate, so this upgrade buys something more tangible here than it does in Orlando. On a hot day or with small children it is the one parking upgrade at either resort we would consider."
-    },
-    {
-      "label": "Rideshare, Orlando International to the Universal Orlando area, one way",
-      "resort": "universal-orlando",
-      "rangeUsd": [
-        30,
         60
       ],
-      "asOf": "July 2026",
-      "note": "Roughly twenty minutes in normal traffic, which is closer than the drive to the other Orlando resort. Universal runs no free airport shuttle, so the realistic options are a rental car, a rideshare, or a paid shuttle service. Surge pricing at peak arrival times pushes this to the top of the band."
+      "asOf": "December 2026",
+      "note": "Closer spaces, priced by date, tax included. Upgrading from regular parking costs $14 to $25 when spaces are left. It buys less at the main garages, where a long walk through CityWalk follows wherever you park."
     },
     {
-      "label": "Rideshare, Hollywood Burbank Airport to Universal City, one way",
+      "label": "Valet parking at the main garages",
+      "resort": "universal-orlando",
+      "rangeUsd": [
+        38,
+        81
+      ],
+      "asOf": "December 2026",
+      "note": "$38 for up to two hours. A longer stay costs $76 to $81 if you arrive before 6 p.m. and $46 to $81 after. It is always $81 beyond two hours on Halloween Horror Nights dates."
+    },
+    {
+      "label": "Overnight self-parking at Universal's own hotels, per night",
+      "resort": "universal-orlando",
+      "rangeUsd": [
+        26,
+        36
+      ],
+      "asOf": "December 2026",
+      "note": "Plus tax. $26 at Cabana Bay and the two Endless Summer hotels, $30 at Aventura, Stella Nova and Terra Luna, and $36 at the other five. Day visitors pay far more, from about $53, and $125 at Helios Grand."
+    },
+    {
+      "label": "General parking before 5 p.m., per day",
       "resort": "universal-hollywood",
       "rangeUsd": [
-        20,
-        45
+        40,
+        40
       ],
-      "asOf": "July 2026",
-      "note": "Burbank is the closest and easiest airport for this park. Los Angeles International is cheaper to fly into and thirty to sixty minutes away depending on traffic, with a correspondingly higher rideshare fare, so the cheaper flight is frequently not the cheaper trip."
+      "asOf": "December 2026",
+      "fixedPrice": true,
+      "note": "One price on ordinary dates. Halloween Horror Nights and Fan Fest Nights dates can cost something different. Gold, Platinum and Diamond annual passes include general parking, with some evening exceptions."
     },
     {
-      "label": "Metro B Line fare to Universal City, per person, single ride up to the daily cap",
+      "label": "General parking after 5 p.m.",
+      "resort": "universal-hollywood",
+      "rangeUsd": [
+        10,
+        10
+      ],
+      "asOf": "December 2026",
+      "fixedPrice": true,
+      "note": "For an evening at CityWalk on an ordinary date. It does not apply on Halloween Horror Nights, Fan Fest Nights or other special event dates."
+    },
+    {
+      "label": "Preferred and front gate parking, starting prices",
+      "resort": "universal-hollywood",
+      "rangeUsd": [
+        60,
+        70
+      ],
+      "asOf": "December 2026",
+      "note": "Preferred starts at $60 before 5 p.m. and front gate at $70. Both can cost more on busy dates. Preferred drops to a starting price of $20 after 5 p.m. The park is on a hill, so a closer space saves more walking here than in Orlando."
+    },
+    {
+      "label": "Valet parking",
+      "resort": "universal-hollywood",
+      "rangeUsd": [
+        25,
+        60
+      ],
+      "asOf": "December 2026",
+      "note": "$25 for the first two hours and $60 beyond that. A full-service CityWalk restaurant can validate your ticket, which cuts it to $10 for up to two and a half hours."
+    },
+    {
+      "label": "Rideshare, Orlando International to Universal Orlando, one way",
+      "resort": "universal-orlando",
+      "rangeUsd": [
+        30,
+        55
+      ],
+      "asOf": "December 2026",
+      "note": "Per car, for a standard ride. Uber's own route page showed an average near $36 and a trip of about 25 minutes. Busy arrival times can push it well past this range, and a larger car costs more."
+    },
+    {
+      "label": "SuperStar Shuttle from Orlando International, per adult, one way to round trip",
+      "resort": "universal-orlando",
+      "rangeUsd": [
+        23,
+        39
+      ],
+      "asOf": "December 2026",
+      "note": "Universal's own shared airport shuttle, for guests of its hotels only. Children 3 to 9 pay $21 one way or $36 round trip, and younger children ride free. For three or more people, one rideshare car usually costs less."
+    },
+    {
+      "label": "Rideshare, Hollywood Burbank Airport to the park, one way",
+      "resort": "universal-hollywood",
+      "rangeUsd": [
+        30,
+        45
+      ],
+      "asOf": "December 2026",
+      "note": "Per car. Uber's route page showed an average of about $38 for its standard ride, for a trip of about six miles. This is the closest airport to the park."
+    },
+    {
+      "label": "Rideshare, Los Angeles International to the park, one way",
+      "resort": "universal-hollywood",
+      "rangeUsd": [
+        55,
+        110
+      ],
+      "asOf": "December 2026",
+      "note": "Per car. Uber's route page showed an average near $60 and about 48 minutes, while an independent estimate for a weekday was $78 to $112. Traffic decides both the fare and the time."
+    },
+    {
+      "label": "Metro B Line, per person, one ride up to the daily cap",
       "resort": "universal-hollywood",
       "rangeUsd": [
         1.75,
         5
       ],
-      "asOf": "July 2026",
-      "note": "The Metro B Line stops at Universal City with a free shuttle up the hill to the park entrance. This is the rare Los Angeles attraction genuinely reachable without a car, and at these fares it removes both the parking charge and the rental entirely for anyone staying near the line."
+      "asOf": "December 2026",
+      "note": "Get off at Universal City/Studio City. The most you pay in a day is $5 if you tap the same card or phone each time. A pedestrian bridge leads from the station, and a free shuttle runs up the hill to the park."
     }
   ],
   "sections": [
     {
-      "heading": "Parking is the line item nobody budgets",
+      "heading": "When parking is free or cheap",
       "body": [
-        "Both resorts charge per car per day, and the charge does not fall on a multi-day visit. A four-day Orlando trip with a rental car adds a meaningful sum in parking alone before you have bought anything else, and it is the most consistently forgotten item in a Universal budget.",
-        "In Orlando the two campuses are separate. Epic Universe sits on its own campus a short drive from the original parks, and paying to park at one does not automatically cover the other on the same day. Anyone planning to move between campuses by car should check what their parking payment actually covers before doing it twice.",
-        "Universal Orlando has historically not charged for self-parking after a set hour in the evening, which if it still applies makes a CityWalk dinner materially cheaper than a park day. We are not stating it as current policy because we have not verified it for this cycle, and it is exactly the kind of perk that gets withdrawn quietly."
+        "Regular parking at Universal Orlando's main garages is free after 6 p.m. on most nights. That makes dinner at CityWalk an easy trip. It is not free on Halloween Horror Nights dates or on New Year's Eve, and the offer never applies at Epic Universe.",
+        "At Universal Studios Hollywood, general parking drops from $40 to $10 after 5 p.m. on ordinary dates. A Universal Cinema ticket brings it down to $5.",
+        "A matinee at the Universal Cinemark in Orlando can also get your regular parking refunded. You need two or more tickets to a showing between 11 a.m. and 6 p.m., and the receipt from the garage."
+      ]
+    },
+    {
+      "heading": "One Orlando payment covers both campuses",
+      "body": [
+        "Epic Universe has its own surface parking lot at 1001 Epic Boulevard, a short drive from the garages at 6000 Universal Boulevard. You do not pay twice if you visit both on the same day. Show your parking receipt or code with photo identification at the second toll plaza.",
+        "There are limits. Prime spaces may be gone by the time you arrive, and anyone who used valet for under two hours pays the difference on returning.",
+        "Put the right address into your phone before you leave. The garages serve Universal Studios Florida, Islands of Adventure, Volcano Bay and CityWalk, but not Epic Universe."
       ]
     },
     {
       "heading": "When not to bring a car at all",
       "body": [
-        "At Universal Studios Hollywood, if you are staying anywhere near the Metro B Line, do not drive. The line stops at Universal City with a free shuttle up the hill, the fares are trivial next to a day of parking, and Los Angeles traffic around the Cahuenga Pass at the end of a park day is genuinely unpleasant.",
-        "At Universal Orlando the answer depends on whether you are staying on site. On-site guests can reach the two original parks and CityWalk on foot, by walkway or by water taxi, and a resort shuttle bus runs to Epic Universe, so a car earns its parking charge only if you intend to leave the resort. Off-site guests generally need one.",
-        "The airport question differs by coast. Orlando International is about twenty minutes away and Universal runs no free shuttle, so a rideshare each way often beats a rental plus parking on a short trip. In Los Angeles, Burbank is close enough that the same logic applies with a smaller fare, and Los Angeles International rarely is."
+        "At Universal Studios Hollywood, take the Metro B Line if you are staying near a station. Two adults pay $7 for the round trip against $40 to park, and they skip the traffic around the Cahuenga Pass at the end of the day.",
+        "At Universal Orlando, hotel guests get free buses to all the parks, and several hotels also have a walking path or a water taxi. A car then costs $26 to $36 a night plus tax just to stay parked at the hotel. Bring one only if you plan to leave the resort.",
+        "Off-site guests can compare two rideshares a day with $35 for parking. If your hotel is close, a rideshare may cost about the same, and there is no charge to be dropped off."
       ]
     },
     {
       "heading": "Which parking upgrade is worth buying",
       "body": [
-        "In Hollywood, the front gate or preferred parking upgrade is the one parking purchase at either resort we would genuinely consider. The park is on a hillside, the general structures involve a walk and an escalator ride, and on a hot afternoon at the end of a long day that walk is the worst part of it.",
-        "In Orlando the case is much weaker. The moving walkways from the garages to CityWalk are long regardless of which row you parked in, so the preferred upgrade shortens the garage portion and not the rest. In July it buys a few minutes out of the sun; in February it buys almost nothing.",
-        "Valet in Orlando is worth pricing for an evening at CityWalk specifically, where a short-duration rate can undercut a full day of self-parking. For a full park day it is an expensive convenience rather than a saving."
+        "In Hollywood, preferred or front gate parking is the one upgrade we would consider. The general structures sit below the park, and the walk back is a tiring end to a hot day with small children.",
+        "At the main Orlando garages, Prime saves only part of a long walk. At Epic Universe the regular walk is about five to ten minutes across an open lot with no trams, so Prime helps most there in summer heat or rain.",
+        "Valet in Orlando costs $38 for up to two hours, only $3 more than regular parking. It suits a quick lunch at CityWalk. For a full park day it costs more than twice as much as parking yourself."
       ]
     }
   ],
   "howToSave": [
-    "Take the Metro B Line to Universal Studios Hollywood if you are staying anywhere near it. The station has a free shuttle to the park entrance, the fare is a rounding error against a day of parking, and it removes the Cahuenga Pass traffic from the end of your day. This is the largest transport saving available at either resort.",
-    "Check whether your annual pass includes parking before paying for it separately. In Orlando, Gold and Platinum include regular self-parking and Silver takes half off. In Hollywood, Gold, Platinum and Diamond include general parking. The cheaper passes do not include it.",
-    "Price a rideshare each way against a rental plus parking on a short Orlando trip. Orlando International is about twenty minutes from the resort and there is no free shuttle. For a three-day on-site stay where you do not intend to leave the resort, two rideshares beat a rental car and three days of parking comfortably.",
-    "Skip the preferred parking upgrade in Orlando and consider it in Hollywood. The Orlando moving walkways are long whichever row you park in, so the upgrade shortens the least tiring part of the walk. Hollywood's hillside layout means the same upgrade genuinely shortens the climb, which matters most in summer and with small children.",
-    "Check what your parking payment covers before driving between the two Orlando campuses. Epic Universe is on its own campus a short drive from the original parks, and paying at one does not automatically cover the other on the same day. Working this out at the second gate is how a day acquires a second parking charge.",
-    "Fly into Burbank rather than Los Angeles International for a Universal Studios Hollywood trip if the fare difference is modest. Burbank is close enough that the rideshare fare is small, while the Los Angeles International trip can take an hour in traffic and costs several times as much, which frequently erases the cheaper airfare."
+    "Arrive after 6 p.m. for an evening at CityWalk in Orlando. Regular parking is free on most nights, though not on Halloween Horror Nights dates or New Year's Eve.",
+    "Keep your Orlando parking receipt if you are visiting both campuses. The same payment covers the main garages and Epic Universe for the whole day, so there is no second $35 charge.",
+    "Take the Metro B Line to Universal Studios Hollywood if you are staying near a station. The most one person can pay for a day of rides is $5, against $40 to park.",
+    "Check your annual pass before you pay. In Orlando, Gold and Platinum include regular self-parking and Silver takes half off. In Hollywood, Gold, Platinum and Diamond include general parking.",
+    "Count people before you book the airport shuttle in Orlando. One adult saves money on the SuperStar Shuttle. A family of four pays about $88 to $92 one way, which is more than one rideshare car on most days.",
+    "Do not park at a Universal hotel to avoid the garage. Day visitors pay from about $53 plus tax, and $125 at Helios Grand, against $35 at the parks."
   ],
   "crossLinks": [
     {
@@ -152,34 +213,39 @@
   "faqs": [
     {
       "q": "Is parking free at any point?",
-      "a": "Universal Orlando has historically not charged for self-parking after a set hour in the evening, which made a CityWalk dinner much cheaper than a park day. We have not verified whether that still applies for the current cycle and we are not going to state it as policy. Check on the day rather than budgeting on it, because perks like this get withdrawn quietly."
-    },
-    {
-      "q": "Do I need a car at Universal Orlando?",
-      "a": "Not if you are staying on site and not leaving the resort. The two original parks and CityWalk are walkable or reachable by water taxi from several hotels, and a resort shuttle bus runs to the Epic Universe campus. Off-site guests generally do need one, and in that case two rideshares from the airport often beat a rental plus several days of parking."
-    },
-    {
-      "q": "Can I get to Universal Studios Hollywood without driving?",
-      "a": "Yes, and it is one of the few Los Angeles attractions where that is genuinely true. The Metro B Line stops at Universal City and a free shuttle runs up the hill to the park entrance. At Metro fares this removes both the parking charge and the rental car for anyone staying near the line, and it avoids the traffic at the end of the day."
+      "a": "In Orlando, yes. Regular parking at the main garages is free after 6 p.m. on most nights, but not on Halloween Horror Nights dates or New Year's Eve, and never at Epic Universe. In Hollywood, general parking drops to $10 after 5 p.m. on ordinary dates."
     },
     {
       "q": "Does one parking payment cover both Orlando campuses?",
-      "a": "Do not assume so. Epic Universe sits on its own campus a short drive from Universal Studios Florida and Islands of Adventure, and the parking arrangements are separate. If you intend to drive between them on the same day, check what your payment covers before you do it, because discovering otherwise at the second gate costs a second full day's charge."
+      "a": "Yes, on the same day. Universal says guests visiting both can show their parking receipt or code and valid photo identification at the second location. Prime spaces are not guaranteed when you get there."
     },
     {
-      "q": "Is preferred parking worth the extra?",
-      "a": "In Hollywood, often, because the park is on a hillside and the general structures add a walk and an escalator ride to each end of the day. In Orlando, rarely, because the moving walkways from the garages are long whichever row you are in and the upgrade only shortens the garage portion. In a Florida July it buys a few minutes out of the sun."
+      "q": "Do I need a car at Universal Orlando?",
+      "a": "Not if you are staying at one of its hotels and not leaving the resort. Free buses reach all the parks, and several hotels have a walking path or a water taxi. You would pay $26 to $36 a night plus tax to keep a car at the hotel."
+    },
+    {
+      "q": "Is there an airport shuttle to Universal Orlando?",
+      "a": "There is a paid one. The SuperStar Shuttle costs $23 an adult one way or $39 round trip and is only for guests of Universal's own hotels, added to the hotel booking. Universal does not run a free airport shuttle."
+    },
+    {
+      "q": "Can I get to Universal Studios Hollywood without driving?",
+      "a": "Yes. The Metro B Line stops at Universal City/Studio City, where a pedestrian bridge and a free shuttle connect to the park. A ride costs $1.75, with a cap of $5 a day when you tap the same card or phone."
     },
     {
       "q": "Which airport should I use?",
-      "a": "Orlando International for Universal Orlando, at about twenty minutes away with no free resort shuttle. Hollywood Burbank for Universal Studios Hollywood, because it is closest and the transfer is short. Los Angeles International is often the cheaper flight and thirty to sixty minutes away depending on traffic, and the transfer cost frequently erases the fare difference."
+      "a": "Orlando International for Universal Orlando. For Universal Studios Hollywood, Burbank is about six miles away and Los Angeles International is about 25. The longer ride usually costs $20 to $60 more each way, so take that off any saving on the flight."
     }
   ],
   "freshness": {
-    "verified": "2026-07",
-    "confidence": "historical",
-    "sourceNote": "Parking bands describe charges observed as of July 2026 and are wide because both resorts step parking pricing up on peak dates. The historical evening self-parking waiver at Universal Orlando is described on the page as unverified for the current cycle and is deliberately not stated as policy. Rideshare figures are typical fares rather than quotes and move with surge pricing. Metro fares are the published single ride and daily cap at the time of checking.",
-    "reviewBy": "2026-12",
-    "cycle": "rolling"
-  }
+    "verified": "2026-12",
+    "confidence": "confirmed",
+    "reviewBy": "2027-03",
+    "cycle": "rolling",
+    "sourceNote": "Checked December 25, 2026. Theme park parking prices and rules come from [Universal Orlando's parking page](https://www.universalorlando.com/web/en/us/plan-your-visit/hours-information/directions-and-parking) and [Universal Studios Hollywood's parking page](https://www.universalstudioshollywood.com/web/en/us/plan-your-visit/directions-parking). Hotel parking comes from Universal's hotel pages, such as [Helios Grand's](https://www.universalorlando.com/web/en/us/places-to-stay/universal-helios-grand-hotel). Airport shuttle fares come from [a Universal travel agency](https://magicalmomentsvacations.com/post/what-is-the-universal-orlando-superstar-shuttle). Rideshare ranges combine Uber's own route averages with third-party estimates. Train fares come from [LA Metro](https://www.metro.net/fares/)."
+  },
+  "priceNote": {
+    "title": "How to read these prices",
+    "body": "Theme park parking prices are per vehicle and come from Universal's own pages. Universal says they are seasonal and can change by day. A single figure means one published price. Hollywood's preferred and front gate prices are starting prices, so a busy day can cost more. Rideshare figures are typical fares, not quotes."
+  },
+  "tableCaption": "Checked December 2026. Prices are per vehicle unless the row says otherwise."
 }

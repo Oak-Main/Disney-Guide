@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict'
+import { readFile } from 'node:fs/promises'
 import test from 'node:test'
 import { BUILD_MONTH } from '../src/lib/staleness.mjs'
 import { loadData } from '../src/lib/data.mjs'
@@ -71,4 +72,26 @@ test('Islands of Adventure uses the revised US maintenance windows', () => {
   // Universal dropped this closure from its calendar by December 24, 2026.
   assert.doesNotMatch(page, /Forbidden Journey February 22/)
   assert.doesNotMatch(page, /January 4-8|January 9-February 2/)
+})
+
+test('parking pages agree on the December 2026 prices and the one-payment rule', async () => {
+  const read = async (path) => JSON.parse(await readFile(new URL(`../data/universal/${path}`, import.meta.url), 'utf8'))
+  const parking = await read('seasonal/prices/parking-and-transportation.json')
+  const price = (label, resort) => parking.rows.find((r) => r.label.startsWith(label) && r.resort === resort).rangeUsd
+  assert.deepEqual(price('Regular self-parking', 'universal-orlando'), [35, 35])
+  assert.deepEqual(price('General parking before 5 p.m.', 'universal-hollywood'), [40, 40])
+  assert.match(JSON.stringify(parking.faqs), /Yes, on the same day/)
+  for (const slug of ['epic-universe', 'islands-of-adventure', 'universal-studios-florida']) {
+    assert.match((await read(`parks/${slug}/park.json`)).gettingThere.parking, /\$35/, slug)
+  }
+  const hollywood = (await read('parks/universal-studios-hollywood/park.json')).gettingThere.parking
+  assert.match(hollywood, /\$40 per car before 5 p\.m\./)
+})
+
+test('only the three Express hotels are priced as including Express Pass', async () => {
+  const hotels = JSON.parse(await readFile(new URL('../data/universal/seasonal/prices/hotels.json', import.meta.url), 'utf8'))
+  const included = hotels.rows.filter((r) => /Express Pass included/.test(r.label))
+  assert.equal(included.length, 1)
+  for (const name of ['Royal Pacific', 'Hard Rock', 'Portofino Bay']) assert.ok(included[0].note.includes(name), name)
+  for (const name of ['Sapphire Falls', 'Helios Grand']) assert.ok(!included[0].note.includes(name), name)
 })
