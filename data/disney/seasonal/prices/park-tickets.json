@@ -1,119 +1,126 @@
 {
   "slug": "park-tickets",
   "title": "Disney Park Ticket Prices",
-  "titleTail": ": Both Resorts, Priced Per Day, July 2026",
+  "titleTail": ": Both Resorts, Priced Per Day, December 2026",
   "h1": "Disney park ticket prices at both resorts, and the only number worth comparing",
-  "description": "What Walt Disney World and Disneyland tickets cost as of July 2026, why the per-day price falls so steeply, and where the real discounts actually are.",
+  "description": "What Walt Disney World and Disneyland tickets cost as of December 2026, why the per-day price falls so steeply, and where the real discounts actually are.",
   "summary": "A Disney ticket's headline price is close to meaningless because the per-day cost falls by roughly half between a one-day ticket and a ten-day one, which makes trip length, not date-shopping, the decision that controls what you spend on admission.",
+  "tableCaption": "Checked December 2026. Multi-day Disneyland Resort tickets have one price; everything else is a range by date.",
+  "priceNote": {
+    "title": "Ranges, except where Disney charges one price",
+    "body": "Florida tickets and one-day Anaheim tickets vary by date, so they are shown as ranges. Multi-day Anaheim tickets have one price whatever the date. Each row carries the month it was checked."
+  },
   "rows": [
     {
       "label": "1-day, one park, adult",
       "resort": "walt-disney-world",
-      "rangeUsd": [119, 209],
-      "asOf": "July 2026",
-      "note": "Date-based and park-based. Magic Kingdom prices above the other three at every date tier. The bottom of this band exists on a small number of late-August, September and late-January weekdays; the top is Christmas week, Easter and Independence Day."
+      "rangeUsd": [119, 229],
+      "asOf": "December 2026",
+      "note": "Date-based and park-based, for visits through December 2027. Animal Kingdom tops out at $189, Hollywood Studios at $214, and Magic Kingdom and EPCOT at $229. The $119 end is Animal Kingdom only. The $229 end is Magic Kingdom on December 25 and 31, 2027, and EPCOT on December 31, 2027."
     },
     {
       "label": "1-day, one park, child aged 3 to 9",
       "resort": "walt-disney-world",
-      "rangeUsd": [114, 204],
-      "asOf": "July 2026",
+      "rangeUsd": [114, 224],
+      "asOf": "December 2026",
       "note": "The child discount is roughly a five-dollar gesture rather than a meaningful reduction, and it ends the day a child turns 10. Children under 3 enter free at both resorts and do not need a ticket at all."
     },
     {
       "label": "4-day, one park per day, adult",
       "resort": "walt-disney-world",
-      "rangeUsd": [480, 640],
-      "asOf": "July 2026",
-      "note": "Roughly $120 to $160 a day. This is the per-day figure to hold in your head when comparing a party ticket, a Lightning Lane purchase or an annual pass against another park day."
+      "rangeUsd": [496, 760],
+      "asOf": "December 2026",
+      "note": "Roughly $124 to $190 a day, with late August at the bottom and Christmas week at the top. This is the per-day figure to hold in your head when comparing a party ticket, a Lightning Lane purchase or an annual pass against another park day."
     },
     {
       "label": "7-day, one park per day, adult",
       "resort": "walt-disney-world",
-      "rangeUsd": [600, 760],
-      "asOf": "July 2026",
-      "note": "Roughly $86 to $109 a day. Adding days three through seven costs far less per day than the first two, which is the single most important piece of arithmetic on this page."
+      "rangeUsd": [567, 934],
+      "asOf": "December 2026",
+      "note": "Roughly $81 to $133 a day. Adding days five through seven costs far less per day than the first four, which is the single most important piece of arithmetic on this page."
     },
     {
       "label": "10-day, one park per day, adult",
       "resort": "walt-disney-world",
-      "rangeUsd": [700, 830],
-      "asOf": "July 2026",
-      "note": "Roughly $70 to $83 a day, and the cheapest Walt Disney World park day anyone can buy without a residency-restricted pass. Days nine and ten add very little to the total."
+      "rangeUsd": [635, 984],
+      "asOf": "December 2026",
+      "note": "Roughly $64 to $98 a day, and the cheapest Walt Disney World park day anyone can buy without a residency-restricted pass. Days nine and ten add very little to the total."
     },
     {
       "label": "Park Hopper add-on, per ticket",
       "resort": "walt-disney-world",
-      "rangeUsd": [35, 99],
-      "asOf": "July 2026",
-      "note": "Priced by ticket length, cheapest per day on long tickets and most expensive on a one-day ticket. The Park Hopper Plus variant, which adds water park and minor venue entries, prices above this band. Florida's parks are far apart, which is why we treat this as optional rather than default."
+      "rangeUsd": [72, 105],
+      "asOf": "December 2026",
+      "note": "A flat charge per ticket that barely changes with length, so it costs far less per day on a long ticket than on a one-day one. The Park Hopper Plus variant, which adds water park and minor venue entries, prices above this band. Florida's parks are far apart, which is why we treat this as optional rather than default."
     },
     {
       "label": "Standalone photo download product, per party",
       "resort": "walt-disney-world",
-      "rangeUsd": [169, 215],
-      "asOf": "July 2026",
-      "note": "Advance purchase sits at the bottom of this band and same-day purchase at the top. Check it against Lightning Lane Multi Pass first — the Florida version of Multi Pass includes that day's downloads, so a family buying Multi Pass on several days may already have most of what this product sells."
+      "rangeUsd": [185, 210],
+      "asOf": "December 2026",
+      "note": "Memory Maker costs $185 bought at least three days ahead and $210 after that. A one-day version costs $85. Lightning Lane Multi Pass includes downloads of select attraction photos and videos from that day, so check which photos you want before paying for both."
     },
     {
       "label": "1-day, one park, adult",
       "resort": "disneyland",
-      "rangeUsd": [104, 214],
-      "asOf": "July 2026",
-      "note": "Sold in published date tiers rather than by individual date, which makes Anaheim pricing easier to plan against than Florida's. The lowest tier exists on a genuinely small number of midweek dates, mostly in January, February and September."
+      "rangeUsd": [104, 224],
+      "asOf": "December 2026",
+      "note": "Sold in seven date tiers, $104, $134, $154, $174, $189, $199 and $224, rather than by individual date, which makes Anaheim pricing easier to plan against than Florida's. The $104 tier exists on a small number of midweek dates."
     },
     {
       "label": "1-day Park Hopper, adult",
       "resort": "disneyland",
-      "rangeUsd": [169, 279],
-      "asOf": "July 2026",
+      "rangeUsd": [179, 319],
+      "asOf": "December 2026",
       "note": "The two Anaheim parks are a five-minute walk apart, which makes the hopper a materially better buy here than in Florida. On a one-day or two-day Disneyland Resort trip we would treat it as close to compulsory."
     },
     {
       "label": "3-day, one park per day, adult",
       "resort": "disneyland",
-      "rangeUsd": [370, 470],
-      "asOf": "July 2026",
-      "note": "Roughly $123 to $157 a day. The Anaheim per-day curve is flatter than Florida's because the resort is built around shorter trips."
+      "rangeUsd": [425, 425],
+      "fixedPrice": true,
+      "asOf": "December 2026",
+      "note": "About $142 a day. Multi-day Anaheim tickets have one price whichever dates you choose. The same ticket with Park Hopper is $550, and the child price is $400."
     },
     {
       "label": "5-day, one park per day, adult",
       "resort": "disneyland",
-      "rangeUsd": [455, 590],
-      "asOf": "July 2026",
-      "note": "Roughly $91 to $118 a day. Five days is more Disneyland Resort than most visitors need; two parks with no travel time between them do not fill a week the way four Florida parks do."
+      "rangeUsd": [520, 520],
+      "fixedPrice": true,
+      "asOf": "December 2026",
+      "note": "Exactly $104 a day, the same as the cheapest one-day ticket. With Park Hopper it is $660, and the child price is $485. Five days is more Disneyland Resort than most visitors need; two parks with no travel time between them do not fill a week the way four Florida parks do."
     }
   ],
   "sections": [
     {
       "heading": "The only number worth comparing",
       "body": [
-        "Compare tickets on cost per day, not cost per ticket, because the per-day price falls by roughly half across the length of a Walt Disney World ticket. A four-day ticket works out at $120 to $160 a day; a ten-day ticket at $70 to $83. Every other decision on this page is smaller than that one.",
+        "Compare tickets on cost per day, not cost per ticket, because the per-day price falls by roughly half across the length of a Walt Disney World ticket. A four-day ticket works out at $124 to $190 a day; a ten-day ticket at $64 to $98. Every other decision on this page is smaller than that one.",
         "The practical consequence is counterintuitive and worth stating flatly: two four-day Florida trips in a year cost far more in admission than one nine-day trip, even though the nine-day trip has one more park day. If your travel budget is fixed and your leave is not, consolidating trips is the largest saving available to a non-resident.",
-        "Anaheim's curve is flatter. A three-day Disneyland Resort ticket is $123 to $157 a day and a five-day is $91 to $118, so the incentive to extend is real but much weaker. That reflects the resort itself — two parks a five-minute walk apart do not need a week."
+        "Anaheim's curve is flatter. A three-day Disneyland Resort ticket is about $142 a day and a five-day is $104, so the incentive to extend is real but much weaker. That reflects the resort itself — two parks a five-minute walk apart do not need a week."
       ]
     },
     {
       "heading": "Why the two resorts price completely differently",
       "body": [
-        "Walt Disney World prices each date individually and each park differently, with Magic Kingdom above the other three at every tier. The Disneyland Resort publishes a small number of date tiers and assigns dates to them, which means Anaheim pricing can be planned against a calendar while Florida pricing has to be checked date by date.",
-        "That difference changes how you shop. In Anaheim, find the tier boundaries and move your dates across them; the gap between a mid-tier Tuesday and the top-tier Saturday at the end of the same week can be $60 to $100 on a single one-day ticket. In Florida, the useful move is to check several candidate dates in the booking flow, because the tier structure is not published as a calendar you can read.",
-        "Both resorts raise prices most years, usually in the autumn, and neither announces increases far ahead. If you are budgeting for travel more than six months out, budget above the midpoint of these bands rather than at it."
+        "Walt Disney World prices each date individually and each park differently, with Animal Kingdom cheapest and Magic Kingdom usually dearest. The Disneyland Resort publishes a small number of date tiers for one-day tickets and assigns dates to them, and charges one flat price for each multi-day ticket. Anaheim pricing can be planned against a calendar while Florida pricing has to be checked date by date.",
+        "That difference changes how you shop. In Anaheim, find the tier boundaries and move your dates across them; the gap between a middle tier and the top one is $50 to $70 on a single one-day ticket. From two days upward the date stops mattering. In Florida, the useful move is to check several candidate start dates, because every start date carries its own price.",
+        "Both resorts raise prices most years, usually in the autumn, and neither announces increases far ahead. The last increase was on October 6, 2026. If you are budgeting for travel more than six months out, budget above the midpoint of these bands rather than at it."
       ]
     },
     {
       "heading": "The park hopper decision, answered",
       "body": [
-        "Buy the hopper in Anaheim and skip it in Florida unless you have a specific reason. Disneyland Park and Disney California Adventure share an esplanade; crossing between them takes five minutes and no planning. At $169 to $279 for a one-day hopper against $104 to $214 for one park, the upgrade converts a one-day Anaheim trip into a genuinely different holiday.",
-        "Walt Disney World's four parks are separated by bus, monorail, boat or Skyliner journeys of 20 to 45 minutes each way. At $35 to $99 per ticket the hopper is not expensive, but the cost is the two hours of transport you spend using it, and a family that hops daily loses more park time than the upgrade buys.",
-        "The one strong Florida case for a hopper is EPCOT in the evening. Finishing a Magic Kingdom or Hollywood Studios day at EPCOT for a festival dinner and the nighttime show is the single hop that repays itself, and on a longer ticket the add-on prices low enough that one good hop covers it."
+        "Buy the hopper in Anaheim and skip it in Florida unless you have a specific reason. Disneyland Park and Disney California Adventure share an esplanade; crossing between them takes five minutes and no planning. At $179 to $319 for a one-day hopper against $104 to $224 for one park, the upgrade converts a one-day Anaheim trip into a genuinely different holiday.",
+        "Walt Disney World's four parks are separated by bus, monorail, boat or Skyliner journeys of 20 to 45 minutes each way. At $72 to $105 per ticket the hopper is a real cost, and the larger one is the two hours of transport you spend using it, and a family that hops daily loses more park time than the upgrade buys.",
+        "The one strong Florida case for a hopper is EPCOT in the evening. Finishing a Magic Kingdom or Hollywood Studios day at EPCOT for a festival dinner and the nighttime show is the single hop that repays itself, and because the add-on barely rises with ticket length, a longer trip spreads it over more evenings."
       ]
     },
     {
       "heading": "Where the discounts actually are",
       "body": [
         "There are four real discounts on Disney tickets and everything else is noise. Residency offers, military offers, authorized resellers, and buying more days. Nothing else moves the price meaningfully and several things that claim to are worse than the gate.",
-        "Florida residents and Southern California residents should never buy a standard gate ticket. Both resorts run resident-only multi-day tickets and resident-only pass tiers that price well below the bands on this page, with blockout dates attached. If you qualify, the resident product is always the starting point and the gate ticket is the fallback.",
+        "Florida residents and Southern California residents should never buy a standard gate ticket. Both resorts run resident-only multi-day tickets and resident-only pass tiers that price well below the figures on this page, with blockout dates attached. The current Southern California offer is a three-day Park Hopper for $249, valid January 4 to May 27, 2027, against $550 at the standard price. If you qualify, the resident product is always the starting point and the gate ticket is the fallback.",
         "Disney runs an armed forces ticket offer at both resorts, sold through military channels rather than the public site, which prices below anything a civilian can buy. It carries blockouts and an activation window and requires an eligible sponsor. If anyone in your party qualifies it is worth restructuring the trip around.",
         "Authorized resellers save $10 to $40 on a multi-day ticket, which is real but modest — a few percent rather than a transformation. The saving is largest on long tickets. Buy only from resellers Disney lists as authorized; the storefronts near both resorts advertising heavily discounted tickets are trading in partly used tickets and timeshare presentations, and Disney does not honor them.",
         "What does not exist: a genuinely cheap Disney ticket, a legitimate resale market for unused days, and any meaningful discount for booking far ahead. Buying early protects you from the next increase and nothing more."
@@ -123,26 +130,26 @@
       "heading": "The seasonal shape of ticket prices",
       "body": [
         "Tickets sit at the bottom of their bands in late January, the first two weeks of February outside Presidents' week, the last two weeks of August, the first three weeks of September, and the first week of December. Those windows are also the cheapest for hotels and Lightning Lane, so the savings compound rather than trade off.",
-        "They sit at the top from Christmas Eve to the second of January, in the fortnight bracketing Easter, in the week around Independence Day, and across Thanksgiving weekend. The cheapest and dearest one-day Florida ticket sit at opposite ends of the same $119 to $209 band, for the same product at the same park.",
-        "For a family of four on a four-day Florida trip, moving from a peak week to a shoulder week saves roughly $200 to $400 on tickets alone. That is before the hotel saving, which is larger, and before the Lightning Lane saving, which is smaller. Date selection is the single largest lever on a Disney budget and it is available to anyone with flexible leave."
+        "They sit at the top from Christmas Eve to the second of January, in the fortnight bracketing Easter, in the week around Independence Day, and across Thanksgiving weekend. The cheapest and dearest one-day Florida tickets sit at opposite ends of the same $119 to $229 band. At Magic Kingdom alone the band is $139 to $229.",
+        "A four-day Florida ticket costs an adult $760 on the dearest start date and $496 on the cheapest. For a family of four that is a gap of roughly $1,050 on tickets alone. That is before the hotel saving, which is larger, and before the Lightning Lane saving, which is smaller. Date selection is the single largest lever on a Disney budget and it is available to anyone with flexible leave."
       ]
     },
     {
       "heading": "How to read these bands",
       "body": [
-        "Every figure here is a band because Disney does not sell a Disney ticket at a price — it sells a Disney ticket for a date, at a park, on a length. The bands describe the observed spread as of July 2026 across the full calendar and are not a quote for any specific date.",
-        "Where a band looks wide, that width is the product rather than our uncertainty. The $119 to $209 one-day Florida band is the actual distance between a September Tuesday at Animal Kingdom and a Christmas-week Saturday at Magic Kingdom.",
-        "Prices exclude tax, which is added at the payment screen at both resorts and varies by county in Florida. Budget an additional six to eight percent on every figure on this page."
+        "Most figures here are bands because Disney does not sell a Florida ticket or a one-day Anaheim ticket at one price. It sells a ticket for a date, at a park, on a length. The bands describe the spread as of December 2026 across the dates on sale and are not a quote for any specific date. Multi-day Anaheim tickets are the exception and carry one price.",
+        "Where a band looks wide, that width is the product rather than our uncertainty. The $119 to $229 one-day Florida band is the actual distance between a quiet weekday at Animal Kingdom and New Year's Eve at Magic Kingdom.",
+        "Prices exclude tax. Florida sales tax adds 6.5 percent to the Walt Disney World figures at checkout, so budget for it on every Florida number on this page."
       ]
     }
   ],
   "howToSave": [
-    "Add days rather than trips. The per-day price of a Walt Disney World ticket falls from $120 to $160 on a four-day to $70 to $83 on a ten-day. One nine-day trip costs a family of four roughly $400 to $700 less in admission than two five-day trips, for the same number of park days, and that gap is larger than every other saving on this page combined.",
-    "Move the dates across a tier boundary in Anaheim and across a week in Florida. A mid-tier Disneyland Resort Tuesday and the top-tier Saturday at the end of the same week differ by $60 to $100 on a single one-day ticket, and a Florida family of four moving a four-day trip out of a peak week saves roughly $200 to $400 on tickets before anything else.",
-    "Check residency and military eligibility before you price anything else. Florida-resident, Southern California-resident and armed forces ticket products price below every band on this page and are sold through separate channels. If one applies to your party, start there and treat the gate price as your fallback rather than your baseline.",
-    "Buy the hopper in Anaheim and refuse it in Florida. At $169 to $279 against $104 to $214 the Anaheim upgrade genuinely changes a short trip, because the parks share an esplanade. In Florida the $35 to $99 upgrade costs you two hours of bus and monorail time per hopping day, which is worth more than the money.",
+    "Add days rather than trips. The per-day price of a Walt Disney World ticket falls from $124 to $190 on a four-day to $64 to $98 on a ten-day. One ten-day ticket costs an adult roughly $390 to $720 less than two five-day tickets, for the same number of park days, and that gap is larger than every other saving on this page.",
+    "Move the dates across a tier boundary in Anaheim and across a week in Florida. A middle-tier Disneyland Resort day and a top-tier one differ by $50 to $70 on a single one-day ticket. A Florida family of four moving a four-day trip from the dearest start date to the cheapest saves roughly $1,050 on tickets before anything else.",
+    "Check residency and military eligibility before you price anything else. Florida-resident, Southern California-resident and armed forces ticket products price below the standard figures on this page and are sold through separate channels. If one applies to your party, start there and treat the gate price as your fallback rather than your baseline.",
+    "Buy the hopper in Anaheim and refuse it in Florida. At $179 to $319 against $104 to $224 the Anaheim upgrade genuinely changes a short trip, because the parks share an esplanade. In Florida the $72 to $105 upgrade costs you two hours of bus and monorail time per hopping day, which is worth more than the money.",
     "Use an authorized reseller for multi-day tickets and nothing else. The saving is $10 to $40 on a long ticket, largest on the longest ones, and it is real. Avoid the discount ticket storefronts near both resorts entirely — they trade in partly used tickets and timeshare presentations, and Disney will not honor what they sell.",
-    "Do not buy the standalone photo product before checking Lightning Lane. The Florida version of Multi Pass includes that day's photo downloads, so a family buying Multi Pass on three or four days of a trip may already hold most of what the $169 to $215 standalone product sells. The Anaheim version does not include downloads, so this only applies in Florida.",
+    "Do not buy the standalone photo product before checking Lightning Lane. Multi Pass at both resorts includes downloads of select photos from that day; in Florida Disney describes them as attraction photos and videos. If ride photos are all you want, Multi Pass may already cover them. If you want the character and castle photos too, the $185 advance price beats the $210 later one.",
     "Buy before the autumn if your trip is next year. Both resorts have raised ticket prices in most recent years, generally in the autumn, and tickets bought before an increase remain valid at the price paid within their expiry window. Buying early does not earn you a discount; it protects you from the next increase, which is worth roughly the same thing."
   ],
   "crossLinks": [
@@ -170,7 +177,7 @@
   "faqs": [
     {
       "q": "How much should a family of four budget for tickets?",
-      "a": "For a four-day Walt Disney World trip on shoulder-season dates, roughly $1,900 to $2,400 before tax for two adults and two children, or roughly $2,800 to $3,300 for a seven-day trip. In Anaheim, three days for the same family is roughly $1,400 to $1,800 before tax and before the hopper upgrade, which we would add there."
+      "a": "For a four-day Walt Disney World trip, roughly $1,950 to $3,000 before tax for two adults and two children, depending on the start date, or roughly $2,250 to $3,700 for a seven-day trip. In Anaheim, three days for the same family is $1,650 with one park a day and $2,150 or so with the hopper upgrade, which we would add there."
     },
     {
       "q": "Do Disney tickets expire?",
@@ -178,7 +185,7 @@
     },
     {
       "q": "Is a child ticket much cheaper?",
-      "a": "No. The child rate for ages 3 to 9 is roughly a five-dollar reduction per day at Walt Disney World and a similarly small gesture in Anaheim, and it ends on a child's tenth birthday. Children under 3 enter free at both resorts and do not need a ticket, which is the only genuinely large family saving in the product."
+      "a": "No. The child rate for ages 3 to 9 is roughly a five-dollar reduction on a one-day Walt Disney World ticket and $6 to $10 on an Anaheim one, and it ends on a child's tenth birthday. Children under 3 enter free at both resorts and do not need a ticket, which is the only genuinely large family saving in the product."
     },
     {
       "q": "Should I buy from a third-party seller?",
@@ -190,14 +197,14 @@
     },
     {
       "q": "Is the park hopper worth it?",
-      "a": "In Anaheim, almost always. The two parks share an esplanade and a five-minute walk, so at $169 to $279 against $104 to $214 the upgrade genuinely changes a short trip. In Florida, usually not: the parks are 20 to 45 minutes apart by Disney transport, and the two hours a hopping day costs you is worth more than the $35 to $99 upgrade price."
+      "a": "In Anaheim, almost always. The two parks share an esplanade and a five-minute walk, so at $179 to $319 against $104 to $224 the upgrade genuinely changes a short trip. In Florida, usually not: the parks are 20 to 45 minutes apart by Disney transport, and the two hours a hopping day costs you is worth more than the $72 to $105 upgrade price."
     }
   ],
   "freshness": {
-    "verified": "2026-07",
+    "verified": "2026-12",
     "confidence": "historical",
-    "sourceNote": "Bands describe the observed spread of published gate pricing as of July 2026 across the full calendar at both resorts, before tax. We label this page as last-confirmed rather than confirmed because both resorts reprice tickets without advance announcement, usually in the autumn, and we have no operator announcement to cite for a 2027 price structure. Disneyland Resort multi-day bands are the widest on this page because we sampled fewer dates for them.",
-    "reviewBy": "2026-11",
+    "sourceNote": "Checked December 25, 2026, after both resorts raised prices on October 6, 2026. One-day Disneyland Resort prices and the $104 to $224 span come from Disney's ticket page and the tier lists published by MousePlanet and Daps Magic. Walt Disney World multi-day bands come from two independent readings of Disney's date calendar in November 2026, by GoParkDay and Chart the Magic, which differ by up to about $15 at the longer lengths. All figures are before tax. We label this page as last-confirmed rather than confirmed because both resorts can reprice without advance announcement.",
+    "reviewBy": "2027-10",
     "cycle": "rolling"
   }
 }

@@ -243,14 +243,17 @@ function checkScope (obj, where) {
  * Money — §7.4 rule 2
  * ------------------------------------------------------------------ */
 
-function checkRange (value, where, key) {
+function checkRange (value, where, key, { fixed = false } = {}) {
   if (!Array.isArray(value) || value.length !== 2) {
     err(where, `"${key}" must be a two-element [low, high] range — a fixed price is never correct on this site`)
     return false
   }
   const [low, high] = value
   if (typeof low !== 'number' || typeof high !== 'number') { err(where, `"${key}" values must be numbers`); return false }
-  if (!(low < high)) err(where, `"${key}" must have low < high (got ${low}, ${high})`)
+  // A row may declare `fixedPrice` when the operator really does charge one price on every date.
+  if (fixed) {
+    if (low !== high) err(where, `"${key}" is marked fixedPrice but spans ${low} to ${high}`)
+  } else if (!(low < high)) err(where, `"${key}" must have low < high (got ${low}, ${high})`)
   return true
 }
 
@@ -554,7 +557,7 @@ async function validatePrices (s1Urls, operatorSlug) {
       const scope = `${where} → rows[${i}]`
       str(row, 'label', scope)
       oneOf(row, 'resort', RESORT, scope)
-      checkRange(row.rangeUsd, scope, 'rangeUsd')
+      checkRange(row.rangeUsd, scope, 'rangeUsd', { fixed: row.fixedPrice === true })
       // A figure without an as-of is the single most common way a seasonal page misleads.
       str(row, 'asOf', scope)
     }

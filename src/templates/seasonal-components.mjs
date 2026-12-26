@@ -118,7 +118,7 @@ export function priceTable (rows, { caption, resorts = [], className = '' } = {}
     rows: arr.map((r) => [
       r.label,
       resortLabel(r.resort, resorts),
-      Array.isArray(r.rangeUsd) ? html`${f.price(r.rangeUsd[0])}–${f.price(r.rangeUsd[1])}` : '—',
+      !Array.isArray(r.rangeUsd) ? '—' : r.fixedPrice ? f.price(r.rangeUsd[0]) : html`${f.price(r.rangeUsd[0])}–${f.price(r.rangeUsd[1])}`,
       r.asOf || '—',
       r.note ? inline(r.note) : '',
     ]),

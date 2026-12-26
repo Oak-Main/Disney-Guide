@@ -30,8 +30,8 @@
     {
       "heading": "What summer costs",
       "body": [
-        "Ticket pricing at Walt Disney World swings across the widest range of any season in summer. A one-day ticket sat inside its $119 to $209 band as of July 2026, near the top in the Independence Day window and near the bottom in late August. That spread is larger than the spread between summer and spring, which is why the week you pick matters more than the season you pick.",
-        "Lightning Lane behaves the same way and moves faster. Multi Pass at Walt Disney World sat at $15 to $45 per person per day as of July 2026; a late-August Tuesday at Animal Kingdom and an Independence Day Saturday at Magic Kingdom sit at opposite ends of that band. For a family of four that is a difference of $60 to $180 on the same product.",
+        "Ticket pricing at Walt Disney World swings across the widest range of any season in summer. A one-day ticket sits inside a $119 to $229 band as of December 2026, near the top in the Independence Day window and near the bottom in late August. That spread is larger than the spread between summer and spring, which is why the week you pick matters more than the season you pick.",
+        "Lightning Lane behaves the same way and moves faster. Multi Pass at Walt Disney World sat at $15 to $45 per person per day as of December 2026; a late-August Tuesday at Animal Kingdom and an Independence Day Saturday at Magic Kingdom sit at opposite ends of that band. For a family of four that is the difference between $60 and $180 on the same product.",
         "Orlando hotel rates reach their annual low in late August and early September, and the gap against the July peak is larger than the ticket gap. Anaheim rates hold much higher through August because the local peak runs later. If the budget is the constraint and the destination is not, that asymmetry is the strongest argument for Florida in late summer."
       ]
     },
@@ -127,7 +127,7 @@
     },
     {
       "q": "Is summer cheaper than spring?",
-      "a": "In late August, substantially. In late June and July, no. Summer has the widest ticket-price spread of any season at Walt Disney World, which means the week you choose inside summer matters more than choosing summer over spring. A late-August Tuesday and an Independence Day Saturday sit at opposite ends of the same $119 to $209 ticket band and the same $15 to $45 Lightning Lane band."
+      "a": "In late August, substantially. In late June and July, no. Summer has the widest ticket-price spread of any season at Walt Disney World, which means the week you choose inside summer matters more than choosing summer over spring. A late-August Tuesday and an Independence Day Saturday sit at opposite ends of the same $119 to $229 ticket band and the same $15 to $45 Lightning Lane band."
     },
     {
       "q": "Are the dates on this page confirmed?",
@@ -137,7 +137,7 @@
   "freshness": {
     "verified": "2026-09",
     "confidence": "confirmed",
-    "sourceNote": "2026 seasonal event dates and ticket status checked September 26, 2026 against https://disneyworld.disney.go.com/en_CA/events-tours/mickeys-not-so-scary-halloween-party/ https://disneyworld.disney.go.com/en_CA/events-tours/epcot/epcot-international-food-and-wine-festival/ https://disneyland.disney.go.com/events-tours/halloween-time-at-the-disneyland-resort/ https://disneyland.disney.go.com/events-tours/disney-california-adventure/oogie-boogie-bash-halloween-party/ Crowd and general hotel-rate patterns are editorial multi-year assessments; other displayed ticket and Lightning Lane ranges retain their stated July 2026 or 2025 as-of labels.",
+    "sourceNote": "2026 seasonal event dates and ticket status checked September 26, 2026 against https://disneyworld.disney.go.com/en_CA/events-tours/mickeys-not-so-scary-halloween-party/ https://disneyworld.disney.go.com/en_CA/events-tours/epcot/epcot-international-food-and-wine-festival/ https://disneyland.disney.go.com/events-tours/halloween-time-at-the-disneyland-resort/ https://disneyland.disney.go.com/events-tours/disney-california-adventure/oogie-boogie-bash-halloween-party/ Crowd and general hotel-rate patterns are editorial multi-year assessments; ticket and Lightning Lane ranges were checked in December 2026 and carry that label.",
     "reviewBy": "2026-11",
     "cycle": "annual"
   }
