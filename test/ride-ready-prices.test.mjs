@@ -22,6 +22,12 @@ test('no Ride Ready page repeats a price from before the October 2026 increase',
   }
 })
 
+test('the Lightning Lane guide dates its prices to the same month as the price page', async () => {
+  const guide = await readFile(join(ROOT, 'guides/lightning-lane.json'), 'utf8')
+  assert.match(guide, /Price framing, as of December 2026/)
+  assert.doesNotMatch(guide, /(cost|ranges here are framed|Price framing,) as of July 2026/)
+})
+
 test('pass break-evens follow from the pass and ticket prices on the same page', async () => {
   const { breakEven, rows } = await price('annual-passes')
   const parking = rows.find((r) => /self-parking/.test(r.label)).rangeUsd[0]
