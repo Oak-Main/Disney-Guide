@@ -1,115 +1,195 @@
 {
   "slug": "annual-passes",
   "title": "Universal Annual Pass Prices",
-  "titleTail": ": Every Tier, Both Resorts, July 2026",
+  "titleTail": ": Every Tier, Both Resorts, December 2026",
   "h1": "Universal annual passes: what each tier costs and when one beats a ticket",
-  "description": "Annual and season pass pricing at Universal Orlando and Universal Studios Hollywood as of July 2026, the break-even against day tickets, and the blockouts that matter.",
-  "summary": "An annual pass at either Universal resort pays for itself faster than most visitors expect, and the reason is not the admission — it is the parking, the discounts and, at the top Orlando tiers, what the pass does to the cost of a second trip.",
+  "description": "What every Universal Orlando and Universal Studios Hollywood annual pass costs as of December 2026, which ones include Epic Universe, and the 2027 blockout dates.",
+  "summary": "Universal Orlando renamed its annual passes in late 2026 and now sells versions that include Epic Universe, and Hollywood added a new top tier, so the right pass depends on which parks you want, which weeks you can travel, and whether you live in Florida.",
   "ownership": "This page is the price list and the break-even arithmetic. What each park contains and how to plan a day in it are owned by the park guides on the evergreen side of this site.",
   "rows": [
     {
-      "label": "Annual pass, entry tier, per person per year",
+      "label": "Bronze pass, two original parks",
       "resort": "universal-orlando",
       "rangeUsd": [
-        350,
-        550
+        330,
+        450
       ],
-      "asOf": "July 2026",
-      "note": "The cheapest tier carries the heaviest blockouts — typically the Christmas fortnight, the Easter period and much of the summer — and the thinnest benefits. Florida residents can usually pay this in monthly instalments after a down payment, which is the mechanism that makes the entry tiers popular locally."
+      "asOf": "December 2026",
+      "note": "Formerly the Seasonal pass. The most blocked dates of the four, including all of July, and no parking benefit."
     },
     {
-      "label": "Annual pass, middle tiers, per person per year",
+      "label": "Bronze pass with Epic Universe",
       "resort": "universal-orlando",
       "rangeUsd": [
-        500,
-        850
+        450,
+        600
       ],
-      "asOf": "July 2026",
-      "note": "Fewer blockouts, some parking included, and a modest discount on food and merchandise. This is the band most out-of-state buyers land in, because it is the cheapest tier that works during school holidays and the difference against the entry tier is usually smaller than a single blocked-out trip would cost."
+      "asOf": "December 2026",
+      "note": "The cheapest pass that covers all three theme parks. At Epic Universe it is also blocked on five holiday weekends in 2027."
     },
     {
-      "label": "Annual pass, top tier, per person per year",
+      "label": "Silver pass, two original parks",
       "resort": "universal-orlando",
       "rangeUsd": [
-        850,
-        1400
+        390,
+        510
       ],
-      "asOf": "July 2026",
-      "note": "No blockouts, the best parking and discount benefits, and the tier where the perks start to matter more than the admission. Whether Epic Universe is included and on what terms has differed by tier since that park opened, which is the single detail to verify before buying anything at this resort."
+      "asOf": "December 2026",
+      "note": "Formerly the Power pass. Blocked for two weeks in March and at Christmas, but open in July and Thanksgiving week. Half off regular self-parking."
     },
     {
-      "label": "Season pass, entry tier, per person per year",
+      "label": "Silver pass with Epic Universe",
+      "resort": "universal-orlando",
+      "rangeUsd": [
+        580,
+        700
+      ],
+      "asOf": "December 2026",
+      "note": "The same dates and benefits, plus Epic Universe by reservation."
+    },
+    {
+      "label": "Gold pass, two original parks",
+      "resort": "universal-orlando",
+      "rangeUsd": [
+        550,
+        670
+      ],
+      "asOf": "December 2026",
+      "note": "Formerly the Preferred pass. No blocked dates at the two original parks. Free self-parking, a food and merchandise discount, and early entry on select dates."
+    },
+    {
+      "label": "Gold pass with Epic Universe",
+      "resort": "universal-orlando",
+      "rangeUsd": [
+        800,
+        920
+      ],
+      "asOf": "December 2026",
+      "note": "No blocked dates at any of the three theme parks in 2027, though every Epic Universe visit still needs a reservation."
+    },
+    {
+      "label": "Platinum pass, two original parks",
+      "resort": "universal-orlando",
+      "rangeUsd": [
+        830,
+        950
+      ],
+      "asOf": "December 2026",
+      "note": "Formerly the Premier pass. No blocked dates, free valet or Prime parking, Express after 4 p.m., and one Halloween Horror Nights ticket by reservation."
+    },
+    {
+      "label": "Platinum pass with Epic Universe",
+      "resort": "universal-orlando",
+      "rangeUsd": [
+        1200,
+        1320
+      ],
+      "asOf": "December 2026",
+      "note": "The top pass without the water park. Universal's comparison table says its Express after 4 p.m. also works at Epic Universe, while a footnote on the same page says it does not. Ask before you rely on it."
+    },
+    {
+      "label": "California Neighbor Pass, valid 9 months",
       "resort": "universal-hollywood",
       "rangeUsd": [
-        150,
-        300
+        170,
+        190
       ],
-      "asOf": "July 2026",
-      "note": "Heavily blocked out — typically most weekends in the busy months, the summer peak and the December holiday period — and aimed squarely at Southern California locals who can go on a Tuesday. At this price it breaks even against roughly two day tickets, which is why the local pass base is so large."
+      "asOf": "December 2026",
+      "note": "The cheapest pass and the most blocked, including all of July 2027. Universal promises over 150 days for return visits. Despite its name, you do not need to live in California."
     },
     {
-      "label": "Season pass, middle tiers, per person per year",
+      "label": "Silver Annual Pass",
+      "resort": "universal-hollywood",
+      "rangeUsd": [
+        200,
+        230
+      ],
+      "asOf": "December 2026",
+      "note": "Twelve months with fewer blocked dates than the Neighbor pass. Parking is not included."
+    },
+    {
+      "label": "Gold Annual Pass",
       "resort": "universal-hollywood",
       "rangeUsd": [
         280,
-        480
+        310
       ],
-      "asOf": "July 2026",
-      "note": "Fewer blocked dates and some parking or discount benefits attached. The step up from the entry tier is the one worth paying for if you cannot reliably visit midweek, because the entry tier's weekend blockouts are what make it cheap."
+      "asOf": "December 2026",
+      "note": "Over 335 days for return visits, free general parking, and 15% off food and merchandise in the park."
     },
     {
-      "label": "Season pass, top tier, per person per year",
+      "label": "Platinum Annual Pass",
       "resort": "universal-hollywood",
       "rangeUsd": [
-        500,
-        900
+        550,
+        610
       ],
-      "asOf": "July 2026",
-      "note": "No blockouts and the fullest benefits, including parking on most versions. For a one-park resort this is a lot of money, and it makes sense mainly for locals who visit monthly rather than for visitors planning two trips."
+      "asOf": "December 2026",
+      "note": "No blocked dates, free general parking, Express after 3 p.m. and one Halloween Horror Nights ticket by reservation. Its Express does not cover Hollywood Drift."
+    },
+    {
+      "label": "Diamond Annual Pass",
+      "resort": "universal-hollywood",
+      "rangeUsd": [
+        1000,
+        1010
+      ],
+      "asOf": "December 2026",
+      "note": "New in November 2026. No blocked dates, Express once per ride from park opening, 20% off food and merchandise, and one ticket each to Halloween Horror Nights, Fan Fest Nights and the VIP Experience, all by reservation."
     }
   ],
   "sections": [
     {
-      "heading": "The break-even, stated plainly",
+      "heading": "What changed in December 2026",
       "body": [
-        "At Universal Orlando, a middle-tier annual pass breaks even against gate tickets somewhere around five or six park days, depending on the dates those days would have been. That is one long trip plus a short one, or two short ones, which is why the pass is a genuinely mainstream product for out-of-state visitors here in a way it is not at every operator.",
-        "At Universal Studios Hollywood the entry-tier pass breaks even against roughly two day tickets. For a Southern California resident that is a trivially easy decision and it is the reason the park's crowd behaves the way it does at weekends. For a visitor flying in once, it almost never makes sense.",
-        "The arithmetic that catches people is the blockout calendar rather than the price. A pass that is blocked on every date you can actually travel has a break-even of infinity. Read the blockout list before the price list, at both resorts and at every tier.",
-        "The other thing the headline price hides is that pass benefits are worth real money at this operator. Parking on the mid and upper tiers, a discount on food and merchandise, and periodic passholder-only pricing on the Halloween event add up over a year and are the reason the upper tiers are less absurd than they look."
+        "Universal Orlando renamed its four passes. Seasonal is now Bronze, Power is Silver, Preferred is Gold and Premier is Platinum. Prices went up on December 1, 2026, and passes that include Epic Universe went on sale to everyone on December 21.",
+        "New buyers from outside Florida now pay the full price at checkout. Universal's monthly plan, FlexPay, is open to Florida residents only for new passes, and it does not cover passes that include Volcano Bay.",
+        "If you already held a pass on November 30, 2026, Universal is offering a discount on upgrading to an Epic Universe pass through January 31, 2027. The discount depends on what you paid and the months you have left, and the upgraded pass starts a new 12-month term.",
+        "At Universal Studios Hollywood, the Diamond Annual Pass joined the range in November 2026 at about $1,000. That is roughly $400 more than Platinum at regular prices."
       ]
     },
     {
-      "heading": "Blockouts are the product",
+      "heading": "How a pass works at Epic Universe",
       "body": [
-        "Every tier below the top one is defined by when you cannot use it. Entry-tier passes at both resorts are typically blocked across the Christmas fortnight, the Easter period, much of the summer, and — at Universal Studios Hollywood — a large share of weekends in the busy months.",
-        "That structure is deliberate and it works. It fills quiet weekdays with local visitors who would not otherwise come, and it keeps them out of the days the operator can sell at full price. If your travel is dictated by a school calendar, the entry tiers are not cheap, they are unusable.",
-        "The step between tiers is usually smaller than the cost of one blocked trip. Anyone buying a pass to cover two specific trips should price the tier that works on both dates first and only then look at whether a cheaper tier happens to fit."
+        "Only passes sold with Epic Universe cover that park, and every visit needs a reservation on top of the pass. The first date you can use a pass there is January 4, 2027. You can hold two reservations at a time.",
+        "A reservation is not guaranteed. Universal says dates can run out even when your pass is not blocked and day tickets are still on sale. Check the reservation calendar for your dates before you buy the pass, and book flights only after you have the reservation.",
+        "Adding Epic Universe costs $150 more on Bronze, $190 on Silver, $250 on Gold and $370 on Platinum if you live outside Florida. For one day there each year, compare that with a one-day ticket. Universal also offers pass members 15% off a one-day Epic Universe add-on ticket, and those tickets do not need a pass reservation."
       ]
     },
     {
-      "heading": "The Epic Universe question in Orlando",
+      "heading": "2027 blockout dates in Orlando",
       "body": [
-        "Since Epic Universe opened, whether and how a pass covers that park has been the most consequential detail in Universal Orlando's pass line-up, and it has differed by tier. Do not assume an annual pass covers all three parks equally, and do not assume the terms you remember from a previous year still hold.",
-        "This is the one thing on this page we would verify directly with the operator before buying, at any tier. The price difference between a pass that includes Epic Universe freely and one that does not is large enough to change which product you want, and it is exactly the kind of detail that moves between cycles.",
-        "The same caution applies to any add-on: parking, water park access and the Halloween event are variously bundled or sold separately depending on tier and cycle, and the bundling has changed more than once."
+        "Gold and Platinum have no blocked dates in 2027 at Universal Studios Florida, Islands of Adventure or Epic Universe.",
+        "Silver is blocked at all three parks from March 15 to 27 and December 18 to 31, 2027. The current Christmas blockout also runs through January 3, 2027.",
+        "Bronze is blocked at all three parks from March 15 to April 3, all of July, November 22 to 27 and December 18 to 31, 2027, as well as through January 3. At Universal Studios Florida it is also blocked on Mardi Gras concert dates. At Epic Universe it is also blocked January 16 to 18, February 13 to 15, May 29 to 31, September 4 to 6 and October 9 to 11.",
+        "Universal can change these dates. Check [its blockout calendar](https://www.universalorlando.com/web/en/us/tickets-packages/annual-passes/blockout-dates) for the exact pass you want before you pay."
       ]
     },
     {
-      "heading": "When a pass is the wrong answer",
+      "heading": "When a pass beats tickets",
       "body": [
-        "For a single trip of three or four days at Universal Orlando, a multi-day ticket is cheaper than any pass tier that would work on your dates. The per-day price of a multi-day ticket falls steeply, and it does not carry blockouts, an expiry you have to plan around, or a renewal decision a year later.",
-        "For a visitor flying into Los Angeles once, a Universal Studios Hollywood pass is almost never right. One day is enough at that park for almost everybody, and the entry tier's blockouts will catch a visitor whose dates are fixed.",
-        "Passes also lock you into one operator's calendar. In Orlando specifically, an annual pass bought for a summer trip and a Christmas trip has to survive the blockout list on both, and the tier that does is usually expensive enough that two separate multi-day tickets would have cost less."
+        "In Orlando, start with multi-day tickets. A three-day park-to-park ticket for all three parks ran about $431 to $610 in December 2026. One trip of that length usually costs less on a ticket. Two of them in twelve months cost about $862 to $1,220, which is more than a Bronze or Silver pass with Epic Universe and can be more than Gold.",
+        "That sum works only if the pass is open on both trips and you can get Epic Universe reservations. If either trip falls in a blocked week, price the next pass up before you compare.",
+        "At Universal Studios Hollywood, Universal's own estimate is two visits for the California Neighbor Pass, three for Gold, six for Platinum and ten for Diamond. It compares regular online pass prices with the cheapest one-day ticket, so visits on expensive dates pay a pass back sooner.",
+        "For one trip to Los Angeles, buy a day ticket. One day is enough at that park for almost everybody."
+      ]
+    },
+    {
+      "heading": "Volcano Bay passes cost less for now",
+      "body": [
+        "Orlando passes that add Volcano Bay are sold at a reduced price because the water park is closed, with a planned reopening on or before April 1, 2027. For now the water park adds about $60 to a Bronze pass, $70 to Silver or Gold and $125 to Platinum.",
+        "Volcano Bay has its own blocked dates, and even Gold cannot enter before 4 p.m. from July 1 to August 8, 2027. We left these passes out of the table because the reduced prices may end when the park reopens."
       ]
     }
   ],
   "howToSave": [
-    "Read the blockout calendar before the price. A tier that is blocked on the dates you can actually travel has no break-even at any price, and this is the single most common mistake buyers make at both resorts. Price the cheapest tier that works on all your intended dates, then compare that against multi-day tickets for the same days.",
-    "Check residency terms first if you live in Florida or Southern California. Both resorts run resident-only pass products and instalment plans that price below the bands here, and in Florida the monthly payment structure changes the decision for households that would not pay a year up front.",
-    "Count the benefits, not just the admission. Parking on the mid and upper tiers, food and merchandise discounts, and passholder pricing on the Halloween event are worth real money over a year at this operator, and they are what make the upper tiers defensible. A pass compared on admission alone will always look worse than it is.",
-    "Do not buy a pass for a single trip. Three or four days at Universal Orlando is cheaper on a multi-day ticket than on any tier that would work on your dates, and one day at Universal Studios Hollywood is cheaper than any pass. The pass only wins when there is a second trip, and it only wins if the blockouts allow it.",
-    "Verify what your Orlando tier does about Epic Universe before you buy anything. That detail has differed by tier since the park opened and it is worth more than the price difference between adjacent tiers. Confirm it with the operator rather than with a forum post or with this page.",
-    "Time the purchase against your first visit rather than against the calendar year. Passes at both resorts run from first use rather than from a fixed date, so buying immediately before a trip rather than months ahead extends the window in which a second trip can happen."
+    "Check the blockout dates before the price. A Bronze pass is no use to a family that can only travel in July or at Thanksgiving, while Silver is open for both and costs $60 more for the two original parks.",
+    "Use the Florida resident price if you qualify. It is $120 less on almost every Orlando pass, and $150 less on Bronze with Epic Universe. You will need to show proof that you live in Florida.",
+    "Upgrade by January 31, 2027 if you already hold an Orlando pass and want Epic Universe. After that date you can still upgrade, but the special discount ends.",
+    "Do not buy a pass for a single trip. A three-day ticket usually costs less than any pass that includes Epic Universe, and it needs no pass reservation. The pass wins when there is a second trip within twelve months.",
+    "Count parking if you drive. Gold and Platinum include free self-parking in Orlando, Silver takes half off, and Bronze gives nothing. In Hollywood, Gold is the cheapest pass with free general parking.",
+    "Renew on time. Universal Orlando takes 20% off a pass paid in full when you renew within 30 days before or after it expires.",
+    "Buy Hollywood passes online while the sale is on. It takes $50 off Platinum, $20 off Gold or Silver and $10 off the California Neighbor Pass. Universal gives no end date on the page we read."
   ],
   "crossLinks": [
     {
@@ -140,35 +220,44 @@
   ],
   "faqs": [
     {
-      "q": "How many days does an annual pass need to pay for itself?",
-      "a": "At Universal Orlando, roughly five or six park days on a middle tier, depending on which dates those days would otherwise have been. At Universal Studios Hollywood, roughly two day tickets on the entry tier. Both figures assume the blockout calendar allows the days you actually want, which is the assumption that usually fails."
+      "q": "Does a Universal Orlando annual pass include Epic Universe?",
+      "a": "Only if you buy the version that includes it. Those passes start at about $450 for Florida residents and $600 for everyone else, before tax. Each visit needs a reservation, and the first date available to pass holders is January 4, 2027."
+    },
+    {
+      "q": "What are the new names for the Orlando passes?",
+      "a": "Seasonal became Bronze, Power became Silver, Preferred became Gold and Premier became Platinum. A pass bought under an old name keeps working until it expires."
     },
     {
       "q": "Which tier should an out-of-state visitor buy?",
-      "a": "A middle tier at Universal Orlando, if any pass at all, because the entry tier is typically blocked across the school holidays that out-of-state visitors travel in. At Universal Studios Hollywood, none — one day is enough at that park for almost everybody and a pass will not pay for itself on a single visit."
+      "a": "Silver, if your trips avoid the second half of March and Christmas. Gold, if school holidays are the only time you can travel. For one trip, buy a multi-day ticket instead. At Universal Studios Hollywood, a visitor coming once does not need a pass."
     },
     {
       "q": "Do annual passes include parking?",
-      "a": "On the middle and upper tiers at both resorts, usually, and not on the entry tiers. Because parking is charged per car per day at both resorts, this benefit is worth more to a household visiting monthly than the headline suggests, and it is a large part of why the step up from the entry tier is often the right buy."
+      "a": "In Orlando, Gold and Platinum include free self-parking, Silver takes half off, and Bronze has no parking benefit. In Hollywood, Gold, Platinum and Diamond include free general parking, except after 6 p.m. on Fridays, Saturdays and Sundays in April, May, September and October. Gold also loses it on its blocked dates."
     },
     {
-      "q": "Does an Orlando annual pass cover Epic Universe?",
-      "a": "Universal introduced Orlando passes that include Epic Universe. Existing members should check their upgrade eligibility. Epic visits begin January 4, 2027 for eligible passholders with a separate date reservation. Capacity and blockout dates apply."
+      "q": "Can I pay monthly?",
+      "a": "In Orlando, new passes can be paid monthly only by Florida residents, and not on passes with Volcano Bay. In Hollywood, FlexPay takes a down payment and then 11 monthly payments on select passes. Both plans renew automatically each month after the first year until you cancel."
     },
     {
-      "q": "Can I upgrade a day ticket to a pass?",
-      "a": "Both resorts have historically allowed a ticket to be applied toward a pass within a window after first use, which makes a day ticket a low-risk way to decide. Terms differ between resorts and between cycles, so confirm the current policy at guest services on the day rather than planning around it in advance."
+      "q": "When does my pass year start?",
+      "a": "On the first day you use it, not the day you buy it. An Orlando pass must be used within 12 months of purchase or it expires. If you bought it after December 1, 2026, using it for free or discounted parking also starts the year."
     },
     {
       "q": "Are these prices reliable?",
-      "a": "The table shows historical July 2026 price bands. The December Orlando figures above are starting prices announced at launch. Check the price for your chosen product or upgrade directly with Universal."
+      "a": "They are the prices reported when we checked on December 25, 2026, rounded to the nearest dollar. The Hollywood prices, and the Orlando Gold and Platinum prices with Epic Universe, come from Universal's own pages. The other Orlando prices come from news reports that list Universal's prices. Check the price at checkout before you buy."
     }
   ],
   "freshness": {
     "verified": "2026-12",
     "confidence": "confirmed",
-    "sourceNote": "Bands describe pass pricing observed as of July 2026 and are deliberately wide because Universal restructures pass tiers, names and bundled benefits more often than it changes ticket pricing. We deliberately describe tiers as entry, middle and top rather than by product name, because those names have changed across recent cycles. The December 2026 Orlando rollout and separately dated launch prices above are sourced from Universal’s current member guide and launch announcement.",
-    "reviewBy": "2027-01",
-    "cycle": "rolling"
-  }
+    "reviewBy": "2027-03",
+    "cycle": "rolling",
+    "sourceNote": "Checked December 25, 2026. Orlando benefits, reservations and payment rules come from [Universal's pass page](https://www.universalorlando.com/web/en/us/tickets-packages/annual-passes/promo) and [its pass FAQ](https://www.universalorlando.com/web/en/us/faqs/annual-and-season-passes). That page shows two passes at a time, so the full Orlando price list comes from [WESH](https://www.wesh.com/article/universal-orlando-annual-passes-epic-universe-on-sale/74765023) and [WDW News Today](https://wdwnt.com/2026/12/breaking-epic-universe-annual-passes-now-on-sale-to-general-public/), which agree with it. The 2027 blockout dates come from [a travel agency's reading of Universal's calendar](https://www.universalfamilyvacations.com/universal-orlando-annual-passes-guide/) on December 10. Hollywood prices and benefits come from [Universal's Hollywood pass page](https://www.universalstudioshollywood.com/web/en/us/pass-members/pass-types-and-benefits), with the Diamond pass details also from [Theme Park Insider](https://www.themeparkinsider.com/flume/202611/12749/). Prices exclude tax."
+  },
+  "priceNote": {
+    "title": "How to read these two prices",
+    "body": "Pass prices do not change by date the way tickets do. For Orlando, the lower figure is the Florida resident price and the higher figure is the price for everyone else. For Hollywood, the lower figure is the online price, with the current sale where one applies, and the higher figure is the front gate price. All are per person, ages 3 and up, before tax."
+  },
+  "tableCaption": "Checked December 2026. Orlando: Florida resident price, then the price for everyone else. Hollywood: online price, then front gate price."
 }

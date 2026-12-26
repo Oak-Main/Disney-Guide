@@ -198,8 +198,8 @@
           ],
           [
             "Annual or seasonal pass holders",
-            "Check what your pass already includes",
-            "Pass tiers differ on park-to-park access; confirm rather than assume"
+            "Skip it, your pass covers it",
+            "Every Orlando annual pass includes park-to-park between the two original parks, outside its blockout dates"
           ]
         ]
       },
@@ -249,7 +249,7 @@
           "Assuming a base ticket locks you out of the Wizarding World. It does not. Both halves are fully available on separate days.",
           "Buying park-to-park for a one-day visit. Do one park properly instead.",
           "Buying it and never hopping, which is the same as not buying it but more expensive.",
-          "Assuming an annual or seasonal pass includes it. Tiers differ — confirm rather than assume."
+          "Buying it when you hold an annual pass. Every Orlando pass already includes park-to-park between the two original parks."
         ]
       },
       "table": null,
@@ -287,7 +287,7 @@
     },
     {
       "q": "Does an annual or seasonal pass include park-to-park?",
-      "a": "It depends on the tier, and this is one to confirm rather than assume. Pass products differ on same-day park access, and the Hogwarts Express applies exactly the same check to a pass as it does to a day ticket. Read what your specific tier covers before you plan a Wizarding World day around the train."
+      "a": "Yes. As of December 2026 every Universal Orlando annual pass includes park-to-park admission between Universal Studios Florida and Islands of Adventure, which is what the Hogwarts Express requires. Both parks must be open to your pass that day, so check the blockout dates for Bronze and Silver. Epic Universe is covered only by passes that include it, with a reservation."
     }
   ],
   "related": [
