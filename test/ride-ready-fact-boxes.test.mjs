@@ -9,6 +9,7 @@ import { legalPages } from '../src/pages/legal.mjs'
 
 const data = await loadData('disney')
 const seasonal = await loadSeasonal('disney', data)
+const DISNEY_HOSTS = ['disneyworld.disney.go.com', 'disneyland.disney.go.com']
 const text = (value) => String(value)
 
 const boxes = new Map([
@@ -26,7 +27,7 @@ const boxes = new Map([
 /** Each key fact as its label, its words and the addresses it cites. */
 const keyFacts = (html) => [...html.matchAll(/<li><strong>([^<]+):<\/strong>([\s\S]*?)<\/li>/g)].map(([, label, rest]) => ({
   label,
-  words: rest.replace(/<[^>]+>/g, ''),
+  words: rest.split('<a href=')[0],
   links: [...rest.matchAll(/href="([^"]+)"/g)].map((m) => m[1]),
 }))
 
@@ -49,7 +50,7 @@ test('every fact box date is the date of a recorded check, or the review month',
 test('Disney pages are cited only for heights, park names and Lightning Lane', () => {
   for (const [name, html] of boxes) {
     for (const fact of keyFacts(html)) {
-      for (const link of fact.links.filter((url) => url.includes('disney.go.com'))) {
+      for (const link of fact.links.filter((url) => DISNEY_HOSTS.includes(new URL(url).hostname))) {
         const topic = link.includes('lightning-lane') ? /lightning lane|multi pass|selections/i : /height|minimum|requirement|\d+ ?in\b|parks|\d+ inches/i
         assert.match(`${fact.label} ${fact.words}`, topic, `${name}: ${fact.label} cites ${link}`)
       }
