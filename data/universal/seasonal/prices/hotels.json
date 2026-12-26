@@ -123,6 +123,7 @@
   ],
   "howToSave": [
     "Book an Express hotel for one night, not the whole trip. One night covers two park days for everyone in the room, which is where it beats buying the pass.",
+    "Check Universal's five-night offer. For stays through mid-March 2027 it advertises [15% to 30% off](https://www.universalorlando.com/web/en/us/places-to-stay/hotels/special-offers) when you stay five nights or more, with the smallest saving at the three Express hotels. Holiday nights can be excluded.",
     "Compare the room difference with the price of Express for your dates. Multiply the extra cost per night by your nights, then divide by people and by days at the original parks. If the answer is under the Express Unlimited price, the hotel wins.",
     "Add parking and tax before you compare hotels. Orlando adds 12.5% tax to the room, and parking costs $26 to $36 a night plus tax.",
     "Price a family suite against two rooms if there are five or six of you. Cabana Bay and Endless Summer both have suites that sleep six.",
@@ -191,7 +192,7 @@
     "confidence": "historical",
     "reviewBy": "2027-03",
     "cycle": "rolling",
-    "sourceNote": "Checked in December 2026. We did not read Universal's booking page ourselves. Orlando rates come from [a guide that read it for four sample nights](https://whistlewhileyouwork.com/guides/universal-orlando-hotels/) in November and from [a daily price tracker](https://www.ratecoaster.net/guides/universal-orlando-hotels-compared). Hollywood rates come from [KAYAK](https://www.kayak.com/Universal-City-Hotels-Sheraton-Universal-Hotel.11392.ksp), [trivago](https://www.trivago.com/en-US/odr/hotels-burbank-california?search=200-41029) and Travelocity, and [the Hilton's parking price](https://www.hilton.com/en/hotels/buruchf-hilton-los-angeles-universal-city/) from its own page. Which hotels include Express was checked against [Universal's Express page](https://www.universalorlando.com/web/en/us/tickets-packages/express-passes)."
+    "sourceNote": "Checked December 25, 2026. Universal shows room prices only after you enter dates, so these rates are not read from its booking page by us. The top of each Orlando range comes from [a guide that read Universal's booking page](https://whistlewhileyouwork.com/guides/universal-orlando-hotels/) on November 10, 2026 for one room on four nights. The low end comes from [a daily price tracker](https://www.ratecoaster.net/guides/universal-orlando-hotels-compared). Parking, room tax, shuttles and Express come from [Universal's own hotel pages](https://www.universalorlando.com/web/en/us/places-to-stay/hotels/at-a-glance/hotels-benefits). Hollywood rates come from [KAYAK](https://www.kayak.com/Universal-City-Hotels-Sheraton-Universal-Hotel.11392.ksp), [trivago](https://www.trivago.com/en-US/odr/hotels-burbank-california?search=200-41029) and Travelocity, with [the Hilton's parking price](https://www.hilton.com/en/hotels/buruchf-hilton-los-angeles-universal-city/) from its own page."
   },
   "priceNote": {
     "title": "How to read these ranges",

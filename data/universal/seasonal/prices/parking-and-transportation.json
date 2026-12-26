@@ -241,7 +241,7 @@
     "confidence": "confirmed",
     "reviewBy": "2027-03",
     "cycle": "rolling",
-    "sourceNote": "Checked December 25, 2026. Theme park parking prices and rules come from [Universal Orlando's parking page](https://www.universalorlando.com/web/en/us/plan-your-visit/hours-information/directions-and-parking) and [Universal Studios Hollywood's parking page](https://www.universalstudioshollywood.com/web/en/us/plan-your-visit/directions-parking). Hotel parking comes from [a guide that lists each hotel's rate](https://whistlewhileyouwork.com/guides/universal-orlando-parking/). Airport shuttle fares come from [a Universal travel agency](https://magicalmomentsvacations.com/post/what-is-the-universal-orlando-superstar-shuttle). Rideshare ranges combine Uber's own route averages with third-party estimates. Train fares come from [LA Metro](https://www.metro.net/fares/)."
+    "sourceNote": "Checked December 25, 2026. Theme park parking prices and rules come from [Universal Orlando's parking page](https://www.universalorlando.com/web/en/us/plan-your-visit/hours-information/directions-and-parking) and [Universal Studios Hollywood's parking page](https://www.universalstudioshollywood.com/web/en/us/plan-your-visit/directions-parking). Hotel parking comes from Universal's hotel pages, such as [Helios Grand's](https://www.universalorlando.com/web/en/us/places-to-stay/universal-helios-grand-hotel). Airport shuttle fares come from [a Universal travel agency](https://magicalmomentsvacations.com/post/what-is-the-universal-orlando-superstar-shuttle). Rideshare ranges combine Uber's own route averages with third-party estimates. Train fares come from [LA Metro](https://www.metro.net/fares/)."
   },
   "priceNote": {
     "title": "How to read these prices",
