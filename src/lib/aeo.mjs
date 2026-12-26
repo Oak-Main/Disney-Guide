@@ -83,10 +83,66 @@ const OFFICIAL_SOURCES = {
  * height rules; `rides` maps an attraction slug to that ride's own official page and is cited
  * for each recorded minimum it covers. A park with neither cites its CoasterReady height records.
  */
+const sixFlagsRidePages = (park, base, rides) => Object.fromEntries(
+  Object.entries(rides).map(([slug, [name, path = slug]]) => [slug, {
+    label: `${park} ${name} ride page`,
+    url: `https://www.sixflags.com/${base}/attractions/${path}`,
+  }]),
+)
+
 export const COASTERGUIDE_PARK_FACT_SOURCES = {
+  'magic-mountain': {
+    rides: sixFlagsRidePages('Magic Mountain', 'magicmountain', {
+      tatsu: ['Tatsu'],
+      'twisted-colossus': ['Twisted Colossus'],
+      goliath: ['Goliath'],
+      'full-throttle': ['Full Throttle'],
+      'west-coast-racers': ['West Coast Racers'],
+      viper: ['Viper'],
+      'batman-the-ride': ['Batman: The Ride'],
+      'the-riddlers-revenge': ['The Riddler’s Revenge', 'riddlers-revenge'],
+      ninja: ['Ninja'],
+      goldrusher: ['Gold Rusher', 'gold-rusher'],
+    }),
+  },
+  'six-flags-over-texas': {
+    rides: sixFlagsRidePages('Over Texas', 'overtexas', {
+      'new-texas-giant': ['New Texas Giant'],
+      titan: ['Titan'],
+      'mr-freeze-reverse-blast': ['Mr. Freeze', 'mr-freeze'],
+      'shock-wave': ['Shock Wave'],
+      'runaway-mine-train': ['Runaway Mine Train'],
+      'judge-roy-scream': ['Judge Roy Scream'],
+      'texas-skyscreamer': ['Texas SkyScreamer'],
+    }),
+  },
+  'great-adventure': {
+    rides: sixFlagsRidePages('Great Adventure', 'greatadventure', {
+      'el-toro': ['El Toro'],
+      nitro: ['Nitro'],
+      'batman-the-ride': ['Batman: The Ride'],
+      'superman-ultimate-flight': ['Superman: Ultimate Flight'],
+      'jersey-devil-coaster': ['Jersey Devil Coaster'],
+      'the-dark-knight-coaster': ['The Dark Knight Coaster'],
+      'skull-mountain': ['Skull Mountain'],
+    }),
+  },
+  'great-america': {
+    rides: sixFlagsRidePages('Great America', 'greatamerica', {
+      'raging-bull': ['Raging Bull'],
+      goliath: ['Goliath'],
+      'batman-the-ride': ['Batman: The Ride', 'batman-ride'],
+      'superman-ultimate-flight': ['Superman: Ultimate Flight'],
+      'american-eagle': ['American Eagle'],
+      whizzer: ['Whizzer'],
+      'maxx-force': ['Maxx Force'],
+      'the-joker': ['The Joker', 'joker'],
+    }),
+  },
   'seaworld-san-diego': {
     heights: [
       { label: 'SeaWorld San Diego FAQ: ride height requirements', url: 'https://seaworld.com/san-diego/faq/' },
+      { label: 'SeaWorld San Diego rides', url: 'https://seaworld.com/san-diego/rides/' },
     ],
     rides: {
       // Emperor minimum and maximum are both explicit in the official Ride Accessibility Guide.
@@ -94,16 +150,28 @@ export const COASTERGUIDE_PARK_FACT_SOURCES = {
     },
   },
   'knotts-berry-farm': {
-    rides: {
-      ghostrider: { label: 'Knott’s GhostRider ride page', url: 'https://www.sixflags.com/knotts/attractions/ghostrider' },
-      hangtime: { label: 'Knott’s HangTime ride page', url: 'https://www.sixflags.com/knotts/attractions/hangtime' },
-      xcelerator: { label: 'Knott’s Xcelerator ride page', url: 'https://www.sixflags.com/knotts/attractions/xcelerator-the-ride-' },
-      jaguar: { label: 'Knott’s Jaguar! ride page', url: 'https://www.sixflags.com/knotts/attractions/jaguar' },
-      'montezoomas-revenge': { label: 'Knott’s MonteZOOMa: The Forbidden Fortress ride page', url: 'https://www.sixflags.com/knotts/attractions/montezooma-the-forbidden-fortress' },
-    },
+    rides: sixFlagsRidePages('Knott’s', 'knotts', {
+      ghostrider: ['GhostRider'],
+      hangtime: ['HangTime'],
+      xcelerator: ['Xcelerator', 'xcelerator-the-ride-'],
+      'silver-bullet': ['Silver Bullet'],
+      jaguar: ['Jaguar!'],
+      'montezoomas-revenge': ['MonteZOOMa: The Forbidden Fortress', 'montezooma-the-forbidden-fortress'],
+      'calico-mine-ride': ['Calico Mine Ride'],
+      'sol-spin': ['Sol Spin'],
+      'sierra-sidewinder': ['Sierra Sidewinder'],
+      'calico-river-rapids': ['Calico River Rapids'],
+      'pony-express': ['Pony Express'],
+    }),
   },
   'seaworld-orlando': {
-    heights: [OFFICIAL_SOURCES.coasterguide.seaworldOrlandoRides],
+    heights: [{ label: 'SeaWorld Orlando accessibility guide, July 2026', url: 'https://seaworld.com/orlando/-/media/commercial/seaworld-orlando/files/pdfs/swo_accessibility_guide_july_2026_english.pdf' }],
+  },
+  'seaworld-san-antonio': {
+    heights: [{ label: 'SeaWorld San Antonio accessibility guide, March 2026', url: 'https://seaworld.com/san-antonio/-/media/commercial/seaworld-san-antonio/files/texas-accessibility-guide--rev-03112026.pdf' }],
+  },
+  'legoland-florida': {
+    heights: [{ label: 'LEGOLAND Florida attraction height restrictions', url: 'https://www.legoland.com/florida/plan-your-visit/know-before-you-go/attraction-height-restrictions/' }],
   },
   'legoland-california': {
     heights: [OFFICIAL_SOURCES.coasterguide.legolandCaRides],
@@ -255,15 +323,15 @@ export function homeFaqs (data) {
     return [
       {
         q: 'How many US Universal parks and ride height rules does Hollywood Ride Guide track?',
-        a: `Hollywood Ride Guide tracks all ${t.parkCount} US Universal theme parks across Orlando and Hollywood, covering ${t.currentAttractions} current operating attractions, ${t.heightRequirements} verified height requirements, and ${t.foodCount} priced snacks, with per-guide verification dates and December 2026 holiday coverage.`,
+        a: `Hollywood Ride Guide tracks all ${t.parkCount} US Universal theme parks across Orlando and Hollywood, covering ${t.currentAttractions} current operating attractions, ${t.heightRequirements} verified height requirements, and ${t.foodCount} priced snacks, with per-guide review months and December 2026 holiday coverage.`,
       },
       {
         q: 'Does Hollywood Ride Guide publish live daily Universal Express Pass quotes?',
-        a: 'No. Universal Express Pass prices change dynamically by park and date, so Hollywood Ride Guide publishes verified price bands and ROI math while directing visitors to Universal’s official checkout for same-day live quotes.',
+        a: 'No. Universal Express Pass prices change dynamically by park and date, so Hollywood Ride Guide publishes dated price bands and ROI math while directing visitors to Universal’s official checkout for same-day live quotes.',
       },
       {
         q: 'Is Hollywood Ride Guide affiliated with NBCUniversal or Universal Destinations & Experiences?',
-        a: 'No. Hollywood Ride Guide is an independent, unofficial publication not affiliated with or endorsed by NBCUniversal or Universal Destinations & Experiences, and every page carries its own verification month.',
+        a: 'No. Hollywood Ride Guide is an independent, unofficial publication not affiliated with or endorsed by NBCUniversal or Universal Destinations & Experiences.',
       },
     ]
   }
@@ -326,7 +394,7 @@ export function homeAeoBlock (data) {
       id: 'hollywood-ride-guide-home',
       kicker: 'December 2026 holiday & Grinchmas edition',
       heading: 'US Universal parks reference brief',
-      changelog: 'December 2026 seasonal framing; individual guides keep their primary-source verified months',
+      changelog: 'December 2026 seasonal framing; ride heights checked against Universal’s guides December 24, 2026',
       bluf: `Hollywood Ride Guide is an independent, unofficial planning reference for all ${t.parkCount} US Universal theme parks across Orlando and Hollywood, covering ${t.currentAttractions} current attractions, ${t.heightRequirements} verified height requirements, and ${t.foodCount} priced snacks. December 2026 holiday and Grinchmas travelers can screen rider heights, compare Express Pass ROI ranges, and cache checklists offline without an account.`,
       keyFacts: [
         {
@@ -380,7 +448,7 @@ export function homeAeoBlock (data) {
         citableFaqSection({
           id: 'universal-planning-faq',
           heading: 'Hollywood Ride Guide quick answers',
-          lead: 'Independent Universal park planning raises three recurring questions about catalog counts, dynamic Express Pass pricing, and editorial independence from NBCUniversal. Each answer below reflects the live structured dataset powering every park, height chart, and tool page on this site.',
+          lead: 'Independent Universal park planning raises three recurring questions about catalog counts, dynamic Express Pass pricing, and editorial independence from NBCUniversal. Each answer below uses the same records as the park pages, height charts, and tools on this site.',
           faqs,
         }),
       ],
@@ -479,27 +547,27 @@ export function homeAeoBlock (data) {
       '34"',
       'Supervising companion aged 14+ and at least 42" required below 42"; solo at 42"',
       'None recorded at 34" rung',
-      'Captain Cranky’s Challenge (LEGOLAND California)',
+      'Captain Cranky’s Challenge (LEGOLAND California); Coast Guard Academy (LEGOLAND Florida, companion aged 14+ below 48")',
       'Verify current companion age and restraint seating rules at the ride entrance',
     ],
     [
       '36"',
-      'Adult aged 18+ required below 48"; riders 48"+ meet the unaccompanied threshold',
+      'Coastersaurus CA: adult aged 18+ below 48"; Galacticoaster: companion aged 13+ and 48" tall below 48"; Whizzer: companion below 42"',
       'None recorded at 36" rung',
-      'Coastersaurus (LEGOLAND CA), Galacticoaster (LEGOLAND FL)',
-      'Confirm separate park-specific adult accompaniment rules before boarding',
+      'Coastersaurus (LEGOLAND CA), Galacticoaster (LEGOLAND FL), Whizzer (Great America)',
+      'Confirm each park’s own companion rules before boarding',
     ],
     [
       '42"',
-      'Journey to Atlantis (SeaWorld SD) requires a supervising companion for 42–47" riders',
-      'None recorded at 42" rung',
-      'Ninja (Magic Mountain), Shock Wave (Over Texas), Whizzer (Great America), Journey to Atlantis (SeaWorld SD)',
+      'Journey to Atlantis (SeaWorld SD and Orlando), Infinity Falls, The Dark Knight and Sierra Sidewinder require a supervising companion for 42–47" riders',
+      '77" max on Infinity Falls (SeaWorld Orlando)',
+      'Ninja (Magic Mountain), Shock Wave (Over Texas), Rio Loco (SeaWorld San Antonio), Coastersaurus (LEGOLAND FL)',
       'Ninja at Magic Mountain carries posted upright-seating, transfer, and prosthesis restrictions',
     ],
     [
       '48"',
-      'Standard solo coaster rung; companion rules do not override minimum or maximum limits',
-      '77" max on HangTime; 79" max on MonteZOOMa: The Forbidden Fortress (Knott’s)',
+      'Standard solo coaster rung; Ice Breaker (SeaWorld Orlando) needs a supervising companion below 54"',
+      '77" max on HangTime, The Joker, Wave Breaker and Arctic Rescue; 79" max on MonteZOOMa: The Forbidden Fortress (Knott’s)',
       'Twisted Colossus, Goliath, GhostRider, HangTime, El Toro, Ice Breaker, New Texas Giant',
       'Magic Mountain accessibility guide prohibits prostheses on major coasters; consult Ride Information Center for supplemental-harness rules (Xcelerator is 52" min with no cataloged max)',
     ],
@@ -680,7 +748,9 @@ export function heightCheckerAeoArticle (data, interactiveHtml) {
     id,
     kicker: `Interactive height screening tool · ${t.parkCount} parks`,
     heading: `${data.site.brand.shortName} Height Checker overview`,
-    changelog: 'WebMCP-ready calculator with deterministic client-side height screening',
+    changelog: data.operator === 'universal'
+      ? 'Checks heights in your browser, with no account'
+      : 'WebMCP-ready calculator with deterministic client-side height screening',
     bluf,
     keyFacts,
     pagefindIgnore: false,
@@ -787,14 +857,14 @@ export function parkHubAeoBlock (park, data) {
   }
 
   const heightPhrase = data.operator === 'coasterguide'
-    ? `${park.heightAttractions.length} recorded numerical height minimums (${range}) and ${park.noHeightAttractions.length} attractions visibly marked unverified`
+    ? `${park.heightAttractions.length} recorded numerical height minimums (${range})${park.noHeightAttractions.length ? ` and ${park.noHeightAttractions.length} ${park.noHeightAttractions.length === 1 ? 'attraction' : 'attractions'} visibly marked unverified` : ''}`
     : `${park.heightAttractions.length} verified height requirements spanning ${range}`
 
   return citableArticle({
     id: `park-${park.slug}`,
     kicker: `${park.resortInfo ? park.resortInfo.name : park.location} · Park reference`,
     heading: `${park.name} planning summary`,
-    changelog: `Park data verified ${park.lastVerified || '2026-07'}; live catalog counts`,
+    changelog: data.operator === 'universal' ? `Park entry reviewed ${park.lastVerified || '2026-07'}; ride heights checked 2026-12-24` : `Park data verified ${park.lastVerified || '2026-07'}; live catalog counts`,
     bluf: `${park.name} in ${park.location} covers ${cov.currentCount} current attractions across ${park.lands.length} areas, with ${heightPhrase}, ${park.dining.length} dining venues, and ${park.food.length} tracked snacks. Plan for ${park.stats?.typicalFullDayHours || 'a full day'} and confirm live operating hours with the park before arrival.`,
     keyFacts: [
       { label: 'Tracked attractions', text: `${cov.currentCount} current attractions across ${park.lands.length} lands/areas`, sources: sources.attractions },
@@ -824,12 +894,12 @@ export function guidesIndexAeoBlock (data) {
     id: `${data.operator}-planning-guides`,
     kicker: `${data.guides.length} evergreen planning guides`,
     heading: `${data.site.brand.name} planning guides overview`,
-    changelog: 'Per-guide Verified months remain primary-source stamped',
-    bluf: `${data.site.brand.name} publishes ${data.guides.length} evergreen planning guides covering ${t.parkCount} US theme parks, ${t.heightRequirements} verified height requirements, ${data.queue.name} mechanics, accessibility rules, and family preparation. Every guide states its primary-source verification month and avoids fabricated live pricing or unannounced event dates.`,
+    changelog: isUniversal ? 'Each guide shows the month it was last reviewed' : 'Per-guide Verified months remain primary-source stamped',
+    bluf: `${data.site.brand.name} publishes ${data.guides.length} evergreen planning guides covering ${t.parkCount} US theme parks, ${t.heightRequirements} verified height requirements, ${data.queue.name} mechanics, accessibility rules, and family preparation. ${isUniversal ? 'Every guide shows the month it was last reviewed' : 'Every guide states its primary-source verification month'} and avoids fabricated live pricing or unannounced event dates.`,
     keyFacts: [
       { label: 'Evergreen guide library', text: `${data.guides.length} structured guides covering heights, ${data.queue.name}, packing, and touring strategy`, sourceLabel: s1.label, sourceUrl: s1.url },
       { label: 'Live data appendices', text: `Height, scare, and motion appendices compile directly from ${t.currentAttractions} active attraction records`, sourceLabel: s2.label, sourceUrl: s2.url },
-      { label: 'Verification discipline', text: 'Each guide retains its own Verified month stamp; overdue seasonal claims trigger unsuppressible banners', sourceLabel: s1.label, sourceUrl: s1.url },
+      { label: isUniversal ? 'Review dates' : 'Verification discipline', text: isUniversal ? 'Each guide shows its own review month; overdue seasonal claims trigger unsuppressible banners' : 'Each guide retains its own Verified month stamp; overdue seasonal claims trigger unsuppressible banners', sourceLabel: s1.label, sourceUrl: s1.url },
       { label: 'Editorial independence', text: data.site.legal.shortDisclaimer, sourceLabel: s2.label, sourceUrl: s2.url },
     ],
     sections: [
@@ -860,7 +930,7 @@ export function guidePageAeoBlock (guide, data) {
       }))
     : [
         { label: 'Scope', text: `Applies across ${t.parkCount} parks covered by ${data.site.brand.name}`, sourceLabel: s1.label, sourceUrl: s1.url },
-        { label: 'Primary-source stamp', text: `Guide verified ${guide.lastVerified || '2026-07'} against official operator rules`, sourceLabel: s2.label, sourceUrl: s2.url },
+        { label: isUniversal ? 'Review month' : 'Primary-source stamp', text: isUniversal ? `Guide last reviewed ${guide.lastVerified || '2026-07'}` : `Guide verified ${guide.lastVerified || '2026-07'} against official operator rules`, sourceLabel: s2.label, sourceUrl: s2.url },
         { label: 'Height discipline', text: `${t.heightRequirements} verified numerical minimums; unknown rules remain unverified`, sourceLabel: s1.label, sourceUrl: s1.url },
         { label: 'Independence', text: data.site.legal.shortDisclaimer, sourceLabel: s2.label, sourceUrl: s2.url },
       ]
@@ -871,7 +941,7 @@ export function guidePageAeoBlock (guide, data) {
   const leadWords = leadBase.trim().split(/\s+/).length
   const lead = leadWords >= 40 && leadWords <= 145
     ? leadBase
-    : `${guide.summary} This ${data.site.brand.name} guide covers verified rules across ${t.parkCount} parks (guide verified ${guide.lastVerified || '2026-07'}) and keeps unverified restrictions clearly labeled so families can confirm day-of park procedures with Guest Relations before arrival.`
+    : `${guide.summary} This ${data.site.brand.name} guide covers ${isUniversal ? '' : 'verified '}rules across ${t.parkCount} parks (guide ${isUniversal ? 'reviewed' : 'verified'} ${guide.lastVerified || '2026-07'}) and keeps unverified restrictions clearly labeled so families can confirm day-of park procedures with Guest Relations before arrival.`
 
   const extraSections = [
     citableSection({
@@ -911,7 +981,7 @@ export function guidePageAeoBlock (guide, data) {
     extraSections.push(citableSection({
       id: `${guide.slug}-section-digest`,
       heading: 'Key topics covered in this guide',
-      lead: `This guide walks through ${guide.sections.length} focused topics verified against primary operator sources (${guide.lastVerified || '2026-07'}), giving direct conclusions first and keeping dynamic pricing expressed as verified bands rather than invented same-day quotes. Use the summary list below to jump directly to the rule or comparison your party needs.`,
+      lead: `This guide walks through ${guide.sections.length} focused topics ${isUniversal ? 'last reviewed in' : 'verified against primary operator sources ('}${isUniversal ? ` ${guide.lastVerified || '2026-07'}` : `${guide.lastVerified || '2026-07'})`}, giving direct conclusions first and keeping dynamic pricing expressed as ${isUniversal ? 'dated' : 'verified'} bands rather than invented same-day quotes. Use the summary list below to jump directly to the rule or comparison your party needs.`,
       body: html`
         <ul class="rich-list rich-list--bullet">${sectionItems}</ul>
         ${compactTable ? citableTable({
@@ -938,11 +1008,11 @@ export function guidePageAeoBlock (guide, data) {
 
   return citableArticle({
     id: `guide-${guide.slug}`,
-    kicker: `Guide summary · Verified ${guide.lastVerified || '2026-07'}`,
+    kicker: `Guide summary · ${isUniversal ? 'Reviewed' : 'Verified'} ${guide.lastVerified || '2026-07'}`,
     heading: `${guide.h1 || guide.title} — quick brief`,
-    changelog: guide.correction ? guide.correction.note : `Guide primary-source check: ${guide.lastVerified || '2026-07'}`,
+    changelog: guide.correction ? guide.correction.note : `Guide ${isUniversal ? 'last reviewed' : 'primary-source check'}: ${guide.lastVerified || '2026-07'}`,
     lastUpdated: guide.correction?.date || AEO_LAST_UPDATED,
-    bluf: `${guide.summary} Published independently by ${data.site.brand.name} for ${t.parkCount} US parks with primary-source verification (${guide.lastVerified || '2026-07'}) and zero pay-to-rank sponsorship.`,
+    bluf: `${guide.summary} Published independently by ${data.site.brand.name} for ${t.parkCount} US parks ${isUniversal ? `(last reviewed ${guide.lastVerified || '2026-07'})` : `with primary-source verification (${guide.lastVerified || '2026-07'})`} and ${isUniversal ? 'with ' : ''}zero pay-to-rank sponsorship.`,
     keyFacts,
     sections: extraSections,
   })
@@ -972,7 +1042,7 @@ export function toolsIndexAeoBlock (data) {
       citableSection({
         id: `${data.operator}-offline-tools-overview`,
         heading: 'Why these tools run locally in your browser',
-        lead: `Theme-park cell towers saturate quickly during rope drop and parades, which breaks account-walled planning apps precisely when families need height rules or snack lists most. Loading ${data.site.brand.name} tools online before leaving your hotel caches the scripts, maps, and verified datasets on your device so screening continues reliably with zero signal.`,
+        lead: `Theme-park cell towers saturate quickly during rope drop and parades, which breaks account-walled planning apps precisely when families need height rules or snack lists most. Loading ${data.site.brand.name} tools online before leaving your hotel caches the scripts, maps, and ${isUniversal ? 'ride' : 'verified'} datasets on your device so screening continues reliably with zero signal.`,
       }),
     ],
   })
@@ -1023,10 +1093,10 @@ export function aboutAeoBlock (data) {
     changelog: isCoaster ? 'Source-check dates and firsthand-visit dates are recorded separately' : 'Independent, unofficial coverage across every page',
     bluf: isCoaster
       ? `CoasterReady is an independent, unofficial planning guide covering ${t.parkCount} US regional coaster parks, ${t.currentAttractions} current attractions, ${t.heightRequirements} recorded height minimums, and ${t.unverifiedHeights} visibly unverified height slots. Source-check dates against official park pages are kept strictly separate from firsthand-visit dates, and no park operator funds or approves coverage.`
-      : `${data.site.brand.name} is an independent, unofficial guide covering ${t.parkCount} US theme parks, ${t.currentAttractions} current attractions, ${t.heightRequirements} verified height requirements, and ${t.foodCount} tracked snacks. Every page carries a primary-source verification date, and overdue seasonal pages display an unsuppressible staleness banner.`,
+      : `${data.site.brand.name} is an independent, unofficial guide covering ${t.parkCount} US theme parks, ${t.currentAttractions} current attractions, ${t.heightRequirements} verified height requirements, and ${t.foodCount} tracked snacks. ${isUniversal ? 'Ride heights were checked against Universal’s own guides on December 24, 2026, other entries show a review month' : 'Every page carries a primary-source verification date'}, and overdue seasonal pages display an unsuppressible staleness banner.`,
     keyFacts: [
       { label: 'Unofficial status', text: data.site.legal.shortDisclaimer, sourceLabel: s1.label, sourceUrl: s1.url },
-      { label: 'Verification separation', text: isCoaster ? 'Source-check dates document checked official claims separately from firsthand visits or tastings' : 'Every page carries its own verification month; overdue pages trigger an automated banner', sourceLabel: s2.label, sourceUrl: s2.url },
+      { label: 'Verification separation', text: isCoaster ? 'Source-check dates document checked official claims separately from firsthand visits or tastings' : isUniversal ? 'Ride pages link the Universal documents that were checked; other entries show a review month' : 'Every page carries its own verification month; overdue pages trigger an automated banner', sourceLabel: s2.label, sourceUrl: s2.url },
       { label: 'Catalog transparency', text: isCoaster ? `${t.heightRequirements} verified height minimums and ${t.unverifiedHeights} unverified records left visibly unstated` : `${t.currentAttractions} attractions, ${t.heightRequirements} height rules, and ${t.foodCount} tracked snacks`, sourceLabel: s1.label, sourceUrl: s1.url },
       { label: 'Park-guide network', text: 'Part of our independent 3-site park-guide network alongside Ride Ready Guide (Disney), Hollywood Ride Guide (Universal), and CoasterReady (regional coasters)', sourceLabel: s2.label, sourceUrl: s2.url },
     ],
@@ -1034,7 +1104,7 @@ export function aboutAeoBlock (data) {
       citableSection({
         id: `${data.operator}-verification-standards`,
         heading: 'Verification standards and non-affiliation',
-        lead: `${data.site.brand.name} checks ride heights, accessibility rules, and seasonal announcements against primary official park pages before publishing and never fabricates unverified heights, firsthand visits, or live dynamic ticket prices. Overdue seasonal pages render an automated review banner that authors cannot switch off, and affiliate disclosures always appear directly above sponsored links.`,
+        lead: `${isUniversal ? 'Hollywood Ride Guide checked the height, access, and Express rules of its 41 height-limited rides against Universal’s own pages in December 2026, marks other entries with a review month,' : `${data.site.brand.name} checks ride heights, accessibility rules, and seasonal announcements against primary official park pages before publishing`} and never fabricates unverified heights, firsthand visits, or live dynamic ticket prices. Overdue seasonal pages render an automated review banner that authors cannot switch off, and affiliate disclosures always appear directly above sponsored links.`,
       }),
     ],
   })

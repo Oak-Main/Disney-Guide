@@ -44,6 +44,7 @@ test('SeaWorld San Diego hub cites its own FAQ and accessibility guide for ride 
   const facts = keyFacts(html)
   assert.deepEqual(factFor(facts, 'Height requirements').links.map(l => l.href), [
     'https://seaworld.com/san-diego/faq/',
+    'https://seaworld.com/san-diego/rides/',
     'https://seaworld.com/san-diego/-/media/migrated-media/seaworld-san-diego/files/pdf/access-guide-2024-new.pdf#page=13',
   ])
   assertCoverageAndGuidance(park, facts)
@@ -99,8 +100,8 @@ test('SeaWorld Emperor uses operator-verified limits and other park rider rules 
     unverified: [],
   })
   assert.deepEqual(rules('knotts-berry-farm'), {
-    recorded: [['GhostRider', 48, null], ['HangTime', 48, 77], ['Jaguar!', 48, null], ['MonteZOOMa: The Forbidden Fortress', 48, 79], ['Xcelerator The Ride', 52, null]].sort(),
-    unverified: ['Calico Mine Ride', 'Calico River Rapids', 'Pony Express', 'Sierra Sidewinder', 'Silver Bullet', 'Sol Spin'],
+    recorded: [['GhostRider', 48, null], ['HangTime', 48, 77], ['Jaguar!', 48, null], ['MonteZOOMa: The Forbidden Fortress', 48, 79], ['Xcelerator The Ride', 52, null], ['Calico Mine Ride', 46, null], ['Calico River Rapids', 46, null], ['Pony Express', 48, null], ['Sierra Sidewinder', 42, null], ['Silver Bullet', 54, null], ['Sol Spin', 54, null]].sort(),
+    unverified: [],
   })
 })
 
@@ -129,6 +130,7 @@ test('the shared Markdown mirror compiler keeps the corrected park-hub labels an
       pages.push({ id: slug, path: park.url, file, title: park.name })
     }
     const config = JSON.parse(await readFile(new URL('../aeo.config.coasterguide.json', import.meta.url), 'utf8'))
+    const correctedOn = { 'height-requirements': '2026-12-24', 'oscars-rocking-eel': '2026-12-21' }
     for (const slug of ['height-requirements', 'oscars-rocking-eel']) {
       const guide = data.guideBySlug.get(slug)
       const entry = config.pages.find(p => p.path === '/guides/' + slug + '/')
@@ -138,15 +140,16 @@ test('the shared Markdown mirror compiler keeps the corrected park-hub labels an
       const correction = factFor(facts, 'Emperor rider limits')
       assert.match(correction.text, /52-inch minimum and 78-inch maximum/)
       assert.equal(correction.links[0].href, COASTERGUIDE_PARK_FACT_SOURCES['seaworld-san-diego'].rides.emperor.url)
-      assert.match(html, /Last updated: 2026-12-21/)
-      assert.match(html, /"dateModified":"2026-12-21"/)
+      const revised = correctedOn[slug]
+      assert.ok(html.includes(`Last updated: ${revised}`))
+      assert.ok(html.includes(`"dateModified":"${revised}"`))
       await mkdir(dirname(join(dist, entry.file)), { recursive: true })
       await writeFile(join(dist, entry.file), html, 'utf8')
       pages.push(entry)
     }
     const heightTable=data.guideBySlug.get('height-requirements').sections.find(s=>s.id==='by-park').table
-    assert.deepEqual(heightTable.columns,['Park','42','48','52','54'])
-    assert.deepEqual(heightTable.rows.find(row=>row[0]==='SeaWorld San Diego'),['SeaWorld San Diego','Journey to Atlantis (supervising companion below 48 inches)','Arctic Rescue, Manta','Emperor (52-inch minimum, 78-inch maximum)','Electric Eel'])
+    assert.deepEqual(heightTable.columns,['Park','Under 48','48','52','54'])
+    assert.deepEqual(heightTable.rows.find(row=>row[0]==='SeaWorld San Diego'),['SeaWorld San Diego','Journey to Atlantis (42, companion below 48)','Arctic Rescue (77-inch maximum), Manta','Emperor (78-inch maximum)','Electric Eel'])
     await writeFile(join(root, 'aeo.config.coasterguide.json'), JSON.stringify({ origin, name: 'CoasterReady', pages }), 'utf8')
     await emitAeoMirrors(root, dist, 'coasterguide')
 
@@ -154,16 +157,18 @@ test('the shared Markdown mirror compiler keeps the corrected park-hub labels an
       const mirror=await readFile(join(dist,'guides/'+slug+'.md'),'utf8')
       assert.match(mirror,/52-inch minimum and 78-inch maximum/)
       assert.ok(mirror.includes(COASTERGUIDE_PARK_FACT_SOURCES['seaworld-san-diego'].rides.emperor.url))
-      assert.match(mirror,/Last updated: 2026-12-21/)
+      assert.ok(mirror.includes(`Last updated: ${correctedOn[slug]}`))
     }
     const sd = await readFile(join(dist, 'southern-california/seaworld-san-diego.md'), 'utf8')
     assert.match(sd, /- Tracked attractions: .*CoasterReady catalog coverage.*\(https:\/\/coasterready\.com\/southern-california\/seaworld-san-diego\/rides\/\)/)
-    assert.match(sd, /- Height requirements: .*SeaWorld San Diego FAQ: ride height requirements\s*;\s*SeaWorld San Diego Emperor Ride Accessibility Guide.*\(https:\/\/seaworld\.com\/san-diego\/faq\/\)/)
+    assert.match(sd, /- Height requirements: .*SeaWorld San Diego FAQ: ride height requirements\s*;\s*SeaWorld San Diego rides\s*;\s*SeaWorld San Diego Emperor Ride Accessibility Guide.*\(https:\/\/seaworld\.com\/san-diego\/faq\/\)/)
     assert.match(sd, /- Typical visit length: .*CoasterReady guidance/)
     assert.doesNotMatch(sd, /seaworld\.com\/orlando|magicmountain/)
 
     const kn = await readFile(join(dist, 'southern-california/knotts-berry-farm.md'), 'utf8')
-    assert.match(kn, /- Height requirements: .*Knott’s GhostRider ride page\s*;\s*Knott’s HangTime ride page\s*;\s*Knott’s Jaguar! ride page\s*;\s*Knott’s MonteZOOMa: The Forbidden Fortress ride page\s*;\s*Knott’s Xcelerator ride page.*\(https:\/\/www\.sixflags\.com\/knotts\/attractions\/ghostrider\)/)
+    const knHeights = kn.split('\n').find(line => line.startsWith('- Height requirements: '))
+    for (const { label } of Object.values(COASTERGUIDE_PARK_FACT_SOURCES['knotts-berry-farm'].rides)) assert.ok(knHeights.includes(label), label)
+    assert.match(knHeights, /https:\/\/www\.sixflags\.com\/knotts\/attractions\/[a-z-]+/)
     assert.match(kn, /- Dining & snacks: .*CoasterReady catalog coverage.*\(https:\/\/coasterready\.com\/southern-california\/knotts-berry-farm\/dining\/\)/)
     assert.doesNotMatch(kn, /magicmountain/)
 

@@ -11,6 +11,7 @@ import { existsSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { isKnownHeight, isCurrentAttraction, heightBandMinimum } from '../src/lib/eligibility.mjs'
+import { needsFactSources, factSourceProblems } from '../src/lib/fact-sources.mjs'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 
@@ -23,8 +24,11 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
  */
 let DATA = join(ROOT, 'data')
 let PARKS = []
+/** Set by loadParkTable, for the few rules that belong to one operator. */
+let OPERATOR = ''
 
 async function loadParkTable (operatorSlug) {
+  OPERATOR = operatorSlug
   const { operatorDir, parkOrder } = await import('../src/lib/data.mjs')
   DATA = await operatorDir(operatorSlug)
   const site = JSON.parse(await readFile(join(DATA, 'site.json'), 'utf8'))
@@ -296,6 +300,9 @@ async function validatePark (meta) {
         const v = a.scary[key]
         if (v != null && (!Number.isInteger(v) || v < 1 || v > 5)) err(at, `scary.${key} must be an integer 1–5 (got ${JSON.stringify(v)})`)
       }
+    }
+    if (OPERATOR === 'universal' && needsFactSources(a)) {
+      for (const problem of factSourceProblems(a)) err(at, problem)
     }
     if (a.accessibility) requireEnum(a.accessibility, 'transfer', TRANSFER, `${at} accessibility`, { optional: true })
     if ((a.status || 'open') !== 'open' && !a.closedNote) err(at, `status is "${a.status}" so "closedNote" is required`)

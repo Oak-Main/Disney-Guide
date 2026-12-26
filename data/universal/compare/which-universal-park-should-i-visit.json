@@ -31,7 +31,7 @@
     "short": "One park, one day, no strong preferences: Islands of Adventure. First Universal trip with a day to spend: Epic Universe. Three days in Orlando: all three, in the order Epic Universe, Islands of Adventure, Universal Studios Florida.",
     "body": [
       "Three of the four US Universal parks are in Orlando and one is in Los Angeles, so the first question is not really which park — it is which coast, and that is usually answered by where you already are. Universal Studios Hollywood is a one-day park in a major city. Universal Orlando is a three-to-four-day resort. Nobody should be choosing between them on ride lists.",
-      "Inside Orlando, the default answer is Islands of Adventure. It has about 30 attractions, the best roller coaster in Florida in Jurassic World VelociCoaster, half of the Wizarding World, six single rider lines, and the only purpose-built small-child island at the resort in Seuss Landing. It suits more kinds of visitor than the other two, which is exactly what a default should do.",
+      "Inside Orlando, the default answer is Islands of Adventure. It has about 30 attractions, the best roller coaster in Florida in Jurassic World VelociCoaster, half of the Wizarding World, four single rider lines, and the only purpose-built small-child island at the resort in Seuss Landing. It suits more kinds of visitor than the other two, which is exactly what a default should do.",
       "Epic Universe takes the top spot for a specific and common case: a first Universal Orlando trip with one day. It is the newest major theme park built in the United States, it is the best-built park Universal operates in Florida, and it is the one nobody has already seen. It also carries an overhead the other two do not — a separate campus, a shuttle at both ends of the day, and about 21 attractions against Islands of Adventure's 30.",
       "Universal Studios Florida wins on one thing and it wins on it decisively: Diagon Alley. It is the best-built environment Universal has produced in Florida outside Epic Universe. It also has the most indoor, air-conditioned attractions of the three, which is a genuine August argument, and the highest concentration of screen-based rides in any major US park, which is a genuine argument against it if anyone in your group gets motion sick."
     ]
@@ -145,7 +145,7 @@
       "name": "Repeat visitors",
       "winner": "islands-of-adventure",
       "cells": {
-        "islands-of-adventure": "The most durable. The point here is riding the same four rides repeatedly, which is more of the point at Universal than at Disney, and six single rider lines make the arithmetic work.",
+        "islands-of-adventure": "The most durable. The point here is riding the same four rides repeatedly, which is more of the point at Universal than at Disney, and four single rider lines help make the arithmetic work.",
         "epic-universe": "High for now, because most visitors leave having properly seen two or three of five worlds. That is a function of newness and will fade.",
         "universal-studios-florida": "Moderate. Diagon Alley rewards a slower second look and the ride list does not change.",
         "universal-studios-hollywood": "Low on rides. The Studio Tour does change with the productions on the lot, which is the one thing here that is different on a second visit."
@@ -161,12 +161,12 @@
       "body": [
         "This ranking is about breadth of fit rather than park quality, and Islands of Adventure fits more kinds of visitor than anything else Universal operates. About 30 attractions across seven islands, the best roller coaster in Florida, half of the Wizarding World, and a purpose-built small-child island at the far end of the loop.",
         "The specific advantage is that it does not force a group to be homogeneous. A party of six with a teenager, two adults and a four-year-old can split at Port of Entry, send half to Marvel Super Hero Island and half to Seuss Landing, and meet in the middle for lunch at Thunder Falls Terrace. That is not possible at Universal Studios Florida, where the under-40-inch list is a half day, and it is awkward at Epic Universe, where every world change routes back through the hub.",
-        "It also has the most free time-saving on offer. Six attractions run single rider lines — Hulk, Spider-Man, Doctor Doom's, Skull Island: Reign of Kong, VelociCoaster and Forbidden Journey — and two adults using them separately will often clear all six in the time standby takes for two. Nothing at a Disney park in Orlando comes close to that.",
+        "It also has the most free time-saving on offer. Four attractions run single rider lines — Hulk, Spider-Man, Doctor Doom's and Forbidden Journey — and two adults using them separately will often clear all four in the time standby takes for two. Nothing at a Disney park in Orlando comes close to that.",
         "**The case against it:** it measures you harder than any other park in the category. Fourteen attractions carry a height requirement, and The Incredible Hulk Coaster at 54 inches, Doctor Doom's Fearfall at 52, Jurassic World VelociCoaster at 51 and both Hagrid's and Forbidden Journey at 48 are a wall. A child of eight who has not reached 48 inches rides none of them. It also has no theatre show since 2018, no nighttime spectacle, and less shade than any other park here."
       ],
       "pros": [
         "The best roller coaster slate in Florida.",
-        "Six single rider lines, the most useful free time-saver at Universal.",
+        "Four single rider lines, a useful free time-saver at Universal.",
         "Seuss Landing is the only purpose-built children's island at the resort.",
         "On the walkable campus, ten minutes from Universal Studios Florida.",
         "Half of the Wizarding World, with the better ride in Hagrid's."
@@ -289,7 +289,7 @@
       "body": [
         "Universal Orlando now needs three park days as an honest minimum, which is a change from what it needed before Epic Universe opened in May 2025. Advice written earlier than that is wrong by a whole park.",
         "**One day.** Epic Universe if this is your first visit and you can absorb the shuttle at both ends. Islands of Adventure if anyone came for coasters, if you want to stay on the walkable campus, or if you have a child under 40 inches. Universal Studios Florida only if Diagon Alley is specifically the thing you came for.",
-        "**Two days.** Epic Universe and Islands of Adventure, in that order. Give the first day to Epic while your legs are fresh, and the second to Islands of Adventure, where six single rider lines carry a tired group. If Harry Potter is the point instead, swap Epic Universe for Universal Studios Florida and buy park-to-park so you can ride the Hogwarts Express.",
+        "**Two days.** Epic Universe and Islands of Adventure, in that order. Give the first day to Epic while your legs are fresh, and the second to Islands of Adventure, where four single rider lines carry a tired group. If Harry Potter is the point instead, swap Epic Universe for Universal Studios Florida and buy park-to-park so you can ride the Hogwarts Express.",
         "**Three days.** All three. Epic Universe, Islands of Adventure, Universal Studios Florida. Buy park-to-park so the two original parks work as one long Wizarding World day at the end.",
         "**Four days.** The same three plus a repeat day, and the repeat should go to Islands of Adventure. Riding the same four headliners again is more of the point at Universal than it is at a Disney park, and the single rider lines make it cheap in time.",
         "**Half a day.** Universal Studios Florida, for Diagon Alley and two screen rides, or nothing at all. Half a day at Epic Universe is the most common planning mistake at this resort — you will see two of five worlds and spend the rest queuing."
@@ -344,7 +344,7 @@
         "**A first-timer giving Epic Universe half a day.** The attraction count is low but the hub-and-spoke layout, the walking distances and the waits consume the time anyway. You will properly see two of the five worlds.",
         "**A Harry Potter fan on a one-park ticket.** You get one half of a design built as one thing, and no Hogwarts Express, which is a real attraction with different content in each direction. There is no upgrade sold at the station.",
         "**Anyone with limited walking range at Universal Studios Hollywood.** The park is a hillside cut into two levels joined by four long outdoor escalators. If stairs, escalators or sustained inclines are a problem, this is the hardest of the four parks and it is not obvious from a map.",
-        "**Buying Express Pass for Hagrid's.** It has never accepted Express and has no single rider line. People buy the pass specifically for that ride every day and it does not work. Rope drop, Early Park Admission, or the last hour before close."
+        "**Buying Express Pass for Hagrid's.** It has not accepted Express since July 1, 2026 and has no dependable single rider line. People buy the pass specifically for that ride every day and it does not work. Rope drop, Early Park Admission, or the last hour before close."
       ],
       "callout": {
         "type": "warning",
@@ -358,7 +358,7 @@
         "Ticket prices between the three Orlando parks are close enough that they rarely decide anything. What decides the budget is how many days you buy, whether you buy park-to-park, and how you get front-of-line access.",
         "**Park-to-park versus one park per day.** Park-to-park is the Wizarding World ticket. It costs more, and it is the only way onto the Hogwarts Express. If Harry Potter is not part of why you are going, a one-park-per-day ticket is genuinely fine and the saving is real.",
         "**Express Pass versus a Premier hotel room.** This is the highest-value calculation at Universal Orlando. Universal Express Unlimited is included with every room at the three Premier hotels, for every guest, for the whole stay, covering Universal Studios Florida and Islands of Adventure. For a family of four on a busy date, the nightly premium on those rooms can be less than buying Express separately for a single day. Confirm what applies at Epic Universe when you book, because coverage there has changed since the park opened.",
-        "**The free version.** Single rider lines cover six attractions at Universal Studios Florida, six at Islands of Adventure, and five at Universal Studios Hollywood. Two adults willing to ride apart get most of what Express buys, for nothing. It does not help a family that wants to sit together.",
+        "**The free version.** Single rider lines cover five attractions at Universal Studios Florida, four at Islands of Adventure, and six at Universal Studios Hollywood. Two adults willing to ride apart get most of what Express buys, for nothing. It does not help a family that wants to sit together.",
         "**Early Park Admission.** On-site hotel guests get an hour before posted opening, and Diagon Alley participates. An hour in that land with the entry cap off and Gringotts posting a short wait is the most valuable hour available at Universal Orlando. Confirm which parks and which hotels are included for your dates.",
         "**Where not to save money.** Do not skip a day to save a ticket if it means giving Epic Universe half a day, and do not buy a one-park ticket for a Harry Potter trip. Both save the least and cost the most."
       ],
@@ -373,7 +373,7 @@
       "Everyone in the group clears 48 inches, and preferably 51.",
       "Roller coasters are a reason anyone is coming.",
       "You want a park where a mixed-height group can split and meet in the middle.",
-      "You will use the six single rider lines.",
+      "You will use the four single rider lines.",
       "You want to stay on the walkable campus and take a midday hotel break."
     ],
     "epic-universe": [

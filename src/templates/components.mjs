@@ -157,6 +157,13 @@ export function heightBadge (inches) {
   return html`<span class="hbadge hbadge--${tone}"><strong>${inches}"</strong><span>${Math.round(inches * 2.54)}cm</span></span>`
 }
 
+/** Show a height note's "Source: <address> (checked <date>)." ending as a link instead of a bare address. */
+export function heightNoteText (note) {
+  const match = /^([\s\S]*?)\s*Source: (https:\/\/[^\s)]+) \(checked ([A-Z][a-z]+ \d{1,2}, \d{4})\)\.$/.exec(note || '')
+  if (!match) return note
+  return html`${match[1]} <a href="${match[2]}" rel="noopener">Official source</a>, checked ${match[3]}.`
+}
+
 /** Keep numerical height screening and independent rider rules visible to people and tools. */
 export function heightRequirementCell (attraction, { centimetres = false, disclosure = false } = {}) {
   const rules = eligibilityPayload(attraction)
@@ -165,6 +172,7 @@ export function heightRequirementCell (attraction, { centimetres = false, disclo
     rules.accompaniedBelow != null ? `Accompaniment required below ${rules.accompaniedBelow}"` : null,
     ...rules.restrictions,
   ].filter(Boolean)
+  const detailText = details.map((detail, i) => html`${i ? '; ' : ''}${heightNoteText(detail)}`)
   const label = rules.h == null
     ? 'Unverified'
     : rules.h === 0 ? 'No minimum' : `${rules.h}"${centimetres ? ` · ${Math.round(rules.h * 2.54)}cm` : ''}`
@@ -178,14 +186,40 @@ export function heightRequirementCell (attraction, { centimetres = false, disclo
     'data-rider-restrictions': rules.restrictions.length ? JSON.stringify(rules.restrictions) : null,
   }
   if (disclosure && details.length) {
-    return html`<details class="hrg-height-rule"${attrs(fieldAttrs)}><summary>${label}</summary><div class="small muted">${details.join('; ')}</div></details>`
+    return html`<details class="hrg-height-rule"${attrs(fieldAttrs)}><summary>${label}</summary><div class="small muted">${detailText}</div></details>`
   }
-  return html`<span${attrs(fieldAttrs)}>${label}${details.length ? html`<span class="small muted"> · ${details.join('; ')}</span>` : ''}</span>`
+  return html`<span${attrs(fieldAttrs)}>${label}${details.length ? html`<span class="small muted"> · ${detailText}</span>` : ''}</span>`
+}
+
+/**
+ * Hollywood Ride Guide's month says when an entry was last gone over, not that every fact in it was
+ * rechecked with Universal. Rides that were checked say so separately, with links (factSources).
+ */
+export function reviewLabel (site) {
+  return site.operator === 'universal' ? 'Last reviewed' : 'Last verified'
 }
 
 export function lastVerified (date, label = 'Last verified') {
   if (!date) return raw('')
   return html`<p class="verified" data-pagefind-ignore><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 8.5 6 12l8-8"/></svg> ${label} ${f.humanDate(date)}</p>`
+}
+
+/** Which official documents a ride's facts were read in, and when. Renders nothing without a record. */
+export function factSourceNote (sources) {
+  if (!sources) return raw('')
+  const facts = [
+    ['height', 'height'],
+    ['inversions', 'inversions'],
+    ['access', 'access'],
+    ['express', 'Express'],
+    ['singleRider', 'single rider'],
+  ]
+  const byUrl = new Map()
+  for (const [key, label] of facts) {
+    if (sources[key]) byUrl.set(sources[key], [...(byUrl.get(sources[key]) || []), label])
+  }
+  const links = [...byUrl].map(([url, labels], i) => html`${i ? '; ' : ''}<a href="${url}" rel="noopener">${labels.join(', ')}</a>`)
+  return html`<p class="small muted" data-fact-sources>Checked against Universal’s own pages on ${f.humanDate(sources.checked)}: ${links}.${sources.singleRider ? '' : ' Universal’s website does not say whether this ride has a single rider line.'}</p>`
 }
 
 export function callout ({ type = 'note', title, body, children }) {

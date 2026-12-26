@@ -2,8 +2,9 @@ import { urls } from '../lib/data.mjs'
 import { ga4AsksFirst, ga4Ids, GA4_CHOICE_KEY } from '../lib/ga4.mjs'
 
 // Every saved value and every third-party script on the live site is named here. Cloudflare adds
-// Zaraz and its performance script at the edge, so they are absent from the static build: recheck
-// the live domain when updating this notice.
+// its performance script at the edge, so it is absent from the static build: recheck the live domain
+// when updating this notice. Zaraz was turned off for this zone on 2026-12-24; if it is turned on
+// again, sections `analytics`, `consent` and `cookies` must say so.
 export const HOLLYWOOD_PRIVACY_DATE = '2026-12-24'
 
 export function hollywoodPrivacy (site) {
@@ -79,7 +80,7 @@ export function hollywoodPrivacy (site) {
           ...(ids.length ? [
             `We use Google Analytics 4 to see which pages people visit. Google can receive page addresses, device and browser details, identifiers and connection data, and estimate a rough location. We read summary reports${ids.length > 1 ? ' for this guide and across our sites' : ''}.`,
           ] : []),
-          'Cloudflare also adds a performance measurement script and Zaraz, its tool for managing site tags. They can process page views, browser details and loading times, and Zaraz can pass page views on to Google Analytics.',
+          'Cloudflare also adds a performance measurement script, which can process page views, browser details and loading times. Zaraz, its tool for managing site tags, was turned off on December 24, 2026 and no longer passes page views to Google Analytics.',
         ],
       },
       {
@@ -90,7 +91,7 @@ export function hollywoodPrivacy (site) {
             'In the European Economic Area, the United Kingdom and Switzerland, this site’s Google Analytics script loads only after you choose **Allow**. We ask in the same way when we cannot tell which country a visit comes from. To find out, your browser asks Cloudflare for the country of your connection.',
             'Everywhere else it loads when you open a page. You can turn it off, or change an earlier answer, with the button in this section. Choosing **No thanks** also removes its cookies from this browser.',
           ] : []),
-          'The Cloudflare tools described above, including anything Zaraz passes to Google, are not covered by that choice. The site does not respond automatically to Do Not Track or Global Privacy Control signals.',
+          'Cloudflare’s performance measurement is not covered by that choice. The site does not respond automatically to Do Not Track or Global Privacy Control signals.',
           ...(ids.length ? [
             'You can also install the [Google Analytics opt-out browser add-on](https://tools.google.com/dlpage/gaoptout), which works on every site.',
           ] : []),
@@ -103,7 +104,7 @@ export function hollywoodPrivacy (site) {
           ...(ids.length ? [
             'Google Analytics sets `_ga` and `_ga_*` cookies to tell visits apart. See [how Google uses data from partner sites](https://policies.google.com/technologies/partner-sites) and [Google’s privacy policy](https://policies.google.com/privacy).',
           ] : []),
-          `Cloudflare Zaraz can set a cookie called \`cf_zaraz_client\`. If you follow a [ticket-seller link](${urls.affiliate()}), that site’s own cookies and privacy policy apply there. Our links to sellers carry no tracking code.`,
+          `If you visited before Zaraz was turned off, a cookie called \`cf_zaraz_client\` may still be in your browser. Clearing site data removes it. If you follow a [ticket-seller link](${urls.affiliate()}), that site’s own cookies and privacy policy apply there. Our links to sellers carry no tracking code.`,
         ],
       },
       {

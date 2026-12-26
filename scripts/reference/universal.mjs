@@ -11,6 +11,10 @@
  * contains no internal contradiction. It does not mean a child who is 47 inches tall will be let
  * onto Hagrid's.
  *
+ * One exception: on 2026-12-24 the minimum of every operating ride with a height limit (41) was read
+ * in Universal's own safety guides, and all 41 matched. Those sources are recorded per ride in the
+ * dataset's factSources, which scripts/validate.mjs requires. The rest of these tables is unchanged.
+ *
  * Two things make it worth having anyway:
  *
  *   1. It was written blind — before any park data existed, and before the authoring agents

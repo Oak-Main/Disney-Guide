@@ -35,7 +35,7 @@ function checkCatalog (park, ride, count, minimums, nonCurrent = 0) {
 test('MonteZOOMa retains its historical anchor as a single current attraction', () => {
   const park = data.parkBySlug.get('knotts-berry-farm')
   const ride = park.attractionBySlug.get('montezoomas-revenge')
-  checkCatalog(park, ride, 11, 5, 1)
+  checkCatalog(park, ride, 11, 11, 1)
   assert.deepEqual(ride.aliases, ["Montezooma's Revenge"])
   assert.equal(ride.name, 'MonteZOOMa: The Forbidden Fortress')
   const listed = seasonal.closuresByResort.get('southern-california').items
@@ -106,19 +106,21 @@ test('Captain Cranky screens the rider and companion using separate height and a
   }
 })
 
-test('Galacticoaster keeps adult and unaccompanied height conditions distinct', () => {
+test('Galacticoaster screens the rider and a companion aged 13 or older and 48 inches tall', () => {
   const park = data.parkBySlug.get('legoland-florida')
   const ride = park.attractionBySlug.get('galacticoaster')
-  checkCatalog(park, ride, 7, 1)
-  assert.equal(ride.companionType, 'adult')
-  for (const accompanied of [true, false]) assert.equal(heightStatus(35.99, ride, { accompanied }), 'near')
+  checkCatalog(park, ride, 6, 4, 1)
+  assert.deepEqual(ride.companionMinimum, { age: 13, heightIn: 48 })
+  assert.equal(heightStatus(35.99, ride, { companion: { age: 13, heightIn: 48 } }), 'near')
   assert.equal(heightStatus(36, ride), 'companion')
-  assert.equal(heightStatus(36, ride, { accompanied: true }), 'meets')
+  assert.equal(heightStatus(36, ride, { companion: { age: 13, heightIn: 48 } }), 'meets')
+  assert.equal(heightStatus(36, ride, { companion: { age: 12, heightIn: 48 } }), 'companion')
+  assert.equal(heightStatus(36, ride, { companion: { age: 13, heightIn: 47 } }), 'companion')
   assert.equal(heightStatus(47.99, ride), 'companion')
   assert.equal(heightStatus(48, ride), 'meets')
 })
 
-test('the CoasterReady Career Ladder requires an adult only within Galacticoaster’s accompanied height range', async () => {
+test('the CoasterReady Career Ladder requires a companion only within Galacticoaster’s accompanied height range', async () => {
   const script = await readFile(new URL('../data/coasterguide/assets/js/career-ladder.js', import.meta.url), 'utf8')
   const { rideNote, statusFor } = runInNewContext(script + '\nCareerLadder._internals')
   const page = careerLadderPage(data)
@@ -129,11 +131,67 @@ test('the CoasterReady Career Ladder requires an adult only within Galacticoaste
   assert.equal(rideNote(35.99, coaster), '')
   for (const height of [36, 40, 47.99]) {
     assert.equal(statusFor(height, coaster), 'companion')
-    assert.equal(rideNote(height, coaster), ' · adult required from 36 to under 48 inches')
+    assert.equal(rideNote(height, coaster), ' · supervising companion required below 48 in')
   }
   assert.equal(statusFor(48, coaster), 'meets')
   assert.equal(rideNote(48, coaster), '')
-  assert.equal(rideNote(40, { ...coaster, companionType: undefined }), ' · supervising companion required below 48 in')
+  assert.equal(rideNote(40, { ...coaster, companionType: 'adult' }), ' · adult required from 36 to under 48 inches')
   assert.match(page.html, /src="\/assets\/js\/career-ladder\.js\?v=34\.1"/)
   assert.match(page.html, /<template data-career-links>/)
+})
+
+test('every current CoasterReady height names the park page it came from', () => {
+  const official = /https:\/\/(?:www\.sixflags\.com|seaworld\.com|www\.legoland\.com|media\.qrtiger\.com\/files\/2025\/07\/gag_sfmm-hhla\.pdf)/
+  const unverified = []
+  for (const park of data.parks) {
+    for (const ride of park.attractions.filter(a => a.isOpen)) {
+      if (ride.heightIn == null) unverified.push(`${park.slug}/${ride.slug}`)
+      else assert.match(ride.heightNote || '', official, `${park.slug}/${ride.slug} has a height without an official source`)
+    }
+  }
+  assert.deepEqual(unverified.sort(), [
+    'legoland-california/driving-school',
+    'legoland-florida/driving-school',
+    'seaworld-orlando/orca-encounter',
+    'seaworld-san-antonio/orca-encounter',
+    'seaworld-san-diego/orca-presentation',
+  ])
+})
+
+test('rides with a lower accompanied height keep the solo height too', () => {
+  const rules = {
+    'great-adventure/the-dark-knight-coaster': [42, 48],
+    'great-adventure/skull-mountain': [44, 48],
+    'great-america/whizzer': [36, 42],
+    'knotts-berry-farm/sierra-sidewinder': [42, 48],
+    'six-flags-over-texas/texas-skyscreamer': [44, 48],
+    'seaworld-orlando/ice-breaker': [48, 54],
+    'seaworld-orlando/infinity-falls': [42, 48],
+    'legoland-florida/boating-school': [34, 48],
+  }
+  for (const [key, [minimum, solo]] of Object.entries(rules)) {
+    const [parkSlug, slug] = key.split('/')
+    const ride = data.parkBySlug.get(parkSlug).attractionBySlug.get(slug)
+    assert.deepEqual([ride.heightIn, ride.accompaniedBelowIn], [minimum, solo], key)
+    assert.equal(heightStatus(minimum - 0.01, ride), 'near', key)
+    assert.equal(heightStatus(solo, ride), 'meets', key)
+  }
+})
+
+test('Flying School is a closed record and Boating School carries its current name', () => {
+  const park = data.parkBySlug.get('legoland-florida')
+  assert.equal(park.attractionBySlug.get('flying-school').status, 'closed')
+  const entries = payload.parks.find(p => p.url === park.url).rides.map(r => r.n)
+  assert.equal(entries.includes('Flying School'), false)
+  assert.ok(entries.includes('Coast Guard Academy'))
+  assert.deepEqual(park.attractionBySlug.get('boating-school').aliases, ['Boating School'])
+})
+
+test('any-height rides with a companion rule say so on the park height page', () => {
+  const html = heightsPage(data.parkBySlug.get('legoland-california'), data).html
+  assert.match(html, /NINJAGO The Ride<\/a> <span class="small muted">\(companion required below 48"\)|NINJAGO The Ride <span class="small muted">\(companion required below 48"\)/)
+  assert.match(html, /open at this height too, some only with a supervising companion/)
+  const greatAmerica = heightsPage(data.parkBySlug.get('great-america'), data).html
+  assert.match(greatAmerica, /Whizzer \(with a supervising companion below 42(?:"|&quot;)\)/)
+  assert.doesNotMatch(greatAmerica, /Another 0|Attractions with no verified height figure/)
 })

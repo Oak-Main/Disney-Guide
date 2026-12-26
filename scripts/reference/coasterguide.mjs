@@ -1,23 +1,20 @@
 /**
  * Coaster Guide reference tables — the second source of truth the fact checker asserts against.
  *
- * THE SAME CAVEAT AS UNIVERSAL'S TABLES, AND IT IS NOT A FOOTNOTE. These were written blind —
- * before any coasterguide park data existed — but from the same model's knowledge that later
- * authored the dataset. Agreement between table and dataset is evidence of *consistency*, not of
- * *correctness*. A green fact check here means the dataset contains no internal contradiction; it
- * does not mean a 47-inch child will be let onto Twisted Colossus.
+ * HEIGHTS was first written from model knowledge, before any park data existed, so agreement between
+ * the two proved only consistency. On December 24, 2026 every height below, and every current ride
+ * in the dataset, was read against the parks' own pages: the Six Flags and Knott's attraction pages,
+ * the SeaWorld Orlando (July 2026) and San Antonio (March 2026) accessibility guides, the SeaWorld
+ * San Diego FAQ, rides page and accessibility guide, and the LEGOLAND ride and height pages. Each
+ * ride's heightNote carries the address that was read. Change both files only from an official page.
  *
- * Two things make it worth having anyway:
+ * A green fact check still means the two files agree. It does not mean a park has not changed a rule
+ * since, so re-read the official pages when a review date comes due.
  *
- *   1. It was written first and blind, so it is a separate draw rather than a transcription. A
- *      disagreement is real signal — and if one shows up, it goes in CONFLICTS rather than being
- *      edited away on either side.
- *   2. It is deliberately thin. Only heights I would stake a build on are listed; everything else
- *      is an honest omission, which costs coverage while a wrong entry costs a family a trip.
- *      This operator spans different park brands and park-specific products. Six Flags and Cedar
- *      Fair completed their merger July 1, 2024; Six Flags Entertainment Corporation is the combined
- *      current parent, including Knott's. Merlin and United Parks & Resorts remain distinct.
- *      Source: https://investors.sixflags.com/investor-resources/pre-merger-archive/cedar-fair-lp/default.aspx
+ * This operator spans different park brands and park-specific products. Six Flags and Cedar Fair
+ * completed their merger July 1, 2024; Six Flags Entertainment Corporation is the combined current
+ * parent, including Knott's. Merlin and United Parks & Resorts remain distinct.
+ * Source: https://investors.sixflags.com/investor-resources/pre-merger-archive/cedar-fair-lp/default.aspx
  */
 
 /**
@@ -52,6 +49,9 @@ export const HEIGHTS = {
     titan: 48,
     'mr. freeze': 54,
     'shock wave': 42,
+    'runaway mine train': 48,
+    'judge roy scream': 48,
+    skyscreamer: 44,
   },
 
   /* Jackson, New Jersey. Kingda Ka's 48 is asserted even though the dataset records it as
@@ -62,7 +62,9 @@ export const HEIGHTS = {
     'kingda ka': 48,
     'batman: the ride': 54,
     'superman: ultimate flight': 54,
-    'dark knight': 48,
+    // Listed minimums with a supervising companion; both need one below 48 inches.
+    'dark knight': 42,
+    'skull mountain': 44,
     'jersey devil': 48,
   },
 
@@ -73,34 +75,47 @@ export const HEIGHTS = {
     'batman: the ride': 54,
     'superman: ultimate flight': 54,
     'american eagle': 48,
-    whizzer: 42,
+    // 36 with a supervising companion, 42 alone.
+    whizzer: 36,
+    'maxx force': 48,
+    joker: 48,
   },
 
-  /* Buena Park, California. Knott's official ride pages checked 2026-12-11:
-     /knotts/attractions/jaguar, /xcelerator-the-ride-, and /hangtime. */
+  /* Buena Park, California. Knott's official ride pages checked 2026-12-24. */
   'knotts-berry-farm': {
     'montezooma: the forbidden fortress': 48,
     ghostrider: 48,
     xcelerator: 52,
     hangtime: 48,
     jaguar: 48,
+    'silver bullet': 54,
+    'sol spin': 54,
+    'calico mine ride': 46,
+    'calico river rapids': 46,
+    'sierra sidewinder': 42,
+    'pony express': 48,
   },
 
   // LEGOLAND minimums may have a separate unaccompanied threshold.
-  'legoland-california': {},
-  'legoland-florida': { galacticoaster: 36 },
+  'legoland-california': { dragon: 40, coastersaurus: 36, 'captain cranky': 34 },
+  'legoland-florida': { galacticoaster: 36, dragon: 40, coastersaurus: 42, 'coast guard academy': 34 },
 
   /* San Diego, California. Emperor corrected 2026-12-21 from the official Ride Accessibility Guide:
      https://seaworld.com/san-diego/-/media/migrated-media/seaworld-san-diego/files/pdf/access-guide-2024-new.pdf#page=13 */
   'seaworld-san-diego': {
     emperor: 52,
     'electric eel': 54,
+    manta: 48,
+    'journey to atlantis': 42,
+    'arctic rescue': 48,
   },
 
   /* San Antonio, Texas. */
   'seaworld-san-antonio': {
     'great white': 54,
     'steel eel': 48,
+    'wave breaker': 48,
+    'rio loco': 42,
   },
 
   /* Orlando, Florida. */
@@ -110,6 +125,8 @@ export const HEIGHTS = {
     manta: 54,
     'ice breaker': 48,
     pipeline: 54,
+    'journey to atlantis': 42,
+    'infinity falls': 42,
   },
 }
 
@@ -117,7 +134,7 @@ export const HEIGHTS = {
  * Heights that are plausible at these parks. Coaster-park minimums run higher and wider than
  * Disney's, and 52/54/56 are real numbers here that would be typos on a Disney table.
  */
-export const PLAUSIBLE_HEIGHTS = [36, 38, 40, 42, 44, 46, 48, 52, 54, 56]
+export const PLAUSIBLE_HEIGHTS = [34, 36, 38, 40, 42, 44, 46, 48, 52, 54, 56]
 
 /** No attraction at these parks is known to carry two legitimate minimums. */
 export const DUAL_HEIGHTS = {}
@@ -216,6 +233,8 @@ export const MUST_BE_CLOSED = {
   // Jeff Harris confirming permanent closure to The Orange County Register; the legacy official ride page is not the source.
   'magic-mountain': ['x2', 'superman: escape from krypton'],
   'great-adventure': ['kingda ka', 'zumanjaro'],
+  // Closed August 16, 2023; Galacticoaster stands on the site.
+  'legoland-florida': ['flying school'],
 }
 
 /** Attractions that must be present AND operating. Headliners only — omission is the failure mode. */
@@ -265,9 +284,8 @@ export const SEASONAL = [
 /**
  * Recorded disagreements between this table and the dataset that a human has not settled.
  *
- * Empty as written — both sides were drawn blind from the same knowledge, so where they agree
- * that is weak evidence and where they disagree a human decides. Rows appear here, not as silent
- * edits on either side.
+ * Empty: every height was settled from the parks' own pages on December 24, 2026. A new disagreement
+ * that no official page settles goes here, not into a silent edit on either side.
  */
 export const CONFLICTS = []
 

@@ -88,7 +88,15 @@
         "curse-of-the-werewolf"
       ],
       "image": null,
-      "lastVerified": "2026-12"
+      "lastVerified": "2026-12",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf"
+      }
     },
     {
       "slug": "constellation-carousel",
@@ -246,7 +254,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 40,
-      "heightNote": "Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalorlando.com/web/en/us/plan-your-visit/hours-information/ride-height-requirements (verified September 26, 2026).",
+      "heightNote": "Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf (checked December 24, 2026).",
       "accompaniedBelowIn": 48,
       "lightningLane": "multi-pass",
       "singleRider": true,
@@ -325,7 +333,15 @@
         "monsters-unchained-the-frankenstein-experiment"
       ],
       "image": null,
-      "lastVerified": "2026-12"
+      "lastVerified": "2026-12",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf"
+      }
     },
     {
       "slug": "le-cirque-arcanus",
@@ -484,7 +500,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 40,
-      "heightNote": "Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf (height requirements, verified December 24, 2026).",
+      "heightNote": "Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf (checked December 24, 2026).",
       "accompaniedBelowIn": 48,
       "lightningLane": "multi-pass",
       "singleRider": true,
@@ -563,7 +579,15 @@
         "power-up-band-key-challenges"
       ],
       "image": null,
-      "lastVerified": "2026-12"
+      "lastVerified": "2026-12",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf"
+      }
     },
     {
       "slug": "mine-cart-madness",
@@ -574,7 +598,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 40,
-      "heightNote": "Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf (height requirements, verified December 24, 2026).",
+      "heightNote": "Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf (checked December 24, 2026).",
       "accompaniedBelowIn": 48,
       "lightningLane": "multi-pass",
       "singleRider": true,
@@ -653,7 +677,15 @@
         "hiccups-wing-gliders"
       ],
       "image": null,
-      "lastVerified": "2026-12"
+      "lastVerified": "2026-12",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf"
+      }
     },
     {
       "slug": "yoshis-adventure",
@@ -664,7 +696,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 34,
-      "heightNote": "34 inch minimum, and riders under 48 inches need a supervising companion.",
+      "heightNote": "Universal lists a 34-inch (87 cm) minimum. Children 34–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf (checked December 24, 2026).",
       "accompaniedBelowIn": 48,
       "lightningLane": "multi-pass",
       "singleRider": false,
@@ -738,7 +770,15 @@
         "constellation-carousel"
       ],
       "image": null,
-      "lastVerified": "2026-12"
+      "lastVerified": "2026-12",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf"
+      }
     },
     {
       "slug": "power-up-band-key-challenges",
@@ -896,7 +936,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 40,
-      "heightNote": "Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf (height requirements, verified December 24, 2026).",
+      "heightNote": "Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf (checked December 24, 2026).",
       "accompaniedBelowIn": 48,
       "lightningLane": "multi-pass",
       "singleRider": true,
@@ -971,7 +1011,15 @@
         "mine-cart-madness"
       ],
       "image": null,
-      "lastVerified": "2026-12"
+      "lastVerified": "2026-12",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf"
+      }
     },
     {
       "slug": "dragon-racers-rally",
@@ -1060,7 +1108,15 @@
         "the-untrainable-dragon"
       ],
       "image": null,
-      "lastVerified": "2026-12"
+      "lastVerified": "2026-12",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf"
+      }
     },
     {
       "slug": "fyre-drill",
@@ -1443,7 +1499,15 @@
         "harry-potter-and-the-battle-at-the-ministry"
       ],
       "image": null,
-      "lastVerified": "2026-12"
+      "lastVerified": "2026-12",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf"
+      }
     },
     {
       "slug": "curse-of-the-werewolf",
@@ -1454,7 +1518,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 40,
-      "heightNote": "Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf (height requirements, verified December 24, 2026).",
+      "heightNote": "Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf (checked December 24, 2026).",
       "accompaniedBelowIn": 48,
       "lightningLane": "multi-pass",
       "singleRider": true,
@@ -1529,7 +1593,15 @@
         "de-laceys-cottage"
       ],
       "image": null,
-      "lastVerified": "2026-12"
+      "lastVerified": "2026-12",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf",
+        "inversions": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf",
+        "express": "https://www.universalorlando.com/web/en/us/tickets-packages/express-passes/index.html",
+        "singleRider": null,
+        "access": "https://www.universalorlando.com/webdata/k2/en/us/files/Documents/epic-universe-guide-for-safety-and-accessibility.pdf"
+      }
     },
     {
       "slug": "de-laceys-cottage",

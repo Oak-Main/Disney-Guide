@@ -182,10 +182,10 @@ test('knotts deepening: rapids and pony express landed with the height disciplin
   const slugs = doc.attractions.map((a) => a.slug)
   assert.ok(slugs.includes('calico-river-rapids'))
   assert.ok(slugs.includes('pony-express'))
-  for (const slug of ['calico-river-rapids', 'pony-express']) {
+  for (const [slug, minimum] of [['calico-river-rapids', 46], ['pony-express', 48]]) {
     const a = doc.attractions.find((x) => x.slug === slug)
-    assert.equal(a.heightIn, null, 'unverified heights stay unasserted and point at the park')
-    assert.match(a.heightNote, /verify/i)
+    assert.equal(a.heightIn, minimum)
+    assert.match(a.heightNote, /https:\/\/www\.sixflags\.com\/knotts\/attractions\//, 'a recorded height names the park page')
   }
 })
 

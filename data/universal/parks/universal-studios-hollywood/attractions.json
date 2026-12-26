@@ -353,13 +353,13 @@
       "hasSeasonalOverlay": false,
       "photoPass": false,
       "accessibility": {
-        "transfer": "must-transfer",
+        "transfer": "must-walk",
         "audioDescription": false,
         "handheldCaptioning": false,
         "assistiveListening": false,
         "signLanguage": false,
         "serviceAnimals": false,
-        "notes": "The ride uses lap-bar restraints. Universal provides a test seat. Ask a team member about transfer and accessibility details for your needs. All belongings go in complimentary in-queue lockers, followed by metal detection before boarding."
+        "notes": "Universal requires riders to be able to walk independently, and prosthetic limbs are not permitted. Riders need at least one natural arm ending below the elbow and both natural legs ending below the knee. Universal's guide describes over-the-shoulder restraints and says guests with a waist of 40 inches or more may not fit, so use the test seat. All belongings go in complimentary in-queue lockers, followed by metal detection before boarding."
       },
       "tier": "headliner",
       "standalonePage": true,
@@ -414,7 +414,15 @@
         "studio-tour"
       ],
       "image": null,
-      "lastVerified": "2026-12"
+      "lastVerified": "2026-12",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf",
+        "inversions": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf",
+        "express": "https://www.universalstudioshollywood.com/web/en/us/faqs/rides-and-attractions",
+        "singleRider": "https://www.universalstudioshollywood.com/web/en/us/things-to-do/rides-and-attractions/fast-and-furious-hollywood-drift-grand-opening",
+        "access": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf"
+      }
     },
     {
       "slug": "despicable-me-minion-mayhem",
@@ -425,8 +433,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 40,
-      "heightNote": "Guests under 40 inches may ride in stationary seating instead of on the motion platform",
-      "companionRuleUnverified": true,
+      "heightNote": "Guests under 40 inches may use the stationary seating, which has no height requirement. Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf (checked December 24, 2026).",
       "durationMinutes": 5,
       "lightningLane": "multi-pass",
       "singleRider": false,
@@ -505,7 +512,16 @@
         "the-simpsons-ride"
       ],
       "image": null,
-      "lastVerified": "2026-12"
+      "lastVerified": "2026-12",
+      "accompaniedBelowIn": 48,
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf",
+        "inversions": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf",
+        "express": "https://www.universalstudioshollywood.com/web/en/us/faqs/rides-and-attractions",
+        "singleRider": null,
+        "access": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf"
+      }
     },
     {
       "slug": "super-silly-fun-land",
@@ -581,8 +597,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 34,
-      "heightNote": null,
-      "companionRuleUnverified": true,
+      "heightNote": "Universal lists a 34-inch (87 cm) minimum. Children 34–48 inches require a supervising companion. Source: https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf (checked December 24, 2026).",
       "durationMinutes": 4,
       "lightningLane": "multi-pass",
       "singleRider": false,
@@ -607,13 +622,13 @@
       "hasSeasonalOverlay": false,
       "photoPass": false,
       "accessibility": {
-        "transfer": "must-transfer",
+        "transfer": "ecv-transfer",
         "audioDescription": false,
         "handheldCaptioning": false,
         "assistiveListening": false,
         "signLanguage": false,
         "serviceAnimals": false,
-        "notes": "You transfer from a wheelchair or ECV into an open vehicle with a bench seat and a low step over the sill. The queue is entirely indoor and air conditioned, which makes it one of the more comfortable waits in the park."
+        "notes": "A wheelchair access vehicle takes guests in a standard wheelchair who cannot transfer; an ECV user transfers to a wheelchair first. Everyone else steps over a low sill to a bench seat. The queue is entirely indoor and air conditioned, which makes it one of the more comfortable waits in the park."
       },
       "tier": "major",
       "standalonePage": true,
@@ -660,7 +675,16 @@
         "studio-tour"
       ],
       "image": null,
-      "lastVerified": "2026-12"
+      "lastVerified": "2026-12",
+      "accompaniedBelowIn": 48,
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf",
+        "inversions": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf",
+        "express": "https://www.universalstudioshollywood.com/web/en/us/faqs/rides-and-attractions",
+        "singleRider": null,
+        "access": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf"
+      }
     },
     {
       "slug": "dreamworks-theatre",
@@ -982,8 +1006,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 40,
-      "heightNote": null,
-      "companionRuleUnverified": true,
+      "heightNote": "Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf (checked December 24, 2026).",
       "durationMinutes": 6,
       "lightningLane": "multi-pass",
       "singleRider": false,
@@ -1063,7 +1086,16 @@
       ],
       "image": null,
       "lastVerified": "2026-12",
-      "titleTail": ": 6-minute ride"
+      "titleTail": ": 6-minute ride",
+      "accompaniedBelowIn": 48,
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf",
+        "inversions": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf",
+        "express": "https://www.universalstudioshollywood.com/web/en/us/faqs/rides-and-attractions",
+        "singleRider": null,
+        "access": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf"
+      }
     },
     {
       "slug": "harry-potter-and-the-forbidden-journey",
@@ -1099,13 +1131,13 @@
       "hasSeasonalOverlay": false,
       "photoPass": true,
       "accessibility": {
-        "transfer": "must-transfer",
+        "transfer": "must-walk",
         "audioDescription": false,
         "handheldCaptioning": false,
         "assistiveListening": false,
         "signLanguage": false,
         "serviceAnimals": false,
-        "notes": "You must transfer out of a wheelchair or ECV into a bench seat with an over-the-shoulder restraint. There is a test seat outside the entrance and it is worth using — the restraint geometry rules out a meaningful number of larger guests, and finding out at the loading platform after an hour in the queue is the worst possible outcome."
+        "notes": "Universal requires riders to be able to walk independently, so a wheelchair transfer alone is not enough. The bench seat has an over-the-shoulder restraint. There is a test seat outside the entrance and it is worth using — the restraint geometry rules out a meaningful number of larger guests, and finding out at the loading platform after an hour in the queue is the worst possible outcome."
       },
       "tier": "headliner",
       "standalonePage": true,
@@ -1163,7 +1195,15 @@
         "transformers-the-ride-3d"
       ],
       "image": null,
-      "lastVerified": "2026-12"
+      "lastVerified": "2026-12",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf",
+        "inversions": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf",
+        "express": "https://www.universalstudioshollywood.com/web/en/us/faqs/rides-and-attractions",
+        "singleRider": "https://www.universalstudioshollywood.com/web/en/us/things-to-do/rides-and-attractions/harry-potter-and-the-forbidden-journey",
+        "access": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf"
+      }
     },
     {
       "slug": "flight-of-the-hippogriff",
@@ -1174,8 +1214,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 39,
-      "heightNote": null,
-      "companionRuleUnverified": true,
+      "heightNote": "Universal lists a 39-inch (99 cm) minimum. Children 39–48 inches require a supervising companion. Source: https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf (checked December 24, 2026).",
       "durationMinutes": 1,
       "lightningLane": "multi-pass",
       "singleRider": false,
@@ -1254,7 +1293,16 @@
         "hogsmeade-interactive-wands"
       ],
       "image": null,
-      "lastVerified": "2026-12"
+      "lastVerified": "2026-12",
+      "accompaniedBelowIn": 48,
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf",
+        "inversions": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf",
+        "express": "https://www.universalstudioshollywood.com/web/en/us/faqs/rides-and-attractions",
+        "singleRider": null,
+        "access": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf"
+      }
     },
     {
       "slug": "ollivanders",
@@ -1421,8 +1469,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 40,
-      "heightNote": null,
-      "companionRuleUnverified": true,
+      "heightNote": "Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf (checked December 24, 2026).",
       "durationMinutes": 5,
       "lightningLane": "multi-pass",
       "singleRider": true,
@@ -1506,7 +1553,16 @@
         "harry-potter-and-the-forbidden-journey"
       ],
       "image": null,
-      "lastVerified": "2026-12"
+      "lastVerified": "2026-12",
+      "accompaniedBelowIn": 48,
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf",
+        "inversions": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf",
+        "express": "https://www.universalstudioshollywood.com/web/en/us/faqs/rides-and-attractions",
+        "singleRider": "https://www.universalstudioshollywood.com/web/en/us/things-to-do/rides-and-attractions/mario-kart-bowsers-challenge",
+        "access": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf"
+      }
     },
     {
       "slug": "power-up-band-key-challenges",
@@ -1672,8 +1728,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 42,
-      "heightNote": null,
-      "companionRuleUnverified": true,
+      "heightNote": "Universal lists a 42-inch (107 cm) minimum. Children 42–48 inches require a supervising companion. Source: https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf (checked December 24, 2026).",
       "durationMinutes": 6,
       "lightningLane": "multi-pass",
       "singleRider": true,
@@ -1758,7 +1813,16 @@
         "the-starway"
       ],
       "image": null,
-      "lastVerified": "2026-12"
+      "lastVerified": "2026-12",
+      "accompaniedBelowIn": 48,
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf",
+        "inversions": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf",
+        "express": "https://www.universalstudioshollywood.com/web/en/us/faqs/rides-and-attractions",
+        "singleRider": null,
+        "access": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf"
+      }
     },
     {
       "slug": "revenge-of-the-mummy",
@@ -1854,7 +1918,15 @@
       ],
       "image": null,
       "lastVerified": "2026-12",
-      "titleTail": ": no upside-down"
+      "titleTail": ": no upside-down",
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf",
+        "inversions": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf",
+        "express": "https://www.universalstudioshollywood.com/web/en/us/faqs/rides-and-attractions",
+        "singleRider": null,
+        "access": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf"
+      }
     },
     {
       "slug": "transformers-the-ride-3d",
@@ -1865,8 +1937,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 40,
-      "heightNote": null,
-      "companionRuleUnverified": true,
+      "heightNote": "Universal lists a 40-inch (102 cm) minimum. Children 40–48 inches require a supervising companion. Source: https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf (checked December 24, 2026).",
       "durationMinutes": 5,
       "lightningLane": "multi-pass",
       "singleRider": true,
@@ -1959,7 +2030,16 @@
       ],
       "image": null,
       "lastVerified": "2026-12",
-      "titleTail": ": ride length"
+      "titleTail": ": ride length",
+      "accompaniedBelowIn": 48,
+      "factSources": {
+        "checked": "2026-12-24",
+        "height": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf",
+        "inversions": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf",
+        "express": "https://www.universalstudioshollywood.com/web/en/us/faqs/rides-and-attractions",
+        "singleRider": null,
+        "access": "https://www.universalstudioshollywood.com/contentdata/ush/en/us/files/documents/universal_riders_guide.pdf"
+      }
     },
     {
       "slug": "raptor-encounter",
