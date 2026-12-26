@@ -223,7 +223,7 @@ export function ridesPage (park, data) {
     const name = a.hasPage ? html`<a href="${a.url}">${a.name}</a>` : html`<a href="#${a.slug}">${a.name}</a>`
     const land = a.landInfo ? html`<a href="${a.landInfo.url}">${a.landInfo.name}</a>` : a.landLabel || 'Location unverified'
     const type = f.attractionType(a.type)
-    const height = C.heightRequirementCell(a, { disclosure: edition })
+    const height = C.heightRequirementCell(a, { disclosure: edition, folded: coverageMode(data) })
     const rest = [
       html`<span data-value="${a.intensity || 0}">${f.intensityLabel(a.intensity)}</span>`,
       html`<span data-value="${a.scary && a.scary.score ? a.scary.score : 0}">${a.scary && a.scary.score ? `${a.scary.score}/5` : '—'}</span>`,
@@ -259,7 +259,7 @@ export function ridesPage (park, data) {
         ${coverageNotice(park, data)}
         ${C.dataTable({
           sortable: true,
-          className: edition ? 'data-table--stack hrg-running-order' : 'data-table--stack',
+          className: edition ? 'data-table--stack hrg-running-order' : `data-table--stack${coverageMode(data) ? ' height-list height-list--labels' : ''}`,
           attrs: edition ? { role: 'table' } : {},
           sortValues: edition ? open.map(a => ({
             1: eligibilityPayload(a).h ?? 'unverified',
@@ -675,7 +675,7 @@ export function heightsPage (park, data) {
         <div class="rider-watch" data-rider-watch hidden></div>
         ${C.dataTable({
           sortable: true,
-          className: 'data-table--stack',
+          className: `data-table--stack${coverageMode(data) ? ' height-list height-list--labels' : ''}`,
           attrs: { 'data-heights-table': '' },
           caption: `Current ${park.name} attractions with verified minimums, shortest first. Maximum height, accompaniment and other rider restrictions apply separately; attraction staff decide final eligibility.`,
           columns: [
@@ -687,7 +687,7 @@ export function heightsPage (park, data) {
           ],
           rows: park.heightAttractions.map((a) => [
             a.hasPage ? html`<a href="${a.url}">${a.name}</a>` : a.name,
-            C.heightRequirementCell(a, { centimetres: true }),
+            C.heightRequirementCell(a, { centimetres: true, folded: coverageMode(data) }),
             a.landInfo ? html`<a href="${a.landInfo.url}">${a.landInfo.name}</a>` : a.landLabel || '—',
             f.attractionType(a.type),
             html`<span data-value="${a.intensity || 0}">${f.intensityLabel(a.intensity)}</span>`,

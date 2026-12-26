@@ -165,7 +165,7 @@ export function heightNoteText (note) {
 }
 
 /** Keep numerical height screening and independent rider rules visible to people and tools. */
-export function heightRequirementCell (attraction, { centimetres = false, disclosure = false } = {}) {
+export function heightRequirementCell (attraction, { centimetres = false, disclosure = false, folded = false } = {}) {
   const rules = eligibilityPayload(attraction)
   const details = [
     rules.max != null ? `${rules.max}" maximum` : null,
@@ -184,6 +184,15 @@ export function heightRequirementCell (attraction, { centimetres = false, disclo
     'data-restrictions-known': String(rules.restrictionsKnown),
     'data-height-rule-check': rules.heightRuleCheck ? 'true' : null,
     'data-rider-restrictions': rules.restrictions.length ? JSON.stringify(rules.restrictions) : null,
+  }
+  if (folded) {
+    // The number and any limit that changes the answer stay in view; the sourced wording folds under them.
+    const limits = [
+      rules.max != null ? `${rules.max}" maximum` : null,
+      rules.accompaniedBelow != null ? `Accompaniment required below ${rules.accompaniedBelow}"` : null,
+      rules.heightRuleCheck ? 'Check the other height rules' : null,
+    ].filter(Boolean)
+    return html`<div class="height-cell"${attrs(fieldAttrs)}><span class="height-cell__value">${label}</span>${limits.length ? html` <span class="height-cell__limits">${limits.join(' · ')}</span>` : ''}${rules.restrictions.length ? html` <details class="height-cell__more"><summary>Rules and source</summary><p>${rules.restrictions.map((rule, i) => html`${i ? '; ' : ''}${heightNoteText(rule)}`)}</p></details>` : ''}</div>`
   }
   if (disclosure && details.length) {
     return html`<details class="hrg-height-rule"${attrs(fieldAttrs)}><summary>${label}</summary><div class="small muted">${detailText}</div></details>`

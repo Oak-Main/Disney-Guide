@@ -39,7 +39,9 @@ for (const [operator, toolname] of Object.entries(EXPECTED_TOOLS)) {
     assert.match(html, /<article id="[^"]+" class="band band--tint aeo-brief"/)
     assert.ok(html.includes(`Last updated: ${operator === 'disney' ? RIDE_READY_CHECKED.prices : '2026-12-14'}`))
     assert.match(html, /<aside class="aeo-key-facts" aria-label="Key facts">/)
-    assert.match(html, /<caption>/)
+    // CoasterReady keeps its rung table in the height guide, so the phone home page links to it instead.
+    if (operator === 'coasterguide') assert.match(html, /\/guides\/height-requirements\/#regional-coaster-height-ladder-by-threshold/)
+    else assert.match(html, /<caption>/)
 
     const ldRaw = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]
     const graph = JSON.parse(ldRaw.replace(/\\u003c/g, '<'))['@graph']

@@ -47,7 +47,9 @@
       "fallback": "'Arial Black', Impact, sans-serif",
       "license": "OFL — Archivo Black Project Authors (Omnibus-Type), self-hosted from google/fonts"
     },
-    "motif": "trackline"
+    "motif": "trackline",
+    "phoneTables": true,
+    "assetVersion": "35-phone"
   },
   "scope": {
     "note": "Operator-scoped phrases consumed by the shared seasonal and legal templates, so no template asserts a park universe its operator does not cover.",

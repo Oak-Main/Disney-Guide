@@ -25,6 +25,11 @@ const RESORT_LABEL = {
   disneyland: 'Disneyland Resort',
   'universal-orlando': 'Universal Orlando',
   'universal-hollywood': 'Universal Studios Hollywood',
+  'southern-california': 'Southern California',
+  orlando: 'Orlando',
+  texas: 'Texas',
+  'new-jersey': 'New Jersey',
+  chicago: 'Chicago',
   both: 'Both resorts',
 }
 

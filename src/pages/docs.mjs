@@ -34,7 +34,7 @@ function heightAppendix (data) {
     .map((a) => [
       a.hasPage ? html`<a href="${a.url}">${a.name}</a>` : a.name,
       html`<a href="${a.park.url}">${a.park.shortLabel}</a>`,
-      C.heightRequirementCell(a),
+      C.heightRequirementCell(a, { folded: data.operator === 'coasterguide' }),
       html`<span data-value="${Math.round(a.heightIn * 2.54)}">${Math.round(a.heightIn * 2.54)}</span>`,
       f.attractionType(a.type),
     ])
@@ -61,7 +61,7 @@ function heightAppendix (data) {
     children: html`
       ${C.dataTable({
         sortable: true,
-        className: 'data-table--stack',
+        className: `data-table--stack${data.operator === 'coasterguide' ? ' height-list' : ''}`,
         columns: ['Attraction', 'Park', { label: 'Inches', align: 'num', sort: 'number' }, { label: 'cm', align: 'num', sort: 'number' }, 'Type'],
         rows,
       })}
