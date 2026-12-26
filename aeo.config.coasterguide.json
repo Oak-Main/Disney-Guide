@@ -17,7 +17,7 @@
       "path": "/",
       "file": "index.html",
       "title": "CoasterReady — 10 US Regional Coaster Parks",
-      "description": "10 regional coaster parks, 48 recorded height minimums (34 to 54 in), 32 visibly unverified heights, and height ladder."
+      "description": "10 regional coaster parks, 131 recorded height minimums (30 to 54 in), 5 visibly unverified heights, and height ladder."
     },
     {
       "id": "about",
@@ -38,7 +38,7 @@
       "path": "/guides/height-requirements/",
       "file": "guides/height-requirements/index.html",
       "title": "Regional Coaster Height Requirements Guide",
-      "description": "Recorded height minimums from 34 to 54 inches across 10 regional parks with unverified heights preserved."
+      "description": "Recorded height minimums from 30 to 54 inches across 10 regional parks with unverified heights preserved."
     },
     {
       "id": "guides-line-skip-passes",
@@ -108,7 +108,7 @@
       "path": "/tools/career-ladder/",
       "file": "tools/career-ladder/index.html",
       "title": "CoasterReady Career Ladder",
-      "description": "Verified coaster height milestones from 34 to 54 inches with separate historical credit tracking."
+      "description": "Verified coaster height milestones from 36 to 54 inches with separate historical credit tracking."
     },
     {
       "id": "tools-trip-timing",

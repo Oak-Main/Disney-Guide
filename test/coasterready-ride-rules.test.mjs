@@ -35,7 +35,7 @@ function checkCatalog (park, ride, count, minimums, nonCurrent = 0) {
 test('MonteZOOMa retains its historical anchor as a single current attraction', () => {
   const park = data.parkBySlug.get('knotts-berry-farm')
   const ride = park.attractionBySlug.get('montezoomas-revenge')
-  checkCatalog(park, ride, 11, 11, 1)
+  checkCatalog(park, ride, 17, 17, 1)
   assert.deepEqual(ride.aliases, ["Montezooma's Revenge"])
   assert.equal(ride.name, 'MonteZOOMa: The Forbidden Fortress')
   const listed = seasonal.closuresByResort.get('southern-california').items
@@ -109,7 +109,7 @@ test('Captain Cranky screens the rider and companion using separate height and a
 test('Galacticoaster screens the rider and a companion aged 13 or older and 48 inches tall', () => {
   const park = data.parkBySlug.get('legoland-florida')
   const ride = park.attractionBySlug.get('galacticoaster')
-  checkCatalog(park, ride, 6, 4, 1)
+  checkCatalog(park, ride, 11, 8, 1)
   assert.deepEqual(ride.companionMinimum, { age: 13, heightIn: 48 })
   assert.equal(heightStatus(35.99, ride, { companion: { age: 13, heightIn: 48 } }), 'near')
   assert.equal(heightStatus(36, ride), 'companion')

@@ -58,7 +58,7 @@
     }
   ],
   "verdict": {
-    "short": "1. Magic Mountain. 2. Great Adventure. 3. Knott's. 4. SeaWorld Orlando. 5. Great America. 6. Over Texas. 7. SeaWorld San Diego. 8. SeaWorld San Antonio. 9. Legoland California. 10. Legoland Florida. Ranked for coaster trips; the Legolands are ranked for what they are, not asked to be what they are not. SeaWorld San Antonio’s eighth-place position is provisional after removal of an incorrectly assigned Fiesta Texas ride; its rationale needs reassessment.",
+    "short": "1. Magic Mountain. 2. Great Adventure. 3. Knott's. 4. SeaWorld Orlando. 5. Great America. 6. Over Texas. 7. SeaWorld San Diego. 8. SeaWorld San Antonio. 9. Legoland California. 10. Legoland Florida. Ranked for coaster trips; the Legolands are ranked for what they are, not asked to be what they are not. SeaWorld San Antonio’s eighth place rests on its own rides: The Great White, Texas Stingray, Steel Eel, Wave Breaker and Barracuda Strike.",
     "body": [
       "The criterion is coaster-trip value: how much world-class riding a park delivers per day of visiting, weighted for depth, quality and the day-experience around it. A park with one brilliant ride and a thin day ranks below a park with six very good ones and a complete day, and a park that is hard to visit well — weather, geography, pacing — pays for that honestly.",
       "The two Legolands anchor the bottom of this list without it being a criticism: they are not coaster parks and are not trying to be, and ranking them mid-list on family-trip value would be a different list with a different criterion. What the ranking does say is true and useful: nobody should choose them for coasters, and everyone should choose them for the age bracket they serve."
@@ -73,16 +73,16 @@
       "name": "Coaster depth",
       "winner": "magic-mountain",
       "cells": {
-        "magic-mountain": "A deep coaster lineup, with ten current coaster records in this guide. X2 and Superman: Escape from Krypton are permanently closed; check the park’s current list for its complete operating count.",
-        "great-adventure": "A dozen coasters headlined by El Toro, a genuine world-top-ten ride, with a deep supporting cast behind it.",
-        "knotts-berry-farm": "Six to eight coasters depending on the season, with GhostRider as the anchor and a well-shaped spread above and below it.",
-        "seaworld-orlando": "Five coasters, all good, three of them B&M — the best average quality per coaster on this site.",
-        "great-america": "A dozen coasters across every era from 1976 to the hybrid age, with Raging Bull and Goliath carrying the top.",
-        "six-flags-over-texas": "A dozen-plus with the New Texas Giant as the flag bearer and a strong classic layer beneath.",
+        "magic-mountain": "Sixteen current coasters in this guide, tied with Great America for the most and with the strongest top tier. X2 and Superman: Escape from Krypton are permanently closed and not counted.",
+        "great-adventure": "Fourteen coasters headlined by El Toro, a genuine world-top-ten ride, with a deep supporting cast behind it.",
+        "knotts-berry-farm": "Ten coasters, with GhostRider as the anchor and a well-shaped spread above and below it.",
+        "seaworld-orlando": "Six big coasters, three of them B&M, plus one for small children — the best average quality per coaster on this site.",
+        "great-america": "Sixteen coasters from every era since 1976, with Raging Bull, Goliath and 2025’s Wrath of Rakshasa carrying the top.",
+        "six-flags-over-texas": "Fourteen coasters, with the New Texas Giant and 2026’s Tormenta Rampaging Run at the top and a strong classic layer beneath.",
         "seaworld-san-diego": "A short list with Emperor and Electric Eel punching above the count.",
-        "seaworld-san-antonio": "Selected coverage includes The Great White, Steel Eel and Wave Breaker. Iron Rattler was incorrectly included and belongs to Six Flags Fiesta Texas; this catalog is not a complete operating count.",
-        "legoland-california": "Family coasters only, by design — the Dragon and Coastersaurus are excellent at their scale.",
-        "legoland-florida": "Same family tier as California with a slightly longer coaster count."
+        "seaworld-san-antonio": "Six coasters in this guide: The Great White, Texas Stingray, Steel Eel, Wave Breaker, Barracuda Strike and the family-size Beach Rescue Racer.",
+        "legoland-california": "Four family coasters, by design — the Dragon, Coastersaurus, LEGO Technic Coaster and 2026’s Galacticoaster.",
+        "legoland-florida": "Four family coasters, matching California: Galacticoaster, the Dragon, Coastersaurus and The Great LEGO Race."
       },
       "note": "The most heavily weighted dimension on the page — this is a coaster site, and depth is the product."
     },
@@ -97,7 +97,7 @@
         "great-america": "Goliath — the inverting hybrid that out-forces most steel loopers.",
         "six-flags-over-texas": "The New Texas Giant — the conversion that launched the entire hybrid era.",
         "seaworld-san-diego": "Emperor — California's only dive coaster, with the held 90-degree crest.",
-        "seaworld-san-antonio": "Best-ride judgment pending reassessment after the incorrect Iron Rattler assignment was removed.",
+        "seaworld-san-antonio": "Texas Stingray — a 55 mph wooden coaster with a 100-foot drop, which SeaWorld calls the tallest, fastest and longest in Texas.",
         "legoland-california": "The Dragon — the dark-ride-to-coaster graduation ceremony, perfect at its job.",
         "legoland-florida": "The Dragon — Florida's version of the same formula."
       },
@@ -126,7 +126,7 @@
       "key": "magic-mountain",
       "headline": "A deep lineup on a mountain, with a top tier that remains a full coaster day.",
       "body": [
-        "Magic Mountain leads this ranking for its coaster-trip value. Tatsu, Twisted Colossus, Goliath, Full Throttle and West Coast Racers form a deep current lineup. X2 is permanently retired and Superman: Escape from Krypton is permanently closed; neither belongs in a current riding plan. West Coast Racers requires 54 inches and includes four inversions.",
+        "Magic Mountain leads this ranking for its coaster-trip value. Tatsu, Twisted Colossus, Goliath, Full Throttle, Wonder Woman Flight of Courage and West Coast Racers lead a current lineup of 16 coasters. X2 is permanently retired and Superman: Escape from Krypton is permanently closed; neither belongs in a current riding plan. West Coast Racers requires 54 inches and includes four inversions.",
         "The counterargument is the day itself: the hill punishes improvisation, the food is a means, and the summer-Saturday version of the park is the worst crowd experience on this site. First place is a judgment that riding depth outweighs those costs, which is the honest bias of a coaster site."
       ]
     },
@@ -135,8 +135,8 @@
       "key": "great-adventure",
       "headline": "The best single coaster on this site and the Northeast's deepest lineup around it.",
       "body": [
-        "Great Adventure runs second because El Toro is the best ride on this site and the lineup behind it — Nitro, Batman, Superman, the Dark Knight, Jersey Devil — is a legitimate full day without a weak headliner. The Kingda Ka retirement cost the park its icon and none of its quality; what remains is tighter than the version of the park that had the record.",
-        "The counterargument: peak-day crowds here are the year's worst in the region, and the park's sprawl punishes the same improvisation Magic Mountain's hill does. The September-weekday version of Great Adventure is arguably the best single park day on this site — the Saturday version argues back."
+        "Great Adventure runs second because El Toro is the best ride on this site and the lineup behind it — Nitro, Medusa, The Flash, Batman, Superman, Jersey Devil — is a legitimate full day without a weak headliner. The Kingda Ka retirement cost the park its icon and none of its quality; what remains is tighter than the version of the park that had the record.",
+        "The counterargument: several headliners are down for work, with El Toro, Nitro and Medusa on the park’s closure list on December 25, 2026, and peak-day crowds here are the year's worst in the region, and the park's sprawl punishes the same improvisation Magic Mountain's hill does. The September-weekday version of Great Adventure is arguably the best single park day on this site — the Saturday version argues back."
       ]
     },
     {
@@ -145,25 +145,25 @@
       "headline": "The best complete day: a real ghost town, real food identity, and a top-tier woodie at its heart.",
       "body": [
         "Knott's takes third on the strength of being excellent at everything: GhostRider is a top-tier woodie, the Boardwalk trio is genuinely modern, Ghost Town is the most atmospheric land on this site, and the food — Mrs. Knott's and the boysenberry empire — is the best eating attached to any park here. It is the park most likely to satisfy every member of a mixed party.",
-        "The counterargument: its coaster depth is roughly a third of Magic Mountain's, and no single ride here would make a top-five list of this site's best. Third place is the 'complete day' premium — a coaster purist would slot it fourth behind SeaWorld Orlando's average quality."
+        "The counterargument: it has 10 coasters to Magic Mountain’s 16, and no single ride here would make a top-five list of this site's best. Third place is the 'complete day' premium — a coaster purist would slot it fourth behind SeaWorld Orlando's average quality."
       ]
     },
     {
       "rank": 4,
       "key": "seaworld-orlando",
-      "headline": "Five coasters, no filler, and the best average quality per ride on this site.",
+      "headline": "Six big coasters, no filler, and the best average quality per ride on this site.",
       "body": [
-        "SeaWorld Orlando's five-coaster lineup is the most consistently good on this list: Mako is a top-three ride here, Kraken is the most inversion-dense coaster in Florida, Manta is a full-size flyer, and Ice Breaker and Pipeline round out a lineup with no weak entry. Add the show-schedule crowd dynamics and the storm-window pacing, and the knowledgeable version of this park is a machine.",
-        "The counterargument: five is five. A credit-counting trip clears this park by one in the afternoon, and the park's other half is animal exhibits, which this ranking counts as day-quality but a pure coaster ranking would not."
+        "SeaWorld Orlando's lineup of six big coasters is the most consistently good on this list: Mako is a top-three ride here, Kraken is the most inversion-dense coaster in Florida, Manta is a full-size flyer, and Ice Breaker, Pipeline and 2024’s Penguin Trek round out a lineup with no weak entry. Add the show-schedule crowd dynamics and the storm-window pacing, and the knowledgeable version of this park is a machine.",
+        "The counterargument: six is six. A credit-counting trip clears this park by one in the afternoon, and the park's other half is animal exhibits, which this ranking counts as day-quality but a pure coaster ranking would not."
       ]
     },
     {
       "rank": 5,
       "key": "great-america",
-      "headline": "The best-kept secret on this list: Raging Bull, Goliath, the original Batman, and racing woodies.",
+      "headline": "The best-kept secret on this list: Wrath of Rakshasa, Raging Bull, Goliath, the original Batman, and racing woodies.",
       "body": [
-        "Great America's lineup is deeper than its national reputation — a B&M hyper with a twisted drop, an inverting hybrid, the 1992 invert that started the whole clone generation, and American Eagle's racing woodies still dueling. The fall event calendar and the Metra-accessible Chicago location make it one of the most visitable big parks on this list. Check the official calendar before assuming a winter visit is possible.",
-        "The counterargument: no world-top-tier single ride. Raging Bull and Goliath are excellent; neither is El Toro. The middle of this park's roster also thins faster than the parks above it."
+        "Great America's lineup is deeper than its national reputation — a 2025 dive coaster with a 96-degree drop, a B&M hyper, an inverting hybrid, the 1992 invert that started the whole clone generation, and American Eagle's racing woodies still dueling. The fall event calendar and the Metra-accessible Chicago location make it one of the most visitable big parks on this list. Check the official calendar before assuming a winter visit is possible.",
+        "The counterargument: no world-top-tier single ride, and Raging Bull and Maxx Force were both closed with no reopening date on December 25, 2026. Raging Bull and Goliath are excellent; neither is El Toro. The middle of this park's roster also thins faster than the parks above it."
       ]
     },
     {
@@ -171,8 +171,8 @@
       "key": "six-flags-over-texas",
       "headline": "The original, with the hybrid that started the era and the best classic layer on this site.",
       "body": [
-        "Over Texas earns sixth on heritage and quality: the New Texas Giant is a legitimate top-tier hybrid, Titan is enormous, and the classic stratum — Shock Wave's twin loops, the 1966 mine train, Judge Roy Scream — is the deepest history layer at any park here. The 1961 bones show, in the good way.",
-        "The counterargument: Texas heat and a four-hour drive from the state's other park make the trip harder than the mid-list parks above it, and the lineup's modern tier is thinner than Great America's. A spring visit argues up; a July afternoon argues down."
+        "Over Texas earns sixth on heritage and quality: the New Texas Giant is a legitimate top-tier hybrid, Titan is enormous, Tormenta Rampaging Run opened in July 2026 as a 309-foot dive coaster, and the classic stratum — Shock Wave's twin loops, the 1966 mine train, Judge Roy Scream — is the deepest history layer at any park here. The 1961 bones show, in the good way.",
+        "The counterargument: Texas heat and a four-hour drive from the state's other park make the trip harder than the mid-list parks above it, and one new giant does not yet make its modern tier as deep as Great America's. A spring visit argues up; a July afternoon argues down."
       ]
     },
     {
@@ -187,10 +187,10 @@
     {
       "rank": 8,
       "key": "seaworld-san-antonio",
-      "headline": "Placement provisional: the earlier rationale included a ride at a different park.",
+      "headline": "Five coasters for bigger riders, a new inverted family ride, and the state’s tallest woodie.",
       "body": [
-        "The earlier eighth-place rationale incorrectly assigned Iron Rattler and its quarry setting to SeaWorld San Antonio. [Its official attraction page](https://www.sixflags.com/fiestatexas/attractions/iron-rattler) places it at Six Flags Fiesta Texas. Those claims and recommendations have been withdrawn; the placement remains provisional until the actual SeaWorld lineup is reassessed.",
-        "The existing covered rides include The Great White, Steel Eel and Wave Breaker, with family and animal experiences around them. These selected records do not establish the park’s complete current operating count or justify the earlier best-ride claim."
+        "SeaWorld San Antonio takes eighth on variety. The Great White hangs riders under the track, Texas Stingray is a 55 mph wooden coaster, Steel Eel is built for airtime, and Barracuda Strike opened in 2026 as an inverted coaster that riders can board from 42 inches with a companion. Water rides fill out the day.",
+        "The counterargument: no single ride here matches the top coasters at the parks above it, and SeaWorld showed Steel Eel and Catapult Falls as temporarily closed on December 25, 2026. An earlier version of this page wrongly placed Iron Rattler here. [That ride](https://www.sixflags.com/fiestatexas/attractions/iron-rattler) is at Six Flags Fiesta Texas."
       ]
     },
     {
@@ -198,7 +198,7 @@
       "key": "legoland-california",
       "headline": "Ranked ninth for coaster trips and first for the day it is actually built for.",
       "body": [
-        "Legoland California is ninth because it is not a coaster park and does not pretend to be — the Dragon and Coastersaurus are excellent family rides, and nothing here targets a thrill seeker. This placement is the honest reading of the criterion, not a criticism of the park.",
+        "Legoland California is ninth because it is not a coaster park and does not pretend to be — the Dragon, Coastersaurus and the new Galacticoaster are excellent family rides, and nothing here targets a thrill seeker. This placement is the honest reading of the criterion, not a criticism of the park.",
         "The flip side, stated plainly: for families with four-to-nine-year-olds it is the best park on this entire list, the coastal climate is the finest on this site, and Miniland is a craft masterpiece. A family-trip ranking would have it first or second. Every ranking reflects its criterion; this one wears its coaster bias openly."
       ]
     },
@@ -207,7 +207,7 @@
       "key": "legoland-florida",
       "headline": "Tenth on the same terms, with the Cypress Gardens restoration as its own argument for visiting.",
       "body": [
-        "Legoland Florida rounds out the list on the identical logic: a family park doing family-park work, ranked on a coaster criterion it was never built for. Its coaster tier mirrors California's, one ride longer on paper and equal in practice.",
+        "Legoland Florida rounds out the list on the identical logic: a family park doing family-park work, ranked on a coaster criterion it was never built for. Its coaster tier matches California's, with four family coasters at each park.",
         "The genuine differentiators are non-coaster: the restored 1936 botanical gardens are the best landscaping at any park on this site, and the Winter Haven location makes it a Tampa-Orbit trip rather than an easy Disney add-on. For its actual audience it delivers completely — the ranking just measures a different audience's question."
       ]
     }
@@ -297,7 +297,7 @@
   "faqs": [
     {
       "q": "Why is Knott's only third?",
-      "a": "Because this list measures coaster trips, and Knott's coaster depth is roughly a third of Magic Mountain's. On a family-trip criterion it would contend for first — that re-sorting is exactly what the pick-this-if section is for."
+      "a": "Because this list measures coaster trips, and Knott's has 10 coasters to Magic Mountain’s 16, with a smaller top tier. On a family-trip criterion it would contend for first — that re-sorting is exactly what the pick-this-if section is for."
     },
     {
       "q": "Is the Kingda Ka closure why Great Adventure is second?",
@@ -305,7 +305,7 @@
     },
     {
       "q": "Which SeaWorld park is best for coasters?",
-      "a": "This ranking favors Orlando’s covered lineup, including Mako, Kraken and Manta. The San Diego and San Antonio records are selected coverage, not complete current park counts. San Antonio’s placement needs reassessment because Iron Rattler belongs to Fiesta Texas and has been removed from its rationale."
+      "a": "Orlando. It has six big coasters, including Mako, Kraken and Manta. San Antonio has five for bigger riders, led by The Great White and Texas Stingray, and San Diego has four, led by Emperor and Electric Eel."
     },
     {
       "q": "Are the Legoland rankings fair?",
@@ -313,7 +313,7 @@
     },
     {
       "q": "What would change this list?",
-      "a": "New openings at the Six Flags parks on their redeveloped sites, the return of Knott's long-closed shuttle, and any SeaWorld coaster addition — the four-through-eight band is close enough that one new headliner reorders it."
+      "a": "New openings at the Six Flags parks on their redeveloped sites, reopening dates for El Toro, Nitro and Raging Bull, and any SeaWorld coaster addition — the four-through-eight band is close enough that one new headliner reorders it."
     }
   ],
   "related": [],

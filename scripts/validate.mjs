@@ -45,7 +45,7 @@ async function loadParkTable (operatorSlug) {
   return site
 }
 
-const ATTRACTION_TYPES = new Set(['roller-coaster', 'dark-ride', 'water-ride', 'simulator', 'spinner',
+const ATTRACTION_TYPES = new Set(['roller-coaster', 'dark-ride', 'water-ride', 'simulator', 'spinner', 'drop-tower',
   'show', 'stage-show', 'film', 'parade', 'fireworks', 'walkthrough', 'transportation', 'play-area',
   'character-meet', 'animal-experience', 'interactive-game', 'train', 'boat-ride'])
 const TIERS = new Set(['headliner', 'major', 'minor'])

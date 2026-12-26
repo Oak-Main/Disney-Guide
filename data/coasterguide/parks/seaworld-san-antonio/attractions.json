@@ -110,7 +110,7 @@
       "standalonePage": false,
       "summary": "The airtime coaster — a 150-foot first drop and a chain of floating hills, the park's most re-rideable steel.",
       "description": [
-        "Steel Eel is a Morgan hyper-style coaster: one big lift, one big drop, and a course that spends its speed on airtime hills rather than inversions. It is the park's friendly giant — 48-inch bar, lap-bar restraints, and float that families ride five times.",
+        "Steel Eel is a Morgan hyper-style coaster: one big lift, one big drop, and a course that spends its speed on airtime hills rather than inversions. It is the park's friendly giant — 48-inch bar, lap-bar restraints, and float that families ride five times. SeaWorld’s [rides page](https://seaworld.com/san-antonio/rides/) showed it as temporarily closed on December 25, 2026.",
         "Among enthusiasts it is the quiet pick: the airtime per queue-minute is the best at the park, and the back car's hills deliver genuine ejector moments on the right cycle."
       ],
       "tips": [
@@ -380,6 +380,170 @@
       ],
       "image": null,
       "lastVerified": "2026-07"
+    },
+    {
+      "slug": "texas-stingray",
+      "name": "Texas Stingray",
+      "land": null,
+      "landNote": "Near Rio Loco and Orca Stadium is outside the guide’s land directory.",
+      "landLabel": "Near Rio Loco and Orca Stadium",
+      "type": "roller-coaster",
+      "opened": 2020,
+      "status": "open",
+      "heightIn": 46,
+      "heightNote": "SeaWorld San Antonio lists a 46-inch minimum. Source: https://seaworld.com/san-antonio/-/media/commercial/seaworld-san-antonio/files/texas-accessibility-guide--rev-03112026.pdf (checked December 25, 2026).",
+      "goesUpsideDown": false,
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "headliner",
+      "standalonePage": false,
+      "summary": "A 55 mph wooden coaster with a 100-foot drop, which SeaWorld calls the tallest, fastest and longest in Texas.",
+      "description": [
+        "Texas Stingray runs 3,379 feet of track with a 100-foot drop and a 55 mph top speed. It opened in 2020.",
+        "SeaWorld places it across Turtle Reef, between Orca Stadium and Rio Loco. Its 46-inch minimum is lower than the 48 of Steel Eel and Wave Breaker."
+      ],
+      "tips": [
+        "A good target for a rider just short of 48 inches.",
+        "Rio Loco is next door, so ride the coaster first and get wet second.",
+        "Read the [official page](https://seaworld.com/san-antonio/rides/texas-stingray/) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "barracuda-strike",
+      "name": "Barracuda Strike",
+      "land": "the-waterfront",
+      "type": "roller-coaster",
+      "opened": 2026,
+      "status": "open",
+      "heightIn": 42,
+      "heightNote": "SeaWorld San Antonio lists a 42-inch minimum; riders under 48 inches need a supervising companion aged 14 or older. The maximum is 77 inches. Source: https://seaworld.com/san-antonio/-/media/commercial/seaworld-san-antonio/files/texas-accessibility-guide--rev-03112026.pdf (checked December 25, 2026).",
+      "heightMaxIn": 77,
+      "accompaniedBelowIn": 48,
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "headliner",
+      "standalonePage": false,
+      "summary": "A 2026 inverted family coaster that swoops over the ski lake at up to 44 mph. From 42 inches with a companion.",
+      "description": [
+        "Riders hang below 1,800 feet of track, climb a 90-foot lift and skim over the water ski lake at up to 44 mph.",
+        "SeaWorld calls it the tallest inverted family coaster in North America. It opened in 2026."
+      ],
+      "tips": [
+        "It is a gentler way to try hanging seats before The Great White, which needs 54 inches.",
+        "The ride hangs below its track, so secure loose shoes.",
+        "Read the [official page](https://seaworld.com/san-antonio/rides/barracuda-strike/) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "catapult-falls",
+      "name": "Catapult Falls",
+      "land": null,
+      "landNote": "The park’s ride page does not name an area. Check the current map.",
+      "type": "water-ride",
+      "status": "open",
+      "heightIn": 42,
+      "heightNote": "SeaWorld San Antonio lists a 42-inch minimum; guests under 48 inches need a supervising companion aged 14 or older. The maximum is 77 inches. Source: https://seaworld.com/san-antonio/-/media/commercial/seaworld-san-antonio/files/texas-accessibility-guide--rev-03112026.pdf (checked December 25, 2026).",
+      "heightMaxIn": 77,
+      "accompaniedBelowIn": 48,
+      "getsWet": "soaked",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A launched flume ride with a vertical lift and a very steep drop. SeaWorld showed it as temporarily closed on December 25, 2026.",
+      "description": [
+        "On December 25, 2026 SeaWorld’s ride page said Temporarily Closed and gave no reopening date.",
+        "Boats launch, rise on a vertical lift and fall down what SeaWorld calls the world’s steepest flume coaster drop. The ride lasts about five minutes."
+      ],
+      "tips": [
+        "Check the ride page before you plan a day around it.",
+        "Expect to be soaked. Phones, bags and hats are not allowed on board.",
+        "Read the [official page](https://seaworld.com/san-antonio/rides/catapult-falls/) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "journey-to-atlantis",
+      "name": "Journey to Atlantis",
+      "land": null,
+      "landNote": "The park’s ride page does not name an area. Check the current map.",
+      "type": "water-ride",
+      "status": "open",
+      "heightIn": 39,
+      "heightNote": "SeaWorld San Antonio lists a 39-inch minimum; guests from 39 to 51 inches need a supervising companion. Source: https://seaworld.com/san-antonio/-/media/commercial/seaworld-san-antonio/files/texas-accessibility-guide--rev-03112026.pdf (checked December 25, 2026).",
+      "accompaniedBelowIn": 52,
+      "getsWet": "soaked",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A water coaster with a 360-degree view at the top and a plunge into the lake. From 39 inches with a companion.",
+      "description": [
+        "The boat rises to a 360-degree view at the top, then runs over a reverse camelback and into the lake.",
+        "It shares a name with rides in Orlando and San Diego, but the height rules differ. Here riders of 39 to 51 inches need a companion."
+      ],
+      "tips": [
+        "You will get wet, so ride it in the warm part of the day.",
+        "Do not use the Orlando or San Diego heights for this ride.",
+        "Read the [official page](https://seaworld.com/san-antonio/rides/journey-to-atlantis/) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "beach-rescue-racer",
+      "name": "Beach Rescue Racer",
+      "land": null,
+      "landNote": "Rescue Jr. is outside the guide’s land directory.",
+      "landLabel": "Rescue Jr.",
+      "type": "roller-coaster",
+      "status": "open",
+      "heightIn": 38,
+      "heightNote": "SeaWorld San Antonio’s Rescue Jr. page lists a 38-inch minimum; guests under 48 inches need a supervising companion aged 14 or older. Source: https://seaworld.com/san-antonio/rescue-jr/ (checked December 25, 2026).",
+      "accompaniedBelowIn": 48,
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "minor",
+      "standalonePage": false,
+      "summary": "A rescue-jeep family coaster with 1,300 feet of track in Rescue Jr. From 38 inches with a companion.",
+      "description": [
+        "SeaWorld’s own pages disagree on height. The Rescue Jr. page says 38 inches, and 48 to ride alone. The March 2026 accessibility guide says 36 and 42. This guide shows the stricter pair.",
+        "Jeep-style cars run 1,300 feet of track on a mission to help stranded beach animals."
+      ],
+      "tips": [
+        "If your child is 36 or 37 inches, ask at the entrance before you rule it out.",
+        "The other Rescue Jr. rides and the splash area are close by.",
+        "Read the [official page](https://seaworld.com/san-antonio/rescue-jr/) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "tidal-surge",
+      "name": "Tidal Surge",
+      "land": null,
+      "landNote": "Ski lake is outside the guide’s land directory.",
+      "landLabel": "Ski lake",
+      "type": "spinner",
+      "opened": 2022,
+      "status": "open",
+      "heightIn": 48,
+      "heightNote": "SeaWorld San Antonio lists a 48-inch minimum. Source: https://seaworld.com/san-antonio/-/media/commercial/seaworld-san-antonio/files/texas-accessibility-guide--rev-03112026.pdf (checked December 25, 2026).",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A pair of giant swinging arms that reach 135 feet and 68 mph over the ski lake. The minimum is 48 inches.",
+      "description": [
+        "Two arms swing in opposite directions, higher each time, until riders reach 135 feet at 68 mph with their legs hanging free.",
+        "SeaWorld calls it the tallest and fastest ride of its kind."
+      ],
+      "tips": [
+        "It seats 40 riders at a time, so a long line can move quickly.",
+        "Watch a cycle first if anyone is unsure about heights.",
+        "Read the [official page](https://seaworld.com/san-antonio/rides/tidal-surge/) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
     }
   ]
 }

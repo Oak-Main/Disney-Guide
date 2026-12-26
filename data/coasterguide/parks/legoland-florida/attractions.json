@@ -529,6 +529,159 @@
       ],
       "image": null,
       "lastVerified": "2026-07"
+    },
+    {
+      "slug": "the-great-lego-race",
+      "name": "The Great LEGO Race",
+      "land": null,
+      "landNote": "The park’s ride page does not name an area. Check the current map.",
+      "type": "roller-coaster",
+      "status": "open",
+      "heightIn": 42,
+      "heightNote": "LEGOLAND Florida lists a 42-inch minimum; riders under 48 inches need a companion aged 14 or older and 48 inches tall in the same vehicle. Source: https://www.legoland.com/florida/things-to-do/theme-park/rides-attractions/the-great-lego-race/ (checked December 25, 2026).",
+      "accompaniedBelowIn": 48,
+      "companionMinimum": {
+        "age": 14,
+        "heightIn": 48
+      },
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A family coaster styled as a road rally of LEGO minifigure racers. From 42 inches with a companion.",
+      "description": [
+        "The coaster sends small cars around tight turns and quick drops with a race theme.",
+        "The park’s height list also mentions a virtual reality version. Ask on the day whether it is running."
+      ],
+      "tips": [
+        "The biggest thrill here for a child who has done The Dragon.",
+        "The companion has to ride in the same vehicle.",
+        "Read the [official page](https://www.legoland.com/florida/things-to-do/theme-park/rides-attractions/the-great-lego-race/) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "the-lego-movie-masters-of-flight",
+      "name": "THE LEGO MOVIE Masters of Flight",
+      "land": null,
+      "landNote": "THE LEGO MOVIE World is outside the guide’s land directory.",
+      "landLabel": "THE LEGO MOVIE World",
+      "type": "simulator",
+      "status": "open",
+      "heightIn": 40,
+      "heightNote": "LEGOLAND Florida lists a 40-inch minimum; riders under 52 inches need a companion aged 14 or older and 52 inches tall in the next seat. Source: https://www.legoland.com/florida/plan-your-visit/know-before-you-go/attraction-height-restrictions/ (checked December 25, 2026).",
+      "accompaniedBelowIn": 52,
+      "companionMinimum": {
+        "age": 14,
+        "heightIn": 52
+      },
+      "indoorOutdoor": "indoor",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "headliner",
+      "standalonePage": false,
+      "summary": "A flying theater on Emmet’s couch with a full-dome screen. From 40 inches with a companion who is 52 inches tall.",
+      "description": [
+        "The solo height is 52 inches, higher than any other ride listed for this park. The companion must also be 52 inches tall.",
+        "The suspended couch turns 180 degrees and swings out in front of a full-dome screen for a flight with characters from the film."
+      ],
+      "tips": [
+        "An older sibling may be too short to be the companion here, even if they qualified on The Dragon.",
+        "Indoors, so save it for the afternoon storms.",
+        "Read the [official page](https://www.legoland.com/florida/things-to-do/theme-park/rides-attractions/the-lego-movie-masters-of-flight/) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "ninjago-the-ride",
+      "name": "LEGO NINJAGO The Ride",
+      "land": null,
+      "landNote": "LEGO NINJAGO World is outside the guide’s land directory.",
+      "landLabel": "LEGO NINJAGO World",
+      "type": "interactive-game",
+      "status": "open",
+      "heightIn": 0,
+      "heightNote": "LEGOLAND Florida lists no minimum height; riders under 48 inches need a companion aged 14 or older and 48 inches tall. Source: https://www.legoland.com/florida/plan-your-visit/know-before-you-go/attraction-height-restrictions/ (checked December 25, 2026).",
+      "accompaniedBelowIn": 48,
+      "companionMinimum": {
+        "age": 14,
+        "heightIn": 48
+      },
+      "indoorOutdoor": "indoor",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A ride you play with hand movements, throwing fireballs and ice at the screen. No minimum height with a companion.",
+      "description": [
+        "Riders use hand movements to throw fireballs, lightning, shockwaves and ice at the Great Devourer on screen.",
+        "Anyone can ride with a companion who is at least 14 and 48 inches tall. Riders of 48 inches can go alone."
+      ],
+      "tips": [
+        "Show children the hand movements in the queue, so they are ready when it starts.",
+        "One of the few rides here that the whole family can do together.",
+        "Read the [official page](https://www.legoland.com/florida/plan-your-visit/know-before-you-go/attraction-height-restrictions/) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "lost-kingdom-adventure",
+      "name": "Lost Kingdom Adventure",
+      "land": null,
+      "landNote": "Land of Adventure is outside the guide’s land directory.",
+      "landLabel": "Land of Adventure",
+      "type": "dark-ride",
+      "status": "open",
+      "heightIn": 30,
+      "heightNote": "LEGOLAND Florida lists a 30-inch minimum; riders under 42 inches need a companion aged 14 or older. Source: https://www.legoland.com/florida/plan-your-visit/know-before-you-go/attraction-height-restrictions/ (checked December 25, 2026).",
+      "accompaniedBelowIn": 42,
+      "indoorOutdoor": "indoor",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A dark ride with laser blasters through an ancient tomb. From 30 inches with a companion, or 42 inches alone.",
+      "description": [
+        "Riders shoot at targets among mummies and skeletons as the car rolls through the tomb.",
+        "At 30 inches with a companion, it has the lowest height minimum this guide lists at the park."
+      ],
+      "tips": [
+        "A cool, shaded break in the Florida heat.",
+        "The scenes are dark, so sit beside a young child on a first ride.",
+        "Read the [official page](https://www.legoland.com/florida/plan-your-visit/know-before-you-go/attraction-height-restrictions/) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "unikittys-disco-drop",
+      "name": "Unikitty’s Disco Drop",
+      "land": null,
+      "landNote": "THE LEGO MOVIE World is outside the guide’s land directory.",
+      "landLabel": "THE LEGO MOVIE World",
+      "type": "drop-tower",
+      "status": "open",
+      "heightIn": 40,
+      "heightNote": "LEGOLAND Florida lists a 40-inch minimum; riders under 48 inches need a companion aged 14 or older and 48 inches tall. Source: https://www.legoland.com/florida/plan-your-visit/know-before-you-go/attraction-height-restrictions/ (checked December 25, 2026).",
+      "accompaniedBelowIn": 48,
+      "companionMinimum": {
+        "age": 14,
+        "heightIn": 48
+      },
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A small drop tower that bounces and spins. From 40 inches with a companion, or 48 inches alone.",
+      "description": [
+        "The ride lifts, drops and spins to match Unikitty’s moods.",
+        "It is a mild first taste of a drop tower for children who have reached 40 inches."
+      ],
+      "tips": [
+        "Let nervous children watch once before they ride.",
+        "Masters of Flight is in the same area and asks for a taller companion.",
+        "Read the [official page](https://www.legoland.com/florida/plan-your-visit/know-before-you-go/attraction-height-restrictions/) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
     }
   ]
 }

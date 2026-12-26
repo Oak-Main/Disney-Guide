@@ -814,6 +814,163 @@
       ],
       "image": null,
       "lastVerified": "2026-07"
+    },
+    {
+      "slug": "supreme-scream",
+      "name": "Supreme Scream",
+      "land": "the-boardwalk",
+      "type": "drop-tower",
+      "opened": 1998,
+      "status": "open",
+      "heightIn": 52,
+      "heightNote": "Knott’s lists a 52-inch minimum. Source: https://www.sixflags.com/knotts/attractions/supreme-scream (checked December 25, 2026).",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "headliner",
+      "standalonePage": false,
+      "summary": "A 252-foot tower that pulls riders down at more than 50 mph and bounces them back up. Minimum 52 inches.",
+      "description": [
+        "Riders go up 252 feet, then shoot down in about three seconds and bounce halfway back up before landing.",
+        "It opened in 1998. Knott’s says riders get about three seconds of weightlessness."
+      ],
+      "tips": [
+        "The same 52-inch minimum applies to Xcelerator, so one measurement settles both.",
+        "The top has one of the widest views in Orange County. Keep your eyes open.",
+        "Read the [official page](https://www.sixflags.com/knotts/attractions/supreme-scream) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "coast-rider",
+      "name": "Coast Rider",
+      "land": "the-boardwalk",
+      "type": "roller-coaster",
+      "opened": 2013,
+      "status": "open",
+      "heightIn": 44,
+      "heightNote": "Knott’s lists a 44-inch minimum with a companion and 54 inches to ride alone. Source: https://www.sixflags.com/knotts/attractions/coast-rider (checked December 25, 2026).",
+      "accompaniedBelowIn": 54,
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A family coaster of hairpin turns above the Boardwalk. From 44 inches with a companion, or 54 inches alone.",
+      "description": [
+        "Small cars climb 52 feet and run a 1,339-foot track of sharp, flat turns and short drops.",
+        "It opened in 2013. It is the Boardwalk’s family coaster, next to much bigger rides."
+      ],
+      "tips": [
+        "The 54-inch solo height is high for a family coaster. Most children need a companion.",
+        "Each car holds a small group, so go early if the line is short.",
+        "Read the [official page](https://www.sixflags.com/knotts/attractions/coast-rider) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "snoopys-tenderpaw-twister-coaster",
+      "name": "Snoopy’s Tenderpaw Twister Coaster",
+      "land": "camp-snoopy",
+      "type": "roller-coaster",
+      "opened": 2024,
+      "status": "open",
+      "heightIn": 36,
+      "heightNote": "Knott’s lists a 36-inch minimum with a companion and 42 inches to ride alone. Source: https://www.sixflags.com/knotts/attractions/snoopys-tenderpaw-twister-coaster (checked December 25, 2026).",
+      "accompaniedBelowIn": 42,
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "minor",
+      "standalonePage": false,
+      "summary": "A 2024 first coaster in Camp Snoopy with a small launch. Riders from 36 inches can board with a companion.",
+      "description": [
+        "The Beagle Scout train climbs a short hill and takes a mild launch through the trees of Camp Snoopy. The park pitches it as a first coaster.",
+        "It opened in 2024 as part of the rebuilt Camp Snoopy."
+      ],
+      "tips": [
+        "Start here, then try Sierra Sidewinder, which begins at 42 inches with a companion.",
+        "Parents can ride along.",
+        "Read the [official page](https://www.sixflags.com/knotts/attractions/snoopys-tenderpaw-twister-coaster) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "timber-mountain-log-ride",
+      "name": "Timber Mountain Log Ride",
+      "land": "ghost-town",
+      "type": "water-ride",
+      "opened": 1969,
+      "status": "open",
+      "heightIn": 36,
+      "heightNote": "Knott’s lists a 36-inch minimum with a companion and 46 inches to ride alone. Source: https://www.sixflags.com/knotts/attractions/timber-mountain-log-ride (checked December 25, 2026).",
+      "accompaniedBelowIn": 46,
+      "getsWet": "light",
+      "indoorOutdoor": "mixed",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "headliner",
+      "standalonePage": false,
+      "summary": "A 1969 log flume through an indoor lumber camp in a mountain, restored in 2013. From 36 inches with a companion.",
+      "description": [
+        "Logs float through an 85-foot mountain filled with scenes of a nineteenth-century lumber camp before the final plunge.",
+        "The ride opened in 1969 and came back in 2013 with restored scenes, new figures and new effects. It is one of the best rides in the park for a mixed-age family."
+      ],
+      "tips": [
+        "You may get splashed, but this is not a soaking ride.",
+        "Most of it is under cover, so it works well on a hot day.",
+        "Read the [official page](https://www.sixflags.com/knotts/attractions/timber-mountain-log-ride) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "knotts-bear-y-tales-return-to-the-fair",
+      "name": "Knott’s Bear-y Tales: Return to the Fair",
+      "land": "the-boardwalk",
+      "type": "dark-ride",
+      "opened": 2021,
+      "status": "open",
+      "heightIn": 46,
+      "heightNote": "Knott’s lists a 46-inch minimum. Source: https://www.sixflags.com/knotts/attractions/knotts-beary-tales-return-to-the-fair (checked December 25, 2026).",
+      "indoorOutdoor": "indoor",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A 4-D shooting ride through a storybook county fair, with stolen boysenberry pies to win back.",
+      "description": [
+        "Riders use jelly blasters to recover pies from Crafty Coyote through scenes based on the park’s original Bear-y Tales ride, including Frog Forest and Weird Woods.",
+        "It opened in 2021 on the site of Voyage to the Iron Reef. The park’s page lists 46 inches and does not state a lower height with a companion."
+      ],
+      "tips": [
+        "Smaller children: ask at the entrance whether they can ride with an adult. The park’s page does not say.",
+        "Indoors and gentle, so it suits a rest between coasters.",
+        "Read the [official page](https://www.sixflags.com/knotts/attractions/knotts-beary-tales-return-to-the-fair) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "la-revolucion",
+      "name": "La Revolución",
+      "land": "fiesta-village",
+      "type": "spinner",
+      "opened": 2003,
+      "status": "open",
+      "heightIn": 48,
+      "heightNote": "Knott’s lists a 48-inch minimum. Source: https://www.sixflags.com/knotts/attractions/la-revolucion (checked December 25, 2026).",
+      "motionSickness": "high",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A swinging, spinning pendulum in Fiesta Village that reaches 64 feet. The minimum is 48 inches.",
+      "description": [
+        "Riders face inward and swing 120 degrees each way while the ring turns at up to nine rotations a minute.",
+        "It reaches 64 feet. It opened in 2003."
+      ],
+      "tips": [
+        "Sol Spin is nearby and stronger, but it needs 54 inches.",
+        "Not a good follow-up to a meal.",
+        "Read the [official page](https://www.sixflags.com/knotts/attractions/la-revolucion) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
     }
   ]
 }

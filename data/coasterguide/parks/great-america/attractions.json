@@ -47,7 +47,7 @@
       "standalonePage": true,
       "summary": "The 208-foot hyper through the canyon — a twisted first drop, sixty seconds of floating airtime, and the park's best steel ride.",
       "description": [
-        "Raging Bull is a B&M hypercoaster themed into the Southwest Territory canyon and has been the park's flagship since 1999. The signature is the first drop's shape: rather than a straight plunge, the train slides off the crest into a banked, twisting descent that mixes falling and turning into one sustained moment.",
+        "Raging Bull is a B&M hypercoaster themed into the Southwest Territory canyon and has been the park's flagship since 1999. The signature is the first drop's shape: rather than a straight plunge, the train slides off the crest into a banked, twisting descent that mixes falling and turning into one sustained moment. Six Flags closed it in October 2026 to add seat belts ([company update](https://www.sixflags.com/blog/update-from-john-reilly-six-flags)), and its ride page still said Temporarily Closed on December 25, 2026.",
         "What follows is the B&M hyper formula at its most crowd-pleasing — enormous speed carried into a series of hills where the train floats, high banked turns, and a hammerhead finale. No inversions, lap-bar restraints, and a capacity that keeps the queue honest.",
         "It is the park's best answer for a cautious rider who wants to feel what the big coasters offer without loops or launches. For enthusiasts it is the comfortable giant that anchors every visit."
       ],
@@ -475,7 +475,7 @@
       "standalonePage": false,
       "summary": "The record launch coaster — zero to nearly 80 mph in under two seconds into the fastest inverted loop anywhere.",
       "description": [
-        "Maxx Force is a Premier launched coaster built around one statistic: acceleration. The launch is among the fastest in American parks, and it feeds straight into a huge corkscrew-style inversion that was record-setting for its speed through a loop.",
+        "Maxx Force is a Premier launched coaster built around one statistic: acceleration. The launch is among the fastest in American parks, and it feeds straight into a huge corkscrew-style inversion that was record-setting for its speed through a loop. On December 25, 2026 the park listed it on its [scheduled ride closures page](https://www.sixflags.com/greatamerica/scheduled-ride-closures) with no reopening date.",
         "The ride is a minute long and the launch is most of it. Riders who love launches rank it at the top of the park; riders who do not rank it first to skip. Either way it is the park's most concentrated thrill."
       ],
       "tips": [
@@ -557,6 +557,305 @@
       ],
       "image": null,
       "lastVerified": "2026-07"
+    },
+    {
+      "slug": "wrath-of-rakshasa",
+      "name": "Wrath of Rakshasa",
+      "land": "county-fair",
+      "type": "roller-coaster",
+      "opened": 2025,
+      "status": "open",
+      "heightIn": 48,
+      "heightNote": "Six Flags lists a 48-inch minimum and a 78-inch maximum. Source: https://www.sixflags.com/greatamerica/attractions/wrath-of-rakshasa (checked December 25, 2026).",
+      "heightMaxIn": 78,
+      "goesUpsideDown": true,
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "headliner",
+      "standalonePage": false,
+      "summary": "A 2025 dive coaster with a 171-foot, 96-degree drop and five inversions. Riders must be 48 to 78 inches tall.",
+      "description": [
+        "The train climbs 180 feet, hangs over the edge, then falls 171 feet at 96 degrees and reaches nearly 67 mph. Six Flags calls it the steepest dive coaster with the most inversions.",
+        "Bolliger & Mabillard built it with 3,239 feet of track. Trains seat riders in three rows of seven, so most seats have a wide view of the drop."
+      ],
+      "tips": [
+        "The front row looks straight down during the hold.",
+        "It is the park’s newest coaster, so check the wait before you walk over.",
+        "Read the [official page](https://www.sixflags.com/greatamerica/attractions/wrath-of-rakshasa) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "x-flight",
+      "name": "X Flight",
+      "land": "county-fair",
+      "type": "roller-coaster",
+      "opened": 2012,
+      "status": "open",
+      "heightIn": 52,
+      "heightNote": "Six Flags lists a 52-inch minimum and a 78-inch maximum. Source: https://www.sixflags.com/greatamerica/attractions/x-flight (checked December 25, 2026).",
+      "heightMaxIn": 78,
+      "goesUpsideDown": true,
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "headliner",
+      "standalonePage": false,
+      "summary": "A wing coaster that seats riders out beside the track and flips them through a narrow gap in a tower.",
+      "description": [
+        "Seats hang on either side of the train with nothing above or below. The 3,000-foot course reaches 55 mph and ends with a last-second flip through a keyhole opening.",
+        "Bolliger & Mabillard built it, and it opened in 2012. The minimum is 52 inches, not the 48 of most coasters here."
+      ],
+      "tips": [
+        "Left and right seats give different rides, so go twice if the line allows.",
+        "Riders between 48 and 51 inches can try Wrath of Rakshasa or Demon instead.",
+        "Read the [official page](https://www.sixflags.com/greatamerica/attractions/x-flight) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "viper",
+      "name": "Viper",
+      "land": "southwest-territory",
+      "type": "roller-coaster",
+      "opened": 1995,
+      "status": "open",
+      "heightIn": 48,
+      "heightNote": "Six Flags lists a 48-inch minimum. Source: https://www.sixflags.com/greatamerica/attractions/viper (checked December 25, 2026).",
+      "goesUpsideDown": false,
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A wooden coaster in the classic cyclone style, with eleven drops and a 55 mph top speed.",
+      "description": [
+        "Viper rises ten stories and runs through eleven drops and steep turns at up to 55 mph, with plenty of moments out of the seat.",
+        "Six Flags built it itself, and it opened in 1995."
+      ],
+      "tips": [
+        "Sit near the back for the strongest airtime.",
+        "It shares its corner of the park with Giant Drop.",
+        "Read the [official page](https://www.sixflags.com/greatamerica/attractions/viper) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "demon",
+      "name": "Demon",
+      "land": "county-fair",
+      "type": "roller-coaster",
+      "opened": 1976,
+      "status": "open",
+      "heightIn": 48,
+      "heightNote": "Six Flags lists a 48-inch minimum. Source: https://www.sixflags.com/greatamerica/attractions/demon (checked December 25, 2026).",
+      "goesUpsideDown": true,
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A 1976 looping coaster with two loops, two corkscrews and a dark tunnel, still running at 45 mph.",
+      "description": [
+        "Demon has run since the park opened in 1976. The 2,130-foot course drops into two vertical loops, passes through a lit rock tunnel and finishes with a double corkscrew.",
+        "Arrow Dynamics built it. Whizzer, the park’s other surviving 1976 coaster, is the gentler of the two."
+      ],
+      "tips": [
+        "Hold your head back against the seat through the loops.",
+        "A good choice for a first looping coaster at 48 inches.",
+        "Read the [official page](https://www.sixflags.com/greatamerica/attractions/demon) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "the-flash-vertical-velocity",
+      "name": "The Flash: Vertical Velocity",
+      "land": null,
+      "landNote": "DC Universe is outside the guide’s land directory.",
+      "landLabel": "DC Universe",
+      "type": "roller-coaster",
+      "opened": 2001,
+      "status": "open",
+      "heightIn": 52,
+      "heightNote": "Six Flags lists a 52-inch minimum and an 80-inch maximum. Source: https://www.sixflags.com/greatamerica/attractions/flash-vertical-velocity (checked December 25, 2026).",
+      "heightMaxIn": 80,
+      "goesBackwards": true,
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "headliner",
+      "standalonePage": false,
+      "summary": "A launched coaster that fires riders up two 185-foot towers, one twisted and one straight. Minimum 52 inches.",
+      "description": [
+        "The train hangs below the track and launches forward up a twisted 185-foot tower, then backward up a vertical one, passing through the station between climbs.",
+        "Intamin built it, and it opened in 2001 as Vertical Velocity. Great Adventure has a ride with the same name that is a different coaster with different height rules."
+      ],
+      "tips": [
+        "It launches both forward and backward, so skip it if reverse motion bothers you.",
+        "Do not use Great Adventure’s heights for this ride. They are not the same.",
+        "Read the [official page](https://www.sixflags.com/greatamerica/attractions/flash-vertical-velocity) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "the-dark-knight-coaster",
+      "name": "The Dark Knight Coaster",
+      "land": null,
+      "landNote": "Orleans Place is outside the guide’s land directory.",
+      "landLabel": "Orleans Place",
+      "type": "roller-coaster",
+      "opened": 2008,
+      "status": "open",
+      "heightIn": 42,
+      "heightNote": "Six Flags lists a 42-inch minimum with a companion and 48 inches to ride alone. Source: https://www.sixflags.com/greatamerica/attractions/dark-knight-coaster (checked December 25, 2026).",
+      "accompaniedBelowIn": 48,
+      "indoorOutdoor": "indoor",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A fully enclosed coaster set in Gotham City’s subway, with The Joker on the loose. From 42 inches with a companion.",
+      "description": [
+        "Riders try to leave Gotham City by its worn-out subway while The Joker is at large. The whole ride is inside a building.",
+        "Mack Rides built it, and it opened in 2008. Riders from 42 to 47 inches need a companion."
+      ],
+      "tips": [
+        "Its darkness and sudden effects can upset young riders who meet the height.",
+        "Being indoors makes it a good pick in bad weather.",
+        "Read the [official page](https://www.sixflags.com/greatamerica/attractions/dark-knight-coaster) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "sprocket-rockets",
+      "name": "Sprocket Rockets",
+      "land": null,
+      "landNote": "Camp Cartoon is outside the guide’s land directory.",
+      "landLabel": "Camp Cartoon",
+      "type": "roller-coaster",
+      "opened": 1998,
+      "status": "open",
+      "heightIn": 36,
+      "heightNote": "Six Flags lists a 36-inch minimum with a companion and 42 inches to ride alone. Source: https://www.sixflags.com/greatamerica/attractions/sprocket-rockets (checked December 25, 2026).",
+      "accompaniedBelowIn": 42,
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "minor",
+      "standalonePage": false,
+      "summary": "A junior coaster with a space theme in Camp Cartoon. Riders from 36 inches can board with a companion.",
+      "description": [
+        "The rocket train runs a short course of small hills and curves meant for a child’s second or third coaster.",
+        "Vekoma built it, and it opened in 1998."
+      ],
+      "tips": [
+        "Camp Cartoon rides can close before the rest of the park. Go early in the day.",
+        "Little Dipper has the same 36-inch start and a gentler pace.",
+        "Read the [official page](https://www.sixflags.com/greatamerica/attractions/sprocket-rockets) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "little-dipper",
+      "name": "Little Dipper",
+      "land": "yukon-territory",
+      "type": "roller-coaster",
+      "opened": 2010,
+      "status": "open",
+      "heightIn": 36,
+      "heightNote": "Six Flags lists a 36-inch minimum with a companion and 44 inches to ride alone. Source: https://www.sixflags.com/greatamerica/attractions/little-dipper (checked December 25, 2026).",
+      "accompaniedBelowIn": 44,
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "minor",
+      "standalonePage": false,
+      "summary": "A 1950 wooden kids’ coaster moved here from Kiddieland. It runs at 20 mph and takes riders from 36 inches.",
+      "description": [
+        "Little Dipper ran at Kiddieland in Melrose Park for decades before it moved here and opened in 2010. It stands about 30 feet at its highest and reaches 20 mph.",
+        "It is a real wooden coaster at a child’s scale. Riders under 44 inches need a companion."
+      ],
+      "tips": [
+        "Its 44-inch solo height is two inches above Sprocket Rockets, so check both signs.",
+        "It is worth a lap for adults who grew up near Chicago.",
+        "Read the [official page](https://www.sixflags.com/greatamerica/attractions/little-dipper) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "giant-drop",
+      "name": "Giant Drop",
+      "land": "southwest-territory",
+      "type": "drop-tower",
+      "opened": 1997,
+      "status": "open",
+      "heightIn": 48,
+      "heightNote": "Six Flags lists a 48-inch minimum. Source: https://www.sixflags.com/greatamerica/attractions/giant-drop (checked December 25, 2026).",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A 227-foot drop tower that releases riders into a 62 mph fall. The minimum is 48 inches.",
+      "description": [
+        "Riders sit with legs hanging, rise slowly up the tower, pause, then fall at up to 62 mph.",
+        "Intamin built it, and it opened in 1997."
+      ],
+      "tips": [
+        "The slow climb is the hard part for nervous riders. There is no way off once it starts.",
+        "High wind can close it.",
+        "Read the [official page](https://www.sixflags.com/greatamerica/attractions/giant-drop) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "sky-striker",
+      "name": "Sky Striker",
+      "land": "county-fair",
+      "type": "spinner",
+      "opened": 2024,
+      "status": "open",
+      "heightIn": 52,
+      "heightNote": "Six Flags lists a 52-inch minimum and an 80-inch maximum. Source: https://www.sixflags.com/greatamerica/attractions/sky-striker (checked December 25, 2026).",
+      "heightMaxIn": 80,
+      "motionSickness": "high",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A 17-story spinning pendulum that swings riders at up to 75 mph. Riders must be 52 to 80 inches tall.",
+      "description": [
+        "The arm swings higher with each pass while the seats rotate, reaching 17 stories and 75 mph.",
+        "Zamperla built it, and it opened in 2024."
+      ],
+      "tips": [
+        "Skip it on a full stomach.",
+        "Watch one full cycle first if anyone in the group is unsure.",
+        "Read the [official page](https://www.sixflags.com/greatamerica/attractions/sky-striker) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "justice-league-battle-for-metropolis",
+      "name": "Justice League: Battle for Metropolis",
+      "land": null,
+      "landNote": "Metropolis Plaza is outside the guide’s land directory.",
+      "landLabel": "Metropolis Plaza",
+      "type": "dark-ride",
+      "opened": 2016,
+      "status": "open",
+      "heightIn": 42,
+      "heightNote": "Six Flags lists a 42-inch minimum with a companion and 48 inches to ride alone. Source: https://www.sixflags.com/greatamerica/attractions/justice-league-battle-for-metropolis (checked December 25, 2026).",
+      "accompaniedBelowIn": 48,
+      "indoorOutdoor": "indoor",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "An indoor shooting ride against the Joker and Lex Luthor. Riders from 42 inches can board with a companion.",
+      "description": [
+        "Riders fire at targets from a moving vehicle as it passes through scenes of Metropolis.",
+        "Sally Corporation built it, and it opened in 2016."
+      ],
+      "tips": [
+        "An easy ride for a group of mixed heights to share.",
+        "Use it as a break from sun or rain.",
+        "Read the [official page](https://www.sixflags.com/greatamerica/attractions/justice-league-battle-for-metropolis) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
     }
   ]
 }

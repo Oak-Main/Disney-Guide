@@ -63,7 +63,7 @@ test('enum labels fall back rather than rendering a raw slug', () => {
 test('score labels stay inside their range', () => {
   assert.equal(f.intensityLabel(1), 'Very gentle')
   assert.equal(f.intensityLabel(5), 'Extreme')
-  assert.equal(f.intensityLabel(undefined), 'Moderate')
+  assert.equal(f.intensityLabel(undefined), 'Not rated')
   assert.equal(f.scaryLabel(1), 'Not scary')
   assert.equal(f.scaryLabel(5), 'Genuinely frightening')
   assert.equal(f.mustTryLabel(5), 'Do not leave without it')

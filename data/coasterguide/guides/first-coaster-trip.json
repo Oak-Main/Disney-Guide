@@ -32,11 +32,11 @@
         "title": "First park by party type",
         "columns": ["Your party", "Best first park", "Why"],
         "rows": [
-          ["Kids under 48 in", "Legoland CA or FL", "Listed minimums run from 34 to 42 inches, with a companion for smaller riders"],
+          ["Kids under 48 in", "Legoland CA or FL", "Listed minimums run from 30 to 42 inches, usually with a companion for smaller riders"],
           ["Mixed ages", "Knott's Berry Farm", "Real thrill tier plus a genuine family park"],
           ["Thrill-first teens and adults", "Magic Mountain", "The deepest coaster lineup on this site"],
           ["Northeast locals", "Great Adventure", "El Toro plus a deep supporting lineup"],
-          ["Orlando trip add-on", "SeaWorld Orlando", "Five real coasters ten minutes from the resorts"]
+          ["Orlando trip add-on", "SeaWorld Orlando", "Six big coasters ten minutes from the Universal resort"]
         ]
       }
     },

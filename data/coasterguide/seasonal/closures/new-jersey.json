@@ -2,7 +2,7 @@
   "resort": "new-jersey",
   "slug": "new-jersey",
   "title": "Six Flags Great Adventure Closures and Construction",
-  "titleTail": ": What We Can Support, 2026-07",
+  "titleTail": ": Rides Closed Now, December 2026",
   "h1": "Great Adventure closures: what this site can actually support",
   "description": "The closure tracker for Six Flags Great Adventure — the Kingda Ka retirement and what else this site can support.",
   "intro": [
@@ -10,6 +10,46 @@
     "Items land here when a closure is confirmed and load-bearing for planning; they leave when the ride reopens or is removed. The verification month on each item says when it was last checked."
   ],
   "items": [
+    {
+      "name": "Nitro",
+      "parkSlug": "great-adventure",
+      "attractionSlug": "nitro",
+      "status": "indefinite",
+      "since": "2026-10",
+      "reopening": null,
+      "checked": "2026-12-25",
+      "note": "Closed since October 2026 while Six Flags adds seat belts (https://www.sixflags.com/blog/update-from-john-reilly-six-flags). The ride page said Temporarily Closed on December 25, 2026, with no reopening date."
+    },
+    {
+      "name": "El Toro",
+      "parkSlug": "great-adventure",
+      "attractionSlug": "el-toro",
+      "status": "indefinite",
+      "since": null,
+      "reopening": null,
+      "checked": "2026-12-25",
+      "note": "Listed on the park's scheduled closures page without dates: https://www.sixflags.com/greatadventure/scheduled-ride-closures. Checked December 25, 2026."
+    },
+    {
+      "name": "Medusa",
+      "parkSlug": "great-adventure",
+      "attractionSlug": "medusa",
+      "status": "indefinite",
+      "since": null,
+      "reopening": null,
+      "checked": "2026-12-25",
+      "note": "Listed on the park's scheduled closures page without dates: https://www.sixflags.com/greatadventure/scheduled-ride-closures. Checked December 25, 2026."
+    },
+    {
+      "name": "Runaway Train",
+      "parkSlug": "great-adventure",
+      "attractionSlug": "runaway-train",
+      "status": "indefinite",
+      "since": null,
+      "reopening": null,
+      "checked": "2026-12-25",
+      "note": "Listed on the park's scheduled closures page without dates: https://www.sixflags.com/greatadventure/scheduled-ride-closures. Checked December 25, 2026."
+    },
     {
       "name": "Kingda Ka",
       "parkSlug": "great-adventure",
@@ -39,10 +79,10 @@
     }
   ],
   "freshness": {
-    "verified": "2026-07",
+    "verified": "2026-12",
     "confidence": "expected",
-    "sourceNote": "Structure and policy of the tracker; the items carry their own verification months.",
-    "reviewBy": "2026-12",
+    "sourceNote": "The parks' own closure and ride pages, checked December 25, 2026, for rides marked as closed without a return date. Older permanent closures keep their own dates.",
+    "reviewBy": "2027-01",
     "cycle": "rolling"
   }
 }

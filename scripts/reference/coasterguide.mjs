@@ -41,6 +41,16 @@ export const HEIGHTS = {
     'batman: the ride': 54,
     "riddler's revenge": 54,
     ninja: 42,
+    // Added from the parks' own ride pages and guides, December 25, 2026.
+    'wonder woman flight of courage': 48,
+    scream: 54,
+    apocalypse: 48,
+    'the great american revolution': 48,
+    'road runner express': 36,
+    'canyon cruiser': 36,
+    'lex luthor: drop of doom': 48,
+    crazanity: 52,
+    'justice league: battle for metropolis': 42,
   },
 
   /* Arlington, Texas. */
@@ -52,6 +62,17 @@ export const HEIGHTS = {
     'runaway mine train': 48,
     'judge roy scream': 48,
     skyscreamer: 44,
+    // Added from the parks' own ride pages and guides, December 25, 2026.
+    'tormenta rampaging run': 48,
+    'batman: the ride': 54,
+    'the joker': 48,
+    pandemonium: 42,
+    'runaway mountain': 48,
+    'aquaman: power wave': 48,
+    'mini mine train': 36,
+    'wile e. coyote’s grand canyon blaster': 36,
+    'superman: tower of power': 52,
+    'justice league: battle for metropolis': 42,
   },
 
   /* Jackson, New Jersey. Kingda Ka's 48 is asserted even though the dataset records it as
@@ -66,6 +87,17 @@ export const HEIGHTS = {
     'dark knight': 42,
     'skull mountain': 44,
     'jersey devil': 48,
+    // Added from the parks' own ride pages and guides, December 25, 2026.
+    medusa: 54,
+    'the joker': 48,
+    'the flash: vertical velocity': 48,
+    'barrels o’ fun': 48,
+    'runaway train': 44,
+    'harley quinn crazy train': 41,
+    'lil’ devil coaster': 42,
+    'wonder woman: lasso of truth': 52,
+    'justice league: battle for metropolis': 42,
+    'saw mill log flume': 46,
   },
 
   /* Gurnee, Illinois. */
@@ -79,6 +111,18 @@ export const HEIGHTS = {
     whizzer: 36,
     'maxx force': 48,
     joker: 48,
+    // Added from the parks' own ride pages and guides, December 25, 2026.
+    'wrath of rakshasa': 48,
+    'x flight': 52,
+    viper: 48,
+    demon: 48,
+    'the flash: vertical velocity': 52,
+    'the dark knight coaster': 42,
+    'sprocket rockets': 36,
+    'little dipper': 36,
+    'giant drop': 48,
+    'sky striker': 52,
+    'justice league: battle for metropolis': 42,
   },
 
   /* Buena Park, California. Knott's official ride pages checked 2026-12-24. */
@@ -94,11 +138,39 @@ export const HEIGHTS = {
     'calico river rapids': 46,
     'sierra sidewinder': 42,
     'pony express': 48,
+    // Added from the parks' own ride pages and guides, December 25, 2026.
+    'supreme scream': 52,
+    'coast rider': 44,
+    'snoopy’s tenderpaw twister coaster': 36,
+    'timber mountain log ride': 36,
+    'knott’s bear-y tales: return to the fair': 46,
+    'la revolución': 48,
   },
 
   // LEGOLAND minimums may have a separate unaccompanied threshold.
-  'legoland-california': { dragon: 40, coastersaurus: 36, 'captain cranky': 34 },
-  'legoland-florida': { galacticoaster: 36, dragon: 40, coastersaurus: 42, 'coast guard academy': 34 },
+  'legoland-california': {
+    dragon: 40,
+    coastersaurus: 36,
+    'captain cranky': 34,
+    // Added from the parks' own ride pages and guides, December 25, 2026.
+    galacticoaster: 36,
+    'lego technic coaster': 42,
+    'lost kingdom adventure': 30,
+    'unikitty’s disco drop': 40,
+    'emmet’s flying adventure ride': 40,
+  },
+  'legoland-florida': {
+    galacticoaster: 36,
+    dragon: 40,
+    coastersaurus: 42,
+    'coast guard academy': 34,
+    // Added from the parks' own ride pages and guides, December 25, 2026.
+    'the great lego race': 42,
+    'the lego movie masters of flight': 40,
+    'lego ninjago the ride': 0,
+    'lost kingdom adventure': 30,
+    'unikitty’s disco drop': 40,
+  },
 
   /* San Diego, California. Emperor corrected 2026-12-21 from the official Ride Accessibility Guide:
      https://seaworld.com/san-diego/-/media/migrated-media/seaworld-san-diego/files/pdf/access-guide-2024-new.pdf#page=13 */
@@ -108,6 +180,8 @@ export const HEIGHTS = {
     manta: 48,
     'journey to atlantis': 42,
     'arctic rescue': 48,
+    // Added from the parks' own ride pages and guides, December 25, 2026.
+    'shipwreck rapids': 42,
   },
 
   /* San Antonio, Texas. */
@@ -116,6 +190,13 @@ export const HEIGHTS = {
     'steel eel': 48,
     'wave breaker': 48,
     'rio loco': 42,
+    // Added from the parks' own ride pages and guides, December 25, 2026.
+    'texas stingray': 46,
+    'barracuda strike': 42,
+    'catapult falls': 42,
+    'journey to atlantis': 39,
+    'beach rescue racer': 38,
+    'tidal surge': 48,
   },
 
   /* Orlando, Florida. */
@@ -127,6 +208,10 @@ export const HEIGHTS = {
     pipeline: 54,
     'journey to atlantis': 42,
     'infinity falls': 42,
+    // Added from the parks' own ride pages and guides, December 25, 2026.
+    'penguin trek': 42,
+    'expedition odyssey: fire & ice': 39,
+    'super grover’s box car derby': 38,
   },
 }
 
@@ -134,7 +219,7 @@ export const HEIGHTS = {
  * Heights that are plausible at these parks. Coaster-park minimums run higher and wider than
  * Disney's, and 52/54/56 are real numbers here that would be typos on a Disney table.
  */
-export const PLAUSIBLE_HEIGHTS = [34, 36, 38, 40, 42, 44, 46, 48, 52, 54, 56]
+export const PLAUSIBLE_HEIGHTS = [30, 34, 36, 38, 39, 40, 41, 42, 44, 46, 48, 52, 54, 56]
 
 /** No attraction at these parks is known to carry two legitimate minimums. */
 export const DUAL_HEIGHTS = {}
@@ -239,18 +324,18 @@ export const MUST_BE_CLOSED = {
 
 /** Attractions that must be present AND operating. Headliners only — omission is the failure mode. */
 export const MUST_BE_OPEN = {
-  'magic-mountain': ['twisted colossus', 'goliath', 'tatsu', 'gold rusher', 'west coast racers'],
-  'six-flags-over-texas': ['new texas giant', 'titan'],
+  'magic-mountain': ['twisted colossus', 'goliath', 'tatsu', 'gold rusher', 'west coast racers', 'wonder woman flight of courage'],
+  'six-flags-over-texas': ['new texas giant', 'titan', 'tormenta'],
   'great-adventure': ['el toro', 'nitro'],
-  'great-america': ['raging bull', 'goliath'],
+  'great-america': ['raging bull', 'goliath', 'wrath of rakshasa'],
   'knotts-berry-farm': ['ghostrider', 'xcelerator'],
-  'legoland-california': ['coastersaurus'],
+  'legoland-california': ['coastersaurus', 'galacticoaster'],
   'legoland-florida': ['the dragon'],
   'seaworld-san-diego': ['emperor', 'electric eel'],
   // Iron Rattler is at Six Flags Fiesta Texas, not a SeaWorld San Antonio inventory requirement.
   // Source: https://www.sixflags.com/fiestatexas/attractions/iron-rattler
-  'seaworld-san-antonio': ['great white', 'steel eel'],
-  'seaworld-orlando': ['mako', 'kraken', 'manta'],
+  'seaworld-san-antonio': ['great white', 'steel eel', 'texas stingray', 'barracuda strike'],
+  'seaworld-orlando': ['mako', 'kraken', 'manta', 'penguin trek'],
 }
 
 /**

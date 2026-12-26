@@ -497,6 +497,33 @@
       ],
       "image": null,
       "lastVerified": "2026-07"
+    },
+    {
+      "slug": "shipwreck-rapids",
+      "name": "Shipwreck Rapids",
+      "land": null,
+      "landNote": "The park’s ride page does not name an area. Check the current map.",
+      "type": "water-ride",
+      "status": "open",
+      "heightIn": 42,
+      "heightNote": "SeaWorld San Diego lists a 42-inch minimum and a 74-inch maximum. Source: https://seaworld.com/san-diego/rides/ (checked December 25, 2026).",
+      "heightMaxIn": 74,
+      "getsWet": "soaked",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A river raft ride with rapids and a waterfall finish. Riders must be 42 to 74 inches tall.",
+      "description": [
+        "Round rafts drift down a winding river, pick up speed through whitewater, and pass a waterfall at the end.",
+        "The 74-inch maximum is unusual for a raft ride. Anyone over 6 feet 2 inches should check before joining the line."
+      ],
+      "tips": [
+        "SeaWorld rates it Soaked, so bring a change of clothes.",
+        "Manta and the park’s other coasters are easier in dry shoes, so do them first.",
+        "Read the [official page](https://seaworld.com/san-diego/rides/shipwreck-rapids/) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
     }
   ]
 }

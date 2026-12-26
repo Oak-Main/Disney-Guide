@@ -68,14 +68,14 @@ test('height checker never treats an unverified minimum as rider eligibility', a
 
   move(42)
   html = section()
-  assert.match(html, /<small>1 meet the height rule \(1 with a supervising companion\)<\/small>/)
+  assert.match(html, /<small>2 meet the height rule \(1 with a supervising companion\)<\/small>/)
   assert.match(html, /<li>Journey to Atlantis · with a supervising companion<\/li>/)
   assert.doesNotMatch(html, /data-blocked[^>]*>Journey to Atlantis/)
   assert.match(html, /data-blocked data-need="48">Manta/)
 
   move(48)
   html = section()
-  assert.match(html, /<small>3 meet the height rule<\/small>/)
+  assert.match(html, /<small>4 meet the height rule<\/small>/)
   for (const name of ['Journey to Atlantis', 'Manta', 'Arctic Rescue']) assert.match(html, new RegExp(`<li>${name}</li>`))
   assert.match(html, /Height is one rule\. Check other rider rules with the park\./)
   assert.doesNotMatch(html, /data-blocked[^>]*>(?:Manta|Arctic Rescue)/)

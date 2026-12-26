@@ -754,7 +754,7 @@
         },
         {
           "q": "What is the height requirement for Ninja?",
-          "a": "42 inches. It is the lowest minimum among the current coasters this guide tracks at Magic Mountain. Gold Rusher requires 48 inches and is not an alternative for a rider below 42 inches."
+          "a": "42 inches. Only the two small coasters in Looney Tunes Land, Canyon Cruiser and Road Runner Express, are lower, at 36 inches. Gold Rusher requires 48 inches and is not an alternative for a rider below 42 inches."
         },
         {
           "q": "Does Ninja go upside down?",
@@ -838,6 +838,247 @@
       "lastVerified": "2026-10",
       "aliases": ["Goldrusher"],
       "riderRestrictions": ["Maintain an upright seated position with the back against the seatback and keep arms, hands, legs and feet inside the vehicle.", "Step up and down into the vehicle; wheelchair users must transfer to the ride vehicle.", "The official guide requires at least three functioning appendages: one arm and two legs, or two arms and one leg. A full-body harness may permit riding when the extremity requirements are not met, if the harness manufacturer’s requirements are satisfied. Ask attraction staff to assess the applicable criteria."]
+    },
+    {
+      "slug": "wonder-woman-flight-of-courage",
+      "name": "Wonder Woman Flight of Courage",
+      "land": "dc-universe",
+      "type": "roller-coaster",
+      "opened": 2022,
+      "status": "open",
+      "heightIn": 48,
+      "heightNote": "Six Flags lists a 48-inch minimum. Source: https://www.sixflags.com/magicmountain/attractions/wonder-woman-flight-of-courage (checked December 25, 2026).",
+      "goesUpsideDown": true,
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "headliner",
+      "standalonePage": false,
+      "summary": "A single-rail coaster where riders sit one behind another over 3,300 feet of track at up to 58 mph.",
+      "description": [
+        "Riders straddle a single rail in single file, so no one sits beside you. The course climbs 13 stories and runs 3,300 feet through dives, banked turns and rolls.",
+        "Rocky Mountain Construction built it, and it opened in 2022. Six Flags calls it the tallest and longest single-rail coaster."
+      ],
+      "tips": [
+        "Every seat has a clear view forward, so do not wait for a certain row unless the line is short.",
+        "At 48 inches, it is one of the most intense rides here for riders who cannot board the 54-inch coasters.",
+        "Read the [official page](https://www.sixflags.com/magicmountain/attractions/wonder-woman-flight-of-courage) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "scream",
+      "name": "Scream",
+      "land": "screampunk-district",
+      "type": "roller-coaster",
+      "opened": 2003,
+      "status": "open",
+      "heightIn": 54,
+      "heightNote": "Six Flags lists a 54-inch minimum. Source: https://www.sixflags.com/magicmountain/attractions/scream (checked December 25, 2026).",
+      "goesUpsideDown": true,
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A floorless coaster with seven inversions, a 141-foot first drop and a 63 mph top speed. Minimum 54 inches.",
+      "description": [
+        "Trains have no floor, so riders’ feet hang above the rail. A 150-foot lift leads into a 141-foot drop, a 128-foot loop, a cobra roll and a double corkscrew.",
+        "Bolliger & Mabillard built it, and it opened in 2003. It stands beside Twisted Colossus."
+      ],
+      "tips": [
+        "Take off loose shoes before boarding.",
+        "Twisted Colossus next door needs only 48 inches, which helps a group that has to split.",
+        "Read the [official page](https://www.sixflags.com/magicmountain/attractions/scream) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "apocalypse",
+      "name": "Apocalypse",
+      "land": "the-underground",
+      "type": "roller-coaster",
+      "opened": 2009,
+      "status": "open",
+      "heightIn": 48,
+      "heightNote": "Six Flags lists a 48-inch minimum. Source: https://www.sixflags.com/magicmountain/attractions/apocalypse (checked December 25, 2026).",
+      "goesUpsideDown": false,
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A wooden coaster with a combat theme and 2,850 feet of tight turns and tunnels. The minimum is 48 inches.",
+      "description": [
+        "Apocalypse is the park’s all-wood coaster, with 2,850 feet of fast direction changes and tunnels and very little straight track.",
+        "Great Coasters International built it, and it opened in 2009."
+      ],
+      "tips": [
+        "Wooden coasters are rougher toward the back. Sit near the front for a smoother lap.",
+        "West Coast Racers is in the same area and needs 54 inches.",
+        "Read the [official page](https://www.sixflags.com/magicmountain/attractions/apocalypse) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "the-great-american-revolution",
+      "name": "The Great American Revolution",
+      "aliases": [
+        "The New Revolution"
+      ],
+      "land": "six-flags-plaza",
+      "type": "roller-coaster",
+      "opened": 1976,
+      "status": "open",
+      "heightIn": 48,
+      "heightNote": "Six Flags lists a 48-inch minimum. Source: https://www.sixflags.com/magicmountain/attractions/the-new-revolution-classic (checked December 25, 2026).",
+      "goesUpsideDown": true,
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "The first modern coaster with a full vertical loop, open since May 8, 1976 and now back to its original name.",
+      "description": [
+        "Revolution runs through the trees above the entrance and passes through one 360-degree loop, the first of its kind when it opened on May 8, 1976.",
+        "The park restored the original name for the ride’s 50th anniversary. Older guides and maps call it The New Revolution."
+      ],
+      "tips": [
+        "A gentle first loop for a 48-inch rider.",
+        "Look for either name in the app and on signs.",
+        "Read the [official page](https://www.sixflags.com/magicmountain/attractions/the-new-revolution-classic) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "road-runner-express",
+      "name": "Road Runner Express",
+      "land": null,
+      "landNote": "Looney Tunes Land is outside the guide’s land directory.",
+      "landLabel": "Looney Tunes Land",
+      "type": "roller-coaster",
+      "status": "open",
+      "heightIn": 36,
+      "heightNote": "Six Flags lists a 36-inch minimum. Source: https://www.sixflags.com/magicmountain/attractions/road-runner-express (checked December 25, 2026).",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "minor",
+      "standalonePage": false,
+      "summary": "A 21 mph family coaster through desert scenery in Looney Tunes Land. The minimum is 36 inches.",
+      "description": [
+        "The train runs a 679-foot track in just under a minute, from a peak of 28 feet.",
+        "It is in Looney Tunes Land, which replaced Bugs Bunny World on June 6, 2026."
+      ],
+      "tips": [
+        "The step up from Canyon Cruiser for a young rider.",
+        "The park’s ride page still uses the old area name, Bugs Bunny World. It is the same place.",
+        "Read the [official page](https://www.sixflags.com/magicmountain/attractions/road-runner-express) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "canyon-cruiser",
+      "name": "Canyon Cruiser",
+      "aliases": [
+        "Canyon Blaster"
+      ],
+      "land": null,
+      "landNote": "Looney Tunes Land is outside the guide’s land directory.",
+      "landLabel": "Looney Tunes Land",
+      "type": "roller-coaster",
+      "status": "open",
+      "heightIn": 36,
+      "heightNote": "Six Flags lists a 36-inch minimum. Source: https://www.sixflags.com/magicmountain/attractions/canyon-blaster (checked December 25, 2026).",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "minor",
+      "standalonePage": false,
+      "summary": "The park’s starter coaster, with small dips and turns for young riders. The minimum is 36 inches.",
+      "description": [
+        "Canyon Cruiser is a short coaster of mild curves and mini drops, and the park itself calls it a starter coaster.",
+        "It is in Looney Tunes Land, which opened on June 6, 2026 in place of Bugs Bunny World."
+      ],
+      "tips": [
+        "Start here, then try Road Runner Express.",
+        "Older guides call it Canyon Blaster.",
+        "Read the [official page](https://www.sixflags.com/magicmountain/attractions/canyon-blaster) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "lex-luthor-drop-of-doom",
+      "name": "Lex Luthor: Drop of Doom",
+      "land": "dc-universe",
+      "type": "drop-tower",
+      "opened": 2012,
+      "status": "open",
+      "heightIn": 48,
+      "heightNote": "Six Flags lists a 48-inch minimum. Source: https://www.sixflags.com/magicmountain/attractions/lex-luthor-drop-doom (checked December 25, 2026).",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "headliner",
+      "standalonePage": false,
+      "summary": "A drop tower that lifts riders 415 feet and drops them at up to 85 mph. The minimum is 48 inches.",
+      "description": [
+        "Six Flags describes a 415-foot lift, a short pause, and a fall at 85 mph that is over in about ten seconds.",
+        "It is built onto the tower of the closed Superman coaster. It was shut for a time and the park announced its return in May 2026."
+      ],
+      "tips": [
+        "Tall towers close in high wind. Go early if wind is forecast.",
+        "Superman: Escape from Krypton on the same tower is permanently closed.",
+        "Read the [official page](https://www.sixflags.com/magicmountain/attractions/lex-luthor-drop-doom) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "crazanity",
+      "name": "CraZanity",
+      "land": null,
+      "landNote": "The Boardwalk is outside the guide’s land directory.",
+      "landLabel": "The Boardwalk",
+      "type": "spinner",
+      "status": "open",
+      "heightIn": 52,
+      "heightNote": "Six Flags lists a 52-inch minimum. Source: https://www.sixflags.com/magicmountain/attractions/crazanity (checked December 25, 2026).",
+      "motionSickness": "high",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A 170-foot spinning pendulum that swings at up to 75 mph. The minimum is 52 inches.",
+      "description": [
+        "The seats turn as the arm swings to 17 stories, with riders’ legs hanging free.",
+        "Six Flags gives a height of 170 feet and a top speed of 75 mph."
+      ],
+      "tips": [
+        "Its 52-inch minimum falls between the park’s 48-inch and 54-inch coasters.",
+        "Leave time before the next ride if spinning bothers you.",
+        "Read the [official page](https://www.sixflags.com/magicmountain/attractions/crazanity) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "justice-league-battle-for-metropolis",
+      "name": "Justice League: Battle for Metropolis",
+      "land": "metropolis",
+      "type": "dark-ride",
+      "opened": 2017,
+      "status": "open",
+      "heightIn": 42,
+      "heightNote": "Six Flags lists a 42-inch minimum with a companion and 48 inches to ride alone. Source: https://www.sixflags.com/magicmountain/attractions/justice-league-battle-metropolis (checked December 25, 2026).",
+      "accompaniedBelowIn": 48,
+      "indoorOutdoor": "indoor",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "An indoor shooting ride with Batman, Wonder Woman and The Flash. From 42 inches with a companion.",
+      "description": [
+        "Riders shoot at targets from moving vehicles through the streets of Metropolis, with special effects along the route.",
+        "Sally Corporation built it, and it opened in 2017."
+      ],
+      "tips": [
+        "One of the few big rides here for someone between 42 and 47 inches.",
+        "Use it to get out of the afternoon heat.",
+        "Read the [official page](https://www.sixflags.com/magicmountain/attractions/justice-league-battle-metropolis) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
     }
   ]
 }

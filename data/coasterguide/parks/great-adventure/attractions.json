@@ -47,7 +47,7 @@
       "standalonePage": true,
       "summary": "One of the best wooden coasters on earth — a 76-degree drop and the most violent ejector airtime of any woodie built in this century.",
       "description": [
-        "El Toro opened in 2006 on the footprint of the park's old Roar woodie and immediately redefined what a wooden coaster could be. Built with Intamin's prefabricated track — engineered beams rather than hand-stacked lumber — it runs glass-smooth where traditional woodies rattle, and its layout spends that smoothness on aggression: a 181-foot, 76-degree first drop and a sequence of hills designed to throw the rider out of the seat.",
+        "El Toro opened in 2006 on the footprint of the park's old Roar woodie and immediately redefined what a wooden coaster could be. Built with Intamin's prefabricated track — engineered beams rather than hand-stacked lumber — it runs glass-smooth where traditional woodies rattle, and its layout spends that smoothness on aggression: a 181-foot, 76-degree first drop and a sequence of hills designed to throw the rider out of the seat. On December 25, 2026 the park listed it on its [scheduled ride closures page](https://www.sixflags.com/greatadventure/scheduled-ride-closures), without giving dates.",
         "For most of the two decades since, El Toro has lived in the world's top ten in the major enthusiast polls, frequently top three. Its reputation among people who count coasters is that of a modern classic — the woodie that behaves like a steel ride and hits harder than either.",
         "It is the reason to plan a Great Adventure day. Everything else at the park is a supporting act, and the rope-drop math reflects it."
       ],
@@ -132,7 +132,7 @@
       "standalonePage": true,
       "summary": "Riders must be at least 54 inches tall. Nitro is a B&M hypercoaster with a 215-foot first drop and long airtime hills.",
       "description": [
-        "Nitro is Great Adventure's giant: a B&M hypercoaster with a 233-foot lift hill, a drop toward the lake at speed, and a course of enormous airtime hills and a helix finale through the trees. It is the ride style that made B&M's reputation — huge, smooth, and generous with weightlessness.",
+        "Nitro is Great Adventure's giant: a B&M hypercoaster with a 233-foot lift hill, a drop toward the lake at speed, and a course of enormous airtime hills and a helix finale through the trees. It is the ride style that made B&M's reputation — huge, smooth, and generous with weightlessness. Six Flags closed it in October 2026 to add seat belts ([company update](https://www.sixflags.com/blog/update-from-john-reilly-six-flags)), and its ride page still said Temporarily Closed on December 25, 2026.",
         "The restraint is a lap bar, the trains are roomy, and the pacing alternates between soaring hills and high-speed turns. Nitro is the coaster at this park most likely to convert a cautious rider: nothing inverts, the forces are comfortable, and the airtime is the friendly floating kind.",
         "Against El Toro's violence, Nitro is the elegance counterweight — the two together, a hundred yards of walking apart, are among the best one-two punches at any American park."
       ],
@@ -621,6 +621,279 @@
       ],
       "image": null,
       "lastVerified": "2026-07"
+    },
+    {
+      "slug": "medusa",
+      "name": "Medusa",
+      "land": null,
+      "landNote": "Frontier Adventures is outside the guide’s land directory.",
+      "landLabel": "Frontier Adventures",
+      "type": "roller-coaster",
+      "opened": 1999,
+      "status": "open",
+      "heightIn": 54,
+      "heightNote": "Six Flags lists a 54-inch minimum. Source: https://www.sixflags.com/greatadventure/attractions/medusa (checked December 25, 2026).",
+      "goesUpsideDown": true,
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "headliner",
+      "standalonePage": false,
+      "summary": "The first floorless coaster ever built, with seven inversions and a 132-foot drop. The minimum is 54 inches.",
+      "description": [
+        "On December 25, 2026 the park listed Medusa on its [scheduled ride closures page](https://www.sixflags.com/greatadventure/scheduled-ride-closures), so do not plan a holiday visit around it.",
+        "Medusa climbs 142 feet, drops 132 feet at 55 degrees, then runs a 114-foot loop, a dive loop, a zero-gravity roll, a cobra roll and two interlocking corkscrews."
+      ],
+      "tips": [
+        "The front row shows off the floorless seats best.",
+        "Check the closures page before you travel. It gives no dates.",
+        "Read the [official page](https://www.sixflags.com/greatadventure/attractions/medusa) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "the-joker",
+      "name": "The Joker",
+      "land": "lakefront",
+      "type": "roller-coaster",
+      "status": "open",
+      "heightIn": 48,
+      "heightNote": "Six Flags lists a 48-inch minimum and a 77-inch maximum. Source: https://www.sixflags.com/greatadventure/attractions/the-joker (checked December 25, 2026).",
+      "heightMaxIn": 77,
+      "goesUpsideDown": true,
+      "motionSickness": "high",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A free-spin coaster that climbs 12 stories and flips riders forward and backward. Riders must be 48 to 77 inches tall.",
+      "description": [
+        "Seats hang on either side of the track and rotate as the train drops. Six Flags describes a 12-story climb and two drops steeper than vertical.",
+        "The seats use magnets to turn, so the flips change from lap to lap. It is a hard ride for motion-sensitive riders."
+      ],
+      "tips": [
+        "Wait an hour after eating.",
+        "Empty all pockets before you join the line.",
+        "Read the [official page](https://www.sixflags.com/greatadventure/attractions/the-joker) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "the-flash-vertical-velocity",
+      "name": "The Flash: Vertical Velocity",
+      "land": "movietown",
+      "type": "roller-coaster",
+      "opened": 2025,
+      "status": "open",
+      "heightIn": 48,
+      "heightNote": "Six Flags lists a 48-inch minimum with a companion and 56 inches to ride alone. Source: https://www.sixflags.com/greatadventure/attractions/the-flash-vertical-velocity (checked December 25, 2026).",
+      "accompaniedBelowIn": 56,
+      "goesUpsideDown": true,
+      "goesBackwards": true,
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "headliner",
+      "standalonePage": false,
+      "summary": "A 2025 launched boomerang coaster that runs its course forward and then backward at up to 59 mph.",
+      "description": [
+        "The train launches forward through a 180-degree twisted drop and a zero-gravity roll, climbs a vertical spike, then does it all again in reverse.",
+        "Vekoma built it, and it opened in 2025. Six Flags lists 56 inches to ride alone and 48 inches with a companion, an unusual pair for this park."
+      ],
+      "tips": [
+        "A 54-inch rider who can board Nitro alone still needs a companion here. Check this one separately.",
+        "If backward motion bothers you, skip it. Half the ride is in reverse.",
+        "Read the [official page](https://www.sixflags.com/greatadventure/attractions/the-flash-vertical-velocity) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "barrels-o-fun",
+      "name": "Barrels O’ Fun",
+      "land": null,
+      "landNote": "Shoreline Pier is outside the guide’s land directory.",
+      "landLabel": "Shoreline Pier",
+      "type": "roller-coaster",
+      "opened": 2026,
+      "status": "open",
+      "heightIn": 48,
+      "heightNote": "Six Flags lists a 48-inch minimum with a companion and 59 inches to ride alone. Source: https://www.sixflags.com/greatadventure/attractions/barrels-o-fun (checked December 25, 2026).",
+      "accompaniedBelowIn": 59,
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A spinning coaster in the new Shoreline Pier area. The park lists 59 inches to ride alone and 48 with a companion.",
+      "description": [
+        "The 59-inch solo minimum is the highest this guide records, and it is high for a family ride. It is what the park’s own page says, so check the sign at the entrance before you count on it.",
+        "Four riders share a barrel-shaped car that spins on its own as it runs 1,378 feet of track. It opened in 2026."
+      ],
+      "tips": [
+        "Plan for most children, and some adults, to need a companion.",
+        "An uneven load makes the car spin more.",
+        "Read the [official page](https://www.sixflags.com/greatadventure/attractions/barrels-o-fun) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "runaway-train",
+      "name": "Runaway Train",
+      "land": null,
+      "landNote": "Frontier Adventures is outside the guide’s land directory.",
+      "landLabel": "Frontier Adventures",
+      "type": "roller-coaster",
+      "opened": 1974,
+      "status": "open",
+      "heightIn": 44,
+      "heightNote": "Six Flags lists a 44-inch minimum. Source: https://www.sixflags.com/greatadventure/attractions/runaway-train (checked December 25, 2026).",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A 1974 mine train that reaches 38 mph and drops across a lake. The minimum is 44 inches.",
+      "description": [
+        "On December 25, 2026 the park listed it on its [scheduled ride closures page](https://www.sixflags.com/greatadventure/scheduled-ride-closures).",
+        "The train climbs a 60-foot hill, drops 39 feet and winds through the trees before a last dip across the water. Six Flags lists a 38 mph top speed."
+      ],
+      "tips": [
+        "A strong first big coaster for a rider who has just reached 44 inches.",
+        "Check the closures page before a winter visit.",
+        "Read the [official page](https://www.sixflags.com/greatadventure/attractions/runaway-train) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "harley-quinn-crazy-train",
+      "name": "Harley Quinn Crazy Train",
+      "land": "lakefront",
+      "type": "roller-coaster",
+      "status": "open",
+      "heightIn": 41,
+      "heightNote": "Six Flags lists a 41-inch minimum with a companion and 48 inches to ride alone. Source: https://www.sixflags.com/greatadventure/attractions/harley-quinn-crazy-train (checked December 25, 2026).",
+      "accompaniedBelowIn": 48,
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "minor",
+      "standalonePage": false,
+      "summary": "A 22 mph junior coaster on a figure-eight track. Riders from 41 inches can board with a companion.",
+      "description": [
+        "The train climbs 26 feet and runs a figure-eight of small hills and turns, topping out at 22 mph.",
+        "Zierer built it. The park calls it an entry-level ride for children who are working up to the big coasters."
+      ],
+      "tips": [
+        "Good practice for Runaway Train, which is taller and faster.",
+        "The Joker is close by for older riders in the group.",
+        "Read the [official page](https://www.sixflags.com/greatadventure/attractions/harley-quinn-crazy-train) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "lil-devil-coaster",
+      "name": "Lil’ Devil Coaster",
+      "land": null,
+      "landNote": "Jr. Thrillseekers is outside the guide’s land directory.",
+      "landLabel": "Jr. Thrillseekers",
+      "type": "roller-coaster",
+      "opened": 2021,
+      "status": "open",
+      "heightIn": 42,
+      "heightNote": "Six Flags lists a 42-inch minimum. Source: https://www.sixflags.com/greatadventure/attractions/lil-devil-coaster (checked December 25, 2026).",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "minor",
+      "standalonePage": false,
+      "summary": "A 15 mph starter coaster with a 13-foot drop. The park lists a 42-inch minimum and no lower height with a companion.",
+      "description": [
+        "This is the park’s smallest coaster, with gentle turns and a 13-foot drop.",
+        "Zamperla built it. It was introduced under this name in 2021, the year Jersey Devil Coaster opened."
+      ],
+      "tips": [
+        "At 42 inches it is not the ride for very small children, despite its size.",
+        "Harley Quinn Crazy Train takes riders from 41 inches with a companion.",
+        "Read the [official page](https://www.sixflags.com/greatadventure/attractions/lil-devil-coaster) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "wonder-woman-lasso-of-truth",
+      "name": "Wonder Woman: Lasso of Truth",
+      "land": "movietown",
+      "type": "spinner",
+      "status": "open",
+      "heightIn": 52,
+      "heightNote": "Six Flags lists a 52-inch minimum and an 80-inch maximum. Source: https://www.sixflags.com/greatadventure/attractions/wonder-woman-lasso-of-truth (checked December 25, 2026).",
+      "heightMaxIn": 80,
+      "motionSickness": "high",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A giant pendulum that swings 17 stories high while it rotates. Riders must be 52 to 80 inches tall.",
+      "description": [
+        "Riders sit around a disc that turns as the arm swings higher, with legs hanging free. Six Flags gives the height as 17 stories.",
+        "It stands in Movietown, the same area as The Flash: Vertical Velocity."
+      ],
+      "tips": [
+        "The spin and the swing together are rough on motion-sensitive riders.",
+        "Older riders at 54 inches can pair it with the area’s coasters.",
+        "Read the [official page](https://www.sixflags.com/greatadventure/attractions/wonder-woman-lasso-of-truth) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "justice-league-battle-for-metropolis",
+      "name": "Justice League: Battle for Metropolis",
+      "land": null,
+      "landNote": "Metropolis is outside the guide’s land directory.",
+      "landLabel": "Metropolis",
+      "type": "dark-ride",
+      "opened": 2017,
+      "status": "open",
+      "heightIn": 42,
+      "heightNote": "Six Flags lists a 42-inch minimum with a companion and 48 inches to ride alone. Source: https://www.sixflags.com/greatadventure/attractions/justice-league-battle-metropolis (checked December 25, 2026).",
+      "accompaniedBelowIn": 48,
+      "indoorOutdoor": "indoor",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "An indoor shooting ride whose vehicles turn a full circle. Riders from 42 inches can board with a companion.",
+      "description": [
+        "Riders shoot at targets while the vehicle turns through screens and animated figures of the Joker and Lex Luthor.",
+        "Sally Corporation built it, and it opened in 2017."
+      ],
+      "tips": [
+        "A useful stop when it rains.",
+        "Good for groups with riders too short for the coasters.",
+        "Read the [official page](https://www.sixflags.com/greatadventure/attractions/justice-league-battle-metropolis) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "saw-mill-log-flume",
+      "name": "Saw Mill Log Flume",
+      "land": null,
+      "landNote": "Frontier Adventures is outside the guide’s land directory.",
+      "landLabel": "Frontier Adventures",
+      "type": "water-ride",
+      "opened": 1974,
+      "status": "open",
+      "heightIn": 46,
+      "heightNote": "Six Flags lists a 46-inch minimum. Source: https://www.sixflags.com/greatadventure/attractions/saw-mill-log-flume (checked December 25, 2026).",
+      "getsWet": "soaked",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A classic log flume with two drops, the first about four stories. The minimum is 46 inches.",
+      "description": [
+        "Logs drift along a winding channel, fall four stories, then finish with a second steep plunge.",
+        "It dates from 1974, the park’s opening year. The 46-inch minimum is higher than at many log rides."
+      ],
+      "tips": [
+        "Expect to get wet, most of all in the front seat.",
+        "Water rides usually stop running in cold weather, so check before an autumn or winter visit.",
+        "Read the [official page](https://www.sixflags.com/greatadventure/attractions/saw-mill-log-flume) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
     }
   ]
 }

@@ -2,14 +2,44 @@
   "resort": "texas",
   "slug": "texas",
   "title": "Texas Closures and Construction",
-  "titleTail": ": Removed Rides, December 2026",
+  "titleTail": ": Rides Closed Now, December 2026",
   "h1": "Texas closures: what this site can actually support",
   "description": "The closure tracker for Six Flags Over Texas and SeaWorld San Antonio — only what we can support, honestly framed.",
   "intro": [
     "This tracker lists only closures this site can support with confidence. Where nothing qualifies, it says so and stays empty — an honest empty tracker beats a confidently wrong one, and every park here has a current attraction list on its own site that outranks any third-party summary.",
-    "Rides that have been removed stay here as planning warnings, each with its source. This list was checked in December 2026 and does not cover short maintenance closures, so check the park’s own schedule before you go."
+    "Rides the parks list as closed with no return date come first. Rides that have been removed stay here as planning warnings, each with its source. This list was checked on December 25, 2026 and does not cover short maintenance closures, so check the park’s own schedule before you go."
   ],
   "items": [
+    {
+      "name": "Shock Wave",
+      "parkSlug": "six-flags-over-texas",
+      "attractionSlug": "shock-wave",
+      "status": "indefinite",
+      "since": null,
+      "reopening": null,
+      "checked": "2026-12-25",
+      "note": "Listed on the park's scheduled closures page with the reopening still to be announced: https://www.sixflags.com/overtexas/scheduled-ride-closures. Checked December 25, 2026."
+    },
+    {
+      "name": "Steel Eel",
+      "parkSlug": "seaworld-san-antonio",
+      "attractionSlug": "steel-eel",
+      "status": "indefinite",
+      "since": null,
+      "reopening": null,
+      "checked": "2026-12-25",
+      "note": "SeaWorld San Antonio showed this ride as temporarily closed, with no reopening date: https://seaworld.com/san-antonio/rides/. Checked December 25, 2026."
+    },
+    {
+      "name": "Catapult Falls",
+      "parkSlug": "seaworld-san-antonio",
+      "attractionSlug": "catapult-falls",
+      "status": "indefinite",
+      "since": null,
+      "reopening": null,
+      "checked": "2026-12-25",
+      "note": "SeaWorld San Antonio showed this ride as temporarily closed, with no reopening date: https://seaworld.com/san-antonio/rides/catapult-falls/. Checked December 25, 2026."
+    },
     {
       "name": "La Vibora",
       "parkSlug": "six-flags-over-texas",
@@ -41,7 +71,7 @@
   "freshness": {
     "verified": "2026-12",
     "confidence": "expected",
-    "sourceNote": "WFAA’s report quoting the Six Flags Over Texas park president on La Vibora, and the San Antonio Current and Wikipedia on Shamu Express, checked December 24, 2026. The review covered removed rides only, not dated maintenance windows.",
+    "sourceNote": "The parks' own closure and ride pages, checked December 25, 2026, for rides marked as closed without a return date. WFAA’s report quoting the Six Flags Over Texas park president on La Vibora, and the San Antonio Current and Wikipedia on Shamu Express, checked December 24, 2026.",
     "reviewBy": "2027-01",
     "cycle": "rolling"
   }

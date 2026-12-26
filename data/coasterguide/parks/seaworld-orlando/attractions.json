@@ -577,6 +577,93 @@
       ],
       "image": null,
       "lastVerified": "2026-07"
+    },
+    {
+      "slug": "penguin-trek",
+      "name": "Penguin Trek",
+      "land": null,
+      "landNote": "The park’s ride page does not name an area. Check the current map.",
+      "type": "roller-coaster",
+      "opened": 2024,
+      "status": "open",
+      "heightIn": 42,
+      "heightNote": "SeaWorld Orlando lists a 42-inch minimum; guests from 42 to 51 inches need a supervising companion aged 14 or older beside them. The maximum is 78 inches. Source: https://seaworld.com/orlando/-/media/commercial/seaworld-orlando/files/pdfs/swo_accessibility_guide_july_2026_english.pdf (checked December 25, 2026).",
+      "heightMaxIn": 78,
+      "accompaniedBelowIn": 52,
+      "indoorOutdoor": "mixed",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "headliner",
+      "standalonePage": false,
+      "summary": "A family launch coaster on snowmobile-style cars, with two launches and a 43 mph top speed. From 42 inches with a companion.",
+      "description": [
+        "Penguin Trek runs 3,020 feet indoors and out with two launches and a top speed of 43 mph. It opened in July 2024.",
+        "The ride ends at the park’s penguin habitat. The accessibility guide asks riders of 42 to 51 inches to sit beside a companion."
+      ],
+      "tips": [
+        "A strong step between Journey to Atlantis and the park’s 54-inch coasters.",
+        "Allow time for the penguin habitat at the end, since the ride lets out there.",
+        "Read the [official page](https://seaworld.com/orlando/roller-coasters/penguin-trek/) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "expedition-odyssey-fire-and-ice",
+      "name": "Expedition Odyssey: Fire & Ice",
+      "aliases": [
+        "Expedition Odyssey"
+      ],
+      "land": null,
+      "landNote": "The park’s ride page does not name an area. Check the current map.",
+      "type": "simulator",
+      "opened": 2025,
+      "status": "open",
+      "heightIn": 39,
+      "heightNote": "SeaWorld Orlando lists a 39-inch minimum; guests under 48 inches need a supervising companion aged 14 or older. Source: https://seaworld.com/orlando/-/media/commercial/seaworld-orlando/files/pdfs/swo_accessibility_guide_july_2026_english.pdf (checked December 25, 2026).",
+      "accompaniedBelowIn": 48,
+      "indoorOutdoor": "indoor",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A flying theater over Arctic volcanoes and glaciers, with beluga whales and walruses at the exit. From 39 inches.",
+      "description": [
+        "Riders board a pretend drone craft and fly over Arctic landscapes on screen. The current film, Fire & Ice, opened to the public on May 25, 2026.",
+        "The ride lets out into a habitat with live Arctic animals, including beluga whales and walruses."
+      ],
+      "tips": [
+        "If someone in the group cannot ride, ask at the entrance how to reach the animal habitat.",
+        "A good midday stop, since it is indoors.",
+        "Read the [official page](https://seaworld.com/orlando/rides/expedition-odyssey-fire-ice/) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "super-grovers-box-car-derby",
+      "name": "Super Grover’s Box Car Derby",
+      "land": null,
+      "landNote": "Sesame Street is outside the guide’s land directory.",
+      "landLabel": "Sesame Street",
+      "type": "roller-coaster",
+      "status": "open",
+      "heightIn": 38,
+      "heightNote": "SeaWorld Orlando lists a 38-inch minimum; guests from 38 to 41 inches need a supervising companion aged 14 or older. Source: https://seaworld.com/orlando/-/media/commercial/seaworld-orlando/files/pdfs/swo_accessibility_guide_july_2026_english.pdf (checked December 25, 2026).",
+      "accompaniedBelowIn": 42,
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "minor",
+      "standalonePage": false,
+      "summary": "A small Sesame Street coaster for young riders. From 38 inches with a companion, or 42 inches alone.",
+      "description": [
+        "This is SeaWorld Orlando’s children’s coaster, a short, gentle ride with Super Grover.",
+        "It is the lowest coaster height in the park and a good way to test a first-time rider."
+      ],
+      "tips": [
+        "After this, Penguin Trek is the next coaster up, from 42 inches with a companion.",
+        "Measure in the shoes the child will wear that day.",
+        "Read the [official page](https://seaworld.com/orlando/rides/) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
     }
   ]
 }

@@ -279,7 +279,7 @@
       "standalonePage": false,
       "summary": "The 1978 Schwarzkopf double-loop classic — the first coaster with back-to-back vertical loops, still running them at 42 inches.",
       "description": [
-        "Shock Wave is the park's resident monument: when it opened in 1978, its two consecutive vertical loops were a world first, and the ride is often credited as the machine that launched the modern coaster wars. Nearly fifty years later, both loops still deliver, and the 42-inch minimum makes it one of the lowest height bars for a genuine multi-looping coaster anywhere.",
+        "Shock Wave is the park's resident monument: when it opened in 1978, its two consecutive vertical loops were a world first, and the ride is often credited as the machine that launched the modern coaster wars. Nearly fifty years later, both loops still deliver, and the 42-inch minimum makes it one of the lowest height bars for a genuine multi-looping coaster anywhere. On December 25, 2026 the park listed it on its [scheduled ride closures page](https://www.sixflags.com/overtexas/scheduled-ride-closures) with no reopening date.",
         "The ride is short and quick — drop, loop, loop, done — in classic Schwarzkopf style, meaning the transitions are direct and the g-forces honest. It is a working museum that still functions as a thrill ride, which is the best kind of museum.",
         "For the 42-to-48 crowd, Shock Wave is the park's best coaster, full stop. For everyone else it is a two-minute history lesson with inversions."
       ],
@@ -554,6 +554,276 @@
       ],
       "image": null,
       "lastVerified": "2026-07"
+    },
+    {
+      "slug": "tormenta-rampaging-run",
+      "name": "Tormenta Rampaging Run",
+      "land": "spain",
+      "type": "roller-coaster",
+      "opened": 2026,
+      "status": "open",
+      "heightIn": 48,
+      "heightNote": "Six Flags lists a 48-inch minimum and a 78-inch maximum. Source: https://www.sixflags.com/overtexas/attractions/tormenta-rampaging-run (checked December 25, 2026).",
+      "heightMaxIn": 78,
+      "goesUpsideDown": true,
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "headliner",
+      "standalonePage": false,
+      "summary": "A 309-foot dive coaster with a 285-foot, 95-degree drop and an 87 mph top speed. It opened on July 9, 2026.",
+      "description": [
+        "Tormenta climbs 309 feet, holds the train over the edge for three seconds, then drops 285 feet at 95 degrees, which is past vertical. Six Flags bills it as the first giga dive coaster and claims six world records, including tallest, fastest and longest dive coaster.",
+        "The course runs 4,199 feet and includes a 218-foot Immelmann and a 179-foot vertical loop. It is the centerpiece of Rancho de la Tormenta, the new plaza in the park’s Mexico and Spain area."
+      ],
+      "tips": [
+        "This is the newest and biggest ride in the park, so check its wait in the app before you commit to the walk.",
+        "The pause at the top is part of the ride. Anyone unsure about heights should watch a full cycle first.",
+        "Read the [official page](https://www.sixflags.com/overtexas/attractions/tormenta-rampaging-run) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "batman-the-ride",
+      "name": "Batman: The Ride",
+      "land": "gotham-city",
+      "type": "roller-coaster",
+      "opened": 1999,
+      "status": "open",
+      "heightIn": 54,
+      "heightNote": "Six Flags lists a 54-inch minimum. Source: https://www.sixflags.com/overtexas/attractions/batman-ride (checked December 25, 2026).",
+      "goesUpsideDown": true,
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "headliner",
+      "standalonePage": false,
+      "summary": "An inverted coaster with five inversions at 50 mph, riding below the track with nothing under your feet.",
+      "description": [
+        "Trains hang under the rail, so riders’ legs dangle through five inversions. Six Flags lists a 50 mph top speed and an opening year of 1999.",
+        "It stands in Gotham City near Mr. Freeze and The Joker, which puts three of the park’s strongest rides within one section."
+      ],
+      "tips": [
+        "Leave loose shoes and pocket items with a non-rider or in a locker.",
+        "Pair it with Mr. Freeze, which has the same 54-inch minimum.",
+        "Read the [official page](https://www.sixflags.com/overtexas/attractions/batman-ride) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "the-joker",
+      "name": "The Joker",
+      "land": "gotham-city",
+      "type": "roller-coaster",
+      "opened": 2017,
+      "status": "open",
+      "heightIn": 48,
+      "heightNote": "Six Flags lists a 48-inch minimum and a 77-inch maximum. Source: https://www.sixflags.com/overtexas/attractions/joker (checked December 25, 2026).",
+      "heightMaxIn": 77,
+      "goesUpsideDown": true,
+      "motionSickness": "high",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A free-spin coaster whose seats sit out on wings and tumble as the train drops. Riders must be 48 to 77 inches tall.",
+      "description": [
+        "The Joker seats riders outside the rails, and the seats flip forward and backward along the course. S&S Worldwide built it, and it opened in 2017.",
+        "Because the seats spin, two laps rarely feel the same. This is the ride in the park most likely to bother anyone prone to motion sickness."
+      ],
+      "tips": [
+        "Eat afterward, not before.",
+        "Empty every pocket. The seats turn riders fully upside down.",
+        "Read the [official page](https://www.sixflags.com/overtexas/attractions/joker) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "pandemonium",
+      "name": "Pandemonium",
+      "land": "boomtown",
+      "type": "roller-coaster",
+      "opened": 2008,
+      "status": "open",
+      "heightIn": 42,
+      "heightNote": "Six Flags lists a 42-inch minimum with a companion and 47 inches to ride alone. Source: https://www.sixflags.com/overtexas/attractions/pandemonium (checked December 25, 2026).",
+      "accompaniedBelowIn": 47,
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A spinning family coaster in Boomtown. Riders from 42 inches can board with a companion, and 47 inches rides alone.",
+      "description": [
+        "Each car turns freely while it runs through banked S-curves and small hills at about 30 mph. How much it spins depends on how the weight sits in the car.",
+        "Gerstlauer built the ride, and it opened in 2008. Its solo minimum of 47 inches is one inch below the park’s common 48-inch line."
+      ],
+      "tips": [
+        "An uneven load spins more. Put the heavier riders on one side if you want the wilder version.",
+        "A good test ride before the park’s 48-inch coasters.",
+        "Read the [official page](https://www.sixflags.com/overtexas/attractions/pandemonium) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "runaway-mountain",
+      "name": "Runaway Mountain",
+      "land": null,
+      "landNote": "France is outside the guide’s land directory.",
+      "landLabel": "France",
+      "type": "roller-coaster",
+      "opened": 1996,
+      "status": "open",
+      "heightIn": 48,
+      "heightNote": "Six Flags lists a 48-inch minimum. Source: https://www.sixflags.com/overtexas/attractions/runaway-mountain (checked December 25, 2026).",
+      "indoorOutdoor": "indoor",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "An indoor coaster that runs in the dark, with a 59-foot plunge and a listed speed of 35 mph.",
+      "description": [
+        "The whole ride is enclosed and unlit, so the turns and the 59-foot drop arrive without warning. Premier Rides built it, and it opened in 1996.",
+        "The speed is modest on paper. Not seeing the track is what makes it feel faster."
+      ],
+      "tips": [
+        "Not a good first coaster for a child who dislikes the dark, whatever their height.",
+        "The ride is indoors, so save it for a hot afternoon.",
+        "Read the [official page](https://www.sixflags.com/overtexas/attractions/runaway-mountain) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "aquaman-power-wave",
+      "name": "Aquaman: Power Wave",
+      "land": null,
+      "landNote": "USA is outside the guide’s land directory.",
+      "landLabel": "USA",
+      "type": "roller-coaster",
+      "status": "open",
+      "heightIn": 48,
+      "heightNote": "Six Flags lists a 48-inch minimum. Source: https://www.sixflags.com/overtexas/attractions/aquaman-power-wave (checked December 25, 2026).",
+      "getsWet": "soaked",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A launched water coaster that rocks between two 150-foot towers, then splashes down at up to 63 mph.",
+      "description": [
+        "The boat launches back and forth between twin 150-foot towers with 90-degree drops, building speed before it hits the water. Six Flags lists a 63 mph top speed.",
+        "Mack Rides built it. It is part coaster and part splash ride, so plan it like a water ride."
+      ],
+      "tips": [
+        "You will get wet. Ride it when you have time to dry off.",
+        "Cold or stormy weather can stop water rides, so check the app first.",
+        "Read the [official page](https://www.sixflags.com/overtexas/attractions/aquaman-power-wave) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "mini-mine-train",
+      "name": "Mini Mine Train",
+      "land": "boomtown",
+      "type": "roller-coaster",
+      "opened": 1969,
+      "status": "open",
+      "heightIn": 36,
+      "heightNote": "Six Flags lists a 36-inch minimum with a companion and 42 inches to ride alone. Source: https://www.sixflags.com/overtexas/attractions/mini-mine-train (checked December 25, 2026).",
+      "accompaniedBelowIn": 42,
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A gentle 1969 mine train for young riders: 810 feet of track, drops under 20 feet, and a 36-inch minimum with a companion.",
+      "description": [
+        "The red mine cars run 810 feet of track in about a minute, with tunnels, quick turns and drops of less than 20 feet.",
+        "Arrow Development built it in 1969. It gives children who are too short for Runaway Mine Train a mine ride of their own."
+      ],
+      "tips": [
+        "At 36 inches with a companion, it is one of the two lowest coaster minimums in the park.",
+        "Runaway Mine Train is the next step up and needs 48 inches.",
+        "Read the [official page](https://www.sixflags.com/overtexas/attractions/mini-mine-train) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "wile-e-coyotes-grand-canyon-blaster",
+      "name": "Wile E. Coyote’s Grand Canyon Blaster",
+      "land": null,
+      "landNote": "Bugs Bunny Boomtown is outside the guide’s land directory.",
+      "landLabel": "Bugs Bunny Boomtown",
+      "type": "roller-coaster",
+      "opened": 2001,
+      "status": "open",
+      "heightIn": 36,
+      "heightNote": "Six Flags lists a 36-inch minimum with a companion and 42 inches to ride alone. Source: https://www.sixflags.com/overtexas/attractions/wile-e-coyotes-grand-canyon-blaster (checked December 25, 2026).",
+      "accompaniedBelowIn": 42,
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "minor",
+      "standalonePage": false,
+      "summary": "A small kids’ coaster in Bugs Bunny Boomtown, open to riders from 36 inches with a companion or 42 inches alone.",
+      "description": [
+        "This is the park’s smallest coaster, a short run of gentle hills and turns with a desert cartoon theme.",
+        "Chance Rides built it, and it opened in 2001 in the children’s area."
+      ],
+      "tips": [
+        "Try this before Mini Mine Train if it is a first coaster.",
+        "The rest of Bugs Bunny Boomtown is nearby for children who are not ready.",
+        "Read the [official page](https://www.sixflags.com/overtexas/attractions/wile-e-coyotes-grand-canyon-blaster) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "superman-tower-of-power",
+      "name": "Superman: Tower of Power",
+      "land": "tower-section",
+      "type": "drop-tower",
+      "opened": 2003,
+      "status": "open",
+      "heightIn": 52,
+      "heightNote": "Six Flags lists a 52-inch minimum. Source: https://www.sixflags.com/overtexas/attractions/superman-tower-power (checked December 25, 2026).",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "headliner",
+      "standalonePage": false,
+      "summary": "A 325-foot drop tower that shoots riders up, drops them, and repeats. The minimum is 52 inches.",
+      "description": [
+        "Riders launch up the tower and fall in several drops of ten stories or more. Six Flags lists a 325-foot height.",
+        "S&S Power built it, and it opened in 2003. The view from the top covers most of Arlington."
+      ],
+      "tips": [
+        "Its 52-inch minimum sits between the park’s 48-inch and 54-inch rides, so measure before you promise it.",
+        "High wind can close tall towers. Ride early if the forecast is gusty.",
+        "Read the [official page](https://www.sixflags.com/overtexas/attractions/superman-tower-power) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "justice-league-battle-for-metropolis",
+      "name": "Justice League: Battle for Metropolis",
+      "land": null,
+      "landNote": "USA is outside the guide’s land directory.",
+      "landLabel": "USA",
+      "type": "dark-ride",
+      "opened": 2015,
+      "status": "open",
+      "heightIn": 42,
+      "heightNote": "Six Flags lists a 42-inch minimum with a companion and 48 inches to ride alone. Source: https://www.sixflags.com/overtexas/attractions/battle-for-metropolis (checked December 25, 2026).",
+      "accompaniedBelowIn": 48,
+      "indoorOutdoor": "indoor",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "An indoor shooting ride through Metropolis. Riders from 42 inches can board with a companion.",
+      "description": [
+        "Riders sit in moving vehicles and shoot at targets on screens and sets as they try to free the Justice League from the Joker and Lex Luthor.",
+        "It opened in 2015, and it is indoors, which makes it a sensible midday stop in summer."
+      ],
+      "tips": [
+        "Save it for the hottest part of the day.",
+        "Scores are kept, so it is an easy ride for a mixed-age group to share.",
+        "Read the [official page](https://www.sixflags.com/overtexas/attractions/battle-for-metropolis) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
     }
   ]
 }

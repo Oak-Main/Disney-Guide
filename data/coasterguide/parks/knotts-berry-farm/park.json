@@ -31,8 +31,8 @@
     "Guests who dislike commercial surroundings"
   ],
   "stats": {
-    "attractionCount": 12,
-    "ridesWithHeightRequirements": 11,
+    "attractionCount": 18,
+    "ridesWithHeightRequirements": 17,
     "tallestRequirement": 54,
     "typicalFullDayHours": "8–10 hours",
     "minimumDaysRecommended": 1
@@ -290,7 +290,7 @@
     },
     {
       "q": "What are the height requirements at Knott's?",
-      "a": "GhostRider and Jaguar! have a 48-inch minimum. Xcelerator has a 52-inch minimum. HangTime riders must be 48–77 inches tall, and MonteZOOMa: The Forbidden Fortress riders must be 48–79 inches tall. Pony Express requires 48 inches, and Silver Bullet and Sol Spin require 54. Below 48, Calico Mine Ride and Calico River Rapids start at 46 inches, and Sierra Sidewinder starts at 42 with a supervising companion under 48. Knott's own ride pages listed these figures on December 24, 2026; confirm them again before promising a rider."
+      "a": "GhostRider and Jaguar! have a 48-inch minimum. Xcelerator has a 52-inch minimum. HangTime riders must be 48–77 inches tall, and MonteZOOMa: The Forbidden Fortress riders must be 48–79 inches tall. Pony Express requires 48 inches, and Silver Bullet and Sol Spin require 54. Below 48, Calico Mine Ride and Calico River Rapids start at 46 inches, and Sierra Sidewinder starts at 42 with a supervising companion under 48. Supreme Scream needs 52 inches, Coast Rider starts at 44 with a companion and 54 alone, and Timber Mountain Log Ride at 36 with a companion and 46 alone. Knott’s lists these figures on its own ride pages, checked December 24 and 25, 2026; confirm them again before promising a rider."
     },
     {
       "q": "Can you do Knott's in one day?",

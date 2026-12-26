@@ -22,7 +22,7 @@ async function surfaces (instant, parkSlug) {
 test('Carlsbad hub derives its two expiring ride notices from the durable tracker rows', async () => {
   const { hub, tracker, index } = await surfaces('2026-11-27T03:00:00Z', 'legoland-california')
   for (const [name, end] of [['Explorer River Quest', 17], ['LEGO Technic Coaster', 18]]) {
-    assert.equal(hub.split(name).length - 1, 1, name)
+    assert.equal(hub.split(`<strong>${name}.</strong>`).length - 1, 1, name)
     assert.ok(hub.includes(`<strong>${name}.</strong> Closure window: November 30–December ${end}, 2026`))
     assert.ok(hub.includes(`data-season-until="2026-12-${end}" data-season-time-zone="America/Los_Angeles"`))
   }
@@ -35,12 +35,12 @@ test('Carlsbad hub derives its two expiring ride notices from the durable tracke
   assert.match(hotelEnded, /Explorer River Quest/)
   const { hub: riverLast } = await surfaces('2026-12-18T07:59:59Z', 'legoland-california')
   assert.match(riverLast, /Explorer River Quest/)
-  assert.match(riverLast, /LEGO Technic Coaster/)
+  assert.match(riverLast, /<strong>LEGO Technic Coaster\.<\/strong>/)
   const { hub: riverEnded } = await surfaces('2026-12-18T08:00:00Z', 'legoland-california')
   assert.doesNotMatch(riverEnded, /Explorer River Quest/)
-  assert.match(riverEnded, /LEGO Technic Coaster/)
+  assert.match(riverEnded, /<strong>LEGO Technic Coaster\.<\/strong>/)
   const { hub: afterBoth, tracker: trackerAfterBoth, index: indexAfterBoth } = await surfaces('2026-12-19T08:00:00Z', 'legoland-california')
-  assert.doesNotMatch(afterBoth, /Explorer River Quest|LEGO Technic Coaster/)
+  assert.doesNotMatch(afterBoth, /Explorer River Quest|<strong>LEGO Technic Coaster\.<\/strong>/)
   for (const page of [trackerAfterBoth, indexAfterBoth]) {
     assert.match(page, /Explorer River Quest/)
     assert.match(page, /LEGO Technic Coaster/)
