@@ -90,10 +90,10 @@
       "name": "Express Pass economics",
       "winner": "orlando",
       "cells": {
-        "orlando": "Universal Express Unlimited is included with every room at the three Premier hotels, for every guest, for the whole stay, covering Universal Studios Florida and Islands of Adventure. Coverage at Epic Universe has moved since that park opened, so confirm it at booking. On a busy day for a family of four, the nightly premium on those rooms is often less than a single day of Express bought separately.",
+        "orlando": "Universal Express Unlimited is included with every room at the three Premier hotels, for every guest, for the whole stay, covering Universal Studios Florida and Islands of Adventure. It is not valid at Epic Universe. On a busy day for a family of four, the nightly premium on those rooms is often less than a single day of Express bought separately.",
         "hollywood": "Sold per day, priced sharply by date, and there is no hotel tier that includes it. The free substitute is the single rider lines at Hollywood Drift, Jurassic World, Revenge of the Mummy, Transformers, Forbidden Journey and Mario Kart, which cover most of the same ground for two adults willing to ride apart."
       },
-      "note": "As of July 2026, Express Pass at both resorts is dynamically priced by date. Check your specific date rather than an averaged figure from anywhere, including here."
+      "note": "As of December 2026, Express Pass at both resorts is dynamically priced by date. Check your specific date rather than an averaged figure from anywhere, including here."
     },
     {
       "name": "Getting there and getting around",
@@ -210,17 +210,17 @@
       "heading": "Express Pass works differently on each coast, and it matters more in Orlando",
       "body": [
         "Universal sells a paid front-of-line product at both resorts, and the two versions are structured differently enough that advice from one coast misleads on the other.",
-        "In Orlando, the decision is a hotel decision before it is a ticket decision. Universal Express Unlimited comes free with every room at the three Premier hotels — for every guest in the room, for the whole stay, covering Universal Studios Florida and Islands of Adventure. What it includes at Epic Universe has changed since that park opened, so confirm it at booking rather than assuming either way. For a family of four on a busy date, the nightly premium on a Premier room can be less than buying Express separately for one day, which inverts the usual advice about resort hotels. Work that out before you book anything, because it is the highest-value calculation available at this resort.",
+        "In Orlando, the decision is a hotel decision before it is a ticket decision. Universal Express Unlimited comes free with every room at the three Premier hotels — for every guest in the room, for the whole stay, covering Universal Studios Florida and Islands of Adventure. It is not valid at Epic Universe, which sells its own pass. For a family of four on a busy date, the nightly premium on a Premier room can be less than buying Express separately for one day, which inverts the usual advice about resort hotels. Work that out before you book anything, because it is the highest-value calculation available at this resort.",
         "In Hollywood, no hotel tier includes it. Express is sold per day and priced by date, and the price swing between a quiet February weekday and a peak Saturday is large. The free substitute is better here than most people realise: Jurassic World — The Ride, Revenge of the Mummy, Transformers, Harry Potter and the Forbidden Journey and Mario Kart: Bowser's Challenge all run single rider lines, and on a busy day those routinely cut a posted wait by more than half. Two adults willing to ride apart get most of what Express buys, for nothing.",
         "One Orlando exception worth knowing before you spend the money: Hagrid's Magical Creatures Motorbike Adventure has not accepted Express Pass since July 1, 2026 and has no dependable single rider line. People buy Express specifically to ride it and it does not work. Rope drop, Early Park Admission, or the final hour before close are the three options."
       ],
       "list": {
         "style": "bullet",
         "items": [
-          "Orlando, staying at a Premier hotel: Express Unlimited is included at Universal Studios Florida and Islands of Adventure, so plan those two days around using it hard, and check separately what applies at Epic Universe.",
+          "Orlando, staying at a Premier hotel: Express Unlimited is included at Universal Studios Florida and Islands of Adventure, so plan those two days around using it hard. An Epic Universe day needs its own pass.",
           "Orlando, staying anywhere else: price Express per park day against a Premier room upgrade for the same nights before you decide.",
           "Orlando, any hotel: Hagrid's is not covered by any paid product, so it needs a rope drop or a late-evening queue regardless.",
-          "Hollywood, two adults: try the single rider lines first. They cover five attractions and cost nothing.",
+          "Hollywood, two adults: try the single rider lines first. They cover six attractions and cost nothing.",
           "Hollywood, a family who wants to sit together: single rider does not help you, so price Express for your specific date."
         ]
       }
@@ -288,7 +288,7 @@
     },
     {
       "q": "Does Express Pass work the same way at both resorts?",
-      "a": "No. In Orlando, Universal Express Unlimited is included with every room at the three Premier hotels for the whole stay, covering Universal Studios Florida and Islands of Adventure, with Epic Universe coverage worth confirming at booking because it has changed since that park opened. In Hollywood there is no hotel tier that includes it, and Express is sold per day at prices that swing sharply by date. Both resorts price it dynamically as of July 2026, so check your own date."
+      "a": "No. In Orlando, Universal Express Unlimited is included with every room at the three Premier hotels for the whole stay, covering Universal Studios Florida and Islands of Adventure. It is not valid at Epic Universe. In Hollywood there is no hotel tier that includes it, and Express is sold as a ticket that includes admission. Both resorts price it by date as of December 2026, so check your own date."
     },
     {
       "q": "Which resort is better for young children?",

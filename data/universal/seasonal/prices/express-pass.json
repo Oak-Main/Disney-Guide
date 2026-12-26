@@ -1,117 +1,147 @@
 {
   "slug": "express-pass",
   "title": "Universal Express Pass Prices",
-  "titleTail": ": Both Resorts, and the Hotel Arithmetic, July 2026",
+  "titleTail": ": Both Resorts, and the Hotel Arithmetic, December 2026",
   "h1": "Universal Express Pass prices, and whether the hotel that includes it is cheaper",
-  "description": "What Express Pass costs at Universal Orlando and Universal Studios Hollywood as of July 2026, how sharply it moves by date, and when the hotel is the cheaper buy.",
+  "description": "What Express Pass costs at Universal Orlando and Universal Studios Hollywood as of December 2026, how sharply it moves by date, and when the hotel is the cheaper buy.",
   "summary": "Express Pass is the most date-sensitive thing Universal sells and the largest discretionary line on most trips, which means the arithmetic that matters is not whether to buy it but whether a hotel that includes it costs less than buying it.",
   "ownership": "This page is the price list. What Express Pass does, which attractions accept it, and how the queue mechanics work are owned by the evergreen side of this site and are not restated here.",
   "rows": [
     {
-      "label": "Express Pass, one park, per person per day",
+      "label": "Express Pass, one original park, per person per day",
       "resort": "universal-orlando",
       "rangeUsd": [
-        80,
-        200
+        110,
+        360
       ],
-      "asOf": "July 2026",
-      "note": "One ride per participating attraction. Priced entirely by date and by expected demand, and the spread between a January weekday and a Christmas-week Saturday is larger than for any other product Universal sells. The bottom of this band is close to impulse money and the top is more than the park ticket."
+      "asOf": "December 2026",
+      "note": "One ride per participating attraction at Universal Studios Florida or Islands of Adventure. Universal Studios Florida ran about $110 to $350 and Islands of Adventure about $115 to $360. The low end is a midweek September date and the high end is New Year's Day."
     },
     {
-      "label": "Express Pass, park-to-park, per person per day",
+      "label": "Express Pass, both original parks, per person per day",
       "resort": "universal-orlando",
       "rangeUsd": [
-        100,
-        240
+        125,
+        370
       ],
-      "asOf": "July 2026",
-      "note": "Covers Universal Studios Florida and Islands of Adventure on the same day and requires a park-to-park ticket to be useful. On a busy day this is the version most visitors want, because the two parks are ten minutes apart and being locked into one halves the value."
+      "asOf": "December 2026",
+      "note": "Covers Universal Studios Florida and Islands of Adventure on the same day and needs a park-to-park ticket to be useful. It cost about $10 to $20 more than a single park on the same date, so on a park-to-park ticket it is the version to price."
     },
     {
-      "label": "Express Unlimited, park-to-park, per person per day",
+      "label": "Express Unlimited, both original parks, per person per day",
       "resort": "universal-orlando",
       "rangeUsd": [
-        130,
-        320
+        175,
+        420
       ],
-      "asOf": "July 2026",
-      "note": "Unlimited rides on participating attractions rather than one each. Worth the premium only if you intend to repeat headliners, which at this operator is a more common plan than at most. On a first visit trying to see everything once, the standard version does the same job for less."
+      "asOf": "December 2026",
+      "note": "Unlimited rides on participating attractions rather than one each. It ran about $40 to $50 above the once-per-ride pass on the same date. A single-park version started at about $160. It is not sold for, or valid at, Epic Universe."
+    },
+    {
+      "label": "Express Pass, Epic Universe, per person per day",
+      "resort": "universal-orlando",
+      "rangeUsd": [
+        140,
+        370
+      ],
+      "asOf": "December 2026",
+      "note": "One ride per participating attraction, sold separately from the original parks' pass. It covers every ride except Dragon Racer's Rally. Several dates in Christmas week had sold out when checked on December 25."
+    },
+    {
+      "label": "Express Pass for a family of four, one original park, one day",
+      "resort": "universal-orlando",
+      "rangeUsd": [
+        440,
+        1440
+      ],
+      "asOf": "December 2026",
+      "note": "Four times the one-park band above. There is no family or child rate on Express. This is the number to hold against a hotel rate difference, an extra park day, or a second night of an event."
     },
     {
       "label": "Express Pass for Halloween Horror Nights, per person per night",
       "resort": "universal-orlando",
       "rangeUsd": [
-        110,
-        300
-      ],
-      "asOf": "2025 season",
-      "note": "Sold separately from the daytime product and the most expensive queue item Universal offers. It sells out in advance for the busiest October nights. On an early-season weeknight it is genuinely optional; on the last Saturdays before Halloween it is the difference between six houses and two."
-    },
-    {
-      "label": "Standard Express Pass for a family of four, one Orlando park day",
-      "resort": "universal-orlando",
-      "rangeUsd": [
-        320,
-        800
-      ],
-      "asOf": "July 2026",
-      "note": "Four times the per-person one-park band, because there is no family rate and no multi-day discount on any Express Pass product at either resort. This is the number to hold against a hotel rate difference, an extra park day, or a second night of an event."
-    },
-    {
-      "label": "Universal Express, per person per day",
-      "resort": "universal-hollywood",
-      "rangeUsd": [
-        110,
+        170,
         320
       ],
-      "asOf": "July 2026",
-      "note": "Hollywood sells one product and it is the unlimited kind, which is why its floor sits above Orlando's. Priced by date and moving sharply between a rainy January weekday and a July Saturday. There is no hotel here that includes it, so this is always a straight purchase."
+      "asOf": "2026 season",
+      "note": "Sold separately from the daytime product, and the event ticket is extra. The 2026 pass started at about $170 when it went on sale and October nights reached about $320. 2027 prices are not out yet."
     },
     {
-      "label": "Universal Express for Halloween Horror Nights, per person per night",
+      "label": "Universal Express ticket, admission included, per person per day",
       "resort": "universal-hollywood",
       "rangeUsd": [
-        100,
-        290
+        190,
+        340
       ],
-      "asOf": "2025 season",
-      "note": "The same shape as the Orlando event product and the same advice. A compact park with a large local pass base means peak nights here queue at least as hard as Florida's relative to capacity, so the argument for buying it on a late-October Saturday is if anything stronger."
+      "asOf": "December 2026",
+      "note": "This price includes one-day admission, unlike Orlando's. It gives one express entry per ride, attraction and seated show, and it does not cover Fast & Furious: Hollywood Drift. Taken on its own, the express part cost about $80 to $185 over general admission on the same date."
     },
     {
-      "label": "Guided VIP tour, per person per day",
-      "resort": "both",
+      "label": "Universal Express Unlimited ticket, admission included, per person per day",
+      "resort": "universal-hollywood",
+      "rangeUsd": [
+        240,
+        390
+      ],
+      "asOf": "December 2026",
+      "note": "The same ticket without the once-per-ride cap, for $50 more on every date checked. It also includes admission and also leaves out Hollywood Drift."
+    },
+    {
+      "label": "Universal Express for Halloween Horror Nights, event admission included, per person per night",
+      "resort": "universal-hollywood",
+      "rangeUsd": [
+        249,
+        369
+      ],
+      "asOf": "2026 season",
+      "note": "Hollywood's event Express ticket includes entry to the event, so compare it with Orlando's pass plus a ticket. It started at $249 when sales opened and reached about $369 on the busiest nights. 2027 prices are not out yet."
+    },
+    {
+      "label": "Guided VIP tour, two original parks, per person per day",
+      "resort": "universal-orlando",
       "rangeUsd": [
         300,
-        700
+        610
       ],
-      "asOf": "July 2026",
-      "note": "The tier above Express Pass at both resorts: a guide, back-door access to attractions, and food included on most versions. It never saves money and is not sold as though it does. Priced by date and by whether the tour is private or shared, and the private versions price well above the top of this band."
+      "asOf": "December 2026",
+      "note": "A shared guided tour with priority entry. Park admission is not included. Epic Universe has its own tour, reported from about $425 to $675. Private tours are quoted by phone and cost far more."
+    },
+    {
+      "label": "VIP Experience, admission included, per person per day",
+      "resort": "universal-hollywood",
+      "rangeUsd": [
+        360,
+        520
+      ],
+      "asOf": "December 2026",
+      "note": "A shared guided tour of at least five hours, with admission, unlimited express, a meal and valet parking included. Guests must be at least five years old. Unlike the Express tickets, it covers Hollywood Drift."
     }
   ],
   "sections": [
     {
       "heading": "The hotel arithmetic, which is the whole reason this page exists",
       "body": [
-        "Universal Orlando includes Express Pass with a stay at three of its hotels — Loews Portofino Bay, Hard Rock Hotel and Loews Royal Pacific — for every guest in the room, for the whole stay, with no per-day purchase. That is the single most distinctive value proposition either resort has, and it is the calculation to run before you book anything else.",
-        "The shape of it is straightforward. Take the nightly premium of one of those three hotels over the value or mid-tier hotel you would otherwise book, multiply by your nights, and compare that against the Express Pass band above multiplied by your party size and your park days. On a busy-season trip for a family of four across three or four park days, the hotel frequently comes out cheaper, and it also buys you early park admission and a walkable or boat-connected location.",
-        "The calculation flips in the quiet months. In the second and third weeks of January, in February outside the Presidents' holiday, and in September, Express Pass is cheap enough that buying it for one day beats paying a premium hotel rate for four nights. The inclusion is worth most in exactly the weeks it is hardest to book.",
+        "Universal Orlando includes Express Pass with a stay at three of its hotels — Loews Portofino Bay, Hard Rock Hotel and Loews Royal Pacific — for every guest in the room, for the whole stay, with no per-day purchase. It is the Unlimited version, and it works at Universal Studios Florida and Islands of Adventure only. That is the single most distinctive value proposition either resort has, and it is the calculation to run before you book anything else.",
+        "The shape of it is straightforward. Take the nightly premium of one of those three hotels over the value or mid-tier hotel you would otherwise book, multiply by your nights, and compare that against the Express Unlimited band above multiplied by your party size and your days at the two original parks. Leave Epic Universe days out, because the hotel benefit is not valid there. On a busy-season trip for a family of four, the hotel frequently comes out cheaper, and it also buys you early park admission and a walkable or boat-connected location.",
+        "The calculation gets closer in the quiet weeks. In midweek September and on many weekdays in November and early December, Express Unlimited for both parks was priced between about $175 and $200, so buying one day can beat paying a premium hotel rate for four nights. From mid January to early February it ran about $205 to $240. The inclusion is worth most in exactly the weeks it is hardest to book.",
         "At Universal Studios Hollywood there is no equivalent. No hotel includes Express there, so it is a straight per-day purchase and the only lever is which day you buy it for."
       ]
     },
     {
-      "heading": "Why the same product costs three times as much on a different date",
+      "heading": "Why the same product can cost three times as much on a different date",
       "body": [
-        "Express Pass is priced dynamically at both resorts by date and by expected demand, and it is repriced without announcement. That is why every figure on this page is a band with a month attached rather than a quote. The Orlando one-park band is not a range across products or party sizes — it is the range for one person, one day, depending only on which date.",
-        "That pricing tracks the crowd calendar more accurately than any third-party forecast, which makes it the most honest crowd prediction Universal publishes. If Express Pass for your date is near the top of its band, that is the operator telling you the park will be busy. Checking the price for two candidate dates before booking either one costs nothing and is the single most useful planning tool here.",
-        "The practical consequence on a multi-day trip is to buy per day rather than per trip. Universal does not discount it across days, so there is no penalty for buying it on your worst day and going without on the others, and on a four-day Orlando trip that shape usually returns more than any other tactic."
+        "Express Pass is priced by date at both resorts, and Universal can change a price without announcement. That is why every figure on this page is a band with a month attached rather than a quote. Each Orlando band is not a range across party sizes. It is the range for one person and one day, depending mostly on the date.",
+        "The price is a useful crowd signal, because Universal charges most on the days it expects to be busiest. If Express Pass for your date is near the top of its band, read that as a warning that the park will be busy. Checking the price for two candidate dates before booking either one costs nothing and is the single most useful planning tool here.",
+        "On a multi-day trip, compare two ways of buying. A single day on your busiest date is the cheapest total. Universal also sells multi-day Express in Orlando at a lower price per day: two days of Unlimited at both original parks ran about $315 to $755 in December 2026, and three days across all three parks ran about $300 to $905."
       ]
     },
     {
       "heading": "When it is worth buying, stated plainly",
       "body": [
         "Buy it when the alternative is standing in a queue during hours you cannot get back. In an Orlando summer that means the middle of the day, when the heat has already halved the usable hours; in October it means a Halloween Horror Nights night, when the queues are the product you came for; in the Christmas fortnight it means every day.",
-        "Do not buy it in the second and third weeks of January, in February outside the Presidents' holiday, or on a September weekday, unless the day is a Saturday. In those windows arriving before the gate opens does most of the same work for nothing, and the money is better spent on the park-to-park upgrade.",
-        "At Universal Studios Hollywood the decision is sharper because the park is small. On a weekday, rope drop clears the Lower Lot coasters and the Studio Tour before the crowd arrives, and Express is genuinely optional. On a Saturday or in any school holiday, a compact hillside park with a large local pass base queues hard enough that it is close to necessary.",
+        "Skip it, or at least price it first, on midweek dates in September, November and early December. In those weeks arriving before the gate opens does most of the same work for nothing, and the money is better spent on the park-to-park upgrade.",
+        "At Universal Studios Hollywood the decision is sharper because the park is small. On a weekday, rope drop clears the Lower Lot rides and the Studio Tour before the crowd arrives, and Express is genuinely optional. On a Saturday or in any school holiday, a compact hillside park with a large local pass base queues hard enough that it is close to necessary. If Hollywood Drift is the ride you came for, neither daytime Express ticket covers it.",
         "The event version is a separate decision from the daytime one and should be made separately. Two cheap Halloween Horror Nights weeknights usually cost less than one peak Saturday plus event Express, and deliver more houses."
       ]
     },
@@ -119,19 +149,19 @@
       "heading": "What this page does not cover",
       "body": [
         "The mechanics belong on the evergreen side of this site: which attractions participate, how the queue merge works, what happens when an attraction is down, and how the product differs between the two Orlando campuses. Those facts do not decay the way prices do, so they have one owner and it is not this page.",
-        "Volcano Bay uses a different system from the theme parks and is not covered by the Express Pass products above. Check what is being sold for that park separately rather than assuming a resort-wide purchase covers it.",
-        "Nothing here is a quote. Universal reprices this product more often than anything else it sells, and a band that was accurate in July 2026 may not describe the same calendar a year later. Check the price for your own date in the booking flow before you budget against these figures."
+        "Volcano Bay uses its own Express passes and is not covered by the products above. The water park is closed for maintenance, with a planned reopening on or before April 1, 2027.",
+        "Nothing here is a quote. Universal reprices this product often, and a band that was accurate in December 2026 may not describe the same calendar a few months later. Prices are before tax. Check the price for your own date in the booking flow before you budget against these figures."
       ]
     }
   ],
   "howToSave": [
-    "Run the hotel comparison before you book a room. Express Pass is included for every guest in the room, for the whole stay, at three Universal Orlando hotels. Take the nightly premium over the hotel you would otherwise book, multiply by nights, and compare it against the per-person band above multiplied by your party and your park days. On a busy-season family trip the hotel usually wins, and it includes early park admission as well.",
-    "Buy it for the day rather than the trip. There is no multi-day discount on any Express Pass product at either resort, so there is no penalty for buying it on your busiest park day and going without on the rest. On a four-day Orlando trip that shape typically saves more than every other tactic on this page combined.",
+    "Run the hotel comparison before you book a room. Express Pass is included for every guest in the room, for the whole stay, at three Universal Orlando hotels. Take the nightly premium over the hotel you would otherwise book, multiply by nights, and compare it against the Express Unlimited band above multiplied by your party and your days at the two original parks. On a busy-season family trip the hotel usually wins, and it includes early park admission as well.",
+    "Buy it for your busiest day, or price a multi-day pass. One day on the worst date is the cheapest total. If you want Express on every day, Universal's multi-day passes cost less per day than separate single days, so compare both before you check out.",
     "Price two candidate dates before you commit to either. The product is priced by date and the spread across a single month is enormous, which means the cheapest way to buy Express Pass is to need it less. If two of your park days are interchangeable, put the paid one on the day that prices high and rope drop the other.",
     "Deselect anyone who will not use it. Every pass is tied to an individual ticket, so the grandparent who plans to sit in the shade and the toddler who will nap through the afternoon should come off the purchase screen. On a party of six in Orlando that is real money for doing nothing, and it is easy to miss at seven in the morning.",
-    "Skip it in the genuinely quiet windows. The second and third weeks of January, February outside the Presidents' holiday, and September weekdays do not need it at either resort. Arriving before the gate opens does most of the same work, and the money is better spent on the park-to-park upgrade in Orlando.",
+    "Skip it in the genuinely quiet windows. Midweek dates in September, November and early December carried the lowest Express prices on Universal's Orlando calendar, which also means they need it least. Arriving before the gate opens does most of the same work, and the money is better spent on the park-to-park upgrade.",
     "Treat the Halloween Horror Nights version as a separate decision. Two cheap weeknights early in the season usually cost less than one peak Saturday with event Express attached, and they deliver more houses. Buying the date instead of the upgrade is the strongest move available in that season.",
-    "Buy the standard version rather than Unlimited on a first Orlando visit. Unlimited is worth its premium only if you intend to repeat headliners. If the plan is to see everything once, the standard product does the same job and the difference is enough to cover a park day at Volcano Bay."
+    "Check the gap before you choose between standard and Unlimited. At the two original parks it was about $40 to $50 a person on the same date. If the plan is to see everything once, keep the money. If two or three re-rides matter to you, that gap is small."
   ],
   "crossLinks": [
     {
@@ -163,34 +193,34 @@
   "faqs": [
     {
       "q": "Is the hotel that includes Express Pass actually cheaper than buying it?",
-      "a": "Often, on a busy-season trip for a family. Universal Orlando includes it with a stay at three of its hotels for every guest in the room for the whole stay, so the comparison is the nightly premium over your alternative hotel times your nights, against the per-person price times your party times your park days. In summer, October and the Christmas fortnight the hotel usually wins. In January, February and September it usually does not."
+      "a": "Often, on a busy-season trip for a family. Universal Orlando includes Express Unlimited with a stay at three of its hotels for every guest in the room for the whole stay, so the comparison is the nightly premium over your alternative hotel times your nights, against the per-person Unlimited price times your party times your days at the two original parks. In summer, October and the Christmas fortnight the hotel usually wins. In quiet weeks, price both, because the answer depends on the hotel rate that week."
     },
     {
       "q": "Is there a multi-day or family discount?",
-      "a": "No, at either resort, on any Express Pass product. Everything is priced per person, per day. That is the largest single difference between Express Pass and every ticket product Universal sells, and it is why buying it for one day rather than the whole trip is usually the right shape."
+      "a": "There is no family or child rate. There is a multi-day saving in Orlando: two days of Express Unlimited at both original parks started at about $315 in December 2026, against about $175 for one day. Buying a single day for your busiest date is still the cheapest total."
     },
     {
       "q": "Do I need Express Unlimited or is the standard version enough?",
-      "a": "Standard is enough on a first visit where the plan is to see everything once. Unlimited is worth its premium when you intend to repeat headliners, which at this operator is a more common plan than at most because the ride list skews toward high-intensity attractions people want to ride twice. Decide by whether you are collecting or repeating."
+      "a": "Standard is enough on a first visit where the plan is to see everything once. Unlimited is worth its premium when you intend to repeat headliners. It cost about $40 to $50 more per person on the same date at the two original parks. At Epic Universe there is no Unlimited pass, so the once-per-ride version is the only choice."
     },
     {
       "q": "Does Express Pass work for Halloween Horror Nights?",
-      "a": "No. The event has its own Express Pass, sold separately and priced by date, and the daytime product does not carry over. It is the most expensive queue item Universal offers and it sells out in advance for the busiest October nights. On an early-season weeknight it is optional; on a peak Saturday it is close to necessary."
+      "a": "No. The event has its own Express Pass, sold separately and priced by date, and the daytime product does not carry over. It sells out in advance for the busiest October nights. On an early-season weeknight it is optional; on a peak Saturday it is close to necessary."
     },
     {
-      "q": "Why is Hollywood's floor higher than Orlando's?",
-      "a": "Because Hollywood sells only the unlimited version, while Orlando sells a cheaper one-ride-per-attraction product alongside it. Comparing like with like, Orlando's unlimited band and Hollywood's overlap closely. Hollywood also has no hotel inclusion, so there is no way to get it as part of something else."
+      "q": "Why does Hollywood's Express cost more than Orlando's at the low end?",
+      "a": "Because Hollywood's Express tickets include park admission and Orlando's passes do not. In December 2026 the Hollywood ticket cost about $80 to $185 more than general admission on the same date, and that is the fair figure to compare with an Orlando pass. Neither Hollywood Express ticket covers Fast & Furious: Hollywood Drift."
     },
     {
       "q": "Should I buy it in advance or on the day?",
-      "a": "In advance for any peak date, and on the day is fine for a quiet one. Prices are set per date rather than rising through the day, but the busiest dates sell out — particularly the event version in October — and buying at the gate on a peak morning sometimes means not buying it at all. On a quiet weekday you can decide when you see the queues."
+      "a": "In advance for any peak date. Universal says Express passes sold in the parks are limited and typically sell out, and Epic Universe had several sold-out dates in Christmas week when we checked. On a quiet weekday you can wait and decide when you see the queues."
     }
   ],
   "freshness": {
-    "verified": "2026-07",
+    "verified": "2026-12",
     "confidence": "historical",
-    "sourceNote": "Every band here describes pricing observed as of July 2026 for the daytime products, and the 2025 season for the Halloween Horror Nights products, and all are deliberately wide. We label this page as last-confirmed because Universal prices Express Pass dynamically at both resorts and reprices it without announcement, and we have no operator announcement to cite. The guided VIP tour band is the least well sampled row on the page and private tours price above it. The hotel inclusion at three Universal Orlando hotels is standing policy rather than a dated offer.",
-    "reviewBy": "2026-10",
-    "cycle": "rolling"
+    "reviewBy": "2027-03",
+    "cycle": "rolling",
+    "sourceNote": "Checked December 25, 2026. Universal publishes a starting price and a calendar by date, not a full range. The Orlando ranges come from independent trackers that record Universal's store, mainly [RateCoaster](https://www.ratecoaster.net/guides/universal-express-pass-worth-it), and we compared their lowest prices with [Universal's own ticket page](https://www.universalorlando.com/web/en/us/tickets-packages/park-tickets). What each pass covers comes from [Universal's Express page](https://www.universalorlando.com/web/en/us/tickets-packages/express-passes). The Hollywood ranges come from [Theme Park IQ](https://www.themeparkiq.com/universal-studios/ticket-tracker) and start where [Universal's Hollywood ticket page](https://www.universalstudioshollywood.com/web/en/us/theme-park-ticket-deals) starts. Figures are rounded to the nearest dollar and exclude tax. The Epic Universe VIP tour and the Halloween Horror Nights ranges are the loosest figures here, because they come from published reports."
   }
 }

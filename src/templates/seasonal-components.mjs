@@ -102,11 +102,12 @@ export function priceRange (rangeUsd, asOf, { label, per } = {}) {
   `
 }
 
-export function priceTable (rows, { caption, resorts = [] } = {}) {
+export function priceTable (rows, { caption, resorts = [], className = '' } = {}) {
   const arr = (rows || []).filter(Boolean)
   if (!arr.length) return raw('')
   return dataTable({
     caption,
+    className,
     columns: [
       { label: 'What' },
       { label: 'Resort' },

@@ -519,25 +519,34 @@
     "consent": "europe"
   },
   "expressRoi": {
-    "asOf": "as of July 2026 — Express Pass is dynamically priced by date; these bands are shapes, and the park's ticketing page is the live number",
+    "asOf": "as of December 2026 — Express Pass is priced by date; these bands are shapes, and the park's ticketing page is the live number",
     "tiers": [
       {
         "key": "base",
-        "label": "Express Pass (once per ride)",
+        "label": "Express Pass, original parks (once per ride)",
         "rangeUsd": [
-          90,
-          200
+          110,
+          370
         ],
         "coverage": "One skip per participating attraction — the honest tier for a single busy day."
       },
       {
         "key": "unlimited",
-        "label": "Express Unlimited",
+        "label": "Express Unlimited, original parks",
         "rangeUsd": [
-          150,
-          350
+          160,
+          420
         ],
         "coverage": "Unlimited skips, including re-rides — the re-riding tier, and the one hotel-inclusion arithmetic competes with."
+      },
+      {
+        "key": "epic",
+        "label": "Express Pass, Epic Universe (once per ride)",
+        "rangeUsd": [
+          140,
+          370
+        ],
+        "coverage": "One skip per participating attraction. Epic Universe has no Unlimited version."
       }
     ],
     "parks": [
@@ -545,7 +554,7 @@
       "islands-of-adventure",
       "epic-universe"
     ],
-    "parkNote": "Prices vary by park and date; Epic Universe dates price at the top of the bands. Premier-hotel stays include Unlimited — compare against the room premium before buying separately."
+    "parkNote": "Prices vary by park and date, before tax. The original-park bands run from one park on a quiet date to both parks at New Year. Premier-hotel stays include Unlimited at Universal Studios Florida and Islands of Adventure, not at Epic Universe — compare against the room premium before buying separately."
   },
   "hauntPlanner": {
     "events": [
