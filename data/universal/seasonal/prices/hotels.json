@@ -1,115 +1,133 @@
 {
   "slug": "hotels",
   "title": "Universal Hotel Prices",
-  "titleTail": ": Orlando Tiers, Hollywood Options, July 2026",
+  "titleTail": ": Orlando Tiers, Hollywood Options, December 2026",
   "h1": "Universal hotel prices, and the only tier decision that changes the trip",
-  "description": "What Universal Orlando's hotel tiers cost as of July 2026, why three of them include Express Pass, and what your options are near Universal Studios Hollywood.",
-  "summary": "Universal Orlando's hotel tiers are the rare resort accommodation decision that changes what a park day is like rather than only where you sleep, because three of the hotels include Express Pass for every guest in the room for the whole stay.",
+  "description": "What Universal Orlando's 11 hotels cost a night as of December 2026, which three include Express Pass, and what to pay near Universal Studios Hollywood.",
+  "summary": "Universal Orlando has 11 hotels, from about $120 a night to more than $1,100, and only three of them include Express Pass. For a short stay in a busy week, one of those three can cost less than a cheaper room plus Express for the family.",
   "ownership": "This page is the price list and the tier arithmetic. Room detail, dining and on-site amenities are not covered here, and nothing on this page is a booking recommendation for a specific property.",
   "rows": [
     {
-      "label": "Value tier, per room per night",
+      "label": "Value Inns and Suites, per room per night",
       "resort": "universal-orlando",
       "rangeUsd": [
-        95,
-        220
+        120,
+        435
       ],
-      "asOf": "July 2026",
-      "note": "The cheapest on-site option, reached by bus rather than on foot or by boat, with early park admission but no Express Pass inclusion. In the quiet months this prices close to the off-site chains on International Drive, which is where its case is strongest."
+      "asOf": "December 2026",
+      "note": "Cabana Bay Beach Resort and the two Endless Summer hotels, Surfside and Dockside. The cheapest rooms at the resort, with early park admission and free buses but no Express Pass. Cabana Bay also has a walking path. Overnight parking is $26 plus tax."
     },
     {
-      "label": "Mid-tier resort hotels, per room per night",
+      "label": "Prime Value hotels, per room per night",
       "resort": "universal-orlando",
       "rangeUsd": [
-        140,
-        340
+        135,
+        435
       ],
-      "asOf": "July 2026",
-      "note": "The largest group of on-site rooms and the one most families end up in. Early park admission, a mixture of bus, walkway and water taxi connections depending on the property, and no Express Pass inclusion. Family suites at the top of this band sleep more people than a premier room at a lower total cost."
+      "asOf": "December 2026",
+      "note": "Aventura, Stella Nova and Terra Luna. Aventura is near the original parks. Stella Nova has a walking path to Epic Universe, and Terra Luna next door uses a free bus. No Express Pass. Overnight parking is $30 plus tax."
     },
     {
-      "label": "Premier tier with Express Pass included, per room per night",
+      "label": "Loews Sapphire Falls, per room per night",
       "resort": "universal-orlando",
       "rangeUsd": [
-        280,
-        700
+        215,
+        570
       ],
-      "asOf": "July 2026",
-      "note": "Loews Portofino Bay, Hard Rock Hotel and Loews Royal Pacific. Express Pass is included for every guest in the room for the whole stay, along with early park admission, and all three connect to the two original parks by walkway and water taxi. This is the only hotel tier at either resort whose price should be compared against a queue product rather than against another hotel."
+      "asOf": "December 2026",
+      "note": "A full-service hotel with a water taxi and a walking path to the original parks. Universal lists it in its top Signature Collection, but it does not include Express Pass. Overnight parking is $36 plus tax."
+    },
+    {
+      "label": "Hotels with Express Pass included, per room per night",
+      "resort": "universal-orlando",
+      "rangeUsd": [
+        355,
+        1130
+      ],
+      "asOf": "December 2026",
+      "note": "Loews Royal Pacific, Hard Rock Hotel and Loews Portofino Bay. Express Unlimited covers every guest in the room at the two original parks, not Epic Universe. Royal Pacific is usually the cheapest of the three. Trackers disagree on the lowest night, and several showed nothing under about $450."
     },
     {
       "label": "Universal Helios Grand at Epic Universe, per room per night",
       "resort": "universal-orlando",
       "rangeUsd": [
-        350,
-        800
+        305,
+        915
       ],
-      "asOf": "July 2026",
-      "note": "The hotel on the Epic Universe campus, which is a different location from every other on-site hotel and is the only one within walking distance of that park. It does not include Express Pass. Universal names only the three premier hotels for that benefit."
+      "asOf": "December 2026",
+      "note": "The hotel inside Epic Universe, with its own park entrance. It does not include Express Pass at any park. Overnight parking is $36 plus tax."
     },
     {
-      "label": "Universal City hotels within shuttle distance of the park, per room per night",
+      "label": "Hilton and Sheraton at Universal City, per room per night",
       "resort": "universal-hollywood",
       "rangeUsd": [
-        170,
-        450
+        190,
+        440
       ],
-      "asOf": "July 2026",
-      "note": "Universal does not operate hotels at its Hollywood park. Several independent and chain properties sit at the bottom of the hill with shuttle connections, and none of them includes Express or early admission, because no such inclusion exists at this resort."
+      "asOf": "December 2026",
+      "note": "The two big hotels next to the park, neither owned by Universal. Both list a free shuttle. The top figure is one hotel's October average, and holiday weekends can go far higher. Self-parking adds $53 to $55 a day before tax."
     },
     {
-      "label": "Burbank and wider San Fernando Valley hotels, per room per night",
+      "label": "Burbank hotels, per room per night",
       "resort": "universal-hollywood",
       "rangeUsd": [
-        120,
-        320
+        115,
+        325
       ],
-      "asOf": "July 2026",
-      "note": "Ten to twenty minutes away by car and materially cheaper than the hotels on the hill. Because a Universal Studios Hollywood visit is a single day rather than a multi-day base, proximity is worth much less here than it is in Orlando, and this is usually the better buy."
+      "asOf": "December 2026",
+      "note": "A few miles away, and usually cheaper. Typical prices ran near $200 in winter and $267 in October, and the top of this range is a busy December night. Event weekends can cost more. Some of these hotels include free parking or a shuttle to the park, so check before you compare."
     }
   ],
   "sections": [
     {
-      "heading": "The premier tier is a queue product with a bed attached",
+      "heading": "Only three hotels include Express Pass",
       "body": [
-        "Three Universal Orlando hotels include Express Pass for every guest in the room, for the whole stay, at no additional charge. That is the most distinctive thing either resort sells and it makes the hotel decision at this operator genuinely different from the equivalent decision anywhere else.",
-        "The comparison to run is the nightly premium over the hotel you would otherwise book, multiplied by your nights, against the per-person Express Pass price multiplied by your party size and your park days. For a family of four on a three-day or four-day trip in a busy month, the hotel frequently comes out cheaper, and it also buys early park admission and a walkable or boat-connected location.",
-        "The comparison flips in the quiet months. In the second and third weeks of January, in February outside the Presidents' holiday, and in September, Express Pass is cheap enough to buy for a single day, and paying a premier premium for four nights to get it is poor value. The inclusion is worth most in exactly the weeks those hotels are hardest to book.",
-        "It also runs out. Those three hotels are the first things to sell out for Thanksgiving week, the Christmas fortnight and Easter, because everybody who has done this arithmetic reaches the same conclusion. If a peak week is your only option, book the room before anything else."
+        "Loews Royal Pacific, Hard Rock Hotel and Loews Portofino Bay include Express Unlimited for every guest in the room, from check-in day through check-out day. It works at Universal Studios Florida and Islands of Adventure. It is not valid at Epic Universe.",
+        "Universal used to call these three its Premier hotels, and many guides still do. It now lists them in the Signature Collection beside Sapphire Falls and Helios Grand, which do not include Express. Check the hotel's name, not the tier.",
+        "The original parks are the point. If most of your days are at Epic Universe, you would be paying for a pass you cannot use there."
       ]
     },
     {
-      "heading": "What the cheaper tiers actually give you",
+      "heading": "How the sums work in 2027",
       "body": [
-        "Early park admission is included at every on-site Universal Orlando hotel, not just the expensive ones. In the summer and in the December peak that is worth more than most people credit, because it is the mechanism by which you get through the first headliners before the crowd arrives.",
-        "The value tier is reached by bus rather than by walkway or water taxi, which is a real difference at the end of a long day. In the quiet months it prices close enough to the off-site chains that the early admission is the whole argument for it, and that argument is a good one.",
-        "The mid-tier properties are where most families land, and the family suites at the top of that band are worth pricing against two separate rooms elsewhere. Sleeping six in one suite at a mid-tier rate frequently beats two premier rooms even after you account for the Express Pass inclusion you are giving up."
+        "Here is a real comparison from two sample dates. On a Tuesday in mid-January 2027, Royal Pacific cost $701 and Endless Summer Dockside cost $153, a difference of $548. On a spring break Saturday in March, they cost $1,038 and $355, a difference of $683.",
+        "One night covers two park days, the day you arrive and the day you leave. For a family of four, that January difference works out to about $69 per person for each day. Express Unlimited cost at least $175 per person per day, so the one-night stay wins easily.",
+        "Four nights with only two days at the original parks is a different story. At the same January difference you would pay $2,192 extra, or $274 per person for each day. Buying Express can then cost less on a quiet date.",
+        "So keep the Express hotel stay short. Spend one or two nights there around your days at the original parks, then move to a cheaper hotel for the rest."
       ]
     },
     {
-      "heading": "Hollywood is a different problem entirely",
+      "heading": "What the cheaper hotels give you",
       "body": [
-        "Universal does not run hotels at its Hollywood park, so there is no inclusion to chase and no on-site tier structure to work through. What exists is a handful of independent and chain hotels at Universal City with shuttle connections, and a much larger and cheaper set across Burbank and the valley.",
-        "Because the park is a single day rather than a multi-day base, proximity buys you very little. The hotels on the hill charge a premium for a walk you will make twice, and the valley hotels ten to twenty minutes away are usually the better value even after parking.",
-        "The exception is if you are not renting a car. The Metro B Line stops at Universal City with a free shuttle up the hill, which makes a hotel near a station worth more than a hotel near the park, and it is one of the rare Los Angeles trips that genuinely works without driving."
+        "All 11 Universal Orlando hotels include early admission to a participating park, up to one hour before it opens, and free buses to the parks. None charges a resort fee.",
+        "Cabana Bay and Aventura have walking paths as well as buses. The two Endless Summer hotels are the cheapest but sit across the highway, so you depend on the bus.",
+        "Cabana Bay and Endless Summer have family suites that sleep six. Price one suite against two rooms elsewhere before you decide."
       ]
     },
     {
-      "heading": "How these bands move across the year",
+      "heading": "Hollywood is a different choice",
       "body": [
-        "Orlando on-site rates sit at their floor in the second and third weeks of January, in February outside the Presidents' holiday, in the last week of August and through September, and in the first ten days of December. They sit at their ceiling from just before Christmas into the new year, across Thanksgiving weekend, in the Easter fortnight and in July.",
-        "The swing across those windows is larger for the premier tier than for the value tier, because premium rooms are more demand-elastic. A premier room in September and the same room in the Christmas fortnight can differ by more than the entire nightly rate of a value room.",
-        "Hollywood's hotel pricing follows Los Angeles rather than the park, which means it responds to conventions, events and general city demand more than to the theme park calendar. That is worth knowing because it breaks the compounding effect you get in Orlando, where tickets, Express Pass and hotels all move together."
+        "Universal does not own a hotel at its Hollywood park, and none includes Express or early entry. The Hilton and the Sheraton are close enough to walk, but the route is uphill and both list a free shuttle.",
+        "Count the car as well as the room. Self-parking at those two costs $53 to $55 a day before tax. A Burbank hotel with free parking plus $40 to park at Universal can still come out cheaper.",
+        "Without a car, look for a hotel near a Metro B Line station. The line stops at Universal City, one stop from Hollywood/Highland."
+      ]
+    },
+    {
+      "heading": "When rooms cost least",
+      "body": [
+        "On the trackers we read, the cheapest nights of 2027 fell mostly in January after the first week, in early May, and in late August and early September. Avoid the Martin Luther King Jr. weekend in January, when rates jump.",
+        "The four sample nights show the swing. Most hotels cost about twice as much on the Saturday after Christmas or a spring break Saturday as on a quiet Tuesday in December.",
+        "Hollywood follows Los Angeles instead. October was the most expensive month at the hotels we checked and January was one of the cheapest."
       ]
     }
   ],
   "howToSave": [
-    "Run the premier tier against the Express Pass price before you compare it against another hotel. Three Universal Orlando hotels include Express Pass for every guest in the room for the whole stay, so the honest comparison is the nightly premium times your nights against the per-person queue price times your party times your park days. In summer, October and the Christmas fortnight the hotel usually wins.",
-    "Book the premier hotels first for any peak week, or accept they will be gone. Thanksgiving, the Christmas fortnight and Easter sell those three properties out well ahead, because everybody who does the arithmetic reaches the same answer. In a peak week the room is the booking that has to happen before the flights.",
-    "Price a mid-tier family suite against two rooms anywhere else. Sleeping five or six in one suite at a mid-tier rate frequently beats two premier rooms even after giving up the Express Pass inclusion, and it beats two rooms off site comfortably. Party size changes this answer more than season does.",
-    "Stay off the hill in Hollywood. Burbank and valley hotels ten to twenty minutes away price well below the Universal City properties, and because the park is a single day the proximity premium buys you one short drive. The exception is if you are travelling without a car, in which case a hotel near a Metro B Line station is worth paying for.",
-    "Move the trip to a hotel-floor window if the dates are flexible. Orlando on-site rates bottom out in the second and third weeks of January, in February outside the Presidents' holiday, in late August and September, and in the first ten days of December — which are also the cheapest windows for tickets and Express Pass, so the savings compound.",
-    "Do not pay a premier rate in a quiet month to get Express Pass. In January, February and September the queue product is cheap enough to buy for a single day, and the premium across four nights costs several times what that day would. The inclusion is worth most in exactly the weeks the rooms cost most."
+    "Book an Express hotel for one night, not the whole trip. One night covers two park days for everyone in the room, which is where it beats buying the pass.",
+    "Compare the room difference with the price of Express for your dates. Multiply the extra cost per night by your nights, then divide by people and by days at the original parks. If the answer is under the Express Unlimited price, the hotel wins.",
+    "Add parking and tax before you compare hotels. Orlando adds 12.5% tax to the room, and parking costs $26 to $36 a night plus tax.",
+    "Price a family suite against two rooms if there are five or six of you. Cabana Bay and Endless Summer both have suites that sleep six.",
+    "Look at Stella Nova or Terra Luna for a trip built around Epic Universe. They cost far less than Helios Grand on every sample night we read, and Stella Nova has a walking path to the park.",
+    "Stay in Burbank for Universal Studios Hollywood if you have a car. Some hotels there include parking, while the two beside the park charge more than $50 a day for it."
   ],
   "crossLinks": [
     {
@@ -141,34 +159,43 @@
   "faqs": [
     {
       "q": "Which Universal Orlando hotels include Express Pass?",
-      "a": "Loews Portofino Bay, Hard Rock Hotel and Loews Royal Pacific. It covers every guest in the room for the whole length of the stay, not per day, and it is the reason those three price above the rest of the resort. No hotel at Universal Studios Hollywood includes any equivalent, because no such product exists there."
+      "a": "Loews Portofino Bay, Hard Rock Hotel and Loews Royal Pacific. The pass is Express Unlimited, it covers every guest in the room for the whole stay, and it works at the two original parks only. No hotel at Universal Studios Hollywood includes one."
     },
     {
-      "q": "Is the premier tier worth it?",
-      "a": "In a busy month for a family, usually yes. Take the nightly premium over the hotel you would otherwise book, multiply by nights, and compare against the per-person Express Pass price times your party times your park days. In July, October and the Christmas fortnight the hotel typically wins. In January, February and September it typically does not."
-    },
-    {
-      "q": "Do the cheaper on-site hotels get anything useful?",
-      "a": "Early park admission, which is included at every on-site Universal Orlando hotel. In the summer and the December peak that is the mechanism by which you clear the headliners before the crowd arrives, and it is worth more than most people credit. What the cheaper tiers do not get is Express Pass or a walkway connection."
-    },
-    {
-      "q": "Should we stay on site at Universal Studios Hollywood?",
-      "a": "There is no on site. Universal does not run hotels at that park. The Universal City properties at the bottom of the hill charge a premium for proximity you will use twice in one day, and the Burbank and valley hotels ten to twenty minutes away are usually the better buy. If you are not renting a car, choose a hotel near a Metro B Line station instead."
+      "q": "Is an Express hotel worth it?",
+      "a": "Often, for a short stay by a family. One night covers two park days, so a party of four can pay far less than the price of four passes for two days. It is harder to justify for a long stay, or when most of your days are at Epic Universe."
     },
     {
       "q": "Does the hotel at Epic Universe include Express Pass?",
-      "a": "No. Universal names only Loews Portofino Bay, Hard Rock Hotel and Loews Royal Pacific as including Express Unlimited, and says that pass is not valid at Epic Universe. Universal Helios Grand is the only hotel within walking distance of Epic Universe, which is a genuine advantage on its own, but you would still buy the park's Express pass separately."
+      "a": "No. Helios Grand has its own entrance to Epic Universe, which is a real advantage, but you still buy Express for that park separately."
+    },
+    {
+      "q": "Can I walk to Epic Universe from a cheaper hotel?",
+      "a": "Yes, from Stella Nova, which has a walking path to the park. Terra Luna is next door but uses a free bus."
+    },
+    {
+      "q": "Do Universal Orlando hotels charge a resort fee?",
+      "a": "No. All 11 charge no resort fee, but room tax is 12.5% and parking costs $26 to $36 a night plus tax."
+    },
+    {
+      "q": "Should we stay beside Universal Studios Hollywood?",
+      "a": "Only if being close matters more than price. Most visits last one day, and Burbank hotels a few miles away usually cost less. Without a car, a hotel near a Metro B Line station is the better choice."
     },
     {
       "q": "How far ahead should we book?",
-      "a": "For Thanksgiving week, the Christmas fortnight and Easter at Universal Orlando, as far ahead as you can, and book the room before the flights if you want a premier hotel. For quiet months, there is no advantage to booking early beyond locking a rate, and rates in January, February and September have historically softened rather than firmed as the date approaches."
+      "a": "For Christmas, New Year, spring break and Easter in Orlando, as soon as your dates are fixed. Rates move daily, so check the cancellation terms and look again before your trip."
     }
   ],
   "freshness": {
-    "verified": "2026-07",
+    "verified": "2026-12",
     "confidence": "historical",
-    "sourceNote": "Bands describe nightly rates observed as of July 2026 across the full calendar and are deliberately wide, because hotel pricing at both locations moves with demand and is repriced continuously. The three Universal Orlando hotels named as including Express Pass reflect long-standing resort policy rather than a dated offer. Which hotels include Express was checked against [Universal's Express page](https://www.universalorlando.com/web/en/us/tickets-packages/express-passes) in December 2026. Hollywood rates track general Los Angeles demand rather than the theme park calendar.",
-    "reviewBy": "2026-12",
-    "cycle": "rolling"
-  }
+    "reviewBy": "2027-03",
+    "cycle": "rolling",
+    "sourceNote": "Checked in December 2026. We did not read Universal's booking page ourselves. Orlando rates come from [a guide that read it for four sample nights](https://whistlewhileyouwork.com/guides/universal-orlando-hotels/) in November and from [a daily price tracker](https://www.ratecoaster.net/guides/universal-orlando-hotels-compared). Hollywood rates come from [KAYAK](https://www.kayak.com/Universal-City-Hotels-Sheraton-Universal-Hotel.11392.ksp), [trivago](https://www.trivago.com/en-US/odr/hotels-burbank-california?search=200-41029) and Travelocity, and [the Hilton's parking price](https://www.hilton.com/en/hotels/buruchf-hilton-los-angeles-universal-city/) from its own page. Which hotels include Express was checked against [Universal's Express page](https://www.universalorlando.com/web/en/us/tickets-packages/express-passes)."
+  },
+  "priceNote": {
+    "title": "How to read these ranges",
+    "body": "Hotel prices change every day. Each Orlando range runs from about the lowest night we found on public price trackers to the highest of four sample nights, including the Saturday after Christmas and a spring break Saturday. Some nights will cost more. Rates are for the cheapest standard room for two adults, before tax and parking."
+  },
+  "tableCaption": "Checked December 2026. Room rates per night, before tax and parking."
 }

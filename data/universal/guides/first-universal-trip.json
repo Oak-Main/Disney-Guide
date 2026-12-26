@@ -8,7 +8,7 @@
   "readingTimeMinutes": 13,
   "intro": [
     "Universal is a different planning problem from Disney, and most first-timers arrive with the wrong instincts. There is no sixty-day dining scramble, no morning alarm to book rides, and far less that has to be decided months out. What there is instead is a small number of decisions that are expensive to get wrong and impossible to fix once you are there.",
-    "Two of them happen before you buy anything. The first is the ticket: a base ticket admits you to one park per day, and the Hogwarts Express will not board one. The second is the hotel: Universal Express Pass is included with three of Universal Orlando's ten hotels and not with the other seven, and on a busy trip for a family of four the premium on those three can come in under what buying Express separately would cost.",
+    "Two of them happen before you buy anything. The first is the ticket: a base ticket admits you to one park per day, and the Hogwarts Express will not board one. The second is the hotel: Universal Express Pass is included with three of Universal Orlando's 11 hotels and not with the other eight, and on a busy trip for a family of four the premium on those three can come in under what buying Express separately would cost.",
     "The third decision is the one that actually ruins trips, and it is about height. Universal's thrill tier starts where Disney's tops out — 48, 51, 52 and 54 inches are ordinary numbers here. A family whose youngest child is under 40 inches will find far more to do at Magic Kingdom than at Islands of Adventure, and pretending otherwise is how a week goes wrong. Measure everybody before you book.",
     "The reward for getting those three right is a resort that is, ride for ride, the most rewarding in the country for anyone tall enough and inclined to be thrown around. Universal Orlando is now three parks and genuinely needs three to four days. Universal Studios Hollywood is one park, one day, and is a completely different proposition that happens to share a name."
   ],
@@ -212,7 +212,7 @@
       "id": "hotel-and-express",
       "heading": "Where to stay, and why it is an Express decision",
       "body": [
-        "Universal Express Pass is a paid front-of-line product sold per person, per day, and it is included for every guest in the room, for the whole stay, at three of Universal Orlando's ten hotels: Loews Portofino Bay Hotel, Hard Rock Hotel and Loews Royal Pacific Resort. That is Universal's Premier tier. The other seven hotels do not carry it.",
+        "Universal Express Pass is a paid front-of-line product sold per person, per day, and it is included for every guest in the room, for the whole stay, at three of Universal Orlando's 11 hotels: Loews Portofino Bay Hotel, Hard Rock Hotel and Loews Royal Pacific Resort. That is Universal's Premier tier. The other eight hotels do not carry it.",
         "The reason this shapes the whole trip is arithmetic rather than luxury. Express is priced per person per day; the hotel premium is priced per room per night. A family of four multiplies one side by four and the other by one. On a busy date with two park days at the original parks, the Premier premium frequently comes in under what buying Express separately would cost — and the benefit is the Unlimited tier, and it covers arrival and departure days.",
         "Every on-site Universal Orlando hotel, not just the Premier three, gets Early Park Admission: entry to a participating park an hour before the posted opening time. That is a genuinely valuable perk — an hour in Diagon Alley before the gates open is the most valuable early hour at the resort — and it is a completely different thing from Express. Confusing the two is how people book a value hotel expecting to skip lines.",
         "The hotel Express benefit applies at Universal Studios Florida and Islands of Adventure. It is not valid at Epic Universe, which sells its own Express pass."
@@ -320,7 +320,7 @@
     },
     {
       "q": "Does Express Pass come with an on-site hotel?",
-      "a": "Only at three of Universal Orlando's ten hotels — Loews Portofino Bay Hotel, Hard Rock Hotel and Loews Royal Pacific Resort, which are the Premier tier. Every on-site hotel gets Early Park Admission, which is a different and much cheaper benefit. Confusing the two is the most common booking mistake at this resort."
+      "a": "Only at three of Universal Orlando's 11 hotels — Loews Portofino Bay Hotel, Hard Rock Hotel and Loews Royal Pacific Resort, which are the Premier tier. Every on-site hotel gets Early Park Admission, which is a different and much cheaper benefit. Confusing the two is the most common booking mistake at this resort."
     },
     {
       "q": "Is Universal good for young children?",
