@@ -123,7 +123,7 @@ export function monthPage (month, data) {
       children: SC.sectionBlocks(month.planningNotes),
     })}
 
-    ${SC.evergreenLinks(crossLinkTiles(month))}
+    ${SC.evergreenLinks(crossLinkTiles(month), null, { ownPages: site.operator === 'disney' })}
 
     ${C.section({
       tone: 'tint',

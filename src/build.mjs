@@ -348,7 +348,7 @@ function buildLlmsTxt (site, data, seasonal) {
       ? `> ${site.brand.tagline} Covers all four US Universal theme parks (Universal Studios Florida, Islands of Adventure, Universal Epic Universe, and Universal Studios Hollywood): attraction inventories, height requirements, ride-by-ride scare and motion assessments, accessibility detail, dining, curated food items with dated prices, and printable maps.`
       : `> ${site.brand.tagline} Covers all six US Disney theme parks: attraction inventories, height requirements, ride-by-ride scare and motion assessments, accessibility detail, dining, curated food items with dated prices, and printable maps.`)
   lines.push('')
-  lines.push(`${site.legal.shortDisclaimer} Every data page carries its own "last verified" month. Prices and operating status change without notice — treat an older verification date as a guide rather than a guarantee.`)
+  lines.push(`${site.legal.shortDisclaimer} Every data page carries its own "${data.operator === 'disney' ? 'last reviewed' : 'last verified'}" month. Prices and operating status change without notice — treat an older verification date as a guide rather than a guarantee.`)
   lines.push('')
   lines.push('## How to read a dated claim on this site')
   lines.push('')

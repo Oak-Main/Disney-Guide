@@ -525,10 +525,15 @@
     "disclaimer": "Ride Ready Guide is an independent, unofficial guide. It is not affiliated with, endorsed by, sponsored by, or in any way officially connected to The Walt Disney Company or any of its subsidiaries or affiliates. All park, resort, attraction, restaurant, and character names are trademarks of their respective owners and are used here solely for identification and editorial commentary.",
     "shortDisclaimer": "Independent and unofficial. Not affiliated with or endorsed by The Walt Disney Company.",
     "affiliateDisclosure": "This is a plain link to a ticket seller. We have no paid arrangement with it and earn nothing if you buy. If that changes, this notice will say so before the link does.",
-    "accuracyNote": "Every page carries the month its facts were checked. Anything that moves with the season also states how confident we are — confirmed, expected, or last confirmed cycle — and pages past their review date say so in a banner we cannot switch off.",
+    "accuracyNote": "Every page carries the month it was last reviewed, and the editorial policy lists what was checked with Disney. Anything that moves with the season also states how confident we are — confirmed, expected, or last confirmed cycle — and pages past their review date say so in a banner we cannot switch off.",
     "copyrightHolder": "Ride Ready Guide"
   },
   "home": {
+    "hero.lede": "Every height requirement checked against Disney’s own pages, plus the rides worth queueing for and the snacks worth the money. Built to work on park WiFi. No affiliate-driven rankings, no reprinted press releases.",
+    "hero.stats.food": "Snacks tracked",
+    "trust[1].title": "Dates you can see",
+    "trust[1].body": "Each page shows the month it was last reviewed. Seasonal pages say when they are overdue.",
+    "funding.knowledgeBody": "Pages carry the month we last reviewed them. Anything that moves with the season also says whether it is **confirmed**, **expected**, or **last cycle** — and a page past its own review date says so in a banner nobody here can switch off. Most sites publish this year’s dates whether or not anyone announced them.",
     "trust[2].body": "No link here pays us today. If one ever does, we will say so above it, and no order or verdict will change.",
     "funding.body[0]": "Today it does not. No link here pays a commission and no advertising runs. Ticket-seller links are plain links, and a notice above each one says so. If that changes, the notice and the affiliate disclosure page will say so first.",
     "funding.body[1]": "What money could never buy is placement. No restaurant, ride, or reseller can pay to be ranked higher, described more kindly, or added to a “best of” list. When we think something is overpriced or overrated, we say so."

@@ -146,7 +146,7 @@ export function eventPage (event, data) {
 
     ${C.faqSection(event.faqs)}
 
-    ${SC.evergreenLinks(crossLinkTiles(event))}
+    ${SC.evergreenLinks(crossLinkTiles(event), null, { ownPages: site.operator === 'disney' })}
 
     ${event.relatedEvents.length ? C.relatedLinks(
       event.relatedEvents.map((e) => ({ href: e.url, label: e.name, summary: e.summary })),
@@ -252,7 +252,7 @@ export function editionPage (event, edition, data) {
       `,
     })}
 
-    ${SC.evergreenLinks(crossLinkTiles(event))}
+    ${SC.evergreenLinks(crossLinkTiles(event), null, { ownPages: site.operator === 'disney' })}
   `
 
   const eventNode = SS.event(site, schemaShape(event, edition, labels), edition, { stale })

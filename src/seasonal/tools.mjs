@@ -91,7 +91,7 @@ export function tripTimingPage (data, evergreenData = null) {
     ${AEO.genericToolAeoBlock({
       id: `${site.operator}-trip-timing`,
       name: `${site.brand.shortName} Trip Timing`,
-      summary: 'Re-ranks all twelve months against crowds, cost, weather comfort, and active seasonal events using our live month dataset.',
+      summary: 'Re-ranks all twelve months against crowds, cost, weather comfort, and active seasonal events using ' + (site.operator === 'disney' ? 'our month pages.' : 'our live month dataset.'),
       data: evergreen,
     })}
 

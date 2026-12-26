@@ -3,6 +3,7 @@ import assert from 'node:assert/strict'
 import { readFile } from 'node:fs/promises'
 
 import { loadData } from '../src/lib/data.mjs'
+import { RIDE_READY_CHECKED } from '../src/lib/aeo.mjs'
 import { loadSeasonal } from '../src/lib/seasonal-data.mjs'
 import { homePage } from '../src/pages/core.mjs'
 import { heightCheckerPage } from '../src/pages/tools.mjs'
@@ -36,7 +37,7 @@ for (const [operator, toolname] of Object.entries(EXPECTED_TOOLS)) {
     const seasonal = await loadSeasonal(operator, data)
     const html = homePage(data, seasonal).html
     assert.match(html, /<article id="[^"]+" class="band band--tint aeo-brief"/)
-    assert.match(html, /Last updated: 2026-12-14/)
+    assert.ok(html.includes(`Last updated: ${operator === 'disney' ? RIDE_READY_CHECKED.prices : '2026-12-14'}`))
     assert.match(html, /<aside class="aeo-key-facts" aria-label="Key facts">/)
     assert.match(html, /<caption>/)
 

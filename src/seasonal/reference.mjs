@@ -73,7 +73,7 @@ export function holidayPage (holiday, data) {
 
     ${C.faqSection(holiday.faqs)}
 
-    ${SC.evergreenLinks(links(holiday))}
+    ${SC.evergreenLinks(links(holiday), null, { ownPages: site.operator === 'disney' })}
   `
 
   return {
@@ -190,7 +190,7 @@ export function pricePage (price, data) {
 
     ${price.faqs && price.faqs.length ? C.faqSection(price.faqs) : ''}
 
-    ${SC.evergreenLinks(links(price))}
+    ${SC.evergreenLinks(links(price), null, { ownPages: site.operator === 'disney' })}
   `
 
   return {

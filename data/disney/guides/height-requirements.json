@@ -524,5 +524,48 @@
     "motion-sickness",
     "first-disney-trip"
   ],
-  "lastVerified": "2026-07"
+  "lastVerified": "2026-07",
+  "checked": {"date": "2026-12-24", "note": "Ride heights checked against Disney’s own pages December 24, 2026"},
+  "keyPointSources": [
+    [
+      {
+        "label": "Walt Disney World Height Requirements FAQ",
+        "url": "https://disneyworld.disney.go.com/faq/parks/height-requirements/"
+      },
+      {
+        "label": "Disneyland Resort Height Requirements FAQ",
+        "url": "https://disneyland.disney.go.com/faq/parks/height-requirements/"
+      }
+    ],
+    [
+      {
+        "label": "Walt Disney World Height Requirements FAQ",
+        "url": "https://disneyworld.disney.go.com/faq/parks/height-requirements/"
+      },
+      {
+        "label": "Disneyland Resort Height Requirements FAQ",
+        "url": "https://disneyland.disney.go.com/faq/parks/height-requirements/"
+      }
+    ],
+    [
+      {
+        "label": "Walt Disney World Height Requirements FAQ",
+        "url": "https://disneyworld.disney.go.com/faq/parks/height-requirements/"
+      },
+      {
+        "label": "Disneyland Resort Height Requirements FAQ",
+        "url": "https://disneyland.disney.go.com/faq/parks/height-requirements/"
+      }
+    ],
+    [
+      {
+        "label": "Walt Disney World Height Requirements FAQ",
+        "url": "https://disneyworld.disney.go.com/faq/parks/height-requirements/"
+      },
+      {
+        "label": "Disneyland Resort Height Requirements FAQ",
+        "url": "https://disneyland.disney.go.com/faq/parks/height-requirements/"
+      }
+    ]
+  ]
 }

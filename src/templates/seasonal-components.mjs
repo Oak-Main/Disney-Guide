@@ -487,7 +487,7 @@ export function closureTable (items, { caption } = {}) {
  * Between them there is exactly one canonical owner per topic, which is the whole reason the two
  * sites are separate rather than one site with a seasonal section.
  */
-export function evergreenLinks (links, sisterSite, { title = 'The permanent version of all this' } = {}) {
+export function evergreenLinks (links, sisterSite, { title = 'The permanent version of all this', ownPages = false } = {}) {
   const arr = (links || []).filter((l) => l && l.href && l.label)
   if (!arr.length) return raw('')
   const origin = (sisterSite && sisterSite.origin) || ''
@@ -496,7 +496,9 @@ export function evergreenLinks (links, sisterSite, { title = 'The permanent vers
     <section class="band band--tint evergreen">
       <div class="shell">
         <h2 class="evergreen__title">${title}</h2>
-        <p class="evergreen__intro">Height requirements, ride mechanics, accessibility detail, and permanent dining live on ${name}, our year-round sister site. They do not change with the season, so we do not repeat them here.</p>
+        <p class="evergreen__intro">${ownPages
+          ? 'Height requirements, ride mechanics, accessibility detail, and permanent dining are on the pages below. They rarely change with the season, so we do not repeat them here.'
+          : `Height requirements, ride mechanics, accessibility detail, and permanent dining live on ${name}, our year-round sister site. They do not change with the season, so we do not repeat them here.`}</p>
         <div class="link-grid link-grid--${arr.length >= 4 ? 4 : 3}">
           ${arr.map((l) => html`
             <a class="link-tile link-tile--external" href="${origin}${l.href}">
