@@ -8,17 +8,17 @@
   "readingTimeMinutes": 14,
   "intro": [
     "Lightning Lane is Disney's paid line-skipping system, and at both US resorts it comes in three separate products that do three different jobs. Multi Pass is the day-long pass covering most of the ride list. Single Pass is a la carte access to the handful of headliners Disney deliberately holds back. Premier Pass is the expensive all-in version that removes the booking game entirely. Buying the wrong one — or buying any of them on the wrong day — is the easiest way to burn a hundred dollars at a Disney park without getting anything for it.",
-    "The system replaced Genie+ at Walt Disney World in July 2024 and is now priced dynamically, which means the same park can cost twice as much on a March Saturday as it does on a September Tuesday. That is why every number on this page is a range with an as-of date attached. As of July 2026, Walt Disney World Multi Pass runs roughly $15 to $45 per person per day depending on park and date, and Disneyland Resort Multi Pass starts at $34 per person per day. Treat those as the shape of the pricing, not as a quote — check the app for your specific date before you budget.",
+    "The system replaced Genie+ at Walt Disney World in July 2024 and is now priced dynamically, which means the same park can cost twice as much on a March Saturday as it does on a September Tuesday. That is why every number on this page is a range with an as-of date attached. As of December 2026, Walt Disney World Multi Pass runs roughly $15 to $45 per person per day depending on park and date, and Disneyland Resort Multi Pass starts at $35 per person per day. Treat those as the shape of the pricing, not as a quote — check the app for your specific date before you budget.",
     "The short verdict, before the mechanics: Multi Pass earns its money at Magic Kingdom and Disney's Hollywood Studios on a busy day, is a coin flip at EPCOT and Disneyland Park, and is usually a waste at Animal Kingdom. Single Pass is worth it for exactly two or three rides in the country. Premier Pass makes sense for a very specific type of visitor, and if you are reading a guide about whether it is worth it, you are probably not that visitor.",
     "Everything below describes permanent mechanics. Disney adjusts the details — which rides sit in which tier, how far ahead you can buy — more often than any other part of the parks, so the app on your park day is always the final authority."
   ],
   "keyPoints": [
     "Three products, not one: Multi Pass (most rides, all day), Single Pass (one headliner, one ride), Premier Pass (everything, no return windows).",
-    "Pricing is dynamic and date-based. As of July 2026, Walt Disney World Multi Pass runs roughly $15 to $45 per person per day; Disneyland Resort starts at $34.",
+    "Pricing is dynamic and date-based. As of December 2026, Walt Disney World Multi Pass runs roughly $15 to $45 per person per day; Disneyland Resort starts at $35.",
     "Walt Disney World on-site guests book 7 days out at 7 AM Eastern; off-site guests get 3 days. That gap is the biggest remaining on-site perk.",
     "Walt Disney World lets you hold three selections from the start; Disneyland gives you one at a time. The two resorts need genuinely different strategies.",
     "Premier Pass at Disneyland Resort covers both parks in one purchase. At Walt Disney World it covers one park for one day.",
-    "Multi Pass at Walt Disney World includes your PhotoPass photo downloads for the day, which changes the math for anyone who was considering Memory Maker.",
+    "Multi Pass at both resorts includes select photo downloads from your day, which matters if ride photos were your only reason to consider Memory Maker.",
     "Skip it at Animal Kingdom, on genuine low-crowd weekdays, and on any day your party is too short for the headliners it covers."
   ],
   "sections": [
@@ -29,7 +29,7 @@
         "Lightning Lane is a second, shorter queue at most major attractions, and paying for access to it is the only way in. You book a one-hour return window in the Disney app, show up inside that window, tap your ticket or band at the entrance, and walk a line that typically runs 5 to 20 minutes instead of 40 to 90. It is not a front-of-line pass and it is not unlimited: with Multi Pass you are managing a small number of bookings across a long day.",
         "The practical thing to understand is that Lightning Lane does not create capacity. Every person who walks the short line is a person who did not walk the long one, which is why standby waits at Lightning Lane attractions have gotten longer since the free FastPass era ended. If you buy nothing, you are queuing behind everybody who did.",
         "Both resorts run the same three-tier structure with the same product names, but the rules underneath differ enough that strategy does not transfer between coasts. Read the resort-specific sections below rather than assuming your Florida habits work in Anaheim.",
-        "What it costs changes by date: Lightning Lane runs from $15 to $449 per person per day depending on which product and which park day you buy — the full price ladder lives on the [Lightning Lane prices page](/prices/lightning-lane/)."
+        "What it costs changes by date: Lightning Lane runs from $11 for one ride to $499 for one day, per person, depending on which product and which park day you buy — the full price ladder lives on the [Lightning Lane prices page](/prices/lightning-lane/)."
       ],
       "list": null,
       "table": {
@@ -74,7 +74,7 @@
         "Multi Pass is the day-long product that covers the widest slice of the ride list, and it is the only Lightning Lane purchase that most visitors ever need to think about. You buy it per person, per park, per day. There is no multi-day discount and no partial refund if it rains.",
         "At Walt Disney World you make up to three advance selections when your booking window opens, then add another each time you redeem one. That front-loaded structure is why Florida rewards planning: the three you pick at 7 AM are usually the three hardest rides of your day, and everything after that is opportunistic. At Disneyland Resort you hold one selection at a time and can book your next after you redeem it or after two hours have passed, whichever comes first. That two-hour clock is the entire Disneyland strategy in one sentence.",
         "A realistic yield: at Walt Disney World, a family working the app properly gets 4 to 7 Lightning Lane rides out of a Multi Pass day at Magic Kingdom, and 2 to 4 if they treat it casually. At Disneyland the ceiling is lower — call it 3 to 5 — because the two-hour clock caps how fast you can cycle bookings. Anyone promising you ten rides is selling something.",
-        "Walt Disney World Multi Pass includes your PhotoPass photo downloads for that day, which genuinely matters for families who were otherwise weighing Memory Maker. Disneyland Resort Multi Pass does not include photo downloads."
+        "Multi Pass at both resorts includes select photo downloads from that day. In Florida, Disney describes them as attraction photos and videos, so they can replace Memory Maker if ride photos are all you want and cannot if you want the character and castle photos too."
       ],
       "list": {
         "style": "number",
@@ -90,14 +90,14 @@
       "callout": {
         "type": "money",
         "title": "Price framing, as of July 2026",
-        "body": "Walt Disney World Multi Pass ran roughly $15 to $45 per person per day as of July 2026, priced by park and date — Magic Kingdom and Hollywood Studios sit at the top of that range, Animal Kingdom at the bottom. Disneyland Resort Multi Pass started at $34 per person per day. A family of four at a peak-price Florida park is therefore looking at roughly $180 before they have bought a churro."
+        "body": "Walt Disney World Multi Pass ran roughly $15 to $45 per person per day as of December 2026, priced by park and date — Magic Kingdom and Hollywood Studios sit at the top of that range, Animal Kingdom at the bottom. Disneyland Resort Multi Pass started at $35 per person per day bought ahead and $38 on the day. A family of four at a peak-price Florida park is therefore looking at roughly $180 before they have bought a churro."
       }
     },
     {
       "id": "single-pass",
       "heading": "Single Pass: one ride, one purchase",
       "body": [
-        "Single Pass is how Disney monetises the handful of attractions with demand so far above capacity that folding them into Multi Pass would break it. You buy access to one specific ride, one time, choose a return window, and that is the whole transaction. As of July 2026 the going rate at Walt Disney World is roughly $12 to $25 per ride per person, again varying by park and date.",
+        "Single Pass is how Disney monetises the handful of attractions with demand so far above capacity that folding them into Multi Pass would break it. You buy access to one specific ride, one time, choose a return window, and that is the whole transaction. As of December 2026 the going rate at Walt Disney World is roughly $11 to $25 per ride per person, again varying by park and date.",
         "You can buy Single Pass whether or not you own Multi Pass — the two are unrelated purchases. Magic Kingdom is the only Walt Disney World park where you can hold two Single Passes at once, because it is the only park with two attractions in that tier.",
         "The roster moves. Disney has promoted rides into the Single Pass tier and quietly dropped them back out again, usually within a year of an opening. One verified example worth correcting: Test Track at EPCOT reopened in July 2025 and sits in Multi Pass, not Single Pass, despite what older guides say. Always confirm the tier in the app before you assume you need a separate purchase."
       ],
@@ -158,7 +158,7 @@
       "heading": "Premier Pass: the expensive shortcut",
       "body": [
         "Premier Pass is the all-in option: one purchase, every Lightning Lane attraction in the park, no return windows, no app management. You walk up, you tap, you ride. It sells out — quantities are deliberately limited so the Lightning Lane queues do not collapse under it.",
-        "At Walt Disney World it is sold per park, per day. At Disneyland Resort it covers both parks in a single purchase, which is a meaningfully better product because hopping between Disneyland Park and California Adventure is a five-minute walk. As of July 2026 the Disneyland Resort version ran roughly $300 to $400 per person, higher on holiday dates, and was purchasable up to 7 days in advance in the app.",
+        "At Walt Disney World it is sold per park, per day. At Disneyland Resort it covers both parks in a single purchase, which is a meaningfully better product because hopping between Disneyland Park and California Adventure is a five-minute walk. As of December 2026 the Disneyland Resort version ran roughly $300 to $449 per person, highest on holiday dates, and was purchasable up to 7 days in advance in the app.",
         "Who it is genuinely for: someone on a one-day trip who will not be back, a party that cannot physically stand in long queues, and people whose time is worth more than the price gap. Who it is not for: a family of four on a five-day trip, where the same money buys two extra park days."
       ],
       "list": null,
@@ -228,7 +228,7 @@
       ],
       "list": null,
       "table": {
-        "caption": "Lightning Lane differences by resort, as of July 2026",
+        "caption": "Lightning Lane differences by resort, as of December 2026",
         "columns": [
           "Feature",
           "Walt Disney World",
@@ -238,7 +238,7 @@
           [
             "Multi Pass price",
             "Roughly $15 to $45 per person per day, by park and date",
-            "From $34 per person per day"
+            "From $35 per person per day bought ahead, from $38 on the day"
           ],
           [
             "Attractions on Multi Pass",
@@ -262,8 +262,8 @@
           ],
           [
             "Single Pass price",
-            "Roughly $12 to $25 per ride per person",
-            "Comparable per-ride pricing, fewer eligible rides"
+            "Roughly $11 to $25 per ride per person",
+            "Roughly $18 to $36 per ride per person, two rides"
           ],
           [
             "Two Single Passes at once",
@@ -281,9 +281,9 @@
             "Up to 7 days ahead in the app, limited quantities"
           ],
           [
-            "PhotoPass downloads included",
-            "Yes, with Multi Pass",
-            "No"
+            "Photo downloads included",
+            "Select attraction photos and videos, with Multi Pass",
+            "Select photos, with Multi Pass"
           ],
           [
             "Hotel guest bonus",
@@ -435,7 +435,7 @@
       "a": "You keep the entitlement. In most cases it converts to a pass you can use at a range of other attractions for the rest of the day, and it usually stays valid past your original window. Do not cancel the booking out of frustration — check the app an hour later and see what it turned into."
     },
     {
-      "q": "Is Premier Pass ever worth $300 to $400?",
+      "q": "Is Premier Pass ever worth $300 to $449?",
       "a": "For a one-day Disneyland Resort visit by an adult who will not return for years, and who would otherwise spend the day watching a phone, it can be defensible — it covers both parks in one purchase. For a family on a multi-day trip it is close to indefensible, because the same money buys additional park days that deliver more rides per dollar."
     },
     {

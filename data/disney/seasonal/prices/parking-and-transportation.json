@@ -1,30 +1,30 @@
 {
   "slug": "parking-and-transportation",
   "title": "Disney Parking and Transport Costs",
-  "titleTail": ": Both Resorts, July 2026",
+  "titleTail": ": Both Resorts, December 2026",
   "h1": "Disney parking and transport costs at both resorts, and when to leave the car behind",
-  "description": "What parking, shuttles, rideshare and airport transfers cost at Walt Disney World and Disneyland as of July 2026, and which of them you can skip entirely.",
+  "description": "What parking, shuttles, rideshare and airport transfers cost at Walt Disney World and Disneyland as of December 2026, and which of them you can skip entirely.",
   "summary": "Parking is the one Disney cost that is trivial to eliminate at Walt Disney World and awkward to eliminate at the Disneyland Resort, which reverses the usual advice about hiring a car — in Florida the free transport network is genuinely comprehensive, and in Anaheim a car is often the cheaper option.",
+  "priceNote": {
+    "title": "Ranges, except where Disney charges one price",
+    "body": "Parking is shown from standard to preferred, and shuttles, rides and rental cars as a range. Valet has one price. Each row carries the month it was checked."
+  },
+  "tableCaption": "Checked December 2026. Shuttle, rideshare and rental car rows were last checked in July 2026.",
   "rows": [
     {
       "label": "Theme park self-parking, per day",
       "resort": "walt-disney-world",
-      "rangeUsd": [
-        30,
-        50
-      ],
-      "asOf": "July 2026",
-      "note": "Standard self-parking sits flat at the bottom of this band at all four theme parks and does not move with the date; preferred parking, closer to the entrance, is what creates the spread. Charged once per calendar day and valid at every theme park lot that day, so driving between parks costs nothing extra."
+      "rangeUsd": [35, 60],
+      "asOf": "December 2026",
+      "note": "Standard self-parking is $35 at all four theme parks and does not move with the date. Preferred parking, closer to the entrance, is $50 to $60 depending on park and date, and oversized vehicles pay $40. Charged once per calendar day and valid at every theme park lot that day, so driving between parks costs nothing extra."
     },
     {
       "label": "Valet parking at a Disney-owned hotel, per night",
       "resort": "walt-disney-world",
-      "rangeUsd": [
-        35,
-        45
-      ],
-      "asOf": "July 2026",
-      "note": "Available at the deluxe hotels only. Standard overnight self-parking at Disney-owned hotels carries no charge as of July 2026, so valet buys you a shorter walk and nothing else."
+      "rangeUsd": [42, 42],
+      "fixedPrice": true,
+      "asOf": "December 2026",
+      "note": "Available at the deluxe hotels only. Standard overnight self-parking at Disney-owned hotels carries no charge, so valet buys you a shorter walk and nothing else."
     },
     {
       "label": "Airport shared shuttle, round trip per adult",
@@ -59,22 +59,16 @@
     {
       "label": "Theme park self-parking, per day",
       "resort": "disneyland",
-      "rangeUsd": [
-        35,
-        40
-      ],
-      "asOf": "July 2026",
-      "note": "Covers the Mickey and Friends structure, the Pixar Pals structure and the Toy Story lot, with the tram or shuttle included in the price. Preferred parking is sold in limited numbers above this band; we have not verified its current rate and are not going to print one."
+      "rangeUsd": [40, 60],
+      "asOf": "December 2026",
+      "note": "Standard parking is $40 and covers the Mickey and Friends structure, the Pixar Pals structure and the Toy Story lot, with the tram or shuttle included in the price. Oversized vehicles pay $45. Preferred parking is $60 and sold in limited numbers."
     },
     {
-      "label": "Self-parking at a Disneyland Resort hotel, per night",
+      "label": "Parking at a Disneyland Resort hotel, per night",
       "resort": "disneyland",
-      "rangeUsd": [
-        35,
-        70
-      ],
-      "asOf": "July 2026",
-      "note": "The three Disneyland Resort hotels charge for overnight parking separately from the room, which Walt Disney World does not, and valet sits at the top of this band. This is a real cost difference between the resorts that hotel comparisons routinely omit."
+      "rangeUsd": [45, 75],
+      "asOf": "December 2026",
+      "note": "Self-parking is $45 a night and valet is $75. The three Disneyland Resort hotels charge for overnight parking separately from the room, which Walt Disney World does not. This is a real cost difference between the resorts that hotel comparisons routinely omit."
     },
     {
       "label": "Rideshare between an Anaheim hotel and the resort drop-off, one way",
@@ -92,14 +86,14 @@
       "heading": "The verdict, both resorts",
       "body": [
         "Do not hire a car at Walt Disney World if you are staying on Disney property, and do consider one at the Disneyland Resort if you are not staying within walking distance. That reverses the usual advice about American holidays and it is the right answer at both resorts for the same reason: Disney's free transport in Florida is genuinely comprehensive, and Anaheim's alternative to driving is a public bus network you have to pay for.",
-        "A Florida family staying on property with a rental car pays $40 to $90 a day for the car and $30 to $50 a day to park it at a theme park, against a bus, monorail, boat and Skyliner network that costs nothing and reaches every park from every Disney-owned hotel. Across a seven-night trip that is $490 to $980 spent to avoid waiting for a bus.",
+        "A Florida family staying on property with a rental car pays $40 to $90 a day for the car and $35 to $60 a day to park it at a theme park, against a bus, monorail, boat and Skyliner network that costs nothing and reaches every park from every Disney-owned hotel. Across a seven-night trip that is $525 to $1,050 spent to avoid waiting for a bus.",
         "Good Neighbor and third-party hotel shuttles drop off in Downtown Disney near lululemon. Check with your hotel for its service. The Toy Story parking shuttle drops off in the East Esplanade. [Disney’s November 19 update](https://disneyland.disney.go.com/en-ca/construction-closures-updates/) describes a planned move slightly north toward Harbor Boulevard, still within the East Esplanade."
       ]
     },
     {
       "heading": "What carries no charge, and it is more than people expect",
       "body": [
-        "At Walt Disney World: every bus, monorail, boat and Skyliner journey inside the resort; standard overnight self-parking at Disney-owned hotels; parking at the water parks; parking in the Disney Springs garages; and parking at a Disney-owned hotel when you are visiting a restaurant there with a reservation. None of these has a charge as of July 2026.",
+        "At Walt Disney World: every bus, monorail, boat and Skyliner journey inside the resort; standard overnight self-parking at Disney-owned hotels; parking at the water parks; parking in the Disney Springs garages; and parking at a Disney-owned hotel when you are visiting a restaurant there with a reservation. None of these has a charge as of December 2026.",
         "At the Disneyland Resort: the tram and shuttle from the parking structures and the Toy Story lot, included in the parking price rather than added to it; parking at Downtown Disney for a limited period with validation; and the walk itself, which for most Harbor Boulevard hotels is 10 to 20 minutes and is what the majority of Anaheim visitors actually do.",
         "One thing to be clear about: parking in the Disney Springs garages and taking transport to a theme park is not permitted, and Disney enforces it. The garages carry no charge because Disney Springs wants your shopping, and there is no bus from Disney Springs to a theme park in the morning in any case."
       ]
@@ -125,16 +119,16 @@
       "body": [
         "Three cases in Florida: you are staying off Disney property, you are visiting another Orlando attraction, or you have a party of five or more where every bus journey becomes an exercise in splitting up. Outside those, the Disney transport network does what a car does, more slowly and for nothing.",
         "If you are staying beyond walking distance, check whether your hotel operates a shuttle. The former [Anaheim Resort Transportation network](https://rideart.org/anaheim-transportation-network-announces-wind-down-of-operations/) ended service on March 31, 2026.",
-        "The case that is never worth it: hiring a car at Walt Disney World to save time. Between parking, the tram, the walk and the security queue at the parking end, driving to a Florida theme park is not faster than the bus, and it costs $30 to $50 a day for the privilege."
+        "The case that is never worth it: hiring a car at Walt Disney World to save time. Between parking, the tram, the walk and the security queue at the parking end, driving to a Florida theme park is not faster than the bus, and it costs $35 to $60 a day for the privilege."
       ]
     }
   ],
   "howToSave": [
-    "At Walt Disney World, do not hire a car if you are staying on property. A rental at $40 to $90 a day plus theme park parking at $30 to $50 a day comes to $490 to $980 across a seven-night trip, against a bus, monorail, boat and Skyliner network that costs nothing and reaches every park from every Disney-owned hotel. This is the largest single transport saving at either resort.",
+    "At Walt Disney World, do not hire a car if you are staying on property. A rental at $40 to $90 a day plus theme park parking at $35 to $60 a day comes to $525 to $1,050 across a seven-night trip, against a bus, monorail, boat and Skyliner network that costs nothing and reaches every park from every Disney-owned hotel. This is the largest single transport saving at either resort.",
     "Ask your Anaheim hotel about shuttle stops, schedules and any fare before deciding whether to drive.",
-    "Never valet at a Walt Disney World hotel. Standard overnight self-parking at Disney-owned hotels carries no charge as of July 2026, so the $35 to $45 a night valet fee buys a shorter walk and nothing else. Across a seven-night stay that is $245 to $315 for approximately 90 seconds a day.",
+    "Never valet at a Walt Disney World hotel. Standard overnight self-parking at Disney-owned hotels carries no charge as of December 2026, so the $42 a night valet fee buys a shorter walk and nothing else. Across a seven-night stay that is $294 for approximately 90 seconds a day.",
     "Book the standard airport shuttle rather than the express. Mears Connect standard adds one or two stops on the way for roughly half the express price; for a family of four the difference across a round trip is $50 to $110, which is a table-service dinner for the same time cost as one podcast episode.",
-    "Count parking before you count rides when pricing a Walt Disney World annual pass. Standard theme-park self-parking has been included with Walt Disney World annual passes, so a passholder making ten Florida park days a year recovers $300 to $500 of the pass price in parking alone before considering admission. Confirm the current perk list on the pass page, because inclusions do change.",
+    "Count parking before you count rides when pricing a Walt Disney World annual pass. Standard theme-park self-parking is included with Walt Disney World annual passes, so a passholder making ten Florida park days a year recovers $350 of the pass price in parking alone before considering admission. Confirm the current perk list on the pass page, because inclusions do change.",
     "Split the arrival and departure transport decisions. Book the airport transfer for arrival only and buy the return once your departure timing is settled. A prepaid return shuttle with a fixed pickup time is the most common reason people leave a park three hours before they needed to, and the flexibility costs nothing.",
     "In Florida, drive between parks only if you have already paid to park that day. The theme park parking charge covers every theme park lot for that calendar day, so the second and third park are free to drive to. The catch is the tram queue at Magic Kingdom's close, which regularly runs past 40 minutes — take Disney transport home even if the car is free to move."
   ],
@@ -163,15 +157,15 @@
   "faqs": [
     {
       "q": "How much does it cost to park at Magic Kingdom?",
-      "a": "Standard self-parking at all four Walt Disney World theme parks — Magic Kingdom included — sits flat at the bottom of a $30–$50 per-day band and does not move with the date; preferred parking, closer to the entrance, is what creates the spread. The charge is once per calendar day and covers all four parks."
+      "a": "Standard self-parking is $35 a day at all four Walt Disney World theme parks, Magic Kingdom included, and does not move with the date. Preferred parking, closer to the entrance, is $50 to $60. The charge is once per calendar day and covers all four parks."
     },
     {
       "q": "How much does it cost to park at a Disney hotel?",
-      "a": "Depends on the coast. At Walt Disney World, standard overnight self-parking at Disney-owned hotels carries no charge as of July 2026 — valet ($35–$45 a night at the deluxe hotels) buys a shorter walk and nothing else. At the Disneyland Resort the three hotels charge for overnight parking separately from the room, $35–$70 per night with valet at the top of that band."
+      "a": "Depends on the coast. At Walt Disney World, standard overnight self-parking at Disney-owned hotels carries no charge as of December 2026, and valet at the deluxe hotels, $42 a night, buys a shorter walk and nothing else. At the Disneyland Resort the three hotels charge for overnight parking separately from the room, at $45 a night for self-parking and $75 for valet."
     },
     {
       "q": "Is parking free for Disney hotel guests?",
-      "a": "At Walt Disney World, yes on both counts as of July 2026: standard overnight self-parking at Disney-owned hotels carries no charge, and theme park parking is included for registered guests. At the Disneyland Resort, no — the three Disneyland Resort hotels charge for overnight parking separately from the room, at $35 to $70 a night including valet, and theme park parking is charged as normal."
+      "a": "At Walt Disney World, yes on both counts as of December 2026: standard overnight self-parking at Disney-owned hotels carries no charge, and theme park parking is included for registered guests. At the Disneyland Resort, no — the three Disneyland Resort hotels charge for overnight parking separately from the room, at $45 a night, or $75 for valet, and theme park parking is charged as normal."
     },
     {
       "q": "Do I need a car at Walt Disney World?",
@@ -195,10 +189,10 @@
     }
   ],
   "freshness": {
-    "verified": "2026-07",
+    "verified": "2026-12",
     "confidence": "historical",
-    "sourceNote": "Bands describe rates observed as of July 2026. We label this page as last-confirmed rather than confirmed because parking and transport rates at both resorts change without advance announcement and we have no operator announcement to cite. Two figures are deliberately absent: Disneyland Resort preferred parking, which we could not verify, and any rate for Disney's discontinued airport coach, which no longer exists. Rideshare and rental bands are market rates rather than operator prices and move faster than anything else here.",
-    "reviewBy": "2027-01",
+    "sourceNote": "Theme park and hotel parking rates were checked December 25, 2026, after the October 6, 2026 increase. Shuttle, rideshare and rental car rows were not rechecked and keep their July 2026 label; they are market rates rather than operator prices and move faster than anything else here. We label this page as last-confirmed rather than confirmed because rates at both resorts change without advance announcement.",
+    "reviewBy": "2027-10",
     "cycle": "rolling"
   }
 }
