@@ -166,7 +166,9 @@ test('express ROI and haunt planner build on the Universal site with their paylo
   const roiPayload = JSON.parse(roi.html.match(/<script type="application\/json" id="roi-data">([\s\S]*?)<\/script>/)[1])
   assert.ok(roiPayload.tiers.length >= 2)
   assert.ok(roiPayload.tiers.every((t) => t.rangeUsd[0] < t.rangeUsd[1]), 'prices stay ranges — a fixed price is a fact-check failure waiting')
-  assert.match(roiPayload.asOf, /July 2026/)
+  assert.match(roiPayload.asOf, /December 2026/)
+  const epicTier = roiPayload.tiers.find((t) => t.key === 'epic')
+  assert.match(epicTier.label, /once per ride/, 'Epic Universe has no Unlimited pass')
 
   const haunt = hauntPlannerPage(universal, seasonalU)
   assert.equal(haunt.url, '/tools/haunt-planner/')

@@ -156,8 +156,8 @@ export const VIRTUAL_QUEUE_ALLOWED = ['hagrid']
 export const QUEUE_CLAIMS = {
   require: [
     {
-      re: /as of (july )?2026|july 2026/,
-      message: 'no "as of July 2026" framing — Express Pass is dynamically priced by date and must never read as a fixed number',
+      re: /as of (january|february|march|april|may|june|july|august|september|october|november|december) 20\d\d/,
+      message: 'no "as of <month> <year>" framing — Express Pass is dynamically priced by date and must never read as a fixed number',
     },
     {
       re: /premier/,

@@ -174,7 +174,7 @@ export function pricePage (price, data) {
 
     ${C.section({
       title: 'What it costs',
-      children: SC.priceTable(price.rows, { resorts: (data.site && data.site.resorts) || [], caption: price.tableCaption || `Checked ${SC.monthLabel(price.freshness.verified)}. Ranges, not fixed prices — see the note above.` }),
+      children: SC.priceTable(price.rows, { className: site.operator === 'universal' ? 'data-table--stack' : '', resorts: (data.site && data.site.resorts) || [], caption: price.tableCaption || `Checked ${SC.monthLabel(price.freshness.verified)}. Ranges, not fixed prices — see the note above.` }),
     })}
 
     ${price.sections && price.sections.length ? C.section({ children: SC.sectionBlocks(price.sections) }) : ''}

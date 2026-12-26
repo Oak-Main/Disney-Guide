@@ -54,7 +54,7 @@
       "name": "Roller coasters",
       "winner": "ioa",
       "cells": {
-        "epic": "Stardust Racers at 48 inches is a dueling coaster and the best ride in the park, and Mine-Cart Madness at 40 inches is a family coaster with a genuinely clever track trick. That is the bench.",
+        "epic": "Stardust Racers at 48 inches is a dueling coaster and the best ride in the park, and Mine-Cart Madness at 40 inches is a family coaster with a genuinely clever track trick. Hiccup's Wing Gliders and Curse of the Werewolf are the other two, both family coasters at 40 inches. Four coasters, one of them serious.",
         "ioa": "Jurassic World VelociCoaster at 51 inches — two launches, a 155-foot top hat, four inversions and a run of track that skims the lagoon. The Incredible Hulk Coaster at 54, Hagrid's at 48, Flight of the Hippogriff at 36. Four coasters, three of them serious."
       },
       "note": "Ride Stardust Racers after dark. It runs over open, lit ground with no tunnels and no building to hide behind, and the night lap genuinely reads as a different ride."
@@ -111,7 +111,7 @@
         "epic": "Express is sold here separately, and it covers every ride except Dragon Racer's Rally as of December 2026. The Express Unlimited pass from a Premier hotel room is not valid at this park. Express swings a busy day from two headliners to five, a bigger swing than at the older parks because there are fewer attractions to fall back on. Seven rides have also run single rider lines, which cost nothing.",
         "ioa": "Covered by the Universal Express Unlimited that comes with a Premier hotel room, which is the cheapest way anyone gets front-of-line access at this resort. The exception matters: Hagrid's has not accepted Express since July 1, 2026 and has no dependable single rider line."
       },
-      "note": "As of July 2026 Express Pass at both parks is priced dynamically by date. The hotel-inclusion route is the one worth doing arithmetic on before booking."
+      "note": "As of December 2026 Express Pass at both parks is priced dynamically by date. The hotel-inclusion route is the one worth doing arithmetic on before booking."
     },
     {
       "name": "Queue and entry systems",
@@ -153,7 +153,7 @@
       "heading": "The coaster question, settled",
       "body": [
         "This is the part of the comparison where people expect the new park to win and it does not.",
-        "Islands of Adventure fields four coasters and three of them are serious rides. Epic Universe fields two. That gap is not about age or investment — it is a design choice, because Epic Universe spent its budget on longer, more elaborate, more technically complex attractions rather than on a deep thrill bench.",
+        "Each park has four coasters, but the mix is opposite. Three of the four at Islands of Adventure are serious rides. At Epic Universe one is, and the other three are family coasters. That gap is not about age or investment — it is a design choice, because Epic Universe spent its budget on longer, more elaborate, more technically complex attractions rather than on a deep thrill bench.",
         "If forces are the criterion, the table below is the whole argument."
       ],
       "table": {
@@ -170,7 +170,7 @@
           ],
           [
             "Family coasters",
-            "Mine-Cart Madness (40in)",
+            "Mine-Cart Madness (40in), Hiccup's Wing Gliders (40in), Curse of the Werewolf (40in)",
             "Flight of the Hippogriff (36in)"
           ],
           [
@@ -196,7 +196,7 @@
           [
             "Single rider lines",
             "Reported at seven rides",
-            "Six"
+            "Four"
           ]
         ]
       },
@@ -243,7 +243,7 @@
       "body": [
         "Epic Universe is still a young park, and comparisons involving young parks age badly. It is worth naming what is unsettled.",
         "**The entry system at SUPER NINTENDO WORLD.** It has been a virtual queue, a timed entry, and an open door on different days since the park opened. If that settles into an open door permanently, Epic Universe's worst friction point disappears and its day gets meaningfully better.",
-        "**Express Pass coverage.** The attraction list Express covers at Epic Universe has moved since opening and is not necessarily the same as at the older parks. Confirm it at the point of purchase rather than trusting anything written more than a few months ago, including this page.",
+        "**Express Pass coverage.** Epic Universe has its own Express pass, once per ride, and it covers every ride except Dragon Racer's Rally as of December 2026. There is no Unlimited version, and the Express Unlimited that comes with a Premier hotel room is not valid there. Check the list again when you buy.",
         "**Ride availability.** New parks run new hardware, and new hardware goes down. Epic Universe's headliners are more technically complex than Islands of Adventure's coasters and there are fewer of them, so a single closure costs a larger share of the day here.",
         "**What will not change:** the campus. Epic Universe is not going to become walkable from CityWalk, and Islands of Adventure is not going to stop being ten minutes from Universal Studios Florida. The geography is permanent and it is the most durable item on this page."
       ],
@@ -272,7 +272,7 @@
   "faqs": [
     {
       "q": "Is Epic Universe better than Islands of Adventure?",
-      "a": "For ride technology and design coherence, yes. For roller coasters and roster depth, no — Islands of Adventure has about 30 attractions to Epic Universe's 21, four coasters to two, and Jurassic World VelociCoaster, which is the best coaster in Florida. Epic Universe is the better single day; Islands of Adventure is the better second day for anyone who came for coasters."
+      "a": "For ride technology and design coherence, yes. For roller coasters and roster depth, no — Islands of Adventure has about 30 attractions to Epic Universe's 21, three serious coasters to one, and Jurassic World VelociCoaster, which is the best coaster in Florida. Epic Universe is the better single day; Islands of Adventure is the better second day for anyone who came for coasters."
     },
     {
       "q": "Can you walk between Epic Universe and Islands of Adventure?",
@@ -296,7 +296,7 @@
     },
     {
       "q": "Does Express Pass work at both parks?",
-      "a": "It is sold at both. The hotel route differs: Universal Express Unlimited included with a Premier hotel room has covered Universal Studios Florida and Islands of Adventure, and coverage at Epic Universe has moved since that park opened. Confirm what your purchase or your room actually includes at Epic Universe rather than assuming. Hagrid's at Islands of Adventure accepts no Express product at all."
+      "a": "It is sold at both. The hotel route differs: Universal Express Unlimited included with a Premier hotel room covers Universal Studios Florida and Islands of Adventure, and it is not valid at Epic Universe. That park sells its own once-per-ride Express pass. Hagrid's at Islands of Adventure accepts no Express product at all."
     },
     {
       "q": "Which park is scarier?",

@@ -45,7 +45,7 @@
         800
       ],
       "asOf": "July 2026",
-      "note": "The hotel on the Epic Universe campus, which is a different location from every other on-site hotel and is the only one within walking distance of that park. We have not verified what queue benefits it carries, so do not assume it matches the three premier hotels — confirm before booking on that basis."
+      "note": "The hotel on the Epic Universe campus, which is a different location from every other on-site hotel and is the only one within walking distance of that park. It does not include Express Pass. Universal names only the three premier hotels for that benefit."
     },
     {
       "label": "Universal City hotels within shuttle distance of the park, per room per night",
@@ -157,7 +157,7 @@
     },
     {
       "q": "Does the hotel at Epic Universe include Express Pass?",
-      "a": "We have not verified what queue benefits Universal Helios Grand carries, and we are not going to assume it matches the three premier hotels. It is the only hotel within walking distance of Epic Universe, which is a genuine advantage on its own, but confirm the queue terms with the operator before booking it for that reason."
+      "a": "No. Universal names only Loews Portofino Bay, Hard Rock Hotel and Loews Royal Pacific as including Express Unlimited, and says that pass is not valid at Epic Universe. Universal Helios Grand is the only hotel within walking distance of Epic Universe, which is a genuine advantage on its own, but you would still buy the park's Express pass separately."
     },
     {
       "q": "How far ahead should we book?",
@@ -167,7 +167,7 @@
   "freshness": {
     "verified": "2026-07",
     "confidence": "historical",
-    "sourceNote": "Bands describe nightly rates observed as of July 2026 across the full calendar and are deliberately wide, because hotel pricing at both locations moves with demand and is repriced continuously. The three Universal Orlando hotels named as including Express Pass reflect long-standing resort policy rather than a dated offer. What queue benefits Universal Helios Grand at Epic Universe carries is explicitly unverified on this page. Hollywood rates track general Los Angeles demand rather than the theme park calendar.",
+    "sourceNote": "Bands describe nightly rates observed as of July 2026 across the full calendar and are deliberately wide, because hotel pricing at both locations moves with demand and is repriced continuously. The three Universal Orlando hotels named as including Express Pass reflect long-standing resort policy rather than a dated offer. Which hotels include Express was checked against [Universal's Express page](https://www.universalorlando.com/web/en/us/tickets-packages/express-passes) in December 2026. Hollywood rates track general Los Angeles demand rather than the theme park calendar.",
     "reviewBy": "2026-12",
     "cycle": "rolling"
   }

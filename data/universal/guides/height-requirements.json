@@ -7,14 +7,14 @@
   "category": "families",
   "readingTimeMinutes": 11,
   "intro": [
-    "There are 42 operating attractions with published numerical height minimums across the four US Universal parks in this guide. That number is the single most useful thing to know before you book, because Universal's rides skew harder and taller than the ones down the road, and a child who has a full day at Magic Kingdom can run out of things to ride here by lunchtime.",
-    "The range runs from 34 inches to 54 inches. The crowding is at 40: 14 attractions sit at exactly that stick, more than at any other number, and clearing it takes a child from 10 numerically height-cleared rides to 24. Other rider rules still apply, including supervising-companion requirements. If you are travelling with someone close to 40 inches, that inch is worth more than any other planning decision you will make.",
+    "There are 41 operating attractions with published numerical height minimums across the four US Universal parks in this guide. That number is the single most useful thing to know before you book, because Universal's rides skew harder and taller than the ones down the road, and a child who has a full day at Magic Kingdom can run out of things to ride here by lunchtime.",
+    "The range runs from 34 inches to 54 inches. The crowding is at 40: 13 attractions sit at exactly that stick, more than at any other number, and clearing it takes a child from 10 numerically height-cleared rides to 23. Other rider rules still apply, including supervising-companion requirements. If you are travelling with someone close to 40 inches, that inch is worth more than any other planning decision you will make.",
     "Measure at home before you go, in the shoes your child will actually wear, and measure honestly. Universal measures at the entrance to each attraction and will re-measure at the load platform if a team member is unsure. Being turned away at the front of a 70-minute queue is a bad afternoon, and it is entirely avoidable.",
     "This chart contains attractions with a verified numerical minimum. An attraction missing from it may have no numerical minimum, an unverified rule, or another type of rider restriction. Check Universal's current attraction rules before making a boarding promise."
   ],
   "keyPoints": [
-    "40 inches is the decisive threshold: 14 attractions sit at exactly that height, and clearing it unlocks 14 numerical minimums in one step.",
-    "Under 40 inches, 10 of the 42 attractions with published numerical minimums are height-cleared across all four parks combined; other rider rules still apply.",
+    "40 inches is the decisive threshold: 13 attractions sit at exactly that height, and clearing it unlocks 13 numerical minimums in one step.",
+    "Under 40 inches, 10 of the 41 attractions with published numerical minimums are height-cleared across all four parks combined; other rider rules still apply.",
     "Islands of Adventure has the tallest sticks anywhere at Universal, topping out at 54 inches.",
     "Flight of the Hippogriff has a different requirement in Orlando than in Hollywood. Two parks, one ride name, two numbers.",
     "Universal measures at each attraction entrance, and will re-measure at the platform. Measure at home first, in shoes.",
@@ -26,11 +26,11 @@
       "id": "orlando-table",
       "heading": "Every height requirement at Universal Orlando",
       "body": [
-        "32 operating attractions across the three Orlando parks carry a published numerical minimum after Rip Ride Rockit closed in August 2025. Epic Universe figures and day-to-day restrictions should still be checked against Universal's app.",
+        "31 operating attractions across the three Orlando parks carry a published numerical minimum after Rip Ride Rockit closed in August 2025 and Fast & Furious – Supercharged closed. Epic Universe figures and day-to-day restrictions should still be checked against Universal's app.",
         "Sorted by park, then by height, lowest first."
       ],
       "table": {
-        "caption": "Universal Orlando height requirements, verified September 2026",
+        "caption": "Universal Orlando height requirements, checked December 2026",
         "columns": [
           "Park",
           "Attraction",
@@ -203,7 +203,7 @@
         "The Studio Tour, which is the reason most people come, has no height requirement at all. That is the single most important line on this page for a family with a small child."
       ],
       "table": {
-        "caption": "Universal Studios Hollywood height requirements, verified December 2026",
+        "caption": "Universal Studios Hollywood height requirements, checked December 2026",
         "columns": [
           "Park",
           "Attraction",
@@ -268,7 +268,7 @@
       "heading": "What each threshold actually unlocks",
       "body": [
         "Height charts usually stop at listing the numbers. The useful question is what changes when a child crosses each one, because that is what decides whether a trip is worth taking this year or next.",
-        "The jump at 40 inches is the one that matters. Below it a child clears 10 of the 42 published numerical minimums. At 40 they clear 24; supervising-companion and other rider rules still apply. Nothing else on the chart moves the number that far in one step."
+        "The jump at 40 inches is the one that matters. Below it a child clears 10 of the 41 published numerical minimums. At 40 they clear 23; supervising-companion and other rider rules still apply. Nothing else on the chart moves the number that far in one step."
       ],
       "table": {
         "caption": "Cumulative attractions available at each height, all four parks",
