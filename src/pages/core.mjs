@@ -338,7 +338,7 @@ export function homePage (data, seasonal, buildMonth = buildMonthForPage(data.op
 
     ${hollywood ? '' : trustStrip}
 
-    ${hollywood ? '' : AEO.homeAeoBlock(data)}
+    ${hollywood || coverageMode(data) ? '' : AEO.homeAeoBlock(data)}
 
     <div class="rider-watch rider-watch--home" data-rider-watch hidden></div>
 
@@ -439,7 +439,7 @@ export function homePage (data, seasonal, buildMonth = buildMonthForPage(data.op
       `,
     })}
 
-    ${hollywood ? AEO.homeAeoBlock(data) : ''}<script type="application/json" id="rider-data">${raw(JSON.stringify(riderDataPayload(data)))}</script>
+    ${hollywood || coverageMode(data) ? AEO.homeAeoBlock(data) : ''}<script type="application/json" id="rider-data">${raw(JSON.stringify(riderDataPayload(data)))}</script>
   `
 
   return {
@@ -604,7 +604,7 @@ export function companyPages (data, seasonal) {
         children: html`
           ${C.dataTable({
             sortable: true,
-            className: 'data-table--stack',
+            className: `data-table--stack${coverageMode(data) ? ' height-list' : ''}`,
             columns: [
               'Attraction', 'Park', { label: 'Height', align: 'num', sort: 'number' }, 'Type',
             ],
@@ -614,7 +614,7 @@ export function companyPages (data, seasonal) {
               .map((a) => [
                 a.hasPage ? html`<a href="${a.url}">${a.name}</a>` : a.name,
                 html`<a href="${a.park.url}">${a.park.shortLabel}</a>`,
-                C.heightRequirementCell(a, { centimetres: true }),
+                C.heightRequirementCell(a, { centimetres: true, folded: coverageMode(data) }),
                 f.attractionType(a.type),
               ]),
           })}
@@ -737,7 +737,7 @@ export function resortPages (data) {
         children: html`
           ${C.dataTable({
             sortable: true,
-            className: 'data-table--stack',
+            className: `data-table--stack${coverageMode(data) ? ' height-list' : ''}`,
             columns: [
               'Attraction', 'Park', { label: 'Height', align: 'num', sort: 'number' }, 'Type',
             ],
@@ -747,7 +747,7 @@ export function resortPages (data) {
               .map((a) => [
                 a.hasPage ? html`<a href="${a.url}">${a.name}</a>` : a.name,
                 html`<a href="${a.park.url}">${a.park.shortLabel}</a>`,
-                C.heightRequirementCell(a, { centimetres: true }),
+                C.heightRequirementCell(a, { centimetres: true, folded: coverageMode(data) }),
                 f.attractionType(a.type),
               ]),
           })}

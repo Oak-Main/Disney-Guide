@@ -180,6 +180,113 @@ export function palettePaper (site) {
 }
 
 /**
+ * Phone layout for operators that set brand.phoneTables. Every table becomes one card per row, so
+ * nothing hides past the right edge, and the column headings of a sortable table become sort buttons.
+ */
+function phoneTablesCss () {
+  return `
+/* Long source addresses wrap inside their box. */
+.facts dd, .facts__hint { min-width: 0; overflow-wrap: anywhere; }
+
+/* Height rule cells: the number and limits stay visible, the sourced wording folds. */
+.height-cell__value { white-space: nowrap; }
+.height-cell__limits { display: block; font-size: .85em; color: var(--ink-2); }
+.height-cell__more { font-size: .85em; color: var(--muted); }
+.height-cell__more summary, .hchecker__options summary { cursor: pointer; color: var(--brand-2); font-weight: 600; }
+.height-cell__more p { margin-top: .35rem; text-align: left; }
+.hchecker__options { margin-top: var(--space-4); }
+.hchecker__options summary { min-height: 2.75rem; display: flex; align-items: center; }
+.hchecker__options summary::before { content: '+'; width: 1.2rem; }
+.hchecker__options[open] summary::before { content: '\\2212'; }
+.hchecker__options fieldset { margin-top: var(--space-3); padding: var(--space-3); border: 1px solid var(--line); border-radius: var(--radius-sm); }
+.hchecker__options input[type="number"] { display: block; width: 100%; max-width: 16rem; min-height: 2.75rem; }
+
+@media (max-width: 860px) {
+  .table-wrap { overflow-x: visible; background: var(--surface); }
+  .data-table, .data-table tbody { display: block; }
+  .data-table caption { display: block; padding: var(--space-3) var(--space-4) 0; }
+  .data-table thead { display: none; }
+  .data-table tbody tr { display: block; padding: var(--space-3) var(--space-4); border-bottom: 1px solid var(--line-strong); }
+  .data-table tbody tr:last-child { border-bottom: 0; }
+  .data-table tbody th, .data-table--stack tbody th {
+    display: block; border: 0; padding: 0 0 .25rem; text-align: left; text-transform: none;
+    font-family: var(--font-sans); font-size: var(--step-0); font-weight: 700; letter-spacing: 0; overflow-wrap: anywhere;
+  }
+  .data-table tbody td, .data-table--stack tbody td {
+    display: flow-root; border: 0; padding: .2rem 0 .2rem 8rem; text-align: left; overflow-wrap: anywhere;
+  }
+  .data-table tbody td::before, .data-table--stack tbody td::before {
+    content: attr(data-label); float: left; width: 7.25rem; margin-left: -8rem; padding-top: .2em;
+    color: var(--muted); font-size: .72rem; line-height: 1.35; font-weight: 650; text-transform: uppercase; letter-spacing: .04em;
+  }
+  .data-table tbody td:empty { display: none; }
+
+  /* Long answers read better under their label than beside it. */
+  .aeo-table tbody td, .compare-table tbody td, .doc-section .data-table tbody td, .data-table tbody td[data-label="Notes"] { padding-left: 0; }
+  .aeo-table tbody td::before, .compare-table tbody td::before, .doc-section .data-table tbody td::before, .data-table tbody td[data-label="Notes"]::before {
+    float: none; display: block; width: auto; margin-left: 0; padding-top: .35rem;
+  }
+
+  .data-table .pill { white-space: normal; }
+
+  /* Sort buttons. */
+  .data-table[data-sortable] thead { display: block; padding: var(--space-3) var(--space-4) 0; }
+  .data-table[data-sortable] thead tr { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
+  .data-table[data-sortable] thead tr::before { content: 'Sort by'; color: var(--muted); font-size: .8rem; }
+  .data-table[data-sortable] thead th {
+    position: static; display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 .7rem;
+    border: 1px solid var(--line-strong); border-radius: 999px; color: var(--ink-2);
+    font-family: var(--font-sans); font-size: .78rem; letter-spacing: 0; text-transform: none;
+  }
+
+  /* Height lists: ride and number on one line, park and type under it, rules folded below. */
+  .height-list tbody tr { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: .9rem; row-gap: .1rem; }
+  .data-table.height-list tbody th { flex: 1 1 calc(100% - 8rem); min-width: 0; padding: 0; }
+  .data-table.height-list tbody td { order: 3; padding: 0; font-size: .85rem; color: var(--muted); }
+  .data-table.height-list tbody td::before { content: none; }
+  .data-table.height-list tbody td[data-label="cm"]::after { content: ' cm'; }
+  .height-list--labels tbody td:not(:has(.height-cell))[data-label]::before { content: attr(data-label) ': '; float: none; display: inline; margin: 0; font-size: inherit; font-weight: 500; text-transform: none; letter-spacing: 0; }
+  .data-table.height-list tbody td:has(.height-cell), .height-list .height-cell { display: contents; }
+  .height-list .height-cell__value { order: 2; flex: 0 0 7rem; text-align: right; font-weight: 700; font-size: var(--step-0); color: var(--ink); }
+  .height-list .height-cell__limits { order: 4; flex: 1 0 100%; font-size: .88rem; }
+  .height-list .height-cell__more { order: 5; flex: 1 0 100%; font-size: .85rem; }
+  .height-list .rider-badge { order: 4; }
+  .height-list .height-cell__more summary { min-height: 2.75rem; display: flex; align-items: center; }
+  .height-list .height-cell__more summary::before { content: '+'; width: 1rem; }
+  .height-list .height-cell__more[open] summary::before { content: '\\2212'; }
+
+  /* The year chart fits the screen: event name above its own twelve-month strip. */
+  .gantt { min-width: 0; }
+  .gantt__head { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 0; }
+  .gantt__corner { display: none; }
+  .gantt__month { font-size: .62rem; }
+  .gantt__row { grid-template-columns: minmax(0, 1fr); gap: 0; }
+
+}
+
+@media (max-width: 640px) {
+  .status-row { grid-template-columns: minmax(0, 1fr); }
+  .status-row__pill { justify-self: start; }
+  .status-row__note, .freshness { overflow-wrap: anywhere; }
+  .freshness > *, .rider-layout > *, .rider-list > * { min-width: 0; }
+  .rider-layout { grid-template-columns: minmax(0, 1fr); }
+  .card, .rider-form > *, .field-inline > *, .hero fieldset, main fieldset { min-width: 0; }
+  .card-grid { grid-template-columns: minmax(0, 1fr); }
+  .card__title, .card__summary { overflow-wrap: anywhere; }
+  .field-inline input { width: 100%; }
+
+  .hchecker-first { padding-block: var(--space-4); }
+  .hchecker__control { padding: var(--space-4); }
+  .hchecker__readout { margin-bottom: var(--space-2); }
+  .hchecker__summary { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; margin-top: var(--space-4); }
+  .hchecker__stat { padding: .6rem .25rem; }
+  .hchecker__stat span { display: block; line-height: 1.3; }
+  .hchecker__park h3 { flex-wrap: wrap; gap: 0 .6rem; }
+}
+`
+}
+
+/**
  * Render the override stylesheet. Every declared key must be a known token — an unrecognized key
  * would silently style nothing, which is the one failure mode this file exists to prevent.
  */
@@ -260,6 +367,7 @@ h1, h2, h3, .hero__title, .brandmark__name, .brandmark__name * { font-weight: 40
 ::selection { background: var(--accent); color: #241a08; }
 `
   }
+  if (site.brand.phoneTables) css += phoneTablesCss()
   if (site.brand.motif === 'studio-call-sheet') {
     css += `
 /* Studio call-sheet motif — ${site.brand.name}'s visual signature. Five treatments: slate-stripe

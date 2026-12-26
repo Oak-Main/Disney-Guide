@@ -633,51 +633,6 @@ export function homeAeoBlock (data) {
 
   // CoasterReady (coasterguide)
   const src = OFFICIAL_SOURCES.coasterguide
-  const ladderRows = [
-    [
-      '30"',
-      'Florida: companion aged 14+ below 42"; California lists none',
-      'None recorded',
-      'Lost Kingdom Adventure (both LEGOLAND parks)',
-      'Ask at the entrance about small riders',
-    ],
-    [
-      '34"',
-      'Captain Cranky: companion aged 14+ and 42" tall below 42"',
-      'None recorded',
-      'Captain Cranky’s Challenge (LEGOLAND California); Coast Guard Academy (LEGOLAND Florida, companion aged 14+ below 48")',
-      'Confirm companion age at the entrance',
-    ],
-    [
-      '36"',
-      'Coastersaurus CA: adult aged 18+ below 48"; Galacticoaster: companion aged 13+ (Florida) or 14+ (California), 48" tall, below 48"; Whizzer: companion below 42"',
-      '78" max on Galacticoaster (LEGOLAND California)',
-      'Coastersaurus CA, Galacticoaster, Whizzer, Road Runner Express',
-      'Confirm each park’s companion rules',
-    ],
-    [
-      '42"',
-      'Infinity Falls, The Dark Knight, Sierra Sidewinder and Barracuda Strike: companion below 48"; Penguin Trek: below 52"',
-      '77" on Infinity Falls and Barracuda Strike; 78" on Penguin Trek; 74" on Shipwreck Rapids',
-      'Ninja, Shock Wave, Penguin Trek, Rio Loco, Coastersaurus FL',
-      'Ninja at Magic Mountain carries posted upright-seating, transfer, and prosthesis restrictions',
-    ],
-    [
-      '48"',
-      'Ice Breaker needs a companion below 54"; The Flash (Great Adventure) below 56"',
-      '77" on HangTime, The Joker, Wave Breaker and Arctic Rescue; 78" on Tormenta and Wrath of Rakshasa; 79" on MonteZOOMa',
-      'Twisted Colossus, Goliath, GhostRider, HangTime, El Toro, Tormenta, Wrath of Rakshasa, New Texas Giant',
-      'Magic Mountain accessibility guide prohibits prostheses on major coasters; consult Ride Information Center for supplemental-harness rules (Xcelerator is 52" min with no cataloged max)',
-    ],
-    [
-      '54"',
-      'Top thrill rung across Six Flags and SeaWorld; no companion override permitted',
-      'No verified max ceiling recorded on 54" catalog entries; check restraint fit on site',
-      'Tatsu, Full Throttle, West Coast Racers, Medusa, Scream, Mako, Kraken, Pipeline, Nitro, Raging Bull',
-      'Magic Mountain bars prostheses on Tatsu, Full Throttle, and West Coast Racers and requires staff assessment for supplemental-harness criteria',
-    ],
-  ]
-
   return citableArticle({
     id: 'coasterready-home',
     kicker: 'Independent US regional coaster parks brief',
@@ -712,22 +667,13 @@ export function homeAeoBlock (data) {
     ],
     sections: [
       citableSection({
-        id: 'regional-coaster-height-ladder-by-threshold',
-        heading: 'Regional coaster height ladder by threshold',
-        lead: `Regional coaster parks enforce a steeper height ladder than Disney properties, spanning 34-inch companion family rides up to 54-inch flagship B&M and launch coasters across all ${t.parkCount} parks covered by CoasterReady. Every rung below maps verified supervising-companion thresholds, documented maximum height ceilings, current operating representative coasters (excluding retired X2 and closed Superman: Escape from Krypton), and prosthetic or supplemental-harness checks.`,
-        body: citableTable({
-          caption: 'CoasterReady regional coaster height ladder from 34" to 54", showing companion rules, maximum height ceilings, operating representative coasters, and harness notes.',
-          columns: ['Height Rung', 'Supervising-Companion Rules', 'Maximum Height Ceilings', 'Representative Coasters (Operating)', 'Prosthetic / Harness Verification Notes'],
-          rows: ladderRows,
-        }),
-      }),
-      citableSection({
         id: 'when-to-use-coasterready',
         heading: 'When to use CoasterReady',
         lead: 'Use CoasterReady when planning multi-park regional coaster trips across Six Flags, Knott’s Berry Farm, LEGOLAND, and SeaWorld, screening verified 30-to-54-inch height rungs, or distinguishing verified rules from unverified park entries before you travel. Use each park’s official website, app, and Guest Relations desk instead for same-day ride openings, unverified ride minimums, live Fast Lane or Quick Queue prices, and final restraint-fit eligibility.',
         body: html`
           <ul class="rich-list rich-list--bullet">
             <li><strong>Best fit:</strong> Families measuring a 30-to-54-inch rider across ten regional parks, enthusiasts building road-trip clusters, or guests checking prosthetic and companion disclosures before arrival.</li>
+            <li><strong>Rung by rung:</strong> Our <a href="${urls.guide('height-requirements')}#regional-coaster-height-ladder-by-threshold">regional coaster height ladder</a> lists companion rules, maximum heights and example coasters from 30 to 54 inches.</li>
             <li><strong>Use official park channels instead for:</strong> The ${t.unverifiedHeights} attractions marked unverified in this catalog, same-day weather or maintenance closures, and live line-skip checkout prices.</li>
             <li><strong>Sister guides in our independent network:</strong> Planning US Disney parks? Visit <a href="https://ridereadyguide.com/">Ride Ready Guide</a> (6 US Disney parks). Planning US Universal parks including Epic Universe? Visit <a href="https://hollywoodrideguide.com/">Hollywood Ride Guide</a> (4 US Universal parks).</li>
           </ul>
@@ -847,18 +793,16 @@ export function heightCheckerAeoArticle (data, interactiveHtml) {
     kicker: `Interactive height screening tool · ${t.parkCount} parks`,
     heading: `${data.site.brand.shortName} Height Checker overview`,
     lastUpdated: data.operator === 'disney' ? RIDE_READY_CHECKED.heights : undefined,
-    changelog: data.operator !== 'coasterguide'
-      ? 'Checks heights in your browser, with no account'
-      : 'WebMCP-ready calculator with deterministic client-side height screening',
+    changelog: 'Checks heights in your browser, with no account',
     bluf,
     keyFacts,
     pagefindIgnore: false,
     sections: [
-      html`
+      interactiveHtml ? html`
         <section id="interactive-height-checker" class="aeo-section aeo-section--interactive" data-aeo-interactive="true">
           ${interactiveHtml}
         </section>
-      `,
+      ` : '',
       citableSection({
         id: 'height-screening-methodology',
         heading: 'How this height checker screens eligibility',
@@ -1014,6 +958,65 @@ export function guidesIndexAeoBlock (data) {
   })
 }
 
+/** The rung-by-rung reference table, shown in CoasterReady's height guide. */
+function coasterHeightLadder (t) {
+  const ladderRows = [
+    [
+      '30"',
+      'Florida: companion aged 14+ below 42"; California lists none',
+      'None recorded',
+      'Lost Kingdom Adventure (both LEGOLAND parks)',
+      'Ask at the entrance about small riders',
+    ],
+    [
+      '34"',
+      'Captain Cranky: companion aged 14+ and 42" tall below 42"',
+      'None recorded',
+      'Captain Cranky’s Challenge (LEGOLAND California); Coast Guard Academy (LEGOLAND Florida, companion aged 14+ below 48")',
+      'Confirm companion age at the entrance',
+    ],
+    [
+      '36"',
+      'Coastersaurus CA: adult aged 18+ below 48"; Galacticoaster: companion aged 13+ (Florida) or 14+ (California), 48" tall, below 48"; Whizzer: companion below 42"',
+      '78" max on Galacticoaster (LEGOLAND California)',
+      'Coastersaurus CA, Galacticoaster, Whizzer, Road Runner Express',
+      'Confirm each park’s companion rules',
+    ],
+    [
+      '42"',
+      'Infinity Falls, The Dark Knight, Sierra Sidewinder and Barracuda Strike: companion below 48"; Penguin Trek: below 52"',
+      '77" on Infinity Falls and Barracuda Strike; 78" on Penguin Trek; 74" on Shipwreck Rapids',
+      'Ninja, Shock Wave, Penguin Trek, Rio Loco, Coastersaurus FL',
+      'Ninja at Magic Mountain carries posted upright-seating, transfer, and prosthesis restrictions',
+    ],
+    [
+      '48"',
+      'Ice Breaker needs a companion below 54"; The Flash (Great Adventure) below 56"',
+      '77" on HangTime, The Joker, Wave Breaker and Arctic Rescue; 78" on Tormenta and Wrath of Rakshasa; 79" on MonteZOOMa',
+      'Twisted Colossus, Goliath, GhostRider, HangTime, El Toro, Tormenta, Wrath of Rakshasa, New Texas Giant',
+      'Magic Mountain accessibility guide prohibits prostheses on major coasters; consult Ride Information Center for supplemental-harness rules (Xcelerator is 52" min with no cataloged max)',
+    ],
+    [
+      '54"',
+      'Top thrill rung across Six Flags and SeaWorld; no companion override permitted',
+      'No verified max ceiling recorded on 54" catalog entries; check restraint fit on site',
+      'Tatsu, Full Throttle, West Coast Racers, Medusa, Scream, Mako, Kraken, Pipeline, Nitro, Raging Bull',
+      'Magic Mountain bars prostheses on Tatsu, Full Throttle, and West Coast Racers and requires staff assessment for supplemental-harness criteria',
+    ],
+  ]
+
+  return citableSection({
+    id: 'regional-coaster-height-ladder-by-threshold',
+    heading: 'Regional coaster height ladder by threshold',
+    lead: `Regional coaster parks enforce a steeper height ladder than Disney properties, spanning 30-inch family rides up to 54-inch flagship B&M and launch coasters across all ${t.parkCount} parks covered by CoasterReady. Every rung below maps verified supervising-companion thresholds, documented maximum height ceilings, current operating representative coasters (excluding retired X2 and closed Superman: Escape from Krypton), and prosthetic or supplemental-harness checks.`,
+    body: citableTable({
+      caption: 'CoasterReady regional coaster height ladder from 30" to 54", showing companion rules, maximum height ceilings, operating representative coasters, and harness notes.',
+      columns: ['Height Rung', 'Supervising-Companion Rules', 'Maximum Height Ceilings', 'Representative Coasters (Operating)', 'Prosthetic / Harness Verification Notes'],
+      rows: ladderRows,
+    }),
+  })
+}
+
 export function guidePageAeoBlock (guide, data) {
   const t = operatorTotals(data)
   const isUniversal = data.operator === 'universal'
@@ -1078,6 +1081,7 @@ export function guidePageAeoBlock (guide, data) {
         rows: thresholdRows,
       }),
     }))
+    if (data.operator === 'coasterguide') extraSections.push(coasterHeightLadder(t))
   } else if (guide.sections && guide.sections.length) {
     const sectionItems = guide.sections.slice(0, 6).map((s) => {
       const firstSentence = plain((s.body && s.body[0]) || '').split(/(?<=[.!?])\s+/)[0] || ''

@@ -232,7 +232,15 @@ export function heightCheckerPage (data) {
             <input id="height-slider" type="range" min="28" max="${extendedRange ? 84 : 56}" step="any" value="40" name="riderHeightInches" data-height-slider toolparamdescription="Rider standing height in inches measured with shoes on (numeric value between 28 and ${extendedRange ? 84 : 56} inches).">
             <div class="hchecker__scale" aria-hidden="true">
               ${(extendedRange ? [28, 42, 56, 70, 84] : [28, 34, 40, 46, 52, 56]).map(value => html`<span>${value}"</span>`)}
-            </div>${adultScreen ? html`
+            </div>${coasterReady ? '' : html`
+            <div class="hchecker__save-rider" data-save-rider-hook></div>`}
+            <div class="hchecker__summary">
+              <div class="hchecker__stat"><b data-height-can>—</b><span>meet the height rule</span></div>
+              <div class="hchecker__stat"><b data-height-cant>—</b><span>outside height limits</span></div>
+              <div class="hchecker__stat"><b data-height-unknown>—</b><span>need checking first</span></div>
+            </div>${coasterReady ? html`
+            <details class="hchecker__options">
+              <summary>Riding with an adult or companion?</summary>${adultScreen ? html`
             <label><input type="checkbox" data-height-adult> An adult will ride with this rider</label>` : ''}${companionScreen ? html`
             <fieldset aria-describedby="height-companion-help">
               <legend>Supervising companion (optional)</legend>
@@ -242,12 +250,8 @@ export function heightCheckerPage (data) {
               <label for="height-companion-inches">Height in inches</label>
               <input id="height-companion-inches" name="companionHeightInches" type="number" min="0" step="any" data-height-companion-inches toolparamdescription="Optional supervising companion standing height in inches (e.g., 42 or 48 inches).">
             </fieldset>` : ''}
-            <div class="hchecker__save-rider" data-save-rider-hook></div>
-            <div class="hchecker__summary">
-              <div class="hchecker__stat"><b data-height-can>—</b><span>meet the height rule</span></div>
-              <div class="hchecker__stat"><b data-height-cant>—</b><span>outside height limits</span></div>
-              <div class="hchecker__stat"><b data-height-unknown>—</b><span>need checking first</span></div>
-            </div>
+            </details>
+            <div class="hchecker__save-rider" data-save-rider-hook></div>` : ''}
             <p class="center mt-4" data-print-hide>
               <button class="chip" type="submit" data-height-submit>Check height</button>
               <button class="chip" type="button" data-height-unit aria-pressed="false">Show centimetres</button>
@@ -273,11 +277,16 @@ export function heightCheckerPage (data) {
     ${C.hero({
       eyebrow: `Tool · all ${data.parks.length} parks`,
       title: 'What can my child ride?',
-      lede: 'Set one slider to your child’s height and see which rides’ height rule they meet, which they nearly reach, and which still need checking with the park. Height is one rule; other rider rules apply, and attraction staff make the final eligibility determination.',
+      lede: coasterReady ? 'Move the slider to your child’s height. Height is one rule; attraction staff make the final decision.' : 'Set one slider to your child’s height and see which rides’ height rule they meet, which they nearly reach, and which still need checking with the park. Height is one rule; other rider rules apply, and attraction staff make the final eligibility determination.',
       tone: 'compact',
     })}
 
-    ${AEO.heightCheckerAeoArticle(data, interactiveChecker)}
+    ${coasterReady ? html`
+    <section id="interactive-height-checker" class="band band--tight hchecker-first" aria-label="Height checker">
+      <div class="shell">${interactiveChecker}</div>
+    </section>` : ''}
+
+    ${AEO.heightCheckerAeoArticle(data, coasterReady ? null : interactiveChecker)}
 
     ${C.section({
       tone: 'tint',
@@ -286,7 +295,7 @@ export function heightCheckerPage (data) {
       children: html`
         ${C.dataTable({
           sortable: true,
-          className: 'data-table--stack',
+          className: `data-table--stack${coasterReady ? ' height-list' : ''}`,
           columns: [
             'Attraction', 'Park',
             { label: 'Height', align: 'num', sort: 'number' },
@@ -299,7 +308,7 @@ export function heightCheckerPage (data) {
             .map((a) => [
               a.hasPage ? html`<a href="${a.url}">${a.name}</a>` : a.name,
               html`<a href="${a.park.url}">${a.park.shortLabel}</a>`,
-              C.heightRequirementCell(a),
+              C.heightRequirementCell(a, { folded: coasterReady }),
               html`<span data-value="${Math.round(a.heightIn * 2.54)}">${Math.round(a.heightIn * 2.54)}</span>`,
               f.attractionType(a.type),
             ]),

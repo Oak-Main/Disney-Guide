@@ -32,7 +32,8 @@
   function cellValue (row, index, type) {
     var cell = row.children[index]
     if (!cell) return type === 'number' ? -Infinity : ''
-    var explicit = cell.getAttribute('data-value')
+    var marked = cell.hasAttribute('data-value') ? cell : cell.querySelector('[data-value]')
+    var explicit = marked ? marked.getAttribute('data-value') : null
     var text = explicit != null ? explicit : cell.textContent.trim()
     if (type === 'number') {
       var n = parseFloat(String(text).replace(/[^0-9.\-]/g, ''))
