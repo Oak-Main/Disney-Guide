@@ -100,7 +100,7 @@ export function diningHub (park, data) {
             <p>Venue-level vegetarian or vegan labels do not establish the ingredients of every dish or allergy safety. Ask venue staff about ingredients, preparation and cross-contact. Unsupported gluten-free labels have been withdrawn.</p>
           ` : html`
             <p>We do not mirror full live menus. Check the park app and current venue menu for the available selection.</p>
-            <p>Where a price has been checked, it carries the month of verification. An unverified price is unknown; an older dated price is a guide rather than a promise.</p>
+            <p>${site.operator === 'disney' ? 'Where a price is recorded, it carries the month it was recorded.' : 'Where a price has been checked, it carries the month of verification.'} An unverified price is unknown; an older dated price is a guide rather than a promise.</p>
           `}
         </div>
         ${C.callout({
@@ -182,7 +182,7 @@ export function restaurantPage (restaurant, data) {
       aside: html`
         ${C.factPanel([
           { label: 'Meals', value: (restaurant.mealPeriods || []).map(f.unslug).join(', ') },
-          restaurant.priceNote ? { label: sourceBased && !restaurant.priceVerified ? 'Price status' : 'Typical cost', value: restaurant.priceNote, hint: restaurant.priceVerified ? `${site.operator === 'universal' ? 'Recorded' : 'Verified'} ${f.humanDate(restaurant.priceVerified)}` : null } : null,
+          restaurant.priceNote ? { label: sourceBased && !restaurant.priceVerified ? 'Price status' : 'Typical cost', value: restaurant.priceNote, hint: restaurant.priceVerified ? `${C.stampsReviews(site) ? 'Recorded' : 'Verified'} ${f.humanDate(restaurant.priceVerified)}` : null } : null,
           { label: 'Mobile order', value: unknownBoolean(restaurant.mobileOrder, 'Yes', 'No') },
           { label: 'Dining plan', value: unknownBoolean(restaurant.diningPlan, 'Accepted', 'Not accepted') },
           { label: 'Alcohol', value: unknownBoolean(restaurant.alcohol, 'Served', 'Not served') },
@@ -236,7 +236,7 @@ export function restaurantPage (restaurant, data) {
     ${linkedFood.length ? C.section({
       tone: 'tint',
       title: `Tracked items from ${restaurant.name}`,
-      intro: sourceBased ? 'Linked catalog items, with unknown prices labeled unverified. A legacy venue record does not establish current availability. Mark anything here and it saves to your device.' : site.operator === 'universal' ? 'Prices with the month each one was recorded. Menus change, so check before you order. Mark anything here and it saves to your device.' : 'Prices we have checked ourselves, with the month we checked them. Mark anything here and it saves to your device.',
+      intro: sourceBased ? 'Linked catalog items, with unknown prices labeled unverified. A legacy venue record does not establish current availability. Mark anything here and it saves to your device.' : C.stampsReviews(site) ? 'Prices with the month each one was recorded. Menus change, so check before you order. Mark anything here and it saves to your device.' : 'Prices we have checked ourselves, with the month we checked them. Mark anything here and it saves to your device.',
       children: html`<div class="food-grid">${linkedFood.map((item) => C.foodCard(item, { tracker: true, site }))}</div>`,
     }) : ''}
 
@@ -339,7 +339,7 @@ export function snacksPage (park, data) {
           <h3>Nothing matches those filters</h3>
           <p>Clear a filter to see the rest of the list.</p>
         </div>
-        ${sourceBased ? html`<p class="small muted">Official venue sources checked October 9, 2026. No item prices were verified. Check current menus and ask venue staff about allergens and cross-contact.</p>` : priced.length ? html`<p class="small muted">${priced.length} dated prices; check each item’s verification date. Other prices are unverified.</p>` : html`<p class="small muted">Item prices are unverified.</p>`}
+        ${sourceBased ? html`<p class="small muted">Official venue sources checked October 9, 2026. No item prices were verified. Check current menus and ask venue staff about allergens and cross-contact.</p>` : priced.length ? html`<p class="small muted">${priced.length} dated prices; ${site.operator === 'disney' ? 'check the month on each item.' : 'check each item’s verification date.'} Other prices are unverified.</p>` : html`<p class="small muted">Item prices are unverified.</p>`}
       `,
     })}
 
@@ -367,7 +367,7 @@ export function snacksPage (park, data) {
       title: 'A note on prices',
       children: html`
         <div class="prose">
-          <p>A price marked unverified is unknown, not free. Where an item has a checked price, its record carries the verification month. Check the current venue menu for prices, taxes, fees and dining-plan inclusions before ordering.</p>
+          <p>A price marked unverified is unknown, not free. ${site.operator === 'disney' ? 'A recorded price carries the month it was recorded.' : 'Where an item has a checked price, its record carries the verification month.'} Check the current venue menu for prices, taxes, fees and dining-plan inclusions before ordering.</p>
           ${sourceBased ? html`<p>The official directory lists the funnel-cake, churro and turkey-leg venues used here. The legacy brisket plate remains unverified and is not a current meal recommendation. No tasting or portion-value review from the future October 15 visit is claimed.</p><p>Unsupported item-level dietary assurances have been withdrawn. Venue-level vegetarian or vegan labels do not establish allergy safety; ask staff about the specific item and cross-contact.</p>` : ''}
           <p>If you spot something that has changed, corrections help keep these records useful.</p>
         </div>

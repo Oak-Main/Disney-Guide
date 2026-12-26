@@ -457,5 +457,35 @@
     "rider-switch",
     "first-disney-trip"
   ],
-  "lastVerified": "2026-07"
+  "lastVerified": "2026-07",
+  "checked": {"date": "2026-12-25", "note": "Prices updated December 25, 2026; the rest last reviewed July 2026"},
+  "keyPointSources": [
+    [
+      {
+        "label": "Walt Disney World Lightning Lane Passes",
+        "url": "https://disneyworld.disney.go.com/lightning-lane-passes/"
+      },
+      {
+        "label": "Disneyland Resort Lightning Lane Passes",
+        "url": "https://disneyland.disney.go.com/lightning-lane-passes/"
+      }
+    ],
+    [
+      {
+        "label": "Ride Ready Guide Lightning Lane prices",
+        "url": "https://ridereadyguide.com/prices/lightning-lane/"
+      }
+    ],
+    [],
+    [
+      {
+        "label": "Walt Disney World Lightning Lane Passes",
+        "url": "https://disneyworld.disney.go.com/lightning-lane-passes/"
+      },
+      {
+        "label": "Disneyland Resort Lightning Lane Passes",
+        "url": "https://disneyland.disney.go.com/lightning-lane-passes/"
+      }
+    ]
+  ]
 }

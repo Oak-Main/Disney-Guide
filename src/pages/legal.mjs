@@ -33,6 +33,7 @@ import * as AEO from '../lib/aeo.mjs'
  */
 const UPDATED = '2026-07-01'
 const HOLLYWOOD_SOURCING_UPDATED = '2026-12-24'
+const RIDE_READY_SOURCING_UPDATED = '2026-12-25'
 
 /** Shared shell for the static editorial and legal documents. */
 function docPage (data, { url, title, titleTail, h1, description, lede, sections, toc, noindex, updated = UPDATED }) {
@@ -63,7 +64,7 @@ function docPage (data, { url, title, titleTail, h1, description, lede, sections
       children: html`
         <nav class="hrg-network" aria-label="${network.heading}">
           <ul>${network.links.map((link) => html`<li><a href="${link.href}">${link.label}</a></li>`)}</ul>
-          <p class="small muted">Independent editorial park-guide network: each site covers its own operator vertical with separate datasets${site.operator === 'universal' ? '' : ', primary-source verification,'} and zero park sponsorship.</p>
+          <p class="small muted">Independent editorial park-guide network: each site covers its own operator vertical with separate datasets${C.stampsReviews(site) ? '' : ', primary-source verification,'} and zero park sponsorship.</p>
         </nav>
       `,
     }) : ''}
@@ -126,6 +127,8 @@ export function legalPages (data, seasonal = null) {
   const guestReports = site.guestReports !== false
   const isCoaster = site.operator === 'coasterguide'
   const isHollywood = site.operator === 'universal'
+  const reviewed = C.stampsReviews(site)
+  const operatorName = isRideReady ? 'Disney' : 'Universal'
   const scope = scopeOf(site)
   const pages = []
 
@@ -143,7 +146,7 @@ export function legalPages (data, seasonal = null) {
     // "About Ride Ready Guide | Ride Ready Guide" in a result page.
     title: 'About this site',
     h1: 'About this site',
-    updated: isCoaster ? '2026-12-24' : isHollywood ? HOLLYWOOD_SOURCING_UPDATED : UPDATED,
+    updated: isCoaster ? '2026-12-24' : isHollywood ? HOLLYWOOD_SOURCING_UPDATED : isRideReady ? RIDE_READY_SOURCING_UPDATED : UPDATED,
     description: `What ${site.brand.name} covers, how source checks differ from firsthand visits, and how corrections are handled.`,
     lede: 'One guide to the US theme parks: the facts that stay true for years, and the ones that expire — each labeled for which it is.',
     sections: [
@@ -172,7 +175,7 @@ export function legalPages (data, seasonal = null) {
             : `Permanent facts are the ones that will still be true in 2031: height requirements, ride systems and what riding them is actually like, accessibility provisions, year-round restaurants, and the park maps. Dated facts have a shelf life measured in months: party nights and hard-ticket events, festivals and seasonal overlays, ticket and ${site.queue.name} pricing, what is behind a construction wall, and which month to go at all.`,
           isCoaster
             ? 'Dated claims carry a confidence level and a review date. A source-check date applies to the claims identified as checked; it does not verify every record, current availability or a firsthand visit. Unknown prices, restrictions and locations stay visibly unverified.'
-            : isHollywood
+            : reviewed
               ? 'Pages of both kinds carry the month they were last reviewed. Dated claims carry two things more — a confidence level saying what has actually been announced rather than how sure we feel, and a month by which the claim has to be rechecked. Once that month passes the page says so on its own, without waiting for anyone here to remember.'
               : 'Every page of both kinds carries the month a person last checked it. Dated claims carry two things more — a confidence level saying what has actually been announced rather than how sure we feel, and a month by which the claim has to be rechecked. Once that month passes the page says so on its own, without waiting for anyone here to remember.',
           `What each confidence level permits us to state, and why the banner cannot be switched off, is on the [editorial policy](${urls.editorial()}).`,
@@ -226,6 +229,8 @@ export function legalPages (data, seasonal = null) {
         body: [
           isHollywood
             ? `On December 24, 2026 the 41 rides with a height limit were checked against Universal\'s own safety guides and Express pages, and each ride page links what was read. Other entries carry a review month, and many have not been checked against an official source yet. The [editorial policy](${urls.editorial()}#verified) says exactly what that means. A correction changes the underlying data rather than the page, so every page that used the figure picks up the fix on the next build.`
+            : isRideReady
+              ? `In December 2026 the ${data.allHeightAttractions.length} ride height minimums and the ticket, pass, Lightning Lane, and parking prices were checked, heights against Disney\'s own pages. Most other entries were last reviewed in July 2026, and many have not been checked against an official source yet. The [editorial policy](${urls.editorial()}#verified) says exactly what that means. A correction changes the underlying data rather than the page, so every page that used the figure picks up the fix on the next build.`
             : 'Facts are checked against the operator\'s own published information first, and a correction changes the underlying data rather than the page. Every page that used the figure picks up the fix on the next build, and the verified month moves to the month somebody rechecked it. That is the entire reason this site is generated from structured data instead of hand-written pages.',
           'It also means an error is worth reporting even if you only saw it on one page. It was almost certainly on several.',
         ],
@@ -260,7 +265,7 @@ export function legalPages (data, seasonal = null) {
   /* ---------------- Editorial policy ---------------- */
   pages.push(docPage(data, {
     url: urls.editorial(),
-    updated: isCoaster ? '2026-12-24' : isHollywood ? HOLLYWOOD_SOURCING_UPDATED : UPDATED,
+    updated: isCoaster ? '2026-12-24' : isHollywood ? HOLLYWOOD_SOURCING_UPDATED : isRideReady ? RIDE_READY_SOURCING_UPDATED : UPDATED,
     title: 'Editorial policy',
     titleTail: ': Confidence Levels & Corrections',
     h1: 'Editorial policy',
@@ -288,10 +293,10 @@ export function legalPages (data, seasonal = null) {
         id: 'two-kinds',
         body: [
           `Half of this site is built to be true for years and half of it expires. A height requirement, a ride system, an accessibility provision, and the shape of a park do not move much between one visit and the next. A party-night price, a festival window, a ${site.queue.name} figure, and a construction wall move every few months.`,
-          isHollywood
+          reviewed
             ? 'The two halves get different treatment and one shared stamp. Pages carry the month they were last reviewed, permanent or not. Dated claims carry two things more: a confidence level, and a month by which they have to be rechecked.'
             : 'The two halves get different treatment and one shared stamp. Every page carries the month a person last checked what is on it, permanent or not, because a height nobody has rechecked since 2024 is a claim about 2024. Dated claims carry two things more: a confidence level, and a month by which they have to be rechecked.',
-          `A permanent page is not exempt from being wrong. It is exempt from expiring on a schedule. That is the whole difference, and it is why the freshness contract below governs the dated sections of the site while the ${isHollywood ? 'review' : 'verified'} stamp governs all of it.`,
+          `A permanent page is not exempt from being wrong. It is exempt from expiring on a schedule. That is the whole difference, and it is why the freshness contract below governs the dated sections of the site while the ${reviewed ? 'review' : 'verified'} stamp governs all of it.`,
         ],
       },
       {
@@ -341,16 +346,21 @@ export function legalPages (data, seasonal = null) {
         body: [
           'No single price appears anywhere on the dated side of this site. Every monetary claim is a range with the cycle it describes attached, and the component that renders a price will not render one without the as-of, which makes the pairing structural rather than a habit somebody could forget.',
           'A single figure implies a precision that seasonal pricing does not have. Party nights are priced night by night, and the cheapest night and the priciest night of the same event can be a hundred dollars apart. Quoting one number for both is not more useful than a range. It is just wrong in two directions at once.',
-          `Snack and menu prices are the one exception, because a single ${isHollywood ? 'recorded' : 'verified'} item price is the honest shape for a churro. Those carry the month they were ${isHollywood ? 'recorded' : 'checked'} instead of a cycle, and an older month is a weaker claim — which is exactly what the stamp is there to tell you.`,
+          `Snack and menu prices are the one exception, because a single ${reviewed ? 'recorded' : 'verified'} item price is the honest shape for a churro. Those carry the month they were ${reviewed ? 'recorded' : 'checked'} instead of a cycle, and an older month is a weaker claim — which is exactly what the stamp is there to tell you.`,
         ],
       },
       {
-        heading: isHollywood ? 'What has been checked, and what has not' : 'Every page carries the month it was checked',
+        heading: reviewed ? 'What has been checked, and what has not' : 'Every page carries the month it was checked',
         id: 'verified',
         body: isHollywood ? [
           'On December 24, 2026 we checked the 41 operating rides that have a height limit against Universal\'s own published information. For each one we read the minimum height and companion rule, whether Universal describes inversions, wheelchair and transfer access, and Express eligibility. Each of those ride pages links the documents that were read and shows the date. The build stops if one of these rides loses its source link.',
           'Single rider lines are different, because Universal does not publish a list. Its ride pages mentioned one on five of the 41 rides. For the rest we say what has been reported and tell you to check the app.',
           'Everything else is a weaker claim. Most other entries were compiled in July 2026 with AI help: ride lengths, typical waits, intensity ratings, restaurants, snack prices, and attractions without a height limit. The month on those pages is when the entry was last reviewed. It does not mean that each fact was checked with Universal, and many have not been yet. We add sources as we check them. Where a page has its own source links and dates, those say exactly what was read.',
+          'We do not record a personal visit unless there was one. If something matters to your day, such as a height, an allergy, access or a price, confirm it with the park.',
+        ] : isRideReady ? [
+          `On December 24, 2026 we checked all ${data.allHeightAttractions.length} minimum heights on this site against Disney\'s own pages: the [Walt Disney World height list](https://disneyworld.disney.go.com/faq/parks/height-requirements/), the [Disneyland Resort height list](https://disneyland.disney.go.com/faq/parks/height-requirements/), and the [Mission: SPACE page](https://disneyworld.disney.go.com/attractions/epcot/mission-space/), which gives the separate Orange minimum. We also rechecked which rides are open and what is scheduled to close. The [closures pages](${urls.closuresIndex()}) name the source for each date, and some of those are reports rather than Disney announcements.`,
+          `On December 25, 2026 we updated ticket, annual pass, Lightning Lane, and parking prices for the increase Disney made in October. The [price pages](${urls.pricesIndex()}) show the month beside each figure, and they say where a peak price is observed or estimated rather than published. Shuttle, car rental, dining plan, and food prices were not part of that check.`,
+          'Everything else is a weaker claim. Most other entries were compiled in July 2026 with AI help: ride lengths, typical waits, intensity ratings, restaurants, and snack prices. The month on those pages is when the entry was last reviewed. It does not mean that each fact was checked with Disney, and many have not been yet. Where a page names its own source and date, that says what was read.',
           'We do not record a personal visit unless there was one. If something matters to your day, such as a height, an allergy, access or a price, confirm it with the park.',
         ] : [
           isCoaster
@@ -408,8 +418,8 @@ export function legalPages (data, seasonal = null) {
         body: [
           isCoaster
             ? 'Current official information is the primary source for requirements, hours, products and status. A newer explicit retirement announcement takes precedence over a surviving legacy attraction page. Reporting that quotes a park confirmation is attributed as reported park confirmation, rather than presented as an announcement on an official attraction page. Conflicts and unresolved checks are disclosed.'
-            : isHollywood
-              ? 'When we check a height, access rule, date, price, or closure, Universal\'s own published information is the first source. Where an independent tracker and Universal disagree, Universal wins. Where Universal says nothing, we name the independent report or say that the point is unconfirmed. Where we are reasoning from a pattern rather than reading a source, the confidence level says so.'
+            : reviewed
+              ? `When we check a height, access rule, date, price, or closure, ${operatorName}\'s own published information is the first source. Where an independent tracker and ${operatorName} disagree, ${operatorName} wins. Where ${operatorName} says nothing, we name the independent report or say that the point is unconfirmed. Where we are reasoning from a pattern rather than reading a source, the confidence level says so.`
               : 'The operator\'s own published information is the primary source for heights, ride systems, dates, prices, hours, and closures. Where an independent tracker and the operator disagree, the operator wins and the disagreement gets a note. Where we are reasoning from a pattern rather than reading a source, the confidence level says so, which is the entire reason for having one.',
           'We do not claim attendance we did not have. You will not find "when we visited last October" on a page where nobody visited last October. Writing from documented fact and stated reasoning is a weaker rhetorical position than a first-person anecdote and it has the advantage of being checkable.',
           'We do not republish another site\'s text, photographs, tables, or datasets. Where we rely on somebody else\'s open data — as with the geographic data underlying our maps — it is credited on the page that uses it.',
@@ -440,7 +450,7 @@ export function legalPages (data, seasonal = null) {
         heading: 'Corrections',
         id: 'corrections',
         body: [
-          `A correction changes the data file rather than the page. Every page that used the figure picks up the fix on the next build, and the entry\'s ${isHollywood ? 'review' : 'verified'} month moves to the month somebody rechecked it, so the stamp on the page reflects the new check instead of the old one.`,
+          `A correction changes the data file rather than the page. Every page that used the figure picks up the fix on the next build, and the entry\'s ${reviewed ? 'review' : 'verified'} month moves to the month somebody rechecked it, so the stamp on the page reflects the new check instead of the old one.`,
           `Where we cannot confirm a correction quickly, the claim drops to a lower confidence level or comes out until we can. An unresolved doubt does not get to sit underneath a green ribbon. The full handling standard, including how long we take, is on the [contact page](${urls.contact()}).`,
         ],
       },
@@ -448,12 +458,16 @@ export function legalPages (data, seasonal = null) {
         heading: 'How AI is used here',
         id: 'ai',
         body: [
-          isHollywood
+          isRideReady
+            ? 'AI tools drafted much of this site, including most of the first version of its ride, dining, and snack data in July 2026, and they help check it. That means a fact here could have started as something a model wrote rather than something read on an official page, which is why this page lists what has been checked and when.'
+            : isHollywood
             ? 'AI tools drafted much of this site, including most of the first version of its ride, dining, and snack data in July 2026, and they help check it. That means a fact here could have started as something a model wrote rather than something read on an official page, which is why the checked facts now carry a source link and a date.'
             : 'AI tooling is used in producing this site, in the way most publishers now use it: drafting, structuring, and checking a large dataset for consistency faster than a person can read it. It does not set a grade, a verdict, or a confidence level, and it is never the source of a fact.',
           'That last restriction is the one that matters most here, and it is not a general principle about machines. A model trained on the open web has read tens of thousands of pages confidently asserting unannounced dates, and it will reproduce them fluently and without hesitation. On the single question this site exists to answer correctly, it is the worst available source.',
           isCoaster
             ? 'Published evidence, not model output, supports source-checked facts. Unchecked prices, service locations and rider restrictions are marked unverified instead of being filled by inference. The source-check date records the check actually performed and is separate from firsthand attendance or tasting.'
+            : isRideReady
+              ? `So model output is not evidence here. A fact counts as checked only when an official page or a named report was read. Many facts have not reached that standard yet. [What has been checked](${urls.editorial()}#verified) lists where we are.`
             : isHollywood
               ? `So model output is not evidence here. A fact counts as checked only when an official page or a named report was read, and the page links it. Facts without a link have not reached that standard yet. [What has been checked](${urls.editorial()}#verified) lists where we are.`
               : 'So every height, price, closure, mechanic, and dated claim is checked by a person against a primary source before it publishes, and the verified month records when that person did it. We say all this because the alternative is pretending otherwise, and the pretense collapses the first time anyone looks closely. The standard we are asking to be judged on is whether the page is accurate, original, and useful.',
@@ -783,7 +797,7 @@ export function legalPages (data, seasonal = null) {
         body: [
           `Corrections go to [${corrections}](mailto:${corrections}). Everything else goes to [${hello}](mailto:${hello}).`,
           ...(isRideReady ? [`For a [privacy request](${urls.privacy()}#rights), use the general address above. Leave out children’s details, health information, payment details and booking codes.`] : []),
-          `A correction is the most useful thing anybody sends us. It changes a data file rather than a page, so it improves every page that used the figure at once, and it is the only external check this site has on whether the ${isHollywood ? 'review' : 'verified'} stamp is doing its job.`,
+          `A correction is the most useful thing anybody sends us. It changes a data file rather than a page, so it improves every page that used the figure at once, and it is the only external check this site has on whether the ${reviewed ? 'review' : 'verified'} stamp is doing its job.`,
         ],
       },
       {
@@ -810,7 +824,7 @@ export function legalPages (data, seasonal = null) {
           'We acknowledge every correction within three working days, including the ones we end up disagreeing with. Silence is not one of the outcomes.',
           'We check it against the operator\'s own published information rather than against our own previous reasoning, which is the mistake that keeps an error alive.',
           'A confirmed error is fixed in the underlying data within two working days of confirmation, and reaches every page that used it on the next build.',
-          `The entry\'s ${isHollywood ? 'review' : 'verified'} month moves to the month we rechecked it, so the page shows the new check rather than the old one. A correction that did not move the date would leave the page claiming a diligence it had not performed.`,
+          `The entry\'s ${reviewed ? 'review' : 'verified'} month moves to the month we rechecked it, so the page shows the new check rather than the old one. A correction that did not move the date would leave the page claiming a diligence it had not performed.`,
           'Where we cannot confirm your correction quickly, the claim drops to a lower confidence level or comes out of the page until we can. An unresolved doubt does not sit underneath a green ribbon while we work out who is right.',
           'A material correction — a height, a date, a price, a park, a closure — is noted on the page rather than silently swapped, because a reader who relied on the old figure deserves to know it moved.',
         ],

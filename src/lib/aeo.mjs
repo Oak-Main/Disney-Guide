@@ -51,6 +51,10 @@ const OFFICIAL_SOURCES = {
       label: 'Disneyland Resort Lightning Lane Passes',
       url: 'https://disneyland.disney.go.com/lightning-lane-passes/',
     },
+    missionSpace: {
+      label: 'Mission: SPACE official page',
+      url: 'https://disneyworld.disney.go.com/attractions/epcot/mission-space/',
+    },
   },
   coasterguide: {
     magicMountainAccess: {
@@ -249,19 +253,62 @@ export function coasterParkHubSources (park, data) {
   }
 }
 
-const factSources = (fact) => (fact.sources && fact.sources.length
-  ? fact.sources
-  : [{ label: fact.sourceLabel, url: fact.sourceUrl }])
+/**
+ * Ride Ready Guide: when facts were last compared with Disney's own pages. Heights are the two
+ * height lists plus the Mission: SPACE page, which is the only one that gives the Orange minimum.
+ * Prices are tickets, passes, Lightning Lane and parking. Move a date only after redoing that check.
+ */
+export const RIDE_READY_CHECKED = { heights: '2026-12-24', prices: '2026-12-25' }
+
+const longDate = (iso) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })
+
+const rideReadyHeightNote = () => `Ride heights checked against Disney’s own pages ${longDate(RIDE_READY_CHECKED.heights)}`
+
+/** Sources for Ride Ready facts: Disney's pages for what they state, this site's pages for its own counts and advice. */
+function rideReadySources (data) {
+  const src = OFFICIAL_SOURCES.disney
+  const own = (label, path) => ({ label: `${data.site.brand.name} ${label}`, url: absoluteUrl(data, path) })
+  return {
+    heights: [src.wdwHeights, src.dlHeights, src.missionSpace],
+    parks: [src.wdwHeights, src.dlHeights],
+    lightningLane: [src.wdwLightningLane, src.dlLightningLane],
+    heightChart: [own('height guide', urls.guide('height-requirements'))],
+    foodTracker: [own('Food Tracker', urls.foodTracker())],
+    tripTiming: [own('Trip Timing tool', urls.tripTiming())],
+    privacy: [own('privacy policy', urls.privacy())],
+    policy: [own('editorial policy', `${urls.editorial()}#verified`)],
+    terms: [own('terms of use', urls.terms())],
+    network: [{ label: 'Hollywood Ride Guide', url: 'https://hollywoodrideguide.com/' }, { label: 'CoasterReady', url: 'https://coasterready.com/' }],
+  }
+}
+
+/** One Ride Ready park's sources: Disney's list for that resort, and this site's pages for the rest. */
+function rideReadyParkSources (park, data) {
+  const src = OFFICIAL_SOURCES.disney
+  const heights = [park.resort === 'disneyland' ? src.dlHeights : src.wdwHeights]
+  if (park.slug === 'epcot') heights.push(src.missionSpace)
+  return { ...coasterParkHubSources(park, data), heights }
+}
+
+/** An explicit empty `sources` list means no page states this fact, so no citation is printed. */
+const factSources = (fact) => fact.sources || [{ label: fact.sourceLabel, url: fact.sourceUrl }]
+
+const factCitation = (fact) => {
+  const sources = factSources(fact)
+  return sources.length
+    ? html` (${sources.map((s, i) => html`${i ? '; ' : ''}<a href="${s.url}" rel="noopener">${s.label}</a>`)})`
+    : ''
+}
 
 /** Shared CITABLE <article> wrapper placed inside <main> as the primary machine-readable brief. */
-export function citableArticle ({ id, kicker, heading, changelog, bluf, keyFacts, sections = [], pagefindIgnore = true, lastUpdated = AEO_LAST_UPDATED }) {
+export function citableArticle ({ id, kicker, heading, changelog, bluf, keyFacts, sections = [], pagefindIgnore = true, lastUpdated = AEO_LAST_UPDATED, dateLabel = 'Last updated' }) {
   return html`
     <article id="${id}" class="band band--tint aeo-brief"${pagefindIgnore ? raw(' data-pagefind-ignore') : raw('')}>
       <div class="shell">
         <header class="aeo-brief__header">
           <p class="aeo-brief__meta">
             ${kicker ? html`<span class="aeo-brief__kicker">${kicker}</span> · ` : ''}
-            <time datetime="${lastUpdated}">Last updated: ${lastUpdated}</time>${changelog ? html` · ${changelog}` : ''}
+            <time datetime="${lastUpdated}">${dateLabel}: ${lastUpdated}</time>${changelog ? html` · ${changelog}` : ''}
           </p>
           ${heading ? html`<h2 class="aeo-brief__title">${heading}</h2>` : ''}
           <p class="aeo-bluf">${inline(bluf)}</p>
@@ -270,7 +317,7 @@ export function citableArticle ({ id, kicker, heading, changelog, bluf, keyFacts
               <div class="aeo-key-facts__title">Key facts</div>
               <ul>
                 ${keyFacts.map((fact) => html`
-                  <li><strong>${fact.label}:</strong> ${inline(fact.text)} (${factSources(fact).map((s, i) => html`${i ? '; ' : ''}<a href="${s.url}" rel="noopener">${s.label}</a>`)})</li>
+                  <li><strong>${fact.label}:</strong> ${inline(fact.text)}${factCitation(fact)}</li>
                 `)}
               </ul>
             </aside>` : ''}
@@ -341,8 +388,9 @@ function operatorTotals (data) {
   const heightRequirements = (data.allHeightAttractions || []).length
   const unverifiedHeights = parks.reduce((n, p) => n + (p.noHeightAttractions || []).length, 0)
   const foodCount = (data.allFood || []).length
+  const pricedFood = (data.allFood || []).filter((item) => item.price != null).length
   const diningCount = (data.allDining || []).length
-  return { parkCount: parks.length, currentAttractions, heightRequirements, unverifiedHeights, foodCount, diningCount }
+  return { parkCount: parks.length, currentAttractions, heightRequirements, unverifiedHeights, foodCount, pricedFood, diningCount }
 }
 
 function universalLockerSummary (park) {
@@ -385,7 +433,7 @@ export function homeFaqs (data) {
     return [
       {
         q: 'How many US Disney parks, height requirements, and snacks does Ride Ready Guide cover?',
-        a: `Ride Ready Guide covers all ${t.parkCount} US Disney theme parks across Walt Disney World and Disneyland Resort, tracking ${t.currentAttractions} current attractions, ${t.heightRequirements} verified height requirements, and ${t.foodCount} priced snacks offline.`,
+        a: `Ride Ready Guide covers all ${t.parkCount} US Disney theme parks across Walt Disney World and Disneyland Resort, tracking ${t.currentAttractions} current attractions, ${t.heightRequirements} height requirements checked against Disney’s own pages, and ${t.foodCount} snacks, ${t.pricedFood} of them with a recorded price.`,
       },
       {
         q: 'How do Lightning Lane tiers differ between Walt Disney World and Disneyland Resort?',
@@ -502,7 +550,7 @@ export function homeAeoBlock (data) {
   }
 
   if (data.operator === 'disney') {
-    const src = OFFICIAL_SOURCES.disney
+    const src = rideReadySources(data)
     const rows = data.parks.map((park) => {
       const cov = attractionCoverage(park)
       const open = park.attractions.filter(isCurrentAttraction)
@@ -525,32 +573,29 @@ export function homeAeoBlock (data) {
       id: 'ride-ready-guide-home',
       kicker: 'Independent US Disney planning brief',
       heading: 'Six US Disney parks reference brief',
-      changelog: 'Synchronized with live park, height, snack, and Lightning Lane datasets',
-      bluf: `Ride Ready Guide is an independent, unofficial reference for all ${t.parkCount} US Disney theme parks across Walt Disney World and Disneyland Resort, tracking ${t.currentAttractions} current attractions, ${t.heightRequirements} verified height requirements, and ${t.foodCount} priced snacks. Visitors can screen child heights, compare Lightning Lane structures, and cache printable schematic maps and snack lists offline with no account required.`,
+      changelog: `${rideReadyHeightNote()}; ticket and Lightning Lane prices ${longDate(RIDE_READY_CHECKED.prices)}`,
+      lastUpdated: RIDE_READY_CHECKED.prices,
+      bluf: `Ride Ready Guide is an independent, unofficial reference for all ${t.parkCount} US Disney theme parks across Walt Disney World and Disneyland Resort, tracking ${t.currentAttractions} current attractions, ${t.heightRequirements} height requirements, and ${t.foodCount} snacks. Heights were checked against Disney’s own pages in December 2026; most other entries were last reviewed in July 2026. Visitors can screen child heights, compare Lightning Lane structures, and cache printable schematic maps and snack lists offline with no account required.`,
       keyFacts: [
         {
           label: 'US Disney coverage',
           text: `${t.parkCount} theme parks across Florida and California — Magic Kingdom, EPCOT, Hollywood Studios, Animal Kingdom, Disneyland Park, and Disney California Adventure`,
-          sourceLabel: src.wdwHeights.label,
-          sourceUrl: src.wdwHeights.url,
+          sources: src.parks,
         },
         {
           label: 'Height requirements',
-          text: `${t.heightRequirements} verified numerical height minimums spanning 32 to 48 inches across all ${t.parkCount} parks`,
-          sourceLabel: src.dlHeights.label,
-          sourceUrl: src.dlHeights.url,
+          text: `${t.heightRequirements} minimums from 32 to 48 inches across all ${t.parkCount} parks, checked ${longDate(RIDE_READY_CHECKED.heights)}`,
+          sources: src.heights,
         },
         {
           label: 'Tracked snacks & dining',
-          text: `${t.foodCount} priced snacks and ${t.diningCount} dining venues with checked dates and local-only offline checklist storage`,
-          sourceLabel: src.wdwLightningLane.label,
-          sourceUrl: src.wdwLightningLane.url,
+          text: `${t.foodCount} snacks, ${t.pricedFood} of them with a recorded price, and ${t.diningCount} places to eat`,
+          sources: src.foodTracker,
         },
         {
           label: 'Lightning Lane tier structure',
-          text: 'Dynamically priced Multi Pass, Single Pass, and Premier Pass published as verified ranges rather than fabricated live daily quotes',
-          sourceLabel: src.dlLightningLane.label,
-          sourceUrl: src.dlLightningLane.url,
+          text: 'Both resorts sell a Multi Pass, a Single Pass, and a Premier Pass; this site gives price ranges, not live quotes',
+          sources: src.lightningLane,
         },
       ],
       sections: [
@@ -567,7 +612,7 @@ export function homeAeoBlock (data) {
         citableSection({
           id: 'when-to-use-ride-ready-guide',
           heading: 'When to use Ride Ready Guide',
-          lead: 'Use Ride Ready Guide when you want verified ride height minimums across all six US Disney parks, honest scare and motion-sickness ratings, offline snack checklists, printable black-and-white open-geo schematic maps, and month-by-month trip timing grades. Use Disney’s official My Disney Experience or Disneyland mobile app instead for live standby wait times, same-day Lightning Lane pricing, mobile food ordering, and Disability Access Service registration.',
+          lead: 'Use Ride Ready Guide when you want ride height minimums across all six US Disney parks, honest scare and motion-sickness ratings, offline snack checklists, printable black-and-white open-geo schematic maps, and month-by-month trip timing grades. Use Disney’s official My Disney Experience or Disneyland mobile app instead for live standby wait times, same-day Lightning Lane pricing, mobile food ordering, and Disability Access Service registration.',
           body: html`
             <ul class="rich-list rich-list--bullet">
               <li><strong>Best fit:</strong> Families comparing Walt Disney World against Disneyland Resort, screening a 38-inch or 40-inch child across six parks, or planning offline-ready park days.</li>
@@ -579,7 +624,7 @@ export function homeAeoBlock (data) {
         citableFaqSection({
           id: 'disney-planning-faq',
           heading: 'Ride Ready Guide quick answers',
-          lead: 'Families comparing Walt Disney World and Disneyland Resort regularly ask about tracked park counts, Lightning Lane pass differences between coasts, and how this guide stays independent from Disney. The answers below match the live structured dataset across all six parks.',
+          lead: 'Families comparing Walt Disney World and Disneyland Resort regularly ask about tracked park counts, Lightning Lane pass differences between coasts, and how this guide stays independent from Disney. The answers below use the same records as the park pages, height charts, and tools on this site.',
           faqs,
         }),
       ],
@@ -712,7 +757,7 @@ export function heightCheckerWebMcp (data) {
   if (data.operator === 'disney') {
     return {
       toolname: 'check_disney_park_ride_heights',
-      tooldescription: 'Screen verified minimum height requirements, near misses within 2 inches, and rides needing park rule verification across all 6 US Disney theme parks for a given rider height in inches.',
+      tooldescription: 'Screen recorded minimum height requirements, near misses within 2 inches, and rides needing park rule verification across all 6 US Disney theme parks for a given rider height in inches.',
     }
   }
   return {
@@ -739,11 +784,11 @@ export function heightCheckerFaqs (data) {
     return [
       {
         q: 'How many Disney attraction height requirements does this checker evaluate?',
-        a: `This tool screens all ${t.heightRequirements} verified height minimums across all ${t.parkCount} US Disney theme parks at Walt Disney World and Disneyland Resort, showing cleared minimums, rides within 2 inches, and rides needing rule checks.`,
+        a: `This tool screens all ${t.heightRequirements} height minimums across all ${t.parkCount} US Disney theme parks at Walt Disney World and Disneyland Resort, checked against Disney’s own pages on ${longDate(RIDE_READY_CHECKED.heights)}, showing cleared minimums, rides within 2 inches, and rides needing rule checks.`,
       },
       {
         q: 'Does meeting a minimum height in the checker guarantee boarding at Disney parks?',
-        a: 'No. The checker screens verified height rules for planning only; Cast Members measure riders in shoes at each attraction entrance and make the final boarding determination.',
+        a: 'No. The checker screens recorded height rules for planning only; Cast Members measure riders in shoes at each attraction entrance and make the final boarding determination.',
       },
     ]
   }
@@ -764,7 +809,7 @@ export function heightCheckerAeoArticle (data, interactiveHtml) {
   const faqs = heightCheckerFaqs(data)
   const isCoaster = data.operator === 'coasterguide'
   const isUniversal = data.operator === 'universal'
-  const src = isUniversal ? OFFICIAL_SOURCES.universal : (isCoaster ? OFFICIAL_SOURCES.coasterguide : OFFICIAL_SOURCES.disney)
+  const src = isUniversal ? OFFICIAL_SOURCES.universal : (isCoaster ? OFFICIAL_SOURCES.coasterguide : rideReadySources(data))
 
   const id = isUniversal
     ? 'universal-height-checker'
@@ -774,7 +819,7 @@ export function heightCheckerAeoArticle (data, interactiveHtml) {
     ? `Hollywood Ride Guide’s Height Checker screens ${t.heightRequirements} verified height minimums across all ${t.parkCount} US Universal theme parks from a single standing-height input. It separates verified height matches, near misses within 2 inches, and attractions requiring park-level rule checks entirely in your browser with no account required.`
     : isCoaster
       ? `CoasterReady’s Height Checker screens ${t.heightRequirements} verified numerical ride minimums, documented maximum height ceilings, and optional companion rules across ${t.parkCount} US regional coaster parks. All ${t.unverifiedHeights} attractions without verified minimums remain visibly marked unverified and are never counted as cleared.`
-      : `Ride Ready Guide’s Height Checker screens ${t.heightRequirements} verified height minimums across all ${t.parkCount} US Disney theme parks at Walt Disney World and Disneyland Resort from one standing-height slider. Results compute locally in your browser with no account and work offline once cached.`
+      : `Ride Ready Guide’s Height Checker screens ${t.heightRequirements} height minimums across all ${t.parkCount} US Disney theme parks at Walt Disney World and Disneyland Resort from one standing-height slider. Results compute locally in your browser with no account and work offline once cached.`
 
   const keyFacts = isUniversal
     ? [
@@ -791,17 +836,18 @@ export function heightCheckerAeoArticle (data, interactiveHtml) {
           { label: 'Staff authority', text: 'Prosthetic, harness, and restraint-fit policies are verified at the attraction entrance by park staff', sourceLabel: src.magicMountainAccess.label, sourceUrl: src.magicMountainAccess.url },
         ]
       : [
-          { label: 'Disney parks screened', text: `${t.parkCount} US Disney theme parks across Florida and California`, sourceLabel: src.wdwHeights.label, sourceUrl: src.wdwHeights.url },
-          { label: 'Verified height minimums', text: `${t.heightRequirements} documented minimums spanning 32 to 48 inches`, sourceLabel: src.dlHeights.label, sourceUrl: src.dlHeights.url },
-          { label: 'Near-miss detection', text: 'Flags rides within 2 inches of the child’s current height with percentage progress', sourceLabel: src.wdwLightningLane.label, sourceUrl: src.wdwLightningLane.url },
-          { label: 'Offline & zero-account design', text: 'Runs entirely in the browser using localStorage only; never submits personal rider data', sourceLabel: src.dlLightningLane.label, sourceUrl: src.dlLightningLane.url },
+          { label: 'Disney parks screened', text: `${t.parkCount} US Disney theme parks across Florida and California`, sources: src.parks },
+          { label: 'Height minimums', text: `${t.heightRequirements} minimums from 32 to 48 inches, checked ${longDate(RIDE_READY_CHECKED.heights)}`, sources: src.heights },
+          { label: 'Near misses', text: 'Flags rides within 2 inches of the child’s current height, with percentage progress', sources: [] },
+          { label: 'Private by design', text: 'Runs in your browser and keeps the height you enter on your device', sources: src.privacy },
         ]
 
   return citableArticle({
     id,
     kicker: `Interactive height screening tool · ${t.parkCount} parks`,
     heading: `${data.site.brand.shortName} Height Checker overview`,
-    changelog: data.operator === 'universal'
+    lastUpdated: data.operator === 'disney' ? RIDE_READY_CHECKED.heights : undefined,
+    changelog: data.operator !== 'coasterguide'
       ? 'Checks heights in your browser, with no account'
       : 'WebMCP-ready calculator with deterministic client-side height screening',
     bluf,
@@ -816,12 +862,12 @@ export function heightCheckerAeoArticle (data, interactiveHtml) {
       citableSection({
         id: 'height-screening-methodology',
         heading: 'How this height checker screens eligibility',
-        lead: `The height checker compares your rider’s entered standing height in inches against every verified numerical minimum in our live ${data.site.brand.name} dataset, grouping current rides into those whose recorded height rule is met, those outside the height limits, near misses within 2 inches, and those needing a check with the park. Meeting the height rule does not cover other rider rules. Attraction staff perform the official measurement in shoes at the ride entrance and hold sole authority over final boarding.`,
+        lead: `The height checker compares your rider’s entered standing height in inches against every ${data.operator === 'disney' ? `numerical minimum recorded by ${data.site.brand.name}` : `verified numerical minimum in our live ${data.site.brand.name} dataset`}, grouping current rides into those whose recorded height rule is met, those outside the height limits, near misses within 2 inches, and those needing a check with the park. Meeting the height rule does not cover other rider rules. Attraction staff perform the official measurement in shoes at the ride entrance and hold sole authority over final boarding.`,
       }),
       citableFaqSection({
         id: 'height-checker-faq',
         heading: 'Height Checker questions',
-        lead: `Before relying on a home height measurement at the park gate, families typically ask how many verified minimums this tool evaluates, how unverified rules are handled, and whether rider measurements leave the device. These concise answers match the live calculator logic above.`,
+        lead: `Before relying on a home height measurement at the park gate, families typically ask how many ${data.operator === 'disney' ? '' : 'verified '}minimums this tool evaluates, how unverified rules are handled, and whether rider measurements leave the device. These concise answers match the ${data.operator === 'disney' ? '' : 'live '}calculator logic above.`,
         faqs,
       }),
     ],
@@ -868,13 +914,14 @@ export function resortAeoBlock (resort, data) {
     id: `resort-${resort.slug}`,
     kicker: `${resort.location} planning brief`,
     heading: `${resort.name} at a glance`,
-    changelog: 'Counts derived directly from live park records',
-    bluf: `${resort.name} (${resort.location}) spans ${parkList.length} ${parkList.length === 1 ? 'theme park' : 'theme parks'} covered by ${data.site.brand.name}, encompassing ${currentAttractions} current attractions, ${heightCount} verified height requirements, and ${foodCount} tracked food items. ${resort.summary}`,
+    changelog: isDisney ? rideReadyHeightNote() : 'Counts derived directly from live park records',
+    lastUpdated: isDisney ? RIDE_READY_CHECKED.heights : undefined,
+    bluf: `${resort.name} (${resort.location}) spans ${parkList.length} ${parkList.length === 1 ? 'theme park' : 'theme parks'} covered by ${data.site.brand.name}, encompassing ${currentAttractions} current attractions, ${heightCount} ${isDisney ? '' : 'verified '}height requirements, and ${foodCount} tracked food items. ${resort.summary}`,
     keyFacts: [
       { label: 'Parks covered', text: parkList.map((p) => p.name).join(', '), sourceLabel: primarySrc.label, sourceUrl: primarySrc.url },
-      { label: 'Current attractions', text: `${currentAttractions} active attraction records with intensity, scare, and queue tags`, sourceLabel: secondarySrc.label, sourceUrl: secondarySrc.url },
-      { label: 'Height requirements', text: `${heightCount} verified numerical minimums across ${resort.shortName}`, sourceLabel: primarySrc.label, sourceUrl: primarySrc.url },
-      { label: 'Queue-skip product', text: `${data.queue.name} is dynamically priced by date; this guide publishes mechanics and verified ranges rather than live checkout quotes`, sourceLabel: secondarySrc.label, sourceUrl: secondarySrc.url },
+      { label: 'Current attractions', text: `${currentAttractions} active attraction records with intensity, scare, and queue tags`, sourceLabel: secondarySrc.label, sourceUrl: secondarySrc.url, ...(isDisney ? { sources: parkList.map((p) => ({ label: `${p.name} ride list`, url: absoluteUrl(data, urls.rides(p)) })) } : {}) },
+      { label: 'Height requirements', text: `${heightCount} ${isDisney ? '' : 'verified '}numerical minimums across ${resort.shortName}`, sourceLabel: primarySrc.label, sourceUrl: primarySrc.url, ...(isDisney && resort.slug !== 'disneyland' ? { sources: [src.wdwHeights, src.missionSpace] } : {}) },
+      { label: 'Queue-skip product', text: `${data.queue.name} is dynamically priced by date; this guide publishes mechanics and ${isDisney ? 'dated' : 'verified'} ranges rather than live checkout quotes`, sourceLabel: secondarySrc.label, sourceUrl: secondarySrc.url },
     ],
     sections: [
       citableSection({
@@ -882,7 +929,7 @@ export function resortAeoBlock (resort, data) {
         heading: `${resort.shortName} parks compared`,
         lead: `Comparing every park inside ${resort.name} side by side clarifies how attraction volume, height-stick thresholds, snack variety, and full-day time budgets split across the resort. Use this summary table to allocate park days and identify which gate suits younger or thrill-focused riders first before opening individual park hubs.`,
         body: citableTable({
-          caption: `${resort.name} parks compared by tracked attractions, verified height rules, height range, tracked snacks, and full-day duration.`,
+          caption: `${resort.name} parks compared by tracked attractions, ${isDisney ? '' : 'verified '}height rules, height range, tracked snacks, and full-day duration.`,
           columns: ['Park', 'Attractions', 'Height Limits', 'Height Range', 'Tracked Snacks', 'Full Day'],
           rows,
         }),
@@ -898,26 +945,25 @@ export function parkHubAeoBlock (park, data) {
   const isUniversal = data.operator === 'universal'
   const isDisney = data.operator === 'disney'
   let sources
-  if (isUniversal || isDisney) {
-    const src = isUniversal ? OFFICIAL_SOURCES.universal : OFFICIAL_SOURCES.disney
-    const primarySrc = isUniversal
-      ? (park.slug === 'universal-studios-hollywood' ? src.hollywoodSafety : (park.slug === 'epic-universe' ? src.epicUniverse : src.orlandoSafety))
-      : (park.resort === 'disneyland' ? src.dlHeights : src.wdwHeights)
-    const secondarySrc = isUniversal ? src.hollywoodCalendar : (park.resort === 'disneyland' ? src.dlLightningLane : src.wdwLightningLane)
+  if (isUniversal) {
+    const src = OFFICIAL_SOURCES.universal
+    const primarySrc = park.slug === 'universal-studios-hollywood' ? src.hollywoodSafety : (park.slug === 'epic-universe' ? src.epicUniverse : src.orlandoSafety)
+    const secondarySrc = src.hollywoodCalendar
     sources = { attractions: [primarySrc], heights: [primarySrc], dining: [secondarySrc], visitLength: [secondarySrc] }
   } else {
-    sources = coasterParkHubSources(park, data)
+    sources = isDisney ? rideReadyParkSources(park, data) : coasterParkHubSources(park, data)
   }
 
   const heightPhrase = data.operator === 'coasterguide'
     ? `${park.heightAttractions.length} recorded numerical height minimums (${range})${park.noHeightAttractions.length ? ` and ${park.noHeightAttractions.length} ${park.noHeightAttractions.length === 1 ? 'attraction' : 'attractions'} visibly marked unverified` : ''}`
-    : `${park.heightAttractions.length} verified height requirements spanning ${range}`
+    : `${park.heightAttractions.length} ${isDisney ? '' : 'verified '}height requirements spanning ${range}`
 
   return citableArticle({
     id: `park-${park.slug}`,
     kicker: `${park.resortInfo ? park.resortInfo.name : park.location} · Park reference`,
     heading: `${park.name} planning summary`,
-    changelog: data.operator === 'universal' ? `Park entry reviewed ${park.lastVerified || '2026-07'}; ride heights checked 2026-12-24` : `Park data verified ${park.lastVerified || '2026-07'}; live catalog counts`,
+    lastUpdated: isDisney ? RIDE_READY_CHECKED.heights : undefined,
+    changelog: data.operator !== 'coasterguide' ? `Park entry reviewed ${park.lastVerified || '2026-07'}; ride heights checked 2026-12-24` : `Park data verified ${park.lastVerified || '2026-07'}; live catalog counts`,
     bluf: `${park.name} in ${park.location} covers ${cov.currentCount} current attractions across ${park.lands.length} areas, with ${heightPhrase}, ${park.dining.length} dining venues, and ${park.food.length} tracked snacks. Plan for ${park.stats?.typicalFullDayHours || 'a full day'} and confirm live operating hours with the park before arrival.`,
     keyFacts: [
       { label: 'Tracked attractions', text: `${cov.currentCount} current attractions across ${park.lands.length} lands/areas`, sources: sources.attractions },
@@ -939,6 +985,8 @@ export function guidesIndexAeoBlock (data) {
   const t = operatorTotals(data)
   const isUniversal = data.operator === 'universal'
   const isDisney = data.operator === 'disney'
+  const reviewed = isUniversal || isDisney
+  const own = isDisney ? rideReadySources(data) : null
   const src = isUniversal ? OFFICIAL_SOURCES.universal : (isDisney ? OFFICIAL_SOURCES.disney : OFFICIAL_SOURCES.coasterguide)
   const s1 = isUniversal ? src.orlandoSafety : (isDisney ? src.wdwHeights : src.magicMountainAccess)
   const s2 = isUniversal ? src.hollywoodSafety : (isDisney ? src.dlLightningLane : src.knottsHangTime)
@@ -947,19 +995,20 @@ export function guidesIndexAeoBlock (data) {
     id: `${data.operator}-planning-guides`,
     kicker: `${data.guides.length} evergreen planning guides`,
     heading: `${data.site.brand.name} planning guides overview`,
-    changelog: isUniversal ? 'Each guide shows the month it was last reviewed' : 'Per-guide Verified months remain primary-source stamped',
-    bluf: `${data.site.brand.name} publishes ${data.guides.length} evergreen planning guides covering ${t.parkCount} US theme parks, ${t.heightRequirements} verified height requirements, ${data.queue.name} mechanics, accessibility rules, and family preparation. ${isUniversal ? 'Every guide shows the month it was last reviewed' : 'Every guide states its primary-source verification month'} and avoids fabricated live pricing or unannounced event dates.`,
+    lastUpdated: isDisney ? RIDE_READY_CHECKED.prices : undefined,
+    changelog: reviewed ? 'Each guide shows the month it was last reviewed' : 'Per-guide Verified months remain primary-source stamped',
+    bluf: `${data.site.brand.name} publishes ${data.guides.length} evergreen planning guides covering ${t.parkCount} US theme parks, ${t.heightRequirements} ${isDisney ? '' : 'verified '}height requirements, ${data.queue.name} mechanics, accessibility rules, and family preparation. ${reviewed ? 'Every guide shows the month it was last reviewed' : 'Every guide states its primary-source verification month'} and avoids fabricated live pricing or unannounced event dates.`,
     keyFacts: [
-      { label: 'Evergreen guide library', text: `${data.guides.length} structured guides covering heights, ${data.queue.name}, packing, and touring strategy`, sourceLabel: s1.label, sourceUrl: s1.url },
-      { label: 'Live data appendices', text: `Height, scare, and motion appendices compile directly from ${t.currentAttractions} active attraction records`, sourceLabel: s2.label, sourceUrl: s2.url },
-      { label: isUniversal ? 'Review dates' : 'Verification discipline', text: isUniversal ? 'Each guide shows its own review month; overdue seasonal claims trigger unsuppressible banners' : 'Each guide retains its own Verified month stamp; overdue seasonal claims trigger unsuppressible banners', sourceLabel: s1.label, sourceUrl: s1.url },
-      { label: 'Editorial independence', text: data.site.legal.shortDisclaimer, sourceLabel: s2.label, sourceUrl: s2.url },
+      { label: 'Evergreen guide library', text: `${data.guides.length} structured guides covering heights, ${data.queue.name}, packing, and touring strategy`, sourceLabel: s1.label, sourceUrl: s1.url, ...(own && { sources: [] }) },
+      { label: isDisney ? 'Ride tables' : 'Live data appendices', text: `Height, scare, and motion appendices compile directly from ${t.currentAttractions} active attraction records`, sourceLabel: s2.label, sourceUrl: s2.url, ...(own && { sources: own.heightChart }) },
+      { label: reviewed ? 'Review dates' : 'Verification discipline', text: reviewed ? 'Each guide shows its own review month; overdue seasonal claims trigger unsuppressible banners' : 'Each guide retains its own Verified month stamp; overdue seasonal claims trigger unsuppressible banners', sourceLabel: s1.label, sourceUrl: s1.url, ...(own && { sources: own.policy }) },
+      { label: 'Editorial independence', text: data.site.legal.shortDisclaimer, sourceLabel: s2.label, sourceUrl: s2.url, ...(own && { sources: own.terms }) },
     ],
     sections: [
       citableSection({
         id: `${data.operator}-guides-overview`,
         heading: 'How to use these evergreen guides',
-        lead: `These ${data.guides.length} guides separate durable park mechanics—such as verified height ladders, ${data.queue.name} booking rules, child swap policies, and motion-sickness profiles—from volatile day-of wait times. Read the height and line-skip guides before buying tickets so your ticket tier and park allocation align with your party’s actual eligibility.`,
+        lead: `These ${data.guides.length} guides separate durable park mechanics—such as ${isDisney ? '' : 'verified '}height ladders, ${data.queue.name} booking rules, child swap policies, and motion-sickness profiles—from volatile day-of wait times. Read the height and line-skip guides before buying tickets so your ticket tier and park allocation align with your party’s actual eligibility.`,
       }),
     ],
   })
@@ -969,6 +1018,8 @@ export function guidePageAeoBlock (guide, data) {
   const t = operatorTotals(data)
   const isUniversal = data.operator === 'universal'
   const isDisney = data.operator === 'disney'
+  const reviewed = isUniversal || isDisney
+  const month = guide.lastVerified || '2026-07'
   const src = isUniversal ? OFFICIAL_SOURCES.universal : (isDisney ? OFFICIAL_SOURCES.disney : OFFICIAL_SOURCES.coasterguide)
   const s1 = isUniversal ? src.orlandoSafety : (isDisney ? src.wdwHeights : src.magicMountainAccess)
   const s2 = isUniversal ? src.hollywoodSafety : (isDisney ? src.dlHeights : src.magicMountainFaq)
@@ -980,6 +1031,8 @@ export function guidePageAeoBlock (guide, data) {
         text: pt,
         sourceLabel: i % 2 === 0 ? s1.label : s2.label,
         sourceUrl: i % 2 === 0 ? s1.url : s2.url,
+        // A Ride Ready takeaway cites only the pages recorded for it, and nothing when none are.
+        ...(isDisney ? { sources: guide.keyPointSources?.[i] || [] } : {}),
       }))
     : [
         { label: 'Scope', text: `Applies across ${t.parkCount} parks covered by ${data.site.brand.name}`, sourceLabel: s1.label, sourceUrl: s1.url },
@@ -994,7 +1047,7 @@ export function guidePageAeoBlock (guide, data) {
   const leadWords = leadBase.trim().split(/\s+/).length
   const lead = leadWords >= 40 && leadWords <= 145
     ? leadBase
-    : `${guide.summary} This ${data.site.brand.name} guide covers ${isUniversal ? '' : 'verified '}rules across ${t.parkCount} parks (guide ${isUniversal ? 'reviewed' : 'verified'} ${guide.lastVerified || '2026-07'}) and keeps unverified restrictions clearly labeled so families can confirm day-of park procedures with Guest Relations before arrival.`
+    : `${guide.summary} This ${data.site.brand.name} guide covers ${reviewed ? '' : 'verified '}rules across ${t.parkCount} parks (guide ${reviewed ? 'reviewed' : 'verified'} ${guide.lastVerified || '2026-07'}) and keeps unverified restrictions clearly labeled so families can confirm day-of park procedures with Guest Relations before arrival.`
 
   const extraSections = [
     citableSection({
@@ -1018,9 +1071,9 @@ export function guidePageAeoBlock (guide, data) {
     extraSections.push(citableSection({
       id: `${guide.slug}-threshold-bands`,
       heading: `Height thresholds across all ${t.parkCount} parks`,
-      lead: `${data.site.brand.name} tracks ${t.heightRequirements} verified numerical height minimums across ${t.parkCount} parks, organized into ${thresholdRows.length} cumulative height thresholds from ${data.heightThresholds[0]}" to ${data.heightThresholds[data.heightThresholds.length - 1]}". Meeting a minimum height is a planning screen only; attraction staff measure riders in shoes and enforce separate maximum height, companion, and restraint-fit rules.`,
+      lead: `${data.site.brand.name} tracks ${t.heightRequirements} ${isDisney ? '' : 'verified '}numerical height minimums across ${t.parkCount} parks, organized into ${thresholdRows.length} cumulative height thresholds from ${data.heightThresholds[0]}" to ${data.heightThresholds[data.heightThresholds.length - 1]}". Meeting a minimum height is a planning screen only; attraction staff measure riders in shoes and enforce separate maximum height, companion, and restraint-fit rules.`,
       body: citableTable({
-        caption: `Cumulative verified height minimums unlocked at each inch threshold across ${t.parkCount} parks covered by ${data.site.brand.name}.`,
+        caption: `Cumulative ${isDisney ? '' : 'verified '}height minimums unlocked at each inch threshold across ${t.parkCount} parks covered by ${data.site.brand.name}.`,
         columns: ['Height Threshold', 'Minimums Met', 'Representative Attractions First Reached'],
         rows: thresholdRows,
       }),
@@ -1034,7 +1087,7 @@ export function guidePageAeoBlock (guide, data) {
     extraSections.push(citableSection({
       id: `${guide.slug}-section-digest`,
       heading: 'Key topics covered in this guide',
-      lead: `This guide walks through ${guide.sections.length} focused topics ${isUniversal ? 'last reviewed in' : 'verified against primary operator sources ('}${isUniversal ? ` ${guide.lastVerified || '2026-07'}` : `${guide.lastVerified || '2026-07'})`}, giving direct conclusions first and keeping dynamic pricing expressed as ${isUniversal ? 'dated' : 'verified'} bands rather than invented same-day quotes. Use the summary list below to jump directly to the rule or comparison your party needs.`,
+      lead: `This guide walks through ${guide.sections.length} focused topics ${reviewed ? 'last reviewed in' : 'verified against primary operator sources ('}${reviewed ? ` ${guide.lastVerified || '2026-07'}` : `${guide.lastVerified || '2026-07'})`}, giving direct conclusions first and keeping dynamic pricing expressed as ${reviewed ? 'dated' : 'verified'} bands rather than invented same-day quotes. Use the summary list below to jump directly to the rule or comparison your party needs.`,
       body: html`
         <ul class="rich-list rich-list--bullet">${sectionItems}</ul>
         ${compactTable ? citableTable({
@@ -1054,18 +1107,19 @@ export function guidePageAeoBlock (guide, data) {
     extraSections.push(citableFaqSection({
       id: `${guide.slug}-quick-faq`,
       heading: 'Top guide questions',
-      lead: `Visitors reading ${guide.h1 || guide.title} most often ask the three practical questions summarized below before finalizing park days, ticket add-ons, or rider height expectations. Full expanded answers and live data appendices follow in the complete guide body on this page.`,
+      lead: `Visitors reading ${guide.h1 || guide.title} most often ask the three practical questions summarized below before finalizing park days, ticket add-ons, or rider height expectations. Full expanded answers${isDisney ? '' : ' and live data appendices'} follow in the complete guide body on this page.`,
       faqs: topFaqs,
     }))
   }
 
   return citableArticle({
     id: `guide-${guide.slug}`,
-    kicker: `Guide summary · ${isUniversal ? 'Reviewed' : 'Verified'} ${guide.lastVerified || '2026-07'}`,
+    kicker: `Guide summary · ${reviewed ? 'Reviewed' : 'Verified'} ${guide.lastVerified || '2026-07'}`,
     heading: `${guide.h1 || guide.title} — quick brief`,
-    changelog: guide.correction ? guide.correction.note : `Guide ${isUniversal ? 'last reviewed' : 'primary-source check'}: ${guide.lastVerified || '2026-07'}`,
-    lastUpdated: guide.correction?.date || AEO_LAST_UPDATED,
-    bluf: `${guide.summary} Published independently by ${data.site.brand.name} for ${t.parkCount} US parks ${isUniversal ? `(last reviewed ${guide.lastVerified || '2026-07'})` : `with primary-source verification (${guide.lastVerified || '2026-07'})`} and ${isUniversal ? 'with ' : ''}zero pay-to-rank sponsorship.`,
+    changelog: guide.checked ? guide.checked.note : guide.correction ? guide.correction.note : `Guide ${reviewed ? 'last reviewed' : 'primary-source check'}: ${guide.lastVerified || '2026-07'}`,
+    lastUpdated: guide.checked?.date || guide.correction?.date || (isDisney ? month : AEO_LAST_UPDATED),
+    dateLabel: isDisney && !guide.checked && !guide.correction ? 'Last reviewed' : undefined,
+    bluf: `${guide.summary} Published independently by ${data.site.brand.name} for ${t.parkCount} US parks ${reviewed ? `(last reviewed ${guide.lastVerified || '2026-07'})` : `with primary-source verification (${guide.lastVerified || '2026-07'})`} and ${reviewed ? 'with ' : ''}zero pay-to-rank sponsorship.`,
     keyFacts,
     sections: extraSections,
   })
@@ -1075,6 +1129,7 @@ export function toolsIndexAeoBlock (data) {
   const t = operatorTotals(data)
   const isUniversal = data.operator === 'universal'
   const isDisney = data.operator === 'disney'
+  const own = isDisney ? rideReadySources(data) : null
   const src = isUniversal ? OFFICIAL_SOURCES.universal : (isDisney ? OFFICIAL_SOURCES.disney : OFFICIAL_SOURCES.coasterguide)
   const s1 = isUniversal ? src.orlandoSafety : (isDisney ? src.wdwHeights : src.magicMountainFaq)
   const s2 = isUniversal ? src.hollywoodSafety : (isDisney ? src.dlHeights : src.legolandCaRides)
@@ -1083,19 +1138,20 @@ export function toolsIndexAeoBlock (data) {
     id: `${data.operator}-planning-tools`,
     kicker: 'Offline-capable browser tools · Zero accounts',
     heading: `${data.site.brand.name} interactive tools brief`,
+    lastUpdated: isDisney ? RIDE_READY_CHECKED.heights : undefined,
     changelog: 'All tools execute locally in your browser with no account or server-side personal storage',
-    bluf: `${data.site.brand.name} provides free, account-free browser planning tools covering ${t.parkCount} parks, ${t.heightRequirements} verified height requirements, and ${t.foodCount} tracked food items. Every tool saves state strictly in local browser storage, prints cleanly in black and white, and keeps working on weak or absent park signal once cached.`,
+    bluf: `${data.site.brand.name} provides free, account-free browser planning tools covering ${t.parkCount} parks, ${t.heightRequirements} ${isDisney ? '' : 'verified '}height requirements, and ${t.foodCount} tracked food items. Every tool saves state strictly in local browser storage, prints cleanly in black and white, and keeps working on weak or absent park signal once cached.`,
     keyFacts: [
-      { label: 'Height Checker', text: `Screens ${t.heightRequirements} verified minimums across ${t.parkCount} parks with WebMCP structured JSON support`, sourceLabel: s1.label, sourceUrl: s1.url },
-      { label: 'My Riders passport', text: 'Stores rider heights locally on-device to label height tables and estimate growth milestones', sourceLabel: s2.label, sourceUrl: s2.url },
-      { label: 'Food Tracker', text: `Tracks ${t.foodCount} food items with URL-encoded share links and printable offline checklists`, sourceLabel: s1.label, sourceUrl: s1.url },
-      { label: 'Trip Timing & maps', text: 'Ranks all 12 months by visitor priorities alongside printable open-geo black-and-white schematic park maps', sourceLabel: s2.label, sourceUrl: s2.url },
+      { label: 'Height Checker', text: isDisney ? `Screens ${t.heightRequirements} minimums across ${t.parkCount} parks, checked ${longDate(RIDE_READY_CHECKED.heights)}` : `Screens ${t.heightRequirements} verified minimums across ${t.parkCount} parks with WebMCP structured JSON support`, sourceLabel: s1.label, sourceUrl: s1.url, ...(own && { sources: own.heights }) },
+      { label: 'My Riders passport', text: 'Stores rider heights locally on-device to label height tables and estimate growth milestones', sourceLabel: s2.label, sourceUrl: s2.url, ...(own && { sources: own.privacy }) },
+      { label: 'Food Tracker', text: `Tracks ${t.foodCount} food items with URL-encoded share links and printable offline checklists`, sourceLabel: s1.label, sourceUrl: s1.url, ...(own && { sources: own.foodTracker }) },
+      { label: 'Trip Timing & maps', text: 'Ranks all 12 months by visitor priorities alongside printable open-geo black-and-white schematic park maps', sourceLabel: s2.label, sourceUrl: s2.url, ...(own && { sources: own.tripTiming }) },
     ],
     sections: [
       citableSection({
         id: `${data.operator}-offline-tools-overview`,
         heading: 'Why these tools run locally in your browser',
-        lead: `Theme-park cell towers saturate quickly during rope drop and parades, which breaks account-walled planning apps precisely when families need height rules or snack lists most. Loading ${data.site.brand.name} tools online before leaving your hotel caches the scripts, maps, and ${isUniversal ? 'ride' : 'verified'} datasets on your device so screening continues reliably with zero signal.`,
+        lead: `Theme-park cell towers saturate quickly during rope drop and parades, which breaks account-walled planning apps precisely when families need height rules or snack lists most. Loading ${data.site.brand.name} tools online before leaving your hotel caches the scripts, maps, and ${isUniversal || isDisney ? 'ride' : 'verified'} datasets on your device so screening continues reliably with zero signal.`,
       }),
     ],
   })
@@ -1105,6 +1161,7 @@ export function genericToolAeoBlock ({ id, name, summary, data }) {
   const t = operatorTotals(data)
   const isUniversal = data.operator === 'universal'
   const isDisney = data.operator === 'disney'
+  const own = isDisney ? rideReadySources(data) : null
   const src = isUniversal ? OFFICIAL_SOURCES.universal : (isDisney ? OFFICIAL_SOURCES.disney : OFFICIAL_SOURCES.coasterguide)
   const s1 = isUniversal ? src.orlandoSafety : (isDisney ? src.wdwHeights : src.magicMountainFaq)
   const s2 = isUniversal ? src.hollywoodCalendar : (isDisney ? src.dlHeights : src.magicMountainAccess)
@@ -1113,13 +1170,14 @@ export function genericToolAeoBlock ({ id, name, summary, data }) {
     id,
     kicker: `${data.site.brand.name} browser tool`,
     heading: `${name} — reference brief`,
+    lastUpdated: isDisney ? RIDE_READY_CHECKED.heights : undefined,
     changelog: 'Client-side tool with local browser storage only',
-    bluf: `${name} is a free, zero-account browser tool on ${data.site.brand.name} built from our live ${t.parkCount}-park dataset (${t.currentAttractions} current attractions, ${t.heightRequirements} verified height minimums). ${summary}`,
+    bluf: `${name} is a free, zero-account browser tool on ${data.site.brand.name} built from our ${isDisney ? '' : 'live '}${t.parkCount}-park dataset (${t.currentAttractions} current attractions, ${t.heightRequirements} ${isDisney ? '' : 'verified '}height minimums). ${summary}`,
     keyFacts: [
-      { label: 'Coverage scope', text: `${t.parkCount} covered parks and ${t.currentAttractions} active attraction records`, sourceLabel: s1.label, sourceUrl: s1.url },
-      { label: 'Data integrity', text: data.operator === 'coasterguide' ? `${t.heightRequirements} verified minimums with ${t.unverifiedHeights} unverified records kept visibly separate` : `${t.heightRequirements} verified height rules and ${t.foodCount} priced snacks`, sourceLabel: s2.label, sourceUrl: s2.url },
-      { label: 'Privacy guarantee', text: 'Zero accounts, zero server-side personal storage; saved preferences stay in your browser', sourceLabel: s1.label, sourceUrl: s1.url },
-      { label: 'Offline readiness', text: 'Load once online and confirm offline caching before relying on the tool inside a park', sourceLabel: s2.label, sourceUrl: s2.url },
+      { label: 'Coverage scope', text: `${t.parkCount} covered parks and ${t.currentAttractions} active attraction records`, sourceLabel: s1.label, sourceUrl: s1.url, ...(own && { sources: own.parks, text: `${t.parkCount} US Disney parks` }) },
+      { label: 'Data integrity', text: data.operator === 'coasterguide' ? `${t.heightRequirements} verified minimums with ${t.unverifiedHeights} unverified records kept visibly separate` : `${t.heightRequirements} verified height rules and ${t.foodCount} priced snacks`, sourceLabel: s2.label, sourceUrl: s2.url, ...(own && { label: 'Height rules', text: `${t.heightRequirements} minimums, checked ${longDate(RIDE_READY_CHECKED.heights)}`, sources: own.heights }) },
+      { label: 'Privacy guarantee', text: 'Zero accounts, zero server-side personal storage; saved preferences stay in your browser', sourceLabel: s1.label, sourceUrl: s1.url, ...(own && { sources: own.privacy }) },
+      { label: 'Offline readiness', text: 'Load once online and confirm offline caching before relying on the tool inside a park', sourceLabel: s2.label, sourceUrl: s2.url, ...(own && { sources: [] }) },
     ],
     sections: [
       citableSection({
@@ -1135,6 +1193,7 @@ export function aboutAeoBlock (data) {
   const t = operatorTotals(data)
   const isCoaster = data.operator === 'coasterguide'
   const isUniversal = data.operator === 'universal'
+  const own = data.operator === 'disney' ? rideReadySources(data) : null
   const src = isUniversal ? OFFICIAL_SOURCES.universal : (isCoaster ? OFFICIAL_SOURCES.coasterguide : OFFICIAL_SOURCES.disney)
   const s1 = isUniversal ? src.orlandoSafety : (isCoaster ? src.magicMountainAccess : src.wdwHeights)
   const s2 = isUniversal ? src.hollywoodCalendar : (isCoaster ? src.magicMountainFaq : src.dlHeights)
@@ -1143,21 +1202,22 @@ export function aboutAeoBlock (data) {
     id: `${data.operator}-about`,
     kicker: 'Editorial standards & independence',
     heading: `About ${data.site.brand.name}`,
+    lastUpdated: own ? RIDE_READY_CHECKED.heights : undefined,
     changelog: isCoaster ? 'Source-check dates and firsthand-visit dates are recorded separately' : 'Independent, unofficial coverage across every page',
     bluf: isCoaster
       ? `CoasterReady is an independent, unofficial planning guide covering ${t.parkCount} US regional coaster parks, ${t.currentAttractions} current attractions, ${t.heightRequirements} recorded height minimums, and ${t.unverifiedHeights} visibly unverified height slots. Source-check dates against official park pages are kept strictly separate from firsthand-visit dates, and no park operator funds or approves coverage.`
-      : `${data.site.brand.name} is an independent, unofficial guide covering ${t.parkCount} US theme parks, ${t.currentAttractions} current attractions, ${t.heightRequirements} verified height requirements, and ${t.foodCount} tracked snacks. ${isUniversal ? 'Ride heights were checked against Universal’s own guides on December 24, 2026, other entries show a review month' : 'Every page carries a primary-source verification date'}, and overdue seasonal pages display an unsuppressible staleness banner.`,
+      : `${data.site.brand.name} is an independent, unofficial guide covering ${t.parkCount} US theme parks, ${t.currentAttractions} current attractions, ${t.heightRequirements} ${own ? '' : 'verified '}height requirements, and ${t.foodCount} tracked snacks. ${own ? `Ride heights were checked against Disney’s own pages on ${longDate(RIDE_READY_CHECKED.heights)}, other entries show a review month` : isUniversal ? 'Ride heights were checked against Universal’s own guides on December 24, 2026, other entries show a review month' : 'Every page carries a primary-source verification date'}, and overdue seasonal pages display an unsuppressible staleness banner.`,
     keyFacts: [
-      { label: 'Unofficial status', text: data.site.legal.shortDisclaimer, sourceLabel: s1.label, sourceUrl: s1.url },
-      { label: 'Verification separation', text: isCoaster ? 'Source-check dates document checked official claims separately from firsthand visits or tastings' : isUniversal ? 'Ride pages link the Universal documents that were checked; other entries show a review month' : 'Every page carries its own verification month; overdue pages trigger an automated banner', sourceLabel: s2.label, sourceUrl: s2.url },
-      { label: 'Catalog transparency', text: isCoaster ? `${t.heightRequirements} verified height minimums and ${t.unverifiedHeights} unverified records left visibly unstated` : `${t.currentAttractions} attractions, ${t.heightRequirements} height rules, and ${t.foodCount} tracked snacks`, sourceLabel: s1.label, sourceUrl: s1.url },
-      { label: 'Park-guide network', text: 'Part of our independent 3-site park-guide network alongside Ride Ready Guide (Disney), Hollywood Ride Guide (Universal), and CoasterReady (regional coasters)', sourceLabel: s2.label, sourceUrl: s2.url },
+      { label: 'Unofficial status', text: data.site.legal.shortDisclaimer, sourceLabel: s1.label, sourceUrl: s1.url, ...(own && { sources: own.terms }) },
+      { label: 'Verification separation', text: isCoaster ? 'Source-check dates document checked official claims separately from firsthand visits or tastings' : isUniversal ? 'Ride pages link the Universal documents that were checked; other entries show a review month' : 'Every page carries its own verification month; overdue pages trigger an automated banner', sourceLabel: s2.label, sourceUrl: s2.url, ...(own && { label: 'What was checked', text: 'Height rules and ticket, pass, Lightning Lane and parking prices were checked in December 2026; most other entries were last reviewed in July 2026', sources: own.policy }) },
+      { label: 'Catalog transparency', text: isCoaster ? `${t.heightRequirements} verified height minimums and ${t.unverifiedHeights} unverified records left visibly unstated` : `${t.currentAttractions} attractions, ${t.heightRequirements} height rules, and ${t.foodCount} tracked snacks`, sourceLabel: s1.label, sourceUrl: s1.url, ...(own && { sources: [] }) },
+      { label: 'Park-guide network', text: 'Part of our independent 3-site park-guide network alongside Ride Ready Guide (Disney), Hollywood Ride Guide (Universal), and CoasterReady (regional coasters)', sourceLabel: s2.label, sourceUrl: s2.url, ...(own && { sources: own.network }) },
     ],
     sections: [
       citableSection({
         id: `${data.operator}-verification-standards`,
         heading: 'Verification standards and non-affiliation',
-        lead: `${isUniversal ? 'Hollywood Ride Guide checked the height, access, and Express rules of its 41 height-limited rides against Universal’s own pages in December 2026, marks other entries with a review month,' : `${data.site.brand.name} checks ride heights, accessibility rules, and seasonal announcements against primary official park pages before publishing`} and never fabricates unverified heights, firsthand visits, or live dynamic ticket prices. Overdue seasonal pages render an automated review banner that authors cannot switch off, and affiliate disclosures always appear directly above sponsored links.`,
+        lead: `${own ? `${data.site.brand.name} checked its ${t.heightRequirements} ride height minimums and its ticket, pass, Lightning Lane and parking prices in December 2026, marks other entries with a review month,` : isUniversal ? 'Hollywood Ride Guide checked the height, access, and Express rules of its 41 height-limited rides against Universal’s own pages in December 2026, marks other entries with a review month,' : `${data.site.brand.name} checks ride heights, accessibility rules, and seasonal announcements against primary official park pages before publishing`} and never fabricates unverified heights, firsthand visits, or live dynamic ticket prices. Overdue seasonal pages render an automated review banner that authors cannot switch off, and affiliate disclosures always appear directly above sponsored links.`,
       }),
     ],
   })

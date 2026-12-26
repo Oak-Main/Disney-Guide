@@ -223,7 +223,7 @@ export function guidePage (guide, data) {
         ...(isHollywoodEdition(site) ? { bodyClass: 'hrg-guide' } : {}),
         description: C.truncate(guide.metaDescription, 158),
         trail,
-        modified: guide.correction?.date || `${guide.lastVerified || '2026-07'}-01`,
+        modified: guide.checked?.date || guide.correction?.date || `${guide.lastVerified || '2026-07'}-01`,
         ogType: 'article',
       },
       body,
@@ -233,7 +233,7 @@ export function guidePage (guide, data) {
           url: urls.guide(guide.slug),
           title: guide.h1 || guide.title,
           description: C.truncate(guide.metaDescription, 158),
-          modified: guide.correction?.date || `${guide.lastVerified || '2026-07'}-01`,
+          modified: guide.checked?.date || guide.correction?.date || `${guide.lastVerified || '2026-07'}-01`,
           section: CATEGORY_LABEL[guide.category] || 'Planning',
         }),
         S.faqPage(site, { url: urls.guide(guide.slug), faqs: guide.faqs }),
@@ -274,7 +274,7 @@ export function guidesIndex (data) {
         eyebrow: guide.readingTimeMinutes ? `${guide.readingTimeMinutes} min read` : '',
         title: guide.h1 || guide.title,
         summary: guide.summary,
-        meta: [{ label: site.operator === 'universal' ? 'Reviewed' : 'Verified', value: f.humanDate(guide.lastVerified) }],
+        meta: [{ label: C.stampsReviews(site) ? 'Reviewed' : 'Verified', value: f.humanDate(guide.lastVerified) }],
       })), { columns: 3 }),
     }))}
   `
@@ -522,7 +522,7 @@ export function compareIndex (data) {
         eyebrow: page.contenders && page.contenders.length > 2 ? `${page.contenders.length} contenders` : 'Head to head',
         title: page.h1 || page.title,
         summary: page.verdict && page.verdict.short ? page.verdict.short : page.summary,
-        meta: [{ label: site.operator === 'universal' ? 'Reviewed' : 'Verified', value: f.humanDate(page.lastVerified) }],
+        meta: [{ label: C.stampsReviews(site) ? 'Reviewed' : 'Verified', value: f.humanDate(page.lastVerified) }],
       })), { columns: 2 }),
     })}
   `

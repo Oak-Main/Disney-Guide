@@ -192,11 +192,15 @@ export function heightRequirementCell (attraction, { centimetres = false, disclo
 }
 
 /**
- * Hollywood Ride Guide's month says when an entry was last gone over, not that every fact in it was
- * rechecked with Universal. Rides that were checked say so separately, with links (factSources).
+ * On Hollywood Ride Guide and Ride Ready Guide the month says when an entry was last gone over, not
+ * that every fact in it was rechecked with the operator. What was checked is stated separately.
  */
+export function stampsReviews (site) {
+  return site.operator === 'universal' || site.operator === 'disney'
+}
+
 export function reviewLabel (site) {
-  return site.operator === 'universal' ? 'Last reviewed' : 'Last verified'
+  return stampsReviews(site) ? 'Last reviewed' : 'Last verified'
 }
 
 export function lastVerified (date, label = 'Last verified') {
