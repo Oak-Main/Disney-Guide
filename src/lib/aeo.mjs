@@ -25,6 +25,14 @@ const OFFICIAL_SOURCES = {
       label: 'Universal Epic Universe official park page',
       url: 'https://www.universalorlando.com/web/en/us/theme-parks/epic-universe',
     },
+    orlandoCalendar: {
+      label: 'Universal Orlando park hours',
+      url: 'https://www.universalorlando.com/web/en/us/plan-your-visit/hours-information/park-hours',
+    },
+    orlandoDining: {
+      label: 'Universal Orlando dining',
+      url: 'https://www.universalorlando.com/web/en/us/things-to-do/dining',
+    },
     hollywoodSafety: {
       label: 'Universal Studios Hollywood Rider Safety',
       url: 'https://www.universalstudioshollywood.com/web/en/us/plan-your-visit/rider-safety',
@@ -897,8 +905,13 @@ export function parkHubAeoBlock (park, data) {
   if (isUniversal) {
     const src = OFFICIAL_SOURCES.universal
     const primarySrc = park.slug === 'universal-studios-hollywood' ? src.hollywoodSafety : (park.slug === 'epic-universe' ? src.epicUniverse : src.orlandoSafety)
-    const secondarySrc = src.hollywoodCalendar
-    sources = { attractions: [primarySrc], heights: [primarySrc], dining: [secondarySrc], visitLength: [secondarySrc] }
+    const hollywood = park.slug === 'universal-studios-hollywood'
+    sources = {
+      attractions: [primarySrc],
+      heights: [primarySrc],
+      dining: [hollywood ? src.hollywoodCalendar : src.orlandoDining],
+      visitLength: [hollywood ? src.hollywoodCalendar : src.orlandoCalendar],
+    }
   } else {
     sources = isDisney ? rideReadyParkSources(park, data) : coasterParkHubSources(park, data)
   }

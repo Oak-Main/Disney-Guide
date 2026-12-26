@@ -18,14 +18,34 @@
       "note": "[Magic Mountain](https://www.sixflags.com/magicmountain/memberships-and-season-passes) listed Gold at $135 and Prestige at $375. The free upgrade to Gold was advertised through December 27, 2026."
     },
     {
-      "label": "Great America, Over Texas and Great Adventure · Gold",
-      "resort": "texas",
+      "label": "Great America · Gold to Prestige",
+      "resort": "chicago",
       "rangeUsd": [
         89,
-        95
+        209
       ],
       "asOf": "December 26, 2026",
-      "note": "[Great America, Illinois](https://www.sixflags.com/greatamerica/memberships-and-season-passes) listed $89, [Over Texas](https://www.sixflags.com/overtexas/memberships-and-season-passes) $90 and [Great Adventure](https://www.sixflags.com/greatadventure/memberships-and-season-passes) $95. These parks advertised the free upgrade to Gold through December 27, 2026."
+      "note": "[Great America](https://www.sixflags.com/greatamerica/memberships-and-season-passes) listed Gold at $89 and Prestige at $209. The free upgrade to Gold was advertised through December 27, 2026."
+    },
+    {
+      "label": "Over Texas · Gold to Prestige",
+      "resort": "texas",
+      "rangeUsd": [
+        90,
+        199
+      ],
+      "asOf": "December 26, 2026",
+      "note": "[Over Texas](https://www.sixflags.com/overtexas/memberships-and-season-passes) listed Gold at $90 and Prestige at $199. The free upgrade to Gold was advertised through December 27, 2026."
+    },
+    {
+      "label": "Great Adventure · Gold to Prestige",
+      "resort": "new-jersey",
+      "rangeUsd": [
+        95,
+        249
+      ],
+      "asOf": "December 26, 2026",
+      "note": "[Great Adventure](https://www.sixflags.com/greatadventure/memberships-and-season-passes) listed Gold at $95 and Prestige at $249. The free upgrade to Gold was advertised through December 27, 2026."
     },
     {
       "label": "Knott’s Berry Farm · Gold to Prestige",
@@ -58,7 +78,7 @@
       "note": "[Florida passes](https://www.legoland.com/florida/tickets-passes/annual-passes/) were $149 Standard, $199 Preferred and $249 Premium. Check the Florida terms for sale dates and blockouts."
     },
     {
-      "label": "SeaWorld · September 2026 historical comparison",
+      "label": "SeaWorld · historical reference, multiple parks",
       "resort": "orlando",
       "rangeUsd": [
         120,
