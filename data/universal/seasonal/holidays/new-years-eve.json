@@ -3,7 +3,7 @@
   "season": "holidays",
   "title": "Universal on New Year's Eve",
   "titleTail": ": CityWalk, the Parks, and What Sells Out",
-  "h1": "Universal on New Year's Eve: the ticketed party, the parks, and what actually sells out",
+  "h1": "Universal on New Year's Eve: Hollywood’s EVE and Orlando’s countdowns",
   "description": "How New Year's Eve works at Universal Orlando and Universal Studios Hollywood, what the CityWalk celebration is, and why the first week of January is the better booking.",
   "summary": "Universal Studios Hollywood’s EVE is a New Year’s Eve celebration inside the theme park. Universal Orlando’s CityWalk celebrations and park hours follow a separate schedule.",
   "typicalWindow": {
@@ -15,15 +15,15 @@
       "heading": "The short answer",
       "body": [
         "Skip it and book the first week of January instead. New Year's Eve sits inside the busiest and most expensive fortnight of the Universal year, the parks are at capacity, and the holiday content you would be paying peak rates to see is identical to what runs in the first ten days of December at a third of the cost.",
-        "If you are already going to be there, Universal Orlando has historically sold a separately ticketed CityWalk celebration on the night itself. That is a food, drink and entertainment party across the CityWalk venues rather than a theme park event, and it is priced and booked independently of park admission.",
-        "Universal Studios Hollywood’s [EVE event](https://www.universalstudioshollywood.com/web/en/us/things-to-do/events-and-seasonal-activities/eve-at-universal-studios-hollywood) runs on New Year’s Eve 2026 and continues until 2 a.m. Pacific on New Year’s Day. Universal includes EVE with valid theme park tickets for that date and Platinum and Diamond annual passes. Check the official event terms for your ticket or pass."
+        "[Universal Orlando](https://www.universalorlando.com/web/en/us/things-to-do/events/holidays-at-universal) lists live music, DJs and a midnight countdown at CityWalk on December 31, 2026. [Islands of Adventure](https://www.universalorlando.com/web/en/gb/holidays/islands-of-adventure) has its own countdown inside the park.",
+        "Universal Studios Hollywood’s [EVE event](https://www.universalstudioshollywood.com/web/en/us/things-to-do/events-and-seasonal-activities/eve-at-universal-studios-hollywood) starts live entertainment at 9 p.m. Pacific on December 31, 2026 and continues until 2 a.m. Pacific on New Year’s Day. Universal includes EVE with valid theme park tickets for that date and Platinum and Diamond annual passes. Check the official event terms for your ticket or pass."
       ]
     },
     {
       "heading": "What the CityWalk celebration actually is",
       "body": [
-        "It is a ticketed party across the CityWalk entertainment district in Orlando, typically sold in tiers that differ by which venues and which food and drink are included. It is not a park event: it does not include theme park admission, it does not give you access to rides, and buying it is not a way to be in Universal Studios Florida at midnight.",
-        "Tiers have historically ranged from a general admission ticket covering the district and its entertainment to premium packages including reserved space and open bar at specific venues. Prices are published for each cycle and move considerably between tiers, which is why we do not print a figure here — the gap between the cheapest and dearest tier is larger than the gap between two entirely different products.",
+        "CityWalk’s countdown is outside the theme parks. Guests planning to celebrate inside a park need valid park admission. Check the individual venue for any dining or party reservation requirements.",
+        "Universal recommends arriving before 9 p.m. ET because parking can fill early. Admission and re-entry depend on capacity.",
         "It sells out, and it sells out well before the night. If it is part of your plan, buy it when it goes on sale rather than when you arrive."
       ]
     },
@@ -46,11 +46,11 @@
   ],
   "byResort": {
     "universal-orlando": {
-      "verdict": "The ticketed CityWalk party if you are already there and it is on sale, and the first week of January over the night itself for everybody else.",
+      "verdict": "Choose your countdown location before you arrive.",
       "events": [
         "holidays-at-universal-orlando"
       ],
-      "note": "Universal Orlando has historically sold a separately ticketed New Year's Eve celebration across CityWalk, in tiers that differ by venue access and by what food and drink is included. It does not include theme park admission and it is not a way into the parks at midnight. The parks themselves extend hours and run at or near their annual attendance ceiling that night, and have reached capacity during that fortnight in past cycles. The holiday overlays are still running and are identical to what ran in early December."
+      "note": "CityWalk and Islands of Adventure both list midnight countdowns. Plan for parking and entry limits even if you already have a ticket."
     },
     "universal-hollywood": {
       "verdict": "Check EVE admission and the extended hours before planning your Hollywood visit.",
@@ -93,12 +93,12 @@
   ],
   "faqs": [
     {
-      "q": "Does the CityWalk New Year's Eve ticket get me into the theme parks?",
-      "a": "No, and this is the most expensive misunderstanding in this season. It is a party across the CityWalk entertainment district, sold separately from park admission, and it does not include rides or park entry. If you want to be in a theme park on the night you need a park ticket for that date as well, and you need to be inside the gate early because the parks reach capacity."
+      "q": "Does visiting CityWalk include park admission?",
+      "a": "No. A CityWalk visit does not include theme park admission. Check park hours and entry limits separately."
     },
     {
       "q": "How much does the CityWalk celebration cost?",
-      "a": "We are not printing a figure, because the tiers differ enough that a single band would mislead more than it helped, and because pricing is published per cycle rather than held from year to year. Expect a substantial gap between a general admission ticket and a premium package with reserved space and drinks included, and expect it to sell out well before the night."
+      "a": "The event listing does not quote one price for every venue. Confirm any separate charges directly with the venue."
     },
     {
       "q": "Is New Year's Eve the busiest night of the year at Universal Orlando?",
@@ -120,7 +120,7 @@
   "freshness": {
     "verified": "2026-12",
     "confidence": "confirmed",
-    "sourceNote": "Hollywood’s EVE celebration and admission terms were checked in December 2026 against [Universal’s event listing](https://www.universalstudioshollywood.com/web/en/us/things-to-do/events-and-seasonal-activities/eve-at-universal-studios-hollywood). Orlando’s CityWalk descriptions reflect past cycles.",
+    "sourceNote": "Hollywood’s EVE celebration and admission terms were checked in December 2026 against [Universal’s event listing](https://www.universalstudioshollywood.com/web/en/us/things-to-do/events-and-seasonal-activities/eve-at-universal-studios-hollywood). [Orlando’s calendar](https://www.universalorlando.com/web/en/us/things-to-do/events/holidays-at-universal) checked December 26, 2026.",
     "reviewBy": "2027-01",
     "cycle": "annual"
   }

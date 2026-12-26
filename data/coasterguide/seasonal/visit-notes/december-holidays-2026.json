@@ -70,5 +70,41 @@
     "checked": "2026-12-19",
     "showInFirstTimer": true,
     "until": "2027-01-02"
+  },
+  {
+    "parkSlug": "magic-mountain",
+    "name": "December 31 entertainment and midnight fireworks",
+    "note": "Special entertainment starts at 8 p.m. PT. Fireworks are scheduled for midnight. The [park calendar](https://www.sixflags.com/magicmountain/park-hours) lists closing at 12:30 a.m. PT on January 1.",
+    "source": "https://www.sixflags.com/magicmountain/events/new-year-s-eve-at-six-flags-magic-mountain",
+    "checked": "2026-12-26",
+    "showInFirstTimer": true,
+    "until": "2026-12-31"
+  },
+  {
+    "parkSlug": "legoland-california",
+    "name": "Premium pass One Shot blockout",
+    "note": "The California Premium pass Fastrack One Shot benefit is blocked December 25, 2026 through January 2, 2027. Check park admission and separately purchased Fastrack products independently.",
+    "source": "https://california-support.legoland.com/hc/en-us/articles/38788301869085-How-does-the-Fastrack-One-Shot-benefit-work-for-Premium-Passholders",
+    "checked": "2026-12-26",
+    "showInFirstTimer": true,
+    "until": "2027-01-02"
+  },
+  {
+    "parkSlug": "legoland-california",
+    "name": "Kids’ New Year’s Eve in Carlsbad",
+    "note": "Fireworks are scheduled for 6:45 p.m. PT on December 31. Check the park app for changes before choosing a viewing spot.",
+    "source": "https://www.legoland.com/california/media/bokj15rt/kids-new-years-eve-event-guide.pdf",
+    "checked": "2026-12-26",
+    "showInFirstTimer": true,
+    "until": "2026-12-31"
+  },
+  {
+    "parkSlug": "legoland-florida",
+    "name": "Kids’ New Year’s Eve in Winter Haven",
+    "note": "The December 31 fireworks show is scheduled for 7 p.m. ET. Check the day’s show schedule on arrival.",
+    "source": "https://florida-support.legoland.com/hc/en-us/articles/23777751138973-What-is-Kids-New-Year-s-Eve-at-LEGOLAND-Florida-Resort",
+    "checked": "2026-12-26",
+    "showInFirstTimer": true,
+    "until": "2026-12-31"
   }
 ]

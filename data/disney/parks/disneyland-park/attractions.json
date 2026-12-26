@@ -4123,7 +4123,7 @@
       "status": "open",
       "closedNote": null,
       "heightIn": 32,
-      "heightNote": "32in to ride with an adult; 54in to drive alone.",
+      "heightNote": "32in with a companion at least 54in tall, 54in to drive alone.",
       "accompaniedBelowIn": 54,
       "durationMinutes": 5,
       "lightningLane": "multi-pass",
@@ -4159,10 +4159,10 @@
       },
       "tier": "major",
       "standalonePage": true,
-      "summary": "One of the last opening-day attractions still running, and the only place a six-year-old can drive. 32 inches to ride, 54 to drive alone.",
+      "summary": "Drive a guided car from Disneyland’s opening year. Riders 32 to under 54 inches tall need a companion at least 54 inches tall.",
       "description": [
         "Autopia has run since 1955 and is one of the few original opening-day attractions still operating in something like its original form. You drive a small car along a landscaped course with a center guide rail preventing you from leaving the track, at a speed somewhere between a brisk walk and a jog, for about five minutes.",
-        "The height numbers are the thing to know. A child needs 32 inches to ride with an adult and 54 inches to drive alone — and 54 inches is a big number, roughly a nine or ten-year-old. Parents routinely arrive assuming their seven-year-old will be driving solo and discover otherwise at the load platform.",
+        "[Disney’s Autopia rules](https://disneyland.disney.go.com/attractions/disneyland/autopia/) allow guests at least 54 inches tall to drive alone. Riders at least 32 inches tall but under 54 inches may drive with a companion who is at least 54 inches tall.",
         "The honest verdict is that it is loud, slow, smells of engine, and takes far longer to queue than it deserves. It also produces a specific, genuine thrill for a child holding a steering wheel for the first time, and there is nothing else at Disneyland that does that. Whether that trade is worth forty minutes depends entirely on who is in your party."
       ],
       "experience": [
@@ -4172,7 +4172,7 @@
       ],
       "tips": [
         "54 inches to drive alone is the number that surprises people — it is a much taller requirement than the 32 inches to ride. Set expectations with your child before you get in line.",
-        "An adult can work the accelerator while a child steers. That is the normal arrangement for younger kids and cast members will not object.",
+        "Ask a cast member how to share the controls before getting in.",
         "Steer slightly toward the center of the lane rather than following the rail. Riding the rail is what produces the constant grinding and the jerky ride.",
         "The queue is long, slow, and only partly shaded. If the posted wait is over 30 minutes, this is one of the weakest uses of that time in Tomorrowland.",
         "It is on Multi Pass, and unusually, this is one of the better places to spend a selection precisely because standby is so inefficient.",
@@ -4183,11 +4183,11 @@
       "faqs": [
         {
           "q": "How tall do you have to be to drive at Autopia?",
-          "a": "32 inches to ride as a passenger with an adult, and 54 inches to drive alone. That 54-inch figure is a lot taller than most parents expect — it typically means a child of about nine or ten. Younger children ride with an adult who usually works the pedal."
+          "a": "At 32 inches you may drive with someone at least 54 inches tall. At 54 inches you may drive alone."
         },
         {
           "q": "Can my child steer if they are not tall enough to drive alone?",
-          "a": "Yes. The standard arrangement for younger children is that the adult operates the accelerator while the child holds the wheel. Cast members see this all day and will not stop you, and it is by far the most satisfying version of the ride for a five-year-old."
+          "a": "Yes, if the child is at least 32 inches tall and the companion is at least 54 inches tall. Ask a cast member about seating and controls."
         },
         {
           "q": "Is Autopia worth the wait?",
