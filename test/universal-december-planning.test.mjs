@@ -28,15 +28,22 @@ test('Grinchmas shows the confirmed edition in the guide and on the homepage', (
   assert.match(home, /data-season-until="2027-01-03"[^>]*>[\s\S]*?Grinchmas runs November 21, 2026–January 3, 2027/)
 })
 
-test('Orlando rollout and launch figures appear above the historical annual-pass prices', () => {
+test('the annual pass page states the Epic reservation rule and orders each tier by price', () => {
   const price = seasonal.prices.find(price => price.slug === 'annual-passes')
   const page = pricePage(price, seasonal).html
 
-  assert.match(page, /December 1 for Platinum.*December 9 for Gold.*December 17 for Silver.*December 19 for Bronze/)
-  assert.match(page, /January 4, 2027, and require a separate park reservation/)
+  assert.match(page, /Visits start January 4, 2027, and each one needs a reservation in advance/)
   assert.match(page, /two active Epic reservations at a time/)
-  assert.match(page, /\$449\.99 Bronze, \$579\.99 Silver, \$799\.99 Gold and \$1,199\.99 Platinum/)
-  assert.ok(page.indexOf('Epic Universe access for existing Orlando passholders') < page.indexOf('What it costs'))
+  assert.ok(page.indexOf('Epic Universe access with an Orlando annual pass') < page.indexOf('What it costs'))
+  // Universal prices these passes by residency, not by date, so the default callout would be wrong.
+  assert.match(page, /lower figure is the Florida resident price/)
+  assert.doesNotMatch(page, /Prices vary by date, park, and demand/)
+  for (const suffix of [', two original parks', ' with Epic Universe']) {
+    const tiers = ['Bronze', 'Silver', 'Gold', 'Platinum'].map((tier) => price.rows.find((row) => row.label === `${tier} pass${suffix}`))
+    for (let i = 1; i < tiers.length; i++) {
+      assert.ok(tiers[i].rangeUsd[0] > tiers[i - 1].rangeUsd[0] && tiers[i].rangeUsd[1] > tiers[i - 1].rangeUsd[1])
+    }
+  }
 })
 
 test('the Epic itinerary displays the published Fyre Drill window without a Monsters Unchained closure', () => {

@@ -1,19 +1,11 @@
 [
   {
     "parkSlug": "epic-universe",
-    "name": "Epic Universe access for existing Orlando passholders",
-    "note": "Universal opened callback scheduling for eligible existing passholders in stages in 2026. The start dates were December 1 for Platinum (formerly Premier), December 9 for Gold (Preferred), December 17 for Silver (Power) and December 19 for Bronze (Seasonal). These dates do not guarantee a callback slot. Members who paid in full and are within their renewal window can upgrade online. Visits with an Epic-inclusive pass start January 4, 2027, and require a separate park reservation in advance. Passholders can hold up to two active Epic reservations at a time. Capacity and [blockout dates](https://www.universalorlando.com/web/en/us/tickets-packages/annual-passes/blockout-dates/) apply.",
-    "source": "https://www.universalorlando.com/web/en/us/tickets-packages/annual-passes/epic",
+    "name": "Epic Universe access with an Orlando annual pass",
+    "note": "Passes that include Epic Universe have been on sale to everyone since December 21, 2026. Visits start January 4, 2027, and each one needs a reservation in advance. Pass members can hold up to two active Epic reservations at a time. Capacity and [blockout dates](https://www.universalorlando.com/web/en/us/tickets-packages/annual-passes/blockout-dates/) apply. Eligible existing members can get an upgrade discount through January 31, 2027.",
+    "source": "https://www.universalorlando.com/web/en/us/faqs/annual-and-season-passes",
     "priceSlug": "annual-passes",
-    "checked": "2026-12-19"
-  },
-  {
-    "parkSlug": "epic-universe",
-    "name": "December 1 launch prices for the three-park Orlando passes",
-    "note": "Universal announced starting prices before tax of $449.99 Bronze, $579.99 Silver, $799.99 Gold and $1,199.99 Platinum for passes covering Universal Studios Florida, Islands of Adventure and Epic Universe. Check your account for current upgrade options and reservation availability. The July price table below covers historical products.",
-    "source": "https://media.universalparksusa.com/press-releases/universal-orlando-resort-begins-rollout-of-new-annual-and-season-passes-featuring-universal-epic-universe-120126/",
-    "priceSlug": "annual-passes",
-    "checked": "2026-12-11"
+    "checked": "2026-12-25"
   },
   {
     "parkSlug": "islands-of-adventure",
