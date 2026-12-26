@@ -524,31 +524,33 @@
   "legal": {
     "disclaimer": "Ride Ready Guide is an independent, unofficial guide. It is not affiliated with, endorsed by, sponsored by, or in any way officially connected to The Walt Disney Company or any of its subsidiaries or affiliates. All park, resort, attraction, restaurant, and character names are trademarks of their respective owners and are used here solely for identification and editorial commentary.",
     "shortDisclaimer": "Independent and unofficial. Not affiliated with or endorsed by The Walt Disney Company.",
-    "affiliateDisclosure": "Some links on this page are affiliate links. If you buy through one, we may earn a commission at no additional cost to you. We only link to sellers we would use ourselves, and a commission never changes what we recommend or how we rank it.",
+    "affiliateDisclosure": "This is a plain link to a ticket seller. We have no paid arrangement with it and earn nothing if you buy. If that changes, this notice will say so before the link does.",
     "accuracyNote": "Every page carries the month its facts were checked. Anything that moves with the season also states how confident we are — confirmed, expected, or last confirmed cycle — and pages past their review date say so in a banner we cannot switch off.",
     "copyrightHolder": "Ride Ready Guide"
+  },
+  "home": {
+    "trust[2].body": "No link here pays us today. If one ever does, we will say so above it, and no order or verdict will change.",
+    "funding.body[0]": "Today it does not. No link here pays a commission and no advertising runs. Ticket-seller links are plain links, and a notice above each one says so. If that changes, the notice and the affiliate disclosure page will say so first.",
+    "funding.body[1]": "What money could never buy is placement. No restaurant, ride, or reseller can pay to be ranked higher, described more kindly, or added to a “best of” list. When we think something is overpriced or overrated, we say so."
   },
   "affiliates": {
     "tickets": {
       "label": "Undercover Tourist",
-      "note": "Authorized Disney ticket reseller. Discounted multi-day tickets for both resorts.",
+      "heading": "Compare a ticket reseller",
+      "note": "Undercover Tourist resells Walt Disney World and Disneyland Resort tickets. Compare its total price and terms with Disney’s own ticket page before you buy.",
+      "commission": false,
       "href": "https://www.undercovertourist.com/",
       "rel": "sponsored nofollow noopener",
-      "disclosure": "an authorized reseller of Walt Disney World and Disneyland Resort tickets. We earn a commission on ticket sales made through our links."
+      "disclosure": "a ticket reseller. We link to its public home page with no tracking code, and we earn nothing if you buy."
     },
     "packagesDisneyland": {
       "label": "Get Away Today",
-      "note": "Disneyland-focused ticket and hotel packages with layaway.",
+      "heading": "Compare a ticket and hotel seller",
+      "note": "Get Away Today sells Disneyland Resort tickets and hotel packages. Compare its total price and terms with Disney’s own ticket page before you buy.",
+      "commission": false,
       "href": "https://www.getawaytoday.com/",
       "rel": "sponsored nofollow noopener",
-      "disclosure": "Disneyland Resort tickets and hotel packages. We earn a commission on bookings made through our links."
-    },
-    "gear": {
-      "label": "Amazon",
-      "note": "Park bag gear.",
-      "href": "https://www.amazon.com/",
-      "rel": "sponsored nofollow noopener",
-      "disclosure": "Associates — park gear on the packing recommendations. We earn a small percentage of qualifying purchases."
+      "disclosure": "a seller of Disneyland Resort ticket and hotel packages. We link to its public home page with no tracking code, and we earn nothing if you buy."
     }
   },
   "analytics": {
