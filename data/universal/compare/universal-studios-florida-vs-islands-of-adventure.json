@@ -20,9 +20,9 @@
   "verdict": {
     "short": "Islands of Adventure on a one-day ticket, for most groups. Universal Studios Florida if Diagon Alley is the point, if anyone in the party gets motion sick, or if your youngest child is under 40 inches.",
     "body": [
-      "These two parks face each other across a ten-minute walk and they are built on opposite principles. Islands of Adventure is a ride park: The Incredible Hulk Coaster at 54 inches, Doctor Doom's Fearfall at 52, Jurassic World VelociCoaster at 51, Hagrid's Magical Creatures Motorbike Adventure and Harry Potter and the Forbidden Journey at 48. Fourteen of its attractions measure you at the entrance. Universal Studios Florida is a screen park: Transformers, Despicable Me Minion Mayhem, The Simpsons Ride and Fast & Furious – Supercharged are all screens in front of a motion base, and Harry Potter and the Escape from Gringotts and Men in Black Alien Attack lean on screens too.",
+      "These two parks face each other across a ten-minute walk and they are built on opposite principles. Islands of Adventure is a ride park: The Incredible Hulk Coaster at 54 inches, Doctor Doom's Fearfall at 52, Jurassic World VelociCoaster at 51, Hagrid's Magical Creatures Motorbike Adventure and Harry Potter and the Forbidden Journey at 48. Fourteen of its attractions measure you at the entrance. Universal Studios Florida is a screen park: Transformers, Despicable Me Minion Mayhem and The Simpsons Ride are all screens in front of a motion base, and Harry Potter and the Escape from Gringotts and Men in Black Alien Attack lean on screens too.",
       "For a group that clears 51 inches and likes going fast, Islands of Adventure is the strongest single park day in Orlando and the choice is not close. Jurassic World VelociCoaster is the best roller coaster in Florida — two launches, a 155-foot top hat, four inversions, and a run of track that skims the lagoon at speed. Hagrid's is the more inventive ride and the one people queue longest for. Add Hulk, Spider-Man and Forbidden Journey and the top five here beats the top five across the walkway comfortably.",
-      "Universal Studios Florida's case rests on three specific things. Diagon Alley is the best-built environment Universal has produced in Florida outside Epic Universe — enclosed, with a proper reveal, two live shows and a wand ceremony inside it. The park has more indoor, air-conditioned attractions, which is not a small consideration in an Orlando August. And its height ceiling is lower: nine operating attractions carry a stick against fourteen next door, and the tallest is 48 inches rather than 54 after Rip Ride Rockit closed.",
+      "Universal Studios Florida's case rests on three specific things. Diagon Alley is the best-built environment Universal has produced in Florida outside Epic Universe — enclosed, with a proper reveal, two live shows and a wand ceremony inside it. The park has more indoor, air-conditioned attractions, which is not a small consideration in an Orlando August. And its height ceiling is lower: eight operating attractions carry a stick against fourteen next door, and the tallest is 48 inches rather than 54 after Rip Ride Rockit closed.",
       "The third argument is the one that decides more trips than either park's ride list: motion sickness. Universal Studios Florida has a higher concentration of screen-based rides than any other major park in the United States. Three of them in one morning will do it to people who thought they were fine. If anyone in your group is susceptible, that is a park to space out rather than to spend a full day in."
     ]
   },
@@ -45,7 +45,7 @@
       "name": "Screens versus steel",
       "winner": "ioa",
       "cells": {
-        "usf": "The screen park, and it does not hide it. Transformers, Despicable Me Minion Mayhem, The Simpsons Ride and Fast & Furious – Supercharged are all projection in front of a moving vehicle. Executed well, and there are a lot of them in a row.",
+        "usf": "The screen park, and it does not hide it. Transformers, Despicable Me Minion Mayhem and The Simpsons Ride are all projection in front of a moving vehicle. Executed well, and there are a lot of them in a row.",
         "ioa": "The steel park. Two launch coasters, a story coaster in Hagrid's, a drop tower and three water rides. Its screen rides — Forbidden Journey, Spider-Man and Skull Island: Reign of Kong — are the older motion-base kind and are spread around the loop rather than clustered."
       },
       "note": "This is the row that predicts which park a given person will name as their favourite, more reliably than any other on the page."
@@ -63,7 +63,7 @@
       "name": "Height requirements",
       "winner": "usf",
       "cells": {
-        "usf": "Nine operating attractions carry one. Revenge of the Mummy is 48, Escape from Gringotts and Men in Black Alien Attack are 42, Transformers, Despicable Me Minion Mayhem, The Simpsons Ride and Fast & Furious – Supercharged are 40, Trolls Trollercoaster is 36, and E.T. Adventure is 34.",
+        "usf": "Eight operating attractions carry one. Revenge of the Mummy is 48, Escape from Gringotts and Men in Black Alien Attack are 42, Transformers, Despicable Me Minion Mayhem and The Simpsons Ride are 40, Trolls Trollercoaster is 36, and E.T. Adventure is 34.",
         "ioa": "Fourteen attractions carry one, and the top of the list is the strictest in Orlando. The Incredible Hulk Coaster is 54 inches, Doctor Doom's Fearfall is 52, Jurassic World VelociCoaster is 51, and both Hagrid's and Forbidden Journey are 48. Dudley Do-Right's Ripsaw Falls is 44, the Bilge-Rat Barges and Jurassic Park River Adventure are 42, and Spider-Man is 40."
       },
       "note": "A child of eight who has not reached 48 inches is shut out of all five Islands of Adventure headliners. Measure at home before you buy a ticket to either park."
@@ -226,7 +226,7 @@
           ],
           [
             "Screen-and-motion-base rides",
-            "Transformers (40in), Despicable Me Minion Mayhem (40in), The Simpsons Ride (40in), Fast & Furious – Supercharged (40in)",
+            "Transformers (40in), Despicable Me Minion Mayhem (40in), The Simpsons Ride (40in)",
             "Harry Potter and the Forbidden Journey (48in), The Amazing Adventures of Spider-Man (40in), Skull Island: Reign of Kong"
           ],
           [
@@ -343,11 +343,11 @@
     },
     {
       "q": "Which park is worse for motion sickness?",
-      "a": "Universal Studios Florida, clearly. It has a higher concentration of screen-based rides than any other major park in the United States. The Simpsons Ride is the worst offender because its dome screen fills your peripheral vision, Transformers is second, and Despicable Me Minion Mayhem and Fast & Furious are milder versions of the same thing. Space them out with a show or a meal between each."
+      "a": "Universal Studios Florida, clearly. It has a higher concentration of screen-based rides than any other major park in the United States. The Simpsons Ride is the worst offender because its dome screen fills your peripheral vision, Transformers is second, and Despicable Me Minion Mayhem is a milder version of the same thing. Space them out with a show or a meal between each."
     },
     {
       "q": "Which park has better height requirements for kids?",
-      "a": "Universal Studios Florida has the lower ceiling — nine operating attractions with a requirement, topping out at 48 inches for Revenge of the Mummy. Rip Ride Rockit closed in 2025. Islands of Adventure has fourteen, topping out at 54 inches for The Incredible Hulk Coaster, and all five of its headliners need 48 inches or more. Below 40 inches, though, Islands of Adventure is the better park because Seuss Landing exists."
+      "a": "Universal Studios Florida has the lower ceiling — eight operating attractions with a requirement, topping out at 48 inches for Revenge of the Mummy. Rip Ride Rockit closed in 2025. Islands of Adventure has fourteen, topping out at 54 inches for The Incredible Hulk Coaster, and all five of its headliners need 48 inches or more. Below 40 inches, though, Islands of Adventure is the better park because Seuss Landing exists."
     },
     {
       "q": "Does Express Pass cover Hagrid's?",
