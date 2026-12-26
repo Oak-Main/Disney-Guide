@@ -96,11 +96,11 @@ test('SeaWorld Emperor uses operator-verified limits and other park rider rules 
     return { recorded: rides.filter(r => r.h != null).map(r => [r.n, r.h, r.max ?? null]).sort(), unverified }
   }
   assert.deepEqual(rules('seaworld-san-diego'), {
-    recorded: [['Arctic Rescue', 48, 77], ['Electric Eel', 54, null], ['Emperor', 52, 78], ['Journey to Atlantis', 42, null], ['Manta', 48, null]].sort(),
+    recorded: [['Arctic Rescue', 48, 77], ['Electric Eel', 54, null], ['Emperor', 52, 78], ['Journey to Atlantis', 42, null], ['Manta', 48, null], ['Shipwreck Rapids', 42, 74]].sort(),
     unverified: [],
   })
   assert.deepEqual(rules('knotts-berry-farm'), {
-    recorded: [['GhostRider', 48, null], ['HangTime', 48, 77], ['Jaguar!', 48, null], ['MonteZOOMa: The Forbidden Fortress', 48, 79], ['Xcelerator The Ride', 52, null], ['Calico Mine Ride', 46, null], ['Calico River Rapids', 46, null], ['Pony Express', 48, null], ['Sierra Sidewinder', 42, null], ['Silver Bullet', 54, null], ['Sol Spin', 54, null]].sort(),
+    recorded: [['GhostRider', 48, null], ['HangTime', 48, 77], ['Jaguar!', 48, null], ['MonteZOOMa: The Forbidden Fortress', 48, 79], ['Xcelerator The Ride', 52, null], ['Calico Mine Ride', 46, null], ['Calico River Rapids', 46, null], ['Pony Express', 48, null], ['Sierra Sidewinder', 42, null], ['Silver Bullet', 54, null], ['Sol Spin', 54, null], ['Supreme Scream', 52, null], ['Coast Rider', 44, null], ['Snoopy’s Tenderpaw Twister Coaster', 36, null], ['Timber Mountain Log Ride', 36, null], ['Knott’s Bear-y Tales: Return to the Fair', 46, null], ['La Revolución', 48, null]].sort(),
     unverified: [],
   })
 })
@@ -149,7 +149,7 @@ test('the shared Markdown mirror compiler keeps the corrected park-hub labels an
     }
     const heightTable=data.guideBySlug.get('height-requirements').sections.find(s=>s.id==='by-park').table
     assert.deepEqual(heightTable.columns,['Park','Under 48','48','52','54'])
-    assert.deepEqual(heightTable.rows.find(row=>row[0]==='SeaWorld San Diego'),['SeaWorld San Diego','Journey to Atlantis (42, companion below 48)','Arctic Rescue (77-inch maximum), Manta','Emperor (78-inch maximum)','Electric Eel'])
+    assert.deepEqual(heightTable.rows.find(row=>row[0]==='SeaWorld San Diego'),['SeaWorld San Diego','Journey to Atlantis (42, companion below 48), Shipwreck Rapids (42, 74-inch maximum)','Manta, Arctic Rescue (77-inch maximum)','Emperor (78-inch maximum)','Electric Eel'])
     await writeFile(join(root, 'aeo.config.coasterguide.json'), JSON.stringify({ origin, name: 'CoasterReady', pages }), 'utf8')
     await emitAeoMirrors(root, dist, 'coasterguide')
 

@@ -20,8 +20,8 @@
   "bestFor": ["Mixed thrill-and-animal families", "Coaster enthusiasts collecting the dive", "San Diego visitors without a car", "Show-paced park days"],
   "notIdealFor": ["Pure-thrill visitors expecting a coaster park", "Readers who want hard land maps", "Guests avoiding marine-animal venues on principle"],
   "stats": {
-    "attractionCount": 6,
-    "ridesWithHeightRequirements": 5,
+    "attractionCount": 7,
+    "ridesWithHeightRequirements": 6,
     "tallestRequirement": 54,
     "typicalFullDayHours": "7–9 hours",
     "minimumDaysRecommended": 1,
@@ -151,7 +151,7 @@
   ],
   "faqs": [
     { "q": "What is the best ride at SeaWorld San Diego?", "a": "Emperor. The floorless dive coaster's 153-foot, 90-degree held drop is the park's signature thrill and the only coaster of its type in California. Electric Eel's launch is the more violent minute; Emperor is the better ride." },
-    { "q": "What are the height requirements at SeaWorld San Diego?", "a": "Emperor requires 52 to 78 inches; Electric Eel has a 54-inch minimum. Other posted requirements and restraint fit also apply. Manta requires 48 inches, and Arctic Rescue takes riders from 48 to 77 inches. Journey to Atlantis starts at 42 inches, with a supervising companion for riders under 48." },
+    { "q": "What are the height requirements at SeaWorld San Diego?", "a": "Emperor requires 52 to 78 inches; Electric Eel has a 54-inch minimum. Other posted requirements and restraint fit also apply. Manta requires 48 inches, and Arctic Rescue takes riders from 48 to 77 inches. Journey to Atlantis starts at 42 inches, with a supervising companion for riders under 48. Shipwreck Rapids takes riders from 42 to 74 inches." },
     { "q": "Can you do SeaWorld San Diego in half a day?", "a": "Yes — a rope-drop-to-early-afternoon visit covers the coaster cluster and one major presentation. A full day is the better version with the aquariums and a second show cycle, but the compact layout makes the half-day honest." },
     { "q": "Is SeaWorld still worth it for the animals?", "a": "That is a values call this site won't make for you. Factually: the park's presentations are education-framed, the rescue program is real and large-scale, and the orca breeding program ended years ago. Readers can weigh that information themselves." },
     { "q": "When does the Halloween haunt run in San Diego?", "a": "Select fall nights, late September through Halloween, as a separate ticket. Dates shift annually — this site's Halloween section carries the current expectation with a confidence label, and the park's calendar is the record." },

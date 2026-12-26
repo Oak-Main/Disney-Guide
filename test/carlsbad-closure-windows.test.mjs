@@ -193,12 +193,15 @@ test('an unaffected attraction, Florida, and hotels do not receive the Carlsbad 
   assert.match(coastersaurus, /No closure listed/)
   assert.doesNotMatch(dragon, /November 30|Closed for these dates/)
   assert.doesNotMatch(coastersaurus, /November 30|Closed for these dates/)
-  for (const page of [pages.status, pages.rides, pages.dragon, pages.coastersaurus, pages.floridaHub, pages.floridaTracker, pages.floridaStatus]) {
-    assert.doesNotMatch(page, /Explorer River Quest|LEGO Technic Coaster|November 30–December 17|November 30–December 18/)
+  for (const page of [pages.rides, pages.dragon, pages.coastersaurus, pages.floridaHub, pages.floridaTracker, pages.floridaStatus]) {
+    assert.doesNotMatch(page, /Explorer River Quest|November 30–December 17|November 30–December 18/)
   }
+  for (const page of [pages.floridaHub, pages.floridaTracker, pages.floridaStatus]) assert.doesNotMatch(page, /LEGO Technic Coaster/)
+  assert.doesNotMatch(pages.status, /Explorer River Quest|November 30–December 17/)
+  assert.match(statusRow(pages.status, 'LEGO Technic Coaster'), /Closure window: November 30–December 18/)
   for (const page of [pages.tracker, pages.index, pages.floridaHub]) {
     assert.doesNotMatch(page, /Castle Hotel|LEGOLAND Hotel/)
   }
   assert.equal(pages.data.parkBySlug.get('legoland-california').attractionBySlug.has('explorer-river-quest'), false)
-  assert.equal(pages.data.parkBySlug.get('legoland-california').attractionBySlug.has('lego-technic-coaster'), false)
+  assert.equal(pages.data.parkBySlug.get('legoland-california').attractionBySlug.has('lego-technic-coaster'), true)
 })

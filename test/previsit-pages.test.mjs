@@ -254,7 +254,7 @@ test('the misplaced Fiesta Texas ride and quarry grouping cannot enter SeaWorld 
   assert.doesNotMatch(JSON.stringify(plans), /Iron Rattler|quarry|crackaxle/i)
   assert.doesNotMatch(guidePage(data.guideBySlug.get('height-requirements'), data).html, /Iron Rattler/)
   const rankings = comparePage(data.compareBySlug.get('coaster-park-rankings'), data).html
-  assert.match(rankings, /Placement provisional/)
+  assert.match(rankings, /wrongly placed Iron Rattler here/)
   assert.match(rankings, /https:\/\/www\.sixflags\.com\/fiestatexas\/attractions\/iron-rattler/)
   assert.doesNotMatch(rankings, /Iron Rattler alone justifies|Iron Rattler is the mission/)
 })

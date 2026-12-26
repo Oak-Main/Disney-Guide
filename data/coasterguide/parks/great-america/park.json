@@ -12,15 +12,15 @@
   "tagline": "Raging Bull, Goliath, the original Batman invert and a pair of racing woodies from 1981 — Chicago's coaster park.",
   "summary": "Six Flags Great America in Gurnee, 45 minutes north of Chicago, pairs one of the region's best steel lineups with two pieces of coaster history: the 1992 original Batman invert and American Eagle's racing wooden tracks.",
   "intro": [
-    "Great America is the Midwest's flagship on this site's list, and its depth is the surprise: Raging Bull's 200-foot hyper drops, Goliath's 2014 hybrid inversions, Maxx Force's record-setting launch, and the original Batman: The Ride — the 1992 invert that cloned a generation of coasters nationwide — all in one park an hour from downtown Chicago.",
+    "Great America is the Midwest's flagship on this site's list, and its depth is the surprise: Raging Bull's 200-foot hyper drops, Goliath's 2014 hybrid inversions, Maxx Force's record-setting launch, the 2025 dive coaster Wrath of Rakshasa, and the original Batman: The Ride — the 1992 invert that cloned a generation of coasters nationwide — all in one park an hour from downtown Chicago.",
     "The park also keeps its history running. Whizzer, the 1976 steel family coaster that survived every planning era since, and American Eagle, the 1981 racing wooden coaster whose twin tracks still dispatch side by side, give the back corners a texture newer parks lack.",
-    "Operating dates vary by season, and winter operation must be verified on the park's current calendar before you plan a trip. The crowd curve is classic regional: school-season weekdays are calmer when the park is open, summer Saturdays are busy, and autumn weekends are a peak."
+    "Operating dates vary by season, and winter operation must be verified on the park's current calendar before you plan a trip. On December 25, 2026 the park’s [scheduled ride closures page](https://www.sixflags.com/greatamerica/scheduled-ride-closures) listed Raging Bull and Maxx Force as closed with no reopening date. The crowd curve is classic regional: school-season weekdays are calmer when the park is open, summer Saturdays are busy, and autumn weekends are a peak."
   ],
   "bestFor": ["Coaster enthusiasts", "Chicago families", "First big-coaster trips", "Woodie and hybrid fans"],
   "notIdealFor": ["Families with children under 42 inches", "Visitors planning an unconfirmed winter date", "Midweek shoulder-season visitors expecting full operation"],
   "stats": {
-    "attractionCount": 8,
-    "ridesWithHeightRequirements": 8,
+    "attractionCount": 19,
+    "ridesWithHeightRequirements": 19,
     "tallestRequirement": 54,
     "typicalFullDayHours": "9–11 hours",
     "minimumDaysRecommended": 1
@@ -46,7 +46,7 @@
       "slug": "southwest-territory",
       "name": "Southwest Territory",
       "order": 2,
-      "summary": "The canyon-themed back corner where Raging Bull's drop and Viper's loops anchor the park's biggest thrills.",
+      "summary": "The canyon-themed back corner where Raging Bull's drop and Viper's wooden hills anchor the park's biggest thrills.",
       "description": [
         "Southwest Territory is the park's best-themed section and its thrill core: Raging Bull dives through the canyon setting, and the section's rockwork and western facades are the most complete environment Great America has built.",
         "Raging Bull's queue is the park's longest at peak. The counter-move is the early-afternoon window — the southwest corner heats up late and the crowds come with it."
@@ -165,7 +165,7 @@
   "faqs": [
     { "q": "What is the best coaster at Great America?", "a": "Raging Bull for the general crowd — a 200-foot hyper with the floating airtime B&M built its name on. Goliath for the enthusiast — the 2014 hybrid that inverts a woodie twice and pulls real force. Batman for the history. A complete day rides all three." },
     { "q": "Can you do Great America in one day?", "a": "Yes on any weekday in season: the loop covers the park with re-rides. Summer Saturdays and haunt-season weekends are the exceptions where the line-skip product changes the day's math." },
-    { "q": "What are the height requirements at Great America?", "a": "Goliath, American Eagle and Maxx Force require 48 inches; Raging Bull, Batman and Superman require 54. The Joker takes riders from 48 to 77 inches. Whizzer, the 1976 family coaster, is 42 inches to ride alone or 36 with a supervising companion. Six Flags' own ride pages listed these figures on December 24, 2026." },
+    { "q": "What are the height requirements at Great America?", "a": "Goliath, American Eagle and Maxx Force require 48 inches; Raging Bull, Batman and Superman require 54. The Joker takes riders from 48 to 77 inches. Whizzer, the 1976 family coaster, is 42 inches to ride alone or 36 with a supervising companion. Among the other big rides, Wrath of Rakshasa takes riders from 48 to 78 inches, Viper and Demon need 48, and X Flight and The Flash: Vertical Velocity need 52. Six Flags lists these figures on its own ride pages, checked December 24 and 25, 2026." },
     { "q": "Is Great America open in winter?", "a": "Winter operation varies by year. Check Great America's official operating calendar before planning a winter visit; do not assume December dates are available." },
     { "q": "How do I get there from Chicago without a car?", "a": "Metra's Union Pacific North line to Waukegan, or the Milwaukee District line to Grayslake, plus a 15-minute rideshare. It is the rare big regional park with a workable transit path." },
     { "q": "When does the fall haunt run?", "a": "Weekends from mid-September through Halloween most years. Dates shift annually — this site's Halloween section carries the current expectation with a confidence label, and the park's calendar is the record." }

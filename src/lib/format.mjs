@@ -129,6 +129,7 @@ const TYPE_LABEL = {
   'water-ride': 'Water ride',
   simulator: 'Simulator',
   spinner: 'Spinner',
+  'drop-tower': 'Drop tower',
   show: 'Show',
   'stage-show': 'Stage show',
   film: 'Film',
@@ -153,10 +154,10 @@ export function motion (value) { return MOTION_LABEL[value] || MOTION_LABEL.none
 
 /** 1–5 score to a short human label. */
 export function intensityLabel (score) {
-  return ['', 'Very gentle', 'Gentle', 'Moderate', 'Intense', 'Extreme'][score] || 'Moderate'
+  return ['', 'Very gentle', 'Gentle', 'Moderate', 'Intense', 'Extreme'][score] || 'Not rated'
 }
 export function scaryLabel (score) {
-  return ['', 'Not scary', 'Barely scary', 'Somewhat scary', 'Scary for many kids', 'Genuinely frightening'][score] || 'Somewhat scary'
+  return ['', 'Not scary', 'Barely scary', 'Somewhat scary', 'Scary for many kids', 'Genuinely frightening'][score] || 'Not rated'
 }
 export function mustTryLabel (score) {
   return ['', 'If you happen by', 'Worth a detour', 'Plan for it', 'Near the top of the list', 'Do not leave without it'][score] || ''

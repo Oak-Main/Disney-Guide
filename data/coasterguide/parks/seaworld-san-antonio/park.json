@@ -10,18 +10,18 @@
   "location": "San Antonio, Texas",
   "coordinates": { "lat": 29.4519, "lng": -98.7022 },
   "tagline": "The Texas SeaWorld — coasters, animal presentations and a show-paced San Antonio day.",
-  "summary": "SeaWorld San Antonio combines coasters and animal presentations. This guide covers a selected ride catalog; Iron Rattler is at Six Flags Fiesta Texas, a different park.",
+  "summary": "SeaWorld San Antonio combines coasters and animal presentations. This guide lists six coasters, including Texas Stingray and 2026’s Barracuda Strike; Iron Rattler is at Six Flags Fiesta Texas, a different park.",
   "intro": [
     "SeaWorld San Antonio opened in 1988 as the third SeaWorld and the one built around space: 250 acres of Texas hill country west of the city, including a water park that is genuinely half the product in summer. It is the only park on this site where the aquatic-center answer to 'what is this place' changes with the season.",
-    "The existing SeaWorld San Antonio catalog includes The Great White’s invert loops, Steel Eel’s airtime hills and Wave Breaker, alongside family and animal experiences. It is selected coverage, not a complete operating roster.",
+    "The coasters are The Great White, with its inverted loops, the wooden Texas Stingray, Steel Eel’s airtime hills, Wave Breaker, the new Barracuda Strike over the ski lake, and the family-size Beach Rescue Racer. Smaller rides are not all listed here. SeaWorld showed Steel Eel and the water ride Catapult Falls as temporarily closed on December 25, 2026.",
     "An October 9, 2026 source correction removed Iron Rattler and the associated Crackaxle Canyon/quarry grouping from this park. [Iron Rattler’s official page](https://www.sixflags.com/fiestatexas/attractions/iron-rattler) identifies Six Flags Fiesta Texas. Use SeaWorld’s current map for locations; Rio Loco’s location remains unverified here.",
     "Summer is the complication: 95-plus days make the water-park half the main event and the coaster queues shorter than the slide queues. Spring and October — the fall haunt season — are the civilised windows for a ride-focused visit."
   ],
   "bestFor": ["Families combining coasters and animal presentations", "Texas families combining water and rides", "San Antonio visitors", "Show-paced visits"],
   "notIdealFor": ["Pure-thrill visitors in peak summer", "Readers wanting hard land maps", "Guests avoiding marine-animal venues on principle"],
   "stats": {
-    "attractionCount": 5,
-    "ridesWithHeightRequirements": 4,
+    "attractionCount": 11,
+    "ridesWithHeightRequirements": 10,
     "tallestRequirement": 54,
     "typicalFullDayHours": "8–10 hours",
     "minimumDaysRecommended": 1,
@@ -128,8 +128,8 @@
   },
   "tips": [{ "title": "Spring and October are the ride seasons", "body": "The coaster-focused visit belongs to March-through-May and late September through October. Summer belongs to the water park — plan accordingly or melt accordingly." }, { "title": "San Antonio pairs it right", "body": "The city's River Walk evenings plus a park day is the complete trip. The park is 20 minutes from downtown — stay central, not park-adjacent." }, { "title": "Check current Quick Queue terms", "body": "Compare the current SeaWorld San Antonio offer, participating rides, exclusions and price for your date. A generic three-tier recommendation does not establish current access." }],
   "faqs": [
-    { "q": "What is the best ride at SeaWorld San Antonio?", "a": "Choose among this guide’s actual SeaWorld San Antonio rides based on the experience you want: The Great White has invert loops, Steel Eel has airtime hills and Wave Breaker offers another coaster format. Iron Rattler is at Six Flags Fiesta Texas, a different park, and is not a recommendation for a SeaWorld visit." },
-    { "q": "What are the height requirements at SeaWorld San Antonio?", "a": "Steel Eel requires 48 inches, The Great White requires 54 and Rio Loco requires 42. Wave Breaker takes riders from 48 to 77 inches. These come from SeaWorld San Antonio’s March 2026 accessibility guide. Other restrictions can apply, and attraction staff make the final eligibility determination." },
+    { "q": "What is the best ride at SeaWorld San Antonio?", "a": "It depends on the rider. The Great White has inverted loops, Texas Stingray is a 55 mph wooden coaster, Steel Eel has airtime hills, and Barracuda Strike, new in 2026, takes riders from 42 inches with a companion. SeaWorld showed Steel Eel and Catapult Falls as temporarily closed on December 25, 2026. Iron Rattler is at Six Flags Fiesta Texas, a different park, and is not a recommendation for a SeaWorld visit." },
+    { "q": "What are the height requirements at SeaWorld San Antonio?", "a": "Steel Eel requires 48 inches, The Great White requires 54 and Rio Loco requires 42. Wave Breaker takes riders from 48 to 77 inches. Texas Stingray requires 46 and Tidal Surge 48. Barracuda Strike and Catapult Falls start at 42 with a companion below 48, and Journey to Atlantis at 39 with a companion below 52. Beach Rescue Racer starts at 38 on the park’s own page. The rest come from SeaWorld San Antonio’s March 2026 accessibility guide. Other restrictions can apply, and attraction staff make the final eligibility determination." },
     { "q": "Is the water park included?", "a": "It depends on the ticket — the water park is a major separate-admission component in summer with combined options. Check what your ticket includes before planning a ride-and-slide day." },
     { "q": "Can you do SeaWorld San Antonio in one day?", "a": "The ride-and-show park, yes. Adding the water park honestly needs two days or a ruthless split. A coaster-focused morning plus the afternoon shows is the one-day core." },
     { "q": "When does the Halloween haunt run in San Antonio?", "a": "Select fall nights, late September through Halloween, as a separate ticket. Dates shift annually — this site's Halloween section carries the current expectation with a confidence label." },

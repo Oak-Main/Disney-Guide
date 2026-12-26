@@ -670,6 +670,161 @@
         "Riders from 34 inches to under 42 inches need a supervising companion who is at least 14 years old and at least 42 inches tall.",
         "Pair it with the Dragon in the first hour: Pirate Shores soaks build the afternoon queue, and Cranky stays walk-on longest before noon."
       ]
+    },
+    {
+      "slug": "galacticoaster",
+      "name": "Galacticoaster",
+      "land": null,
+      "landNote": "LEGO Galaxy is outside the guide’s land directory.",
+      "landLabel": "LEGO Galaxy",
+      "type": "roller-coaster",
+      "opened": 2026,
+      "status": "open",
+      "heightIn": 36,
+      "heightNote": "LEGOLAND California lists a 36-inch minimum; riders under 48 inches need a companion aged 14 or older and 48 inches tall. The maximum is 78 inches. Source: https://www.legoland.com/california/things-to-do/theme-park/rides/ (checked December 25, 2026).",
+      "heightMaxIn": 78,
+      "accompaniedBelowIn": 48,
+      "companionMinimum": {
+        "age": 14,
+        "heightIn": 48
+      },
+      "indoorOutdoor": "indoor",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "headliner",
+      "standalonePage": false,
+      "summary": "An indoor space coaster where you design your own spacecraft first. From 36 inches with a companion.",
+      "description": [
+        "Riders pick the nose, tail and wings of their ship on a touchscreen, save it to a wristband and see it during the ride. LEGOLAND counts more than 625 combinations and lists a top speed of 40 mph.",
+        "It is the park’s first new coaster in nearly 20 years and the center of the LEGO Galaxy area. The companion must be 14 here, not 13 as at LEGOLAND Florida."
+      ],
+      "tips": [
+        "Let children take their time at the design station. It is half the fun.",
+        "It is the newest ride in the park, so go early.",
+        "Read the [official page](https://www.legoland.com/california/things-to-do/theme-park/rides/galacticoaster/) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "lego-technic-coaster",
+      "name": "LEGO Technic Coaster",
+      "land": null,
+      "landNote": "Imagination Zone is outside the guide’s land directory.",
+      "landLabel": "Imagination Zone",
+      "type": "roller-coaster",
+      "status": "open",
+      "heightIn": 42,
+      "heightNote": "LEGOLAND California lists a 42-inch minimum and a minimum age of 4; riders under 48 inches need a companion aged 14 or older and 48 inches tall. Riding alone also requires age 6. Source: https://www.legoland.com/california/things-to-do/theme-park/rides/lego-technic-coaster/ (checked December 25, 2026).",
+      "accompaniedBelowIn": 48,
+      "companionMinimum": {
+        "age": 14,
+        "heightIn": 48
+      },
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "The fastest ride at LEGOLAND California: sharp turns and sudden drops. From 42 inches with a companion.",
+      "description": [
+        "It has an age rule as well as a height rule. Riders must be at least 4, and riding alone takes 48 inches and age 6.",
+        "The Technic Coaster runs flat hairpin turns and short, steep drops, and LEGOLAND calls it the park’s fastest ride."
+      ],
+      "tips": [
+        "The strongest coaster here for a child who has finished with The Dragon.",
+        "Sit back in the seat. The turns are sharper than they look.",
+        "Read the [official page](https://www.legoland.com/california/things-to-do/theme-park/rides/lego-technic-coaster/) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "lost-kingdom-adventure",
+      "name": "Lost Kingdom Adventure",
+      "land": null,
+      "landNote": "Land of Adventure is outside the guide’s land directory.",
+      "landLabel": "Land of Adventure",
+      "type": "dark-ride",
+      "status": "open",
+      "heightIn": 30,
+      "heightNote": "LEGOLAND California lists a 30-inch minimum. Source: https://www.legoland.com/california/things-to-do/theme-park/rides/ (checked December 25, 2026).",
+      "indoorOutdoor": "indoor",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "An indoor shooting ride through an Egyptian tomb, one of the lowest heights on this site at 30 inches.",
+      "description": [
+        "Riders aim laser blasters at mummies, skeletons and snakes as the car moves through the tomb.",
+        "LEGOLAND’s ride list gives a 30-inch minimum and does not state a companion rule there. Ask at the entrance if your child is small."
+      ],
+      "tips": [
+        "A good first dark ride with a job to do.",
+        "Indoors and short, so it fits between outdoor rides.",
+        "Read the [official page](https://www.legoland.com/california/things-to-do/theme-park/rides/) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "unikittys-disco-drop",
+      "name": "Unikitty’s Disco Drop",
+      "land": null,
+      "landNote": "THE LEGO MOVIE World is outside the guide’s land directory.",
+      "landLabel": "THE LEGO MOVIE World",
+      "type": "drop-tower",
+      "status": "open",
+      "heightIn": 40,
+      "heightNote": "LEGOLAND California lists a 40-inch minimum; riders under 48 inches need a companion aged 14 or older and 48 inches tall. Source: https://www.legoland.com/california/things-to-do/theme-park/rides/ (checked December 25, 2026).",
+      "accompaniedBelowIn": 48,
+      "companionMinimum": {
+        "age": 14,
+        "heightIn": 48
+      },
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A child-size drop tower that spins and bounces. From 40 inches with a companion who is 14 and 48 inches tall.",
+      "description": [
+        "The tower rises, drops, spins and bounces in time with Unikitty’s changing moods.",
+        "It is a gentle first drop tower, though the bouncing surprises some children."
+      ],
+      "tips": [
+        "Watch a cycle with your child first.",
+        "Emmet’s Flying Adventure Ride is in the same area with the same height rule.",
+        "Read the [official page](https://www.legoland.com/california/things-to-do/theme-park/rides/) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "slug": "emmets-flying-adventure-ride",
+      "name": "Emmet’s Flying Adventure Ride",
+      "land": null,
+      "landNote": "THE LEGO MOVIE World is outside the guide’s land directory.",
+      "landLabel": "THE LEGO MOVIE World",
+      "type": "simulator",
+      "status": "open",
+      "heightIn": 40,
+      "heightNote": "LEGOLAND California lists a 40-inch minimum; riders under 48 inches need a companion aged 14 or older and 48 inches tall. Source: https://www.legoland.com/california/things-to-do/theme-park/rides/ (checked December 25, 2026).",
+      "accompaniedBelowIn": 48,
+      "companionMinimum": {
+        "age": 14,
+        "heightIn": 48
+      },
+      "indoorOutdoor": "indoor",
+      "lightningLane": "none",
+      "queueParticipation": "unverified",
+      "tier": "major",
+      "standalonePage": false,
+      "summary": "A flying theater on Emmet’s triple-decker couch in front of a dome screen. From 40 inches with a companion.",
+      "description": [
+        "Riders sit on a triple-decker couch in front of a full-dome screen and fly through a world built from LEGO bricks.",
+        "LEGOLAND calls it the biggest attraction in THE LEGO MOVIE World."
+      ],
+      "tips": [
+        "If a child dislikes heights, tell them the flight is on a screen.",
+        "Look for Unikitty’s Disco Drop next. The height rule is the same.",
+        "Read the [official page](https://www.legoland.com/california/things-to-do/theme-park/rides/) before you go. Attraction staff make the final decision on who can ride."
+      ],
+      "lastVerified": "2026-12"
     }
   ]
 }

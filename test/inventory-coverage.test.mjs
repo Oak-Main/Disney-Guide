@@ -29,25 +29,25 @@ const data = await loadData('coasterguide')
 const seasonal = await loadSeasonal('coasterguide', data)
 const park = data.parkBySlug.get('magic-mountain')
 
-test('Magic Mountain has twelve catalog records, ten current records and two closed reference records', () => {
+test('Magic Mountain has 21 catalog records, 19 current records and two closed reference records', () => {
   assert.deepEqual(attractionCoverage(park), {
-    catalogCount: 12, currentCount: 10, nonCurrentCount: 2, closedCount: 2, otherCount: 0, areasCovered: park.lands.length,
+    catalogCount: 21, currentCount: 19, nonCurrentCount: 2, closedCount: 2, otherCount: 0, areasCovered: park.lands.length,
   })
   assert.deepEqual(park.coverage, attractionCoverage(park))
   const directory = ridesPage(park, data).html
   assert.match(directory, /Attractions currently covered by CoasterReady/)
-  assert.match(directory, /Catalog records<\/span><span class="hero__meta-value">12/)
-  assert.match(directory, /Current attractions covered<\/span><span class="hero__meta-value">10/)
+  assert.match(directory, /Catalog records<\/span><span class="hero__meta-value">21/)
+  assert.match(directory, /Current attractions covered<\/span><span class="hero__meta-value">19/)
   assert.match(directory, /Non-current records<\/span><span class="hero__meta-value">2/)
   assert.match(directory, /complete official operating inventory/)
   assert.match(directory, /temporary closures and day-of operations are separate/)
-  assert.doesNotMatch(directory, /Every attraction at Six Flags Magic Mountain|All 10 operating attractions|all 10<\/title>/)
+  assert.doesNotMatch(directory, /Every attraction at Six Flags Magic Mountain|All 19 operating attractions|all 19<\/title>/)
   const currentSection = directory.split('Closed and non-current catalog records')[0]
   assert.doesNotMatch(currentSection, />X2<|>Superman: Escape from Krypton</)
   const schema = JSON.parse(directory.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph']
   const list = schema.find((record) => record['@type'] === 'ItemList')
   assert.match(list.name, /covered by this guide/)
-  assert.equal(list.numberOfItems, 10)
+  assert.equal(list.numberOfItems, 19)
 })
 
 test('hub, land and planning counts describe coverage rather than a complete park or land inventory', () => {

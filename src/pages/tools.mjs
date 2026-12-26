@@ -207,7 +207,7 @@ export function heightCheckerPage (data) {
         name: park.name,
         url: park.url,
         rides: park.attractions
-          .filter((a) => isCurrentAttraction(a) && ['roller-coaster', 'dark-ride', 'water-ride', 'simulator', 'spinner', 'train', 'boat-ride', 'interactive-game'].includes(a.type))
+          .filter((a) => isCurrentAttraction(a) && ['roller-coaster', 'dark-ride', 'water-ride', 'simulator', 'spinner', 'drop-tower', 'train', 'boat-ride', 'interactive-game'].includes(a.type))
           .map((a) => ({ n: a.name, ...eligibilityPayload(a) })),
       }))
       .filter((p) => p.rides.length),
@@ -597,7 +597,7 @@ export function careerLadderPage (data) {
     ${AEO.genericToolAeoBlock({
       id: `${data.operator}-career-ladder`,
       name: `${site.brand.shortName} Career Ladder`,
-      summary: `Maps current verified coaster minimums from 34 to 54 inches while preserving unverified heights and historical ride credits separately.`,
+      summary: `Maps current verified coaster minimums from 36 to 54 inches while preserving unverified heights and historical ride credits separately.`,
       data,
     })}
     ${C.section({

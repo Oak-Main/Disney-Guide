@@ -15,7 +15,7 @@
   "tagline": "The self-declared coaster capital of the world, and for once the marketing is close to true.",
   "summary": "Six Flags Magic Mountain in Valencia holds more roller coasters than any other park on this site, stacked on a hillside an hour north of Los Angeles. It is a coaster park first and a theme park second, and the crowds are Disneyland-sized on summer Saturdays.",
   "intro": [
-    "Magic Mountain opened in 1971 as a family park and spent the next five decades building a broad coaster lineup. This guide currently tracks ten current coaster records, plus historical pages for retired X2 and permanently closed Superman: Escape from Krypton. That is the guide’s coverage, not a claim to the park’s complete operating coaster count; check current park operations before planning a visit.",
+    "Magic Mountain opened in 1971 as a family park and spent the next five decades building a broad coaster lineup. This guide lists 16 current coasters, plus historical pages for retired X2 and permanently closed Superman: Escape from Krypton. The 16 were matched to the park’s ride pages in December 2026; check current park operations before planning a visit.",
     "The park is built on a hill, but official land labels matter when planning it: Ninja is in Samurai Summit, Tatsu is in Rapids Camp Crossing, Twisted Colossus is in Screampunk District and Goliath is in Goliath Plaza. Use the current official park map for walking routes rather than assuming those rides share a land.",
     "Magic Mountain’s current all-day paid queue products are Fast Lane Reserve and Fast Lane Ultimate. They apply to participating rides under the selected date’s rules and availability. Check the operating calendar, current price and the party’s ride priorities before deciding whether a product adds value."
   ],
@@ -31,8 +31,8 @@
     "Dark-ride and show people"
   ],
   "stats": {
-    "attractionCount": 10,
-    "ridesWithHeightRequirements": 10,
+    "attractionCount": 19,
+    "ridesWithHeightRequirements": 19,
     "tallestRequirement": 54,
     "typicalFullDayHours": "10–12 hours",
     "minimumDaysRecommended": 1,
@@ -264,7 +264,7 @@
       },
       {
         "title": "Measure everyone before you leave",
-        "body": "The current coasters this guide tracks require 42, 48 or 54 inches. A 46-inch child can meet Ninja’s 42-inch minimum, but cannot meet Gold Rusher’s or Twisted Colossus’s 48-inch minimum. Check all other restrictions too; attraction staff make the final eligibility determination."
+        "body": "The coasters here require 36, 42, 48 or 54 inches. A 46-inch child can meet Ninja’s 42-inch minimum, but cannot meet Gold Rusher’s or Twisted Colossus’s 48-inch minimum. Check all other restrictions too; attraction staff make the final eligibility determination."
       },
       {
         "title": "Lockers are per-ride here",
@@ -420,7 +420,7 @@
   "faqs": [
     {
       "q": "How many roller coasters does Magic Mountain have?",
-      "a": "This guide tracks ten current coaster records at Magic Mountain and keeps X2 and Superman: Escape from Krypton as historical pages. That is the site’s coverage, not the park’s complete operating coaster count. Check Six Flags’ current attraction list and daily operations for a park-wide count."
+      "a": "This guide lists 16 current coasters at Magic Mountain, from Canyon Cruiser at 36 inches to Tatsu at 54, matched to the park’s ride pages on December 25, 2026. X2 is retired and Superman: Escape from Krypton is closed, so neither is counted. Check daily operations before you go, because not every coaster runs every day."
     },
     {
       "q": "Can you do Magic Mountain in one day?",
@@ -428,7 +428,7 @@
     },
     {
       "q": "What is the height requirement situation at Magic Mountain?",
-      "a": "Among the current coasters this guide tracks, Ninja requires 42 inches; Gold Rusher, Goliath and Twisted Colossus require 48; West Coast Racers, Tatsu, Full Throttle, Viper, Batman and Riddler’s Revenge require 54. Gold Rusher is not an under-48-inch option. Height alone does not establish permission to ride; all other restrictions apply and attraction staff decide final eligibility."
+      "a": "Road Runner Express and Canyon Cruiser require 36 inches and Ninja 42. Gold Rusher, Goliath, Twisted Colossus, Wonder Woman Flight of Courage, Apocalypse, The Great American Revolution and Lex Luthor: Drop of Doom require 48. CraZanity requires 52. West Coast Racers, Tatsu, Full Throttle, Viper, Batman, Riddler’s Revenge and Scream require 54. Justice League takes riders from 42 inches with a companion, or 48 alone. Gold Rusher is not an under-48-inch option. Height alone does not establish permission to ride; all other restrictions apply and attraction staff decide final eligibility."
     },
     {
       "q": "Is Fast Lane worth it at Magic Mountain?",

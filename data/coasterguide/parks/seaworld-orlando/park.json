@@ -12,7 +12,7 @@
   "tagline": "Three B&M coasters and a marine park — Mako's airtime, Kraken's loops, Manta's flight, on the water.",
   "summary": "SeaWorld Orlando holds the most coaster-dense lineup of the three SeaWorld parks — Mako, Kraken and Manta are three B&M coasters that would headline most regional parks — alongside the marine exhibits and presentations that define the brand.",
   "intro": [
-    "SeaWorld Orlando is the thrill flagship of the SeaWorld parks: Mako, a 200-foot B&M hypercoaster with real airtime; Kraken, a floorless looper with seven inversions; Manta, a flying coaster whose queue passes a real ray aquarium; plus the newer Ice Breaker launch and Pipeline's standing surf format. Five coasters of that quality in one marine park is a genuine Orlando anomaly.",
+    "SeaWorld Orlando is the thrill flagship of the SeaWorld parks: Mako, a 200-foot B&M hypercoaster with real airtime; Kraken, a floorless looper with seven inversions; Manta, a flying coaster whose queue passes a real ray aquarium; plus the newer Ice Breaker launch and Pipeline's standing surf format. Penguin Trek, a family launch coaster, joined them in 2024. Six coasters of that size in one marine park is a genuine Orlando anomaly.",
     "The park's rhythm is the show schedule layered under the ride lineup — the orca presentation, the dolphin theater and the sea lion show pace the day exactly as the rides do, and the queues for both rise and fall together. The interleave is the skill: Mako during the dolphin show, the aquariums during the heat, the coasters again at dusk.",
     "Zone names are approximate clusters as at every SeaWorld — the parks don't publish hard land boundaries. What is not approximate is the park's position on the Sea-to-Sky corridor: twenty minutes from the Disney property, ten from Universal, and a genuinely different park from either.",
     "The park's separately-ticketed fall haunt runs select nights in late September through October and is one of Orlando's three major Halloween events alongside the Disney and Universal parties — this site's Halloween section covers the SeaWorld one."
@@ -20,8 +20,8 @@
   "bestFor": ["Coaster enthusiasts in Orlando", "Mixed thrill-and-animal families", "Show-paced park days", "Non-Disney Orlando days"],
   "notIdealFor": ["Readers wanting hard land maps", "Guests avoiding marine-animal venues on principle", "Pure-thrill summer afternoons (storm closures)"],
   "stats": {
-    "attractionCount": 8,
-    "ridesWithHeightRequirements": 7,
+    "attractionCount": 11,
+    "ridesWithHeightRequirements": 10,
     "tallestRequirement": 54,
     "typicalFullDayHours": "8–10 hours",
     "minimumDaysRecommended": 1
@@ -76,11 +76,11 @@
   ],
   "firstTimer": {
     "intro": [
-      "SeaWorld Orlando is a five-coaster park hiding inside a marine park, and the planning is the interleave: coasters at rope drop and dusk, shows and aquariums in the middle. The visitors who struggle are the ones who treat it as one thing or the other.",
+      "SeaWorld Orlando is a six-coaster park hiding inside a marine park, and the planning is the interleave: coasters at rope drop and dusk, shows and aquariums in the middle. The visitors who struggle are the ones who treat it as one thing or the other.",
       "The park is compact and flat, ten minutes from Universal and twenty from Disney — the easy third pole of an Orlando trip."
     ],
     "beforeYouGo": [
-      { "title": "Quick Queue is a real product here", "body": "SeaWorld's line-skip covers the coaster lineup in tiers, and at this park — five headliners — the top tier genuinely transforms a busy day. This site's line-skip guide prices the tiers as of July 2026." },
+      { "title": "Quick Queue is a real product here", "body": "SeaWorld's line-skip covers the coaster lineup in tiers, and at this park, with six big coasters, the top tier genuinely transforms a busy day. This site's line-skip guide prices the tiers as of July 2026." },
       { "title": "Storm math", "body": "Florida summer afternoons close coasters on distant lightning alone. The morning-first plan is not preference here; it is weather strategy." },
       { "title": "The haunt is a separate night", "body": "The fall haunt is separately ticketed and intense — families should verify their date; haunt fans should book the best nights early." }
     ],
@@ -151,9 +151,9 @@
   ],
   "faqs": [
     { "q": "What is the best ride at SeaWorld Orlando?", "a": "Mako. The 200-foot B&M hyper delivers the biggest airtime in the SeaWorld chain and one of the best coaster laps in Orlando, full stop. Kraken's seven inversions and Manta's flight are the supporting marquee." },
-    { "q": "What are the height requirements at SeaWorld Orlando?", "a": "Mako, Kraken, Manta and Pipeline require 54 inches. Ice Breaker starts at 48, with a supervising companion for riders under 54. Journey to Atlantis and Infinity Falls start at 42, with a supervising companion for riders under 48, and Infinity Falls has a 77-inch maximum. These come from SeaWorld Orlando's July 2026 accessibility guide; confirm them again before promising a rider." },
+    { "q": "What are the height requirements at SeaWorld Orlando?", "a": "Mako, Kraken, Manta and Pipeline require 54 inches. Ice Breaker starts at 48, with a supervising companion for riders under 54. Journey to Atlantis and Infinity Falls start at 42, with a supervising companion for riders under 48, and Infinity Falls has a 77-inch maximum. Penguin Trek takes riders from 42 to 78 inches, with a companion for anyone under 52. Expedition Odyssey starts at 39 inches and Super Grover’s Box Car Derby at 38, both with a companion for smaller riders. These come from SeaWorld Orlando's July 2026 accessibility guide; confirm them again before promising a rider." },
     { "q": "How does SeaWorld compare to Disney and Universal?", "a": "Fewer rides, different rhythm. The coaster core is genuinely competitive — Mako would be the best coaster at either neighbor — but the park's other half is animal exhibits and presentations, not dark rides. It rewards the interleave and punishes a rides-only checklist." },
-    { "q": "Can you do SeaWorld Orlando in one day?", "a": "Yes, comfortably: five coasters, the headline shows and the aquariums fit a full day at a relaxed pace. A half-day covers the coasters at rope drop plus one show." },
+    { "q": "Can you do SeaWorld Orlando in one day?", "a": "Yes, comfortably: six big coasters, the headline shows and the aquariums fit a full day at a relaxed pace. A half-day covers the coasters at rope drop plus one show." },
     { "q": "When does the Halloween haunt run in Orlando?", "a": "Select fall nights, late September through Halloween, as a separate ticket. It is one of Orlando's three major Halloween events alongside the Disney and Universal parties. Dates shift annually — this site's Halloween section carries the current expectation with a confidence label." },
     { "q": "Is Quick Queue worth it?", "a": "On weekdays, rarely. On summer weekends and haunt-season Saturdays, the upper tier is the difference between a full credit day and half of one. The line-skip guide prices the tiers as of July 2026." }
   ],

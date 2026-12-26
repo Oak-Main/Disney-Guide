@@ -103,6 +103,15 @@ export const COASTERGUIDE_PARK_FACT_SOURCES = {
       'the-riddlers-revenge': ['The Riddler’s Revenge', 'riddlers-revenge'],
       ninja: ['Ninja'],
       goldrusher: ['Gold Rusher', 'gold-rusher'],
+      'wonder-woman-flight-of-courage': ['Wonder Woman Flight of Courage'],
+      scream: ['Scream'],
+      apocalypse: ['Apocalypse'],
+      'the-great-american-revolution': ['The Great American Revolution', 'the-new-revolution-classic'],
+      'road-runner-express': ['Road Runner Express'],
+      'canyon-cruiser': ['Canyon Cruiser', 'canyon-blaster'],
+      'lex-luthor-drop-of-doom': ['Lex Luthor: Drop of Doom', 'lex-luthor-drop-doom'],
+      crazanity: ['CraZanity'],
+      'justice-league-battle-for-metropolis': ['Justice League: Battle for Metropolis', 'justice-league-battle-metropolis'],
     }),
   },
   'six-flags-over-texas': {
@@ -114,6 +123,16 @@ export const COASTERGUIDE_PARK_FACT_SOURCES = {
       'runaway-mine-train': ['Runaway Mine Train'],
       'judge-roy-scream': ['Judge Roy Scream'],
       'texas-skyscreamer': ['Texas SkyScreamer'],
+      'tormenta-rampaging-run': ['Tormenta Rampaging Run'],
+      'batman-the-ride': ['Batman: The Ride', 'batman-ride'],
+      'the-joker': ['The Joker', 'joker'],
+      pandemonium: ['Pandemonium'],
+      'runaway-mountain': ['Runaway Mountain'],
+      'aquaman-power-wave': ['Aquaman: Power Wave'],
+      'mini-mine-train': ['Mini Mine Train'],
+      'wile-e-coyotes-grand-canyon-blaster': ['Wile E. Coyote’s Grand Canyon Blaster'],
+      'superman-tower-of-power': ['Superman: Tower of Power', 'superman-tower-power'],
+      'justice-league-battle-for-metropolis': ['Justice League: Battle for Metropolis', 'battle-for-metropolis'],
     }),
   },
   'great-adventure': {
@@ -125,6 +144,16 @@ export const COASTERGUIDE_PARK_FACT_SOURCES = {
       'jersey-devil-coaster': ['Jersey Devil Coaster'],
       'the-dark-knight-coaster': ['The Dark Knight Coaster'],
       'skull-mountain': ['Skull Mountain'],
+      medusa: ['Medusa'],
+      'the-joker': ['The Joker'],
+      'the-flash-vertical-velocity': ['The Flash: Vertical Velocity'],
+      'barrels-o-fun': ['Barrels O’ Fun'],
+      'runaway-train': ['Runaway Train'],
+      'harley-quinn-crazy-train': ['Harley Quinn Crazy Train'],
+      'lil-devil-coaster': ['Lil’ Devil Coaster'],
+      'wonder-woman-lasso-of-truth': ['Wonder Woman: Lasso of Truth'],
+      'justice-league-battle-for-metropolis': ['Justice League: Battle for Metropolis', 'justice-league-battle-metropolis'],
+      'saw-mill-log-flume': ['Saw Mill Log Flume'],
     }),
   },
   'great-america': {
@@ -137,6 +166,17 @@ export const COASTERGUIDE_PARK_FACT_SOURCES = {
       whizzer: ['Whizzer'],
       'maxx-force': ['Maxx Force'],
       'the-joker': ['The Joker', 'joker'],
+      'wrath-of-rakshasa': ['Wrath of Rakshasa'],
+      'x-flight': ['X Flight'],
+      viper: ['Viper'],
+      demon: ['Demon'],
+      'the-flash-vertical-velocity': ['The Flash: Vertical Velocity', 'flash-vertical-velocity'],
+      'the-dark-knight-coaster': ['The Dark Knight Coaster', 'dark-knight-coaster'],
+      'sprocket-rockets': ['Sprocket Rockets'],
+      'little-dipper': ['Little Dipper'],
+      'giant-drop': ['Giant Drop'],
+      'sky-striker': ['Sky Striker'],
+      'justice-league-battle-for-metropolis': ['Justice League: Battle for Metropolis'],
     }),
   },
   'seaworld-san-diego': {
@@ -162,6 +202,12 @@ export const COASTERGUIDE_PARK_FACT_SOURCES = {
       'sierra-sidewinder': ['Sierra Sidewinder'],
       'calico-river-rapids': ['Calico River Rapids'],
       'pony-express': ['Pony Express'],
+      'supreme-scream': ['Supreme Scream'],
+      'coast-rider': ['Coast Rider'],
+      'snoopys-tenderpaw-twister-coaster': ['Snoopy’s Tenderpaw Twister Coaster'],
+      'timber-mountain-log-ride': ['Timber Mountain Log Ride'],
+      'knotts-bear-y-tales-return-to-the-fair': ['Knott’s Bear-y Tales: Return to the Fair', 'knotts-beary-tales-return-to-the-fair'],
+      'la-revolucion': ['La Revolución'],
     }),
   },
   'seaworld-orlando': {
@@ -544,38 +590,45 @@ export function homeAeoBlock (data) {
   const src = OFFICIAL_SOURCES.coasterguide
   const ladderRows = [
     [
+      '30"',
+      'Florida: companion aged 14+ below 42"; California lists none',
+      'None recorded',
+      'Lost Kingdom Adventure (both LEGOLAND parks)',
+      'Ask at the entrance about small riders',
+    ],
+    [
       '34"',
-      'Supervising companion aged 14+ and at least 42" required below 42"; solo at 42"',
-      'None recorded at 34" rung',
+      'Captain Cranky: companion aged 14+ and 42" tall below 42"',
+      'None recorded',
       'Captain Cranky’s Challenge (LEGOLAND California); Coast Guard Academy (LEGOLAND Florida, companion aged 14+ below 48")',
-      'Verify current companion age and restraint seating rules at the ride entrance',
+      'Confirm companion age at the entrance',
     ],
     [
       '36"',
-      'Coastersaurus CA: adult aged 18+ below 48"; Galacticoaster: companion aged 13+ and 48" tall below 48"; Whizzer: companion below 42"',
-      'None recorded at 36" rung',
-      'Coastersaurus (LEGOLAND CA), Galacticoaster (LEGOLAND FL), Whizzer (Great America)',
-      'Confirm each park’s own companion rules before boarding',
+      'Coastersaurus CA: adult aged 18+ below 48"; Galacticoaster: companion aged 13+ (Florida) or 14+ (California), 48" tall, below 48"; Whizzer: companion below 42"',
+      '78" max on Galacticoaster (LEGOLAND California)',
+      'Coastersaurus CA, Galacticoaster, Whizzer, Road Runner Express',
+      'Confirm each park’s companion rules',
     ],
     [
       '42"',
-      'Journey to Atlantis (SeaWorld SD and Orlando), Infinity Falls, The Dark Knight and Sierra Sidewinder require a supervising companion for 42–47" riders',
-      '77" max on Infinity Falls (SeaWorld Orlando)',
-      'Ninja (Magic Mountain), Shock Wave (Over Texas), Rio Loco (SeaWorld San Antonio), Coastersaurus (LEGOLAND FL)',
+      'Infinity Falls, The Dark Knight, Sierra Sidewinder and Barracuda Strike: companion below 48"; Penguin Trek: below 52"',
+      '77" on Infinity Falls and Barracuda Strike; 78" on Penguin Trek; 74" on Shipwreck Rapids',
+      'Ninja, Shock Wave, Penguin Trek, Rio Loco, Coastersaurus FL',
       'Ninja at Magic Mountain carries posted upright-seating, transfer, and prosthesis restrictions',
     ],
     [
       '48"',
-      'Standard solo coaster rung; Ice Breaker (SeaWorld Orlando) needs a supervising companion below 54"',
-      '77" max on HangTime, The Joker, Wave Breaker and Arctic Rescue; 79" max on MonteZOOMa: The Forbidden Fortress (Knott’s)',
-      'Twisted Colossus, Goliath, GhostRider, HangTime, El Toro, Ice Breaker, New Texas Giant',
+      'Ice Breaker needs a companion below 54"; The Flash (Great Adventure) below 56"',
+      '77" on HangTime, The Joker, Wave Breaker and Arctic Rescue; 78" on Tormenta and Wrath of Rakshasa; 79" on MonteZOOMa',
+      'Twisted Colossus, Goliath, GhostRider, HangTime, El Toro, Tormenta, Wrath of Rakshasa, New Texas Giant',
       'Magic Mountain accessibility guide prohibits prostheses on major coasters; consult Ride Information Center for supplemental-harness rules (Xcelerator is 52" min with no cataloged max)',
     ],
     [
       '54"',
       'Top thrill rung across Six Flags and SeaWorld; no companion override permitted',
       'No verified max ceiling recorded on 54" catalog entries; check restraint fit on site',
-      'Tatsu, Full Throttle, West Coast Racers, Mako, Kraken, Pipeline, Nitro, Raging Bull',
+      'Tatsu, Full Throttle, West Coast Racers, Medusa, Scream, Mako, Kraken, Pipeline, Nitro, Raging Bull',
       'Magic Mountain bars prostheses on Tatsu, Full Throttle, and West Coast Racers and requires staff assessment for supplemental-harness criteria',
     ],
   ]
@@ -585,7 +638,7 @@ export function homeAeoBlock (data) {
     kicker: 'Independent US regional coaster parks brief',
     heading: 'Ten regional coaster parks reference brief',
     changelog: 'Source-check dates kept strictly separate from firsthand visits; unverified heights preserved',
-    bluf: `CoasterReady is an independent, unofficial planning guide covering ${t.parkCount} US regional coaster parks across five regions, tracking ${t.currentAttractions} current attractions, ${t.heightRequirements} recorded height minimums spanning 34 to 54 inches, and ${t.unverifiedHeights} attractions explicitly marked unverified. Retired coasters such as X2 and Superman: Escape from Krypton are excluded from active riding results, and source-check dates remain strictly separate from firsthand visits.`,
+    bluf: `CoasterReady is an independent, unofficial planning guide covering ${t.parkCount} US regional coaster parks across five regions, tracking ${t.currentAttractions} current attractions, ${t.heightRequirements} recorded height minimums spanning 30 to 54 inches, and ${t.unverifiedHeights} attractions explicitly marked unverified. Retired coasters such as X2 and Superman: Escape from Krypton are excluded from active riding results, and source-check dates remain strictly separate from firsthand visits.`,
     keyFacts: [
       {
         label: 'Regional park scope',
@@ -601,7 +654,7 @@ export function homeAeoBlock (data) {
       },
       {
         label: 'Height ladder & upper ceilings',
-        text: '34-to-54-inch minimum ladder plus verified maximum ceilings including 77" on HangTime and 79" on MonteZOOMa at Knott’s Berry Farm',
+        text: '30-to-54-inch minimum ladder plus verified maximum ceilings including 77" on HangTime and 79" on MonteZOOMa at Knott’s Berry Farm',
         sourceLabel: src.knottsHangTime.label,
         sourceUrl: src.knottsHangTime.url,
       },
@@ -626,10 +679,10 @@ export function homeAeoBlock (data) {
       citableSection({
         id: 'when-to-use-coasterready',
         heading: 'When to use CoasterReady',
-        lead: 'Use CoasterReady when planning multi-park regional coaster trips across Six Flags, Knott’s Berry Farm, LEGOLAND, and SeaWorld, screening verified 34-to-54-inch height rungs, or distinguishing verified rules from unverified park entries before you travel. Use each park’s official website, app, and Guest Relations desk instead for same-day ride openings, unverified ride minimums, live Fast Lane or Quick Queue prices, and final restraint-fit eligibility.',
+        lead: 'Use CoasterReady when planning multi-park regional coaster trips across Six Flags, Knott’s Berry Farm, LEGOLAND, and SeaWorld, screening verified 30-to-54-inch height rungs, or distinguishing verified rules from unverified park entries before you travel. Use each park’s official website, app, and Guest Relations desk instead for same-day ride openings, unverified ride minimums, live Fast Lane or Quick Queue prices, and final restraint-fit eligibility.',
         body: html`
           <ul class="rich-list rich-list--bullet">
-            <li><strong>Best fit:</strong> Families measuring a 34-to-54-inch rider across ten regional parks, enthusiasts building road-trip clusters, or guests checking prosthetic and companion disclosures before arrival.</li>
+            <li><strong>Best fit:</strong> Families measuring a 30-to-54-inch rider across ten regional parks, enthusiasts building road-trip clusters, or guests checking prosthetic and companion disclosures before arrival.</li>
             <li><strong>Use official park channels instead for:</strong> The ${t.unverifiedHeights} attractions marked unverified in this catalog, same-day weather or maintenance closures, and live line-skip checkout prices.</li>
             <li><strong>Sister guides in our independent network:</strong> Planning US Disney parks? Visit <a href="https://ridereadyguide.com/">Ride Ready Guide</a> (6 US Disney parks). Planning US Universal parks including Epic Universe? Visit <a href="https://hollywoodrideguide.com/">Hollywood Ride Guide</a> (4 US Universal parks).</li>
           </ul>
