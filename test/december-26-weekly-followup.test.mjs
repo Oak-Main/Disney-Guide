@@ -6,7 +6,7 @@ const read = path => JSON.parse(readFileSync(new URL('../data/' + path, import.m
 
 test('December price comparison retains the September bands and separate renewal dates', () => {
   const prices = read('coasterguide/seasonal/prices/annual-passes.json')
-  assert.equal(prices.rows.length, 8)
+  assert.equal(prices.rows.length, 7)
   assert.equal(prices.freshness.verified, '2026-12')
   assert.equal(prices.freshness.reviewBy, '2027-01')
   assert.match(prices.priceNote.body, /different pass tiers, not the price of one pass changing by visit date/)
@@ -16,7 +16,8 @@ test('December price comparison retains the September bands and separate renewal
   assert.match(prices.rows.find(r => r.label.startsWith('LEGOLAND Florida')).note, /sale end was not verified/)
   const archive = prices.sections.find(s => s.heading.startsWith('September 2026 archive'))
   assert.match(archive.body.join(' '), /Knott’s all tiers \$115–\$215/)
-  assert.equal(prices.rows.find(r => r.label.startsWith('SeaWorld')).asOf, 'September 2026')
+  assert.ok(prices.rows.every(r => r.asOf === 'December 26, 2026'))
+  assert.match(archive.body.join(' '), /SeaWorld comparison was \$120–\$200 across parks in September 2026/)
 })
 
 test('California Premium pass One Shot is distinct from paid Fastrack in both guides', () => {
@@ -30,7 +31,11 @@ test('California Premium pass One Shot is distinct from paid Fastrack in both gu
     assert.ok(guide.sections.some(s => s.body.some(p => p.startsWith('Florida’s [Premium Annual Pass One Shot benefit]'))))
   }
   const prices = read('coasterguide/seasonal/prices/line-skip.json')
-  assert.ok(prices.rows.filter(r => r.label.includes('Knott')).every(r => r.asOf === 'September 2026'))
+  const historicKnotts = prices.rows.filter(r => r.label.includes('Knott'))
+  assert.equal(historicKnotts.length, 2)
+  assert.ok(historicKnotts.every(r => r.asOf === 'September 2026'))
+  assert.equal(prices.freshness.verified, '2026-12')
+  assert.equal(read('coasterguide/guides/line-skip-passes.json').lastVerified, '2026-12')
   assert.match(prices.sections.find(s => s.heading.startsWith('Knott’s Fast Lane')).body.join(' '), /starting at \$75.*\$699.*\$999/)
 })
 
@@ -53,6 +58,7 @@ test('NYE notes distinguish campuses and expire after December 31', () => {
 test('Orlando Express copy does not promise disputed Epic Platinum coverage', () => {
   const guide = read('universal/guides/express-pass.json').sections.find(s => s.id === 'platinum-pass-express')
   assert.match(guide.body.join(' '), /one Express entry per ride.*footnote on the same page excludes it/)
+  assert.match(guide.body.join(' '), /Visits using annual passes that include Epic Universe start January 4, 2027/)
   assert.match(guide.body.join(' '), /Helios Grand Hotel alone does not include Express Unlimited/)
   const pass = read('universal/seasonal/prices/annual-passes.json').rows.find(r => r.label === 'Platinum pass with Epic Universe')
   assert.match(pass.note, /footnote excludes Epic Universe.*Confirm with Universal/)

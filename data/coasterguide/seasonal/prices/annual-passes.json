@@ -76,16 +76,6 @@
       ],
       "asOf": "December 26, 2026",
       "note": "[Florida passes](https://www.legoland.com/florida/tickets-passes/annual-passes/) were $149 Standard, $199 Preferred and $249 Premium, compared with $179/$249/$299 respectively. Standard covers the theme park, Peppa Pig and SEA LIFE with blockouts. Preferred adds the water park, regional attractions and standard parking with no listed pass blockouts; Premium adds wider eligible Merlin access. A Florida sale end was not verified."
-    },
-    {
-      "label": "SeaWorld · historical reference, multiple parks",
-      "resort": "orlando",
-      "rangeUsd": [
-        120,
-        200
-      ],
-      "asOf": "September 2026",
-      "note": "San Antonio's ladder ran $154.99–$179.99; the Platinum tier at $189 carries Quick Queue discounts and all-park SeaWorld access. 2026 pass-holders at San Antonio hold free unlimited admission through the year — the Fun Card mechanics, folded in."
     }
   ],
   "sections": [
@@ -107,7 +97,8 @@
       "heading": "September 2026 archive — not current prices",
       "body": [
         "The earlier guide recorded September 2026 planning bands before this December refresh. These figures are retained for comparison only, not as available offers, current tier equivalents or a quote. They mixed entry and upper-tier estimates, so do not interpret the difference as the exact change in the price of an identical product.",
-        "September ranges recorded in the earlier guide: Six Flags entry pass or membership $79–$150; Magic Mountain upper tiers $340–$400; other covered Six Flags upper tiers $100–$250; Knott’s all tiers $115–$215; LEGOLAND California $189–$310 and Florida $160–$280. The current dated observations are in the table above."
+        "September ranges recorded in the earlier guide: Six Flags entry pass or membership $79–$150; Magic Mountain upper tiers $340–$400; other covered Six Flags upper tiers $100–$250; Knott’s all tiers $115–$215; LEGOLAND California $189–$310 and Florida $160–$280. The current dated observations are in the table above.",
+        "The earlier SeaWorld comparison was $120–$200 across parks in September 2026. It recorded San Antonio’s $154.99–$179.99 ladder and a $189 Platinum tier with historical Quick Queue and multi-park benefits. The earlier 2026 Fun Card/admission note applied to that year only. These are historical observations, not current SeaWorld offers; confirm today’s products directly with the operator."
       ]
     },
     {
@@ -153,7 +144,7 @@
   "freshness": {
     "verified": "2026-12",
     "confidence": "confirmed",
-    "sourceNote": "Six Flags, Knott’s and LEGOLAND operator pages checked December 26, 2026. Current rows use advertised offers, not checkout quotes. The preceding September ranges and the SeaWorld row are historical records; confirm current prices before purchase. The December 27, December 31 and January 3 offer deadlines are not extended by this review month.",
+    "sourceNote": "Six Flags, Knott’s and LEGOLAND operator pages checked December 26, 2026. Current rows use advertised offers, not checkout quotes. The preceding September ranges and the SeaWorld reference are historical records; confirm current prices before purchase. The December 27, December 31 and January 3 offer deadlines are not extended by this review month.",
     "reviewBy": "2027-01",
     "cycle": "rolling"
   },
@@ -161,5 +152,5 @@
     "title": "How to read the dated pass prices",
     "body": "The range for each park spans different pass tiers, not the price of one pass changing by visit date. The December 26 figures reflect advertisements, not checkout quotes. Taxes, fees and eligibility may change; offers can end. The separate September archive and SeaWorld reference are historical."
   },
-  "tableCaption": "December 26, 2026 advertised paid-in-full pass tiers, except the explicitly dated historical SeaWorld row."
+  "tableCaption": "December 26, 2026 advertised paid-in-full pass tiers; September figures appear separately in the archive below."
 }
