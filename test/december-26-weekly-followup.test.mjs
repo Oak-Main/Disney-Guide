@@ -8,6 +8,7 @@ test('December price comparison retains the September bands and separate renewal
   const prices = read('coasterguide/seasonal/prices/annual-passes.json')
   assert.equal(prices.rows.length, 8)
   assert.equal(prices.freshness.verified, '2026-12')
+  assert.equal(prices.freshness.reviewBy, '2027-01')
   assert.match(prices.priceNote.body, /different pass tiers, not the price of one pass changing by visit date/)
   assert.deepEqual(prices.rows.find(r => r.label.startsWith('Knott')).rangeUsd, [140, 375])
   assert.match(prices.rows.find(r => r.label.startsWith('Great America')).note, /December 27, 2026.*January 4, 2027 for Gold and January 3 for Prestige/)
