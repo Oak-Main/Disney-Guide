@@ -151,10 +151,15 @@
     }
   ],
   "freshness": {
-    "verified": "2026-09",
-    "confidence": "expected",
+    "verified": "2026-12",
+    "confidence": "confirmed",
     "sourceNote": "Six Flags, Knott’s and LEGOLAND operator pages checked December 26, 2026. Current rows use advertised offers, not checkout quotes. The preceding September ranges and the SeaWorld row are historical records; confirm current prices before purchase.",
     "reviewBy": "2026-12",
     "cycle": "rolling"
-  }
+  },
+  "priceNote": {
+    "title": "How to read the dated pass prices",
+    "body": "The range for each park spans different pass tiers, not the price of one pass changing by visit date. The December 26 figures reflect advertisements, not checkout quotes. Taxes, fees and eligibility may change; offers can end. The separate September archive and SeaWorld reference are historical."
+  },
+  "tableCaption": "December 26, 2026 advertised paid-in-full pass tiers, except the explicitly dated historical SeaWorld row."
 }
