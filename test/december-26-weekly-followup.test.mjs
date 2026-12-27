@@ -47,7 +47,7 @@ test('NYE notes distinguish campuses and expire after December 31', () => {
   assert.match(fl.note, /7 p\.m\. ET.*6:15 p\.m\. ET/)
   for (const n of [ca, fl]) assert.equal(n.until, '2026-12-31')
   const orlando = read('universal/seasonal/visit-notes/december-2026-orlando.json').filter(n => n.name === 'December 31 New Year’s Eve')
-  assert.equal(orlando.length, 3)
+  assert.deepEqual(orlando.map(n => n.parkSlug).sort(), ['epic-universe', 'islands-of-adventure', 'universal-studios-florida'])
   assert.ok(orlando.every(n => n.until === '2026-12-31' && n.showInFirstTimer && new URL(n.source).protocol === 'https:' && new URL(n.source).hostname === 'media.universalparksusa.com'))
   assert.match(orlando.find(n => n.parkSlug === 'epic-universe').note, /Cosmos Fountain.*as the park closes/)
   const hollywood = read('universal/seasonal/visit-notes/december-2026-hollywood.json').find(n => n.name === 'December 31 EVE celebration')
