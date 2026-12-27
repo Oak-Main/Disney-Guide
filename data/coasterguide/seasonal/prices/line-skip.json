@@ -79,11 +79,18 @@
       ]
     },
     {
+      "heading": "Knott’s Fast Lane: December 26, 2026 observation",
+      "body": [
+        "The [official Knott’s Fast Lane page](https://www.sixflags.com/knotts/fast-lane) advertised Daily Fast Lane starting at $75 and All Season Fast Lane at $699, reduced from $999, on December 26, 2026. These are advertised figures before applicable tax, not a dated cart quote. Admission is separate; availability and participating rides can change. The September examples above remain historical."
+      ]
+    },
+    {
       "heading": "LEGOLAND Fastrack: separate California and Florida price evidence",
       "body": [
         "Both LEGOLAND California and LEGOLAND Florida sell Fastrack. The previous claim that there was nothing to buy at either park was incorrect.",
         "As of October 9, 2026, California’s official product page displayed per-person starting prices of $20 for Bronze, $38 for Silver, $89 for Gold and $119 for Platinum. These are advertised starting quotes, not visit-date price ranges or Florida prices. Bronze offers 3 uses; Silver 6; Gold unlimited eligible rides; Platinum adds LEGO Galaxy one-shots.",
         "Florida’s official support article independently confirms Bronze, Silver, Gold and Platinum packages, with Gold excluding Galacticoaster and Platinum including unlimited Galacticoaster access. It states prices may vary by date and does not publish numerical prices. No Florida price is inferred here from California.",
+        "California’s [Premium Annual Pass One Shot benefit](https://california-support.legoland.com/hc/en-us/articles/38788301869085-How-does-the-Fastrack-One-Shot-benefit-work-for-Premium-Passholders), checked December 26, 2026, allows one non-transferable ride on a participating attraction per eligible visit, subject to availability. Galacticoaster, Technic Coaster and Coastersaurus are excluded; the benefit is blocked December 25–January 2. This is separate from purchased Fastrack and disability accommodations.",
         "Florida’s [Premium Annual Pass One Shot benefit](https://florida-support.legoland.com/hc/en-us/articles/38787864672029-How-Does-the-Fastrack-One-Shot-Benefit-Work-for-Premium-Passholders) covers one use at one participating ride per eligible visit, subject to availability. It excludes Galacticoaster, Technic Coaster and Coastersaurus. The December 25-January 2 blockout applies to this benefit. Check purchased Fastrack products separately.",
         "Confirm admission, participating rides, selected date and operational limits separately. Sources checked October 9, 2026: [California Fastrack product page](https://www.legoland.com/california/tickets-passes/extras-experiences/fastrack/) and [Florida Fastrack support article](https://florida-support.legoland.com/hc/en-us/articles/25142420661661-What-is-Fastrack-at-LEGOLAND-Florida-Resort)."
       ]
@@ -134,10 +141,10 @@
     }
   ],
   "freshness": {
-    "verified": "2026-10",
+    "verified": "2026-12",
     "confidence": "expected",
-    "sourceNote": "Magic Mountain product terms and Daily Fast Lane starting from $49 were retrieved from https://www.sixflags.com/magicmountain/fast-lane and corroborated for program mechanics by https://www.sixflags.com/blog/fast-lane-updates on October 9, 2026. This starting price is not a visit-date/tier quote or a price range; the previous modeled Magic Mountain row is removed. Other rows retain September 2026 observations and stated source limits: Knott’s from $75, Orlando Quick Queue Unlimited $143.99 online/$177.97 gate, San Diego $139.99 Ultimate Bundle, and Over Texas published calendar examples. Great Adventure/Great America rows retain their previous planning estimates as their row notes explain; they are not new October verification. The modeled SeaWorld San Antonio range was withdrawn with its incorrect ride rationale; no new numerical quote is claimed. LEGOLAND California’s Fastrack page separately displayed Bronze/Silver/Gold/Platinum starting from $20/$38/$89/$119 on October 9, 2026. Florida’s independent support article verifies Fastrack and its package distinctions but supplies no numerical price. California figures and terms are not applied to Florida.",
-    "reviewBy": "2026-12",
+    "sourceNote": "Magic Mountain product terms and Daily Fast Lane starting from $49 were retrieved from https://www.sixflags.com/magicmountain/fast-lane and corroborated for program mechanics by https://www.sixflags.com/blog/fast-lane-updates on October 9, 2026. This starting price is not a visit-date/tier quote or a price range; the previous modeled Magic Mountain row is removed. Other rows retain September 2026 observations and stated source limits: Knott’s from $75, Orlando Quick Queue Unlimited $143.99 online/$177.97 gate, San Diego $139.99 Ultimate Bundle, and Over Texas published calendar examples. Great Adventure/Great America rows retain their previous planning estimates as their row notes explain; they are not new October verification. The modeled SeaWorld San Antonio range was withdrawn with its incorrect ride rationale; no new numerical quote is claimed. LEGOLAND California’s Fastrack page separately displayed Bronze/Silver/Gold/Platinum starting from $20/$38/$89/$119 on October 9, 2026. Florida’s independent support article verifies Fastrack and its package distinctions but supplies no numerical price. California figures and terms are not applied to Florida. December 26, 2026: Knott’s advertised Daily Fast Lane from $75 and All Season at $699; California’s Premium pass One Shot rules checked separately, without changing the purchased Fastrack terms. The current December source checks do not reverify or replace earlier dated/modelled price rows.",
+    "reviewBy": "2027-01",
     "cycle": "rolling"
   },
   "priceNote": {

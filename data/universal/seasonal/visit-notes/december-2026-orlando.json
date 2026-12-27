@@ -51,5 +51,32 @@
     "priceSlug": "park-tickets",
     "checked": "2026-12-24",
     "until": "2027-04-01"
+  },
+  {
+    "parkSlug": "universal-studios-florida",
+    "name": "December 31 New Year’s Eve",
+    "note": "Universal announced DJ entertainment and a midnight countdown with pyrotechnics at Universal Studios Florida on December 31, 2026, with a planned 1 a.m. ET close January 1. Valid park admission is required; check current hours, parking capacity and separate event terms.",
+    "source": "https://media.universalparksusa.com/press-releases/universal-orlando-resort-to-ring-in-2027-nye-121027/",
+    "checked": "2026-12-26",
+    "showInFirstTimer": true,
+    "until": "2026-12-31"
+  },
+  {
+    "parkSlug": "islands-of-adventure",
+    "name": "December 31 New Year’s Eve",
+    "note": "Universal announced DJ entertainment and a midnight countdown at Islands of Adventure on December 31, 2026, with a planned 1 a.m. ET close January 1. Valid park admission is required; check current hours, parking capacity and separate event terms.",
+    "source": "https://media.universalparksusa.com/press-releases/universal-orlando-resort-to-ring-in-2027-nye-121027/",
+    "checked": "2026-12-26",
+    "showInFirstTimer": true,
+    "until": "2026-12-31"
+  },
+  {
+    "parkSlug": "epic-universe",
+    "name": "December 31 New Year’s Eve",
+    "note": "Universal announced a midnight countdown at the Cosmos Fountain in Celestial Park, with fountains, lighting and pyrotechnics as the park closes December 31, 2026. Valid Epic admission is required. Check park hours, capacity and weather; do not assume access with a pass that starts January 4, 2027.",
+    "source": "https://media.universalparksusa.com/press-releases/universal-orlando-resort-to-ring-in-2027-nye-121027/",
+    "checked": "2026-12-26",
+    "showInFirstTimer": true,
+    "until": "2026-12-31"
   }
 ]
