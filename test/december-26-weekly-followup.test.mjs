@@ -36,6 +36,7 @@ test('California Premium pass One Shot is distinct from paid Fastrack in both gu
   assert.ok(historicKnotts.every(r => r.asOf === 'September 2026'))
   assert.equal(prices.freshness.verified, '2026-12')
   assert.equal(read('coasterguide/guides/line-skip-passes.json').lastVerified, '2026-12')
+  assert.equal(read('coasterguide/guides/line-skip-passes.json').checked.date, '2026-12-26')
   assert.match(prices.sections.find(s => s.heading.startsWith('Knott’s Fast Lane')).body.join(' '), /starting at \$75.*\$699.*\$999/)
 })
 
@@ -56,7 +57,9 @@ test('NYE notes distinguish campuses and expire after December 31', () => {
 })
 
 test('Orlando Express copy does not promise disputed Epic Platinum coverage', () => {
-  const guide = read('universal/guides/express-pass.json').sections.find(s => s.id === 'platinum-pass-express')
+  const document = read('universal/guides/express-pass.json')
+  assert.equal(document.checked.date, '2026-12-26')
+  const guide = document.sections.find(s => s.id === 'platinum-pass-express')
   assert.match(guide.body.join(' '), /one Express entry per ride.*footnote on the same page excludes it/)
   assert.match(guide.body.join(' '), /Visits using annual passes that include Epic Universe start January 4, 2027/)
   assert.match(guide.body.join(' '), /Helios Grand Hotel alone does not include Express Unlimited/)

@@ -473,5 +473,9 @@
     "park-to-park-tickets",
     "first-universal-trip"
   ],
-  "lastVerified": "2026-12"
+  "lastVerified": "2026-12",
+  "checked": {
+    "date": "2026-12-26",
+    "note": "Orlando Platinum annual-pass Express terms and conflicting Epic Universe wording checked December 26, 2026."
+  }
 }
