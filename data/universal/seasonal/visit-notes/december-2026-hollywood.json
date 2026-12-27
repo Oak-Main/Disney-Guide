@@ -9,5 +9,14 @@
     "status": "seasonal",
     "reopening": "March 28, 2027 (planned)",
     "until": "2027-03-27"
+  },
+  {
+    "parkSlug": "universal-studios-hollywood",
+    "name": "December 31 EVE celebration",
+    "note": "EVE at Universal Studios Hollywood is scheduled for December 31, 2026, with live entertainment from 9 p.m. PT, midnight fireworks and festivities through 2 a.m. PT January 1. Valid theme park admission for that date or an eligible Platinum or Diamond annual pass includes the event; check the operator’s current terms, parking and availability. CityWalk hours are separate.",
+    "source": "https://www.universalstudioshollywood.com/web/en/us/things-to-do/events-and-seasonal-activities/eve-at-universal-studios-hollywood",
+    "checked": "2026-12-26",
+    "showInFirstTimer": true,
+    "until": "2026-12-31"
   }
 ]

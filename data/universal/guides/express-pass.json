@@ -94,6 +94,33 @@
       }
     },
     {
+      "id": "platinum-pass-express",
+      "heading": "Orlando Platinum annual pass: conditional Express benefit",
+      "body": [
+        "Universal’s [Orlando annual pass terms](https://www.universalorlando.com/web/en/us/tickets-packages/annual-passes/promo), checked December 26, 2026, list after-4 p.m. Express for Platinum at participating rides at Universal Studios Florida and Islands of Adventure. It covers one Express entry per ride, requires valid Platinum admission and photo ID, and does not include separately ticketed events or Volcano Bay.",
+        "For Epic-inclusive Platinum, the comparison table says Epic Universe is included, but the footnote on the same page excludes it. Epic admission starts January 4, 2027 with an advance reservation. Confirm the Express benefit directly with Universal before budgeting; admission reservations and Express are different entitlements. A stay at Helios Grand Hotel alone does not include Express Unlimited."
+      ],
+      "list": null,
+      "table": {
+        "caption": "Orlando Platinum annual pass: what is and is not confirmed",
+        "columns": [
+          "Pass",
+          "After 4 p.m. Express"
+        ],
+        "rows": [
+          [
+            "Platinum, original two parks",
+            "One Express entry per participating ride at Universal Studios Florida and Islands of Adventure, subject to terms"
+          ],
+          [
+            "Epic-inclusive Platinum",
+            "Official comparison and footnote conflict on Epic Universe; confirm with Universal before relying on it"
+          ]
+        ]
+      },
+      "callout": null
+    },
+    {
       "id": "pricing",
       "heading": "How the price actually behaves",
       "body": [
