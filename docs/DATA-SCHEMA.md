@@ -142,7 +142,10 @@ exception is an explicit comparison page where the contrast between the two prod
     "ecvRental": { "available": true, "location": "…", "priceNote": "…", "lastVerified": "2026-07" },
     "strollerRental": { "available": true, "location": "…", "priceNote": "…", "lastVerified": "2026-07" },
     "companionRestrooms": ["…"],            // locations
-    "quietSpaces": [ { "name": "…", "where": "…", "note": "…" } ],  // 2–5 break spots
+    "sourceReview": { "date": "2026-12-29", "label": "ASL and sensory guidance source checked" }, // optional, narrow source check; never replaces park.lastVerified
+    "quietSpacesTitle": "Potential calmer breaks and assistance", // optional section heading override
+    "quietSpacesIntro": "Conditions vary; confirm with park staff.", // optional conditional guidance override
+    "quietSpaces": [ { "name": "…", "where": "…", "note": "…" } ],  // 2–5 possible break spots
     "serviceAnimalRelief": ["…"],
     "sensoryNotes": ["…"],                  // 3–6 strings: which attractions are loud/dark/strobing
     "mobilityNotes": ["…"],                 // 3–6 strings: transfers, steep queues, cobblestones

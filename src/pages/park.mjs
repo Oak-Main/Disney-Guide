@@ -852,7 +852,8 @@ export function accessibilityPage (park, data) {
               a.ecvRental ? { label: 'ECV rental', value: a.ecvRental.available ? a.ecvRental.location : 'Not available', hint: a.ecvRental.priceNote } : null,
               a.strollerRental ? { label: 'Stroller rental', value: a.strollerRental.available ? a.strollerRental.location : 'Not available', hint: a.strollerRental.priceNote } : null,
             ].filter(Boolean), { title: 'Rentals in this park', columns: 1 })}
-            ${C.lastVerified(park.lastVerified, C.reviewLabel(site))}
+            ${a.sourceReview ? C.lastVerified(a.sourceReview.date, a.sourceReview.label) : ''}
+            ${C.lastVerified(park.lastVerified, a.sourceReview ? 'Park-wide last verified' : C.reviewLabel(site))}
           </div>
         </div>
       `,

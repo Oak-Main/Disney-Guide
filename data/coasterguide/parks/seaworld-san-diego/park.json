@@ -116,12 +116,13 @@
   "accessibility": {
     "intro": [
       "The park is compact and bay-fronted. Check SeaWorld's [official accessibility guide](https://seaworld.com/san-diego/park-info/accessibility-guide/) for current ride-access, show and accommodation information. Aquarium interiors may offer a calmer break when uncrowded, but are not confirmed designated quiet rooms.",
-      "Ask Guest Services about the current Ride Accessibility Program for eligible attractions. Show accommodations are separate. The ASL program and accessibility guidance below were checked against operator sources on December 29, 2026."
+      "Ask Guest Services about the current Ride Accessibility Program for eligible attractions. Show accommodations are separate."
     ],
     "wheelchairRental": { "available": true, "location": "Near the main entrance", "priceNote": "Confirm current pricing at the park", "lastVerified": "2026-07" },
     "ecvRental": { "available": true, "location": "Near the main entrance", "priceNote": "Limited quantity", "lastVerified": "2026-07" },
     "strollerRental": { "available": true, "location": "Near the main entrance", "priceNote": "Single and double", "lastVerified": "2026-07" },
     "companionRestrooms": ["Near the entrance", "Waterfront area"],
+    "sourceReview": { "date": "2026-12-29", "label": "ASL and sensory guidance source checked" },
     "quietSpacesTitle": "Potential calmer breaks and assistance",
     "quietSpacesIntro": "Conditions vary with crowds, animal presentations, lighting and sound. These are planning suggestions, not operator-designated quiet rooms.",
     "quietSpaces": [
