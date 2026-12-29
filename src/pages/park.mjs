@@ -852,7 +852,8 @@ export function accessibilityPage (park, data) {
               a.ecvRental ? { label: 'ECV rental', value: a.ecvRental.available ? a.ecvRental.location : 'Not available', hint: a.ecvRental.priceNote } : null,
               a.strollerRental ? { label: 'Stroller rental', value: a.strollerRental.available ? a.strollerRental.location : 'Not available', hint: a.strollerRental.priceNote } : null,
             ].filter(Boolean), { title: 'Rentals in this park', columns: 1 })}
-            ${C.lastVerified(park.lastVerified, C.reviewLabel(site))}
+            ${a.sourceReview ? C.lastVerified(a.sourceReview.date, a.sourceReview.label) : ''}
+            ${C.lastVerified(park.lastVerified, a.sourceReview ? `Park-wide ${C.reviewLabel(site).toLowerCase()}` : C.reviewLabel(site))}
           </div>
         </div>
       `,
@@ -892,8 +893,8 @@ export function accessibilityPage (park, data) {
 
     ${a.quietSpaces && a.quietSpaces.length ? C.section({
       tone: 'tint',
-      title: 'Where to go when it is too much',
-      intro: 'Real places in this park to sit down, cool off, and lower the volume.',
+      title: a.quietSpacesTitle || 'Where to go when it is too much',
+      intro: a.quietSpacesIntro || 'Real places in this park to sit down, cool off, and lower the volume.',
       children: C.cardGrid(a.quietSpaces.map((q) => C.card({
         title: q.name, eyebrow: q.where, summary: q.note,
       })), { columns: 3 }),

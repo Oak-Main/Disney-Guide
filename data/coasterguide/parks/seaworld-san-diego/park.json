@@ -115,22 +115,25 @@
   },
   "accessibility": {
     "intro": [
-      "The park is flat, compact and bay-fronted — easy terrain throughout, with aquarium interiors that double as quiet, climate-controlled zones. SeaWorld's access program covers ride boarding and the animal exhibits, with a published access guide.",
-      "United Parks & Resorts operates a ride-access system for guests who cannot wait in conventional queues; confirm the current process on the park's own accessibility pages before visiting."
+      "The park is compact and bay-fronted. Check SeaWorld's [official accessibility guide](https://seaworld.com/san-diego/park-info/accessibility-guide/) for current ride-access, show and accommodation information. Aquarium interiors may offer a calmer break when uncrowded, but are not confirmed designated quiet rooms.",
+      "Ask Guest Services about the current Ride Accessibility Program for eligible attractions. Show accommodations are separate."
     ],
     "wheelchairRental": { "available": true, "location": "Near the main entrance", "priceNote": "Confirm current pricing at the park", "lastVerified": "2026-07" },
     "ecvRental": { "available": true, "location": "Near the main entrance", "priceNote": "Limited quantity", "lastVerified": "2026-07" },
     "strollerRental": { "available": true, "location": "Near the main entrance", "priceNote": "Single and double", "lastVerified": "2026-07" },
     "companionRestrooms": ["Near the entrance", "Waterfront area"],
+    "sourceReview": { "date": "2026-12-29", "label": "ASL and sensory guidance source checked" },
+    "quietSpacesTitle": "Potential calmer breaks and assistance",
+    "quietSpacesIntro": "Conditions vary with crowds, animal presentations, lighting and sound. These are planning suggestions, not operator-designated quiet rooms.",
     "quietSpaces": [
-      { "name": "Aquarium interiors", "where": "Shark and aquarium buildings", "note": "Dim, cool, and calm — the best sensory-reset spaces at any park on this site." },
-      { "name": "First aid", "where": "Entrance area", "note": "Staffed and quiet." }
+      { "name": "Aquarium interiors", "where": "Shark and aquarium buildings", "note": "Some indoor exhibits may feel calmer at less busy times; they may also be crowded, noisy or dimly lit. Check conditions before entering." },
+      { "name": "Guest Services", "where": "Ask park staff", "note": "Ask about current lower-stimulation options that suit your needs. First Aid is for medical assistance, not a guaranteed quiet room." }
     ],
     "serviceAnimalRelief": ["Designated areas — confirm locations at guest services; animal exhibits have their own service-animal rules"],
     "sensoryNotes": [
       "Electric Eel's launch is abrupt and loud; the spike's height exposure is significant.",
       "The fall haunt overlay adds scare actors and startles park-wide after dark in season.",
-      "The aquariums are low-sensory refuges by design — the quiet rooms are the exhibits."
+      "Sensory conditions in aquariums vary. Ask Guest Services about available accommodations and quieter options before relying on a particular location."
     ],
     "mobilityNotes": [
       "Flat and compact; the full loop is under a mile and a half.",
@@ -138,7 +141,8 @@
       "Benches cluster along the waterfront — the best rest-per-foot of any park here."
     ],
     "visionHearingNotes": [
-      "Show presentations are audio-led; assistive listening subject to availability at guest services.",
+      "[ASL Saturday](https://seaworld.com/san-diego/events/asl-saturday/): the operator advertised January 2, 2027 as the start of live American Sign Language interpretation at selected shows on the first Saturday of each month, with designated viewing seating. Valid park admission is required. Check the current SeaWorld app for participating shows and times, and arrive early; schedules may change.",
+      "For interpretation outside the advertised program, SeaWorld's [accessibility guide](https://seaworld.com/san-diego/park-info/accessibility-guide/) describes complimentary ASL interpretation by advance request at least 14 days before a visit. Confirm arrangements directly with the park.",
       "Ride hosts repeat boarding instructions on request."
     ]
   },
