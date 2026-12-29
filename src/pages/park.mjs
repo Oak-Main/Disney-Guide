@@ -892,8 +892,8 @@ export function accessibilityPage (park, data) {
 
     ${a.quietSpaces && a.quietSpaces.length ? C.section({
       tone: 'tint',
-      title: 'Where to go when it is too much',
-      intro: 'Real places in this park to sit down, cool off, and lower the volume.',
+      title: a.quietSpacesTitle || 'Where to go when it is too much',
+      intro: a.quietSpacesIntro || 'Real places in this park to sit down, cool off, and lower the volume.',
       children: C.cardGrid(a.quietSpaces.map((q) => C.card({
         title: q.name, eyebrow: q.where, summary: q.note,
       })), { columns: 3 }),

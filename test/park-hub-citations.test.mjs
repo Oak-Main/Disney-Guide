@@ -8,7 +8,7 @@ import { COASTERGUIDE_PARK_FACT_SOURCES } from '../src/lib/aeo.mjs'
 import { emitAeoMirrors } from '../src/lib/aeo-mirrors.mjs'
 import { heightStatus } from '../src/lib/eligibility.mjs'
 import { heightCheckerPage } from '../src/pages/tools.mjs'
-import { parkHub } from '../src/pages/park.mjs'
+import { parkHub, accessibilityPage } from '../src/pages/park.mjs'
 import { guidePage } from '../src/pages/docs.mjs'
 
 const data = await loadData('coasterguide')
@@ -177,4 +177,24 @@ test('the shared Markdown mirror compiler keeps the corrected park-hub labels an
   } finally {
     await rm(root, { recursive: true, force: true })
   }
+})
+
+test('SeaWorld San Diego accessibility distinguishes advertised ASL service from conditional sensory breaks', () => {
+  const park = data.parkBySlug.get('seaworld-san-diego')
+  const html = accessibilityPage(park, data).html
+  assert.match(html, /href="https:\/\/seaworld\.com\/san-diego\/events\/asl-saturday\/"/)
+  assert.match(html, /href="https:\/\/seaworld\.com\/san-diego\/park-info\/accessibility-guide\/"/)
+  assert.match(html, /January 2, 2027/)
+  assert.match(html, /first Saturday of each month/)
+  assert.match(html, /selected shows/)
+  assert.match(html, /designated viewing seating/)
+  assert.match(html, /SeaWorld app/)
+  assert.match(html, /arrive early/)
+  assert.match(html, /at least 14 days/)
+  assert.match(html, /December 29, 2026/)
+  assert.match(html, /Potential calmer breaks and assistance/)
+  assert.match(html, /not operator-designated quiet rooms/)
+  assert.doesNotMatch(html, /the quiet rooms are the exhibits|low-sensory refuges by design|best sensory-reset spaces|Staffed and quiet/)
+  assert.equal(park.lastVerified, '2026-07')
+  assert.equal(data.parkBySlug.get('knotts-berry-farm').accessibility.quietSpacesTitle, undefined)
 })
