@@ -853,7 +853,7 @@ export function accessibilityPage (park, data) {
               a.strollerRental ? { label: 'Stroller rental', value: a.strollerRental.available ? a.strollerRental.location : 'Not available', hint: a.strollerRental.priceNote } : null,
             ].filter(Boolean), { title: 'Rentals in this park', columns: 1 })}
             ${a.sourceReview ? C.lastVerified(a.sourceReview.date, a.sourceReview.label) : ''}
-            ${C.lastVerified(park.lastVerified, a.sourceReview ? 'Park-wide last verified' : C.reviewLabel(site))}
+            ${C.lastVerified(park.lastVerified, a.sourceReview ? `Park-wide ${C.reviewLabel(site).toLowerCase()}` : C.reviewLabel(site))}
           </div>
         </div>
       `,
