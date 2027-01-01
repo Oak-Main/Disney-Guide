@@ -17,7 +17,7 @@ import { humanDate } from './format.mjs'
  * its own output between two runs of the same commit, so a page could go stale in production with no
  * diff, no review, and nothing for the audit to catch.
  */
-export const BUILD_MONTH = '2026-12'
+export const BUILD_MONTH = '2027-01'
 
 /**
  * The calendar day dated closure windows are evaluated against.
@@ -29,7 +29,7 @@ export const BUILD_MONTH = '2026-12'
  * scripts/bump-build-date.mjs moves both constants, in a commit, on the days when that changes a
  * page. .github/workflows/build-date.yml runs it every morning.
  */
-export const BUILD_DATE = '2026-12-24'
+export const BUILD_DATE = '2027-01-01'
 
 // These pages have verified updates ahead of the shared review month.
 const PAGE_BUILD_MONTHS = new Map([
